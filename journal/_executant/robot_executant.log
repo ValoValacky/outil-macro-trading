@@ -680,3 +680,198 @@
 2026-11-27 09:42:52,021 [INFO] passage terminé : 14 décisions, 0 changement(s)
 2026-11-27 09:47:05,868 [INFO] CHANGEMENT EURUSD B -> RIEN : plan « en_veille » (décision humaine)
 2026-11-27 09:47:05,873 [INFO] passage terminé : 14 décisions, 1 changement(s)
+2026-11-27 10:02:03,846 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 10:17:04,424 [INFO] CHANGEMENT AUDJPY A -> NE PAS POSER : INTERDIT règle 2 : AUD déjà en vente 2 fois
+2026-11-27 10:17:04,424 [INFO] CHANGEMENT AUDJPY POSITION -> RIEN : VENTE 0.29 lot @ 106.5 SL 107.85 TP 104.85, résultat +5.46 USD (Magic Panel)
+2026-11-27 10:17:04,432 [INFO] passage terminé : 15 décisions, 2 changement(s)
+2026-11-27 10:32:08,003 [INFO] CHANGEMENT AUDJPY A -> NE PAS POSER : le prix est déjà au-dessus de l'entrée (bid 106.528 / ask 106.54) : ne jamais entrer au marché
+2026-11-27 10:32:08,003 [INFO] CHANGEMENT AUDJPY POSITION -> RIEN : VENTE 0.29 lot @ 106.5 SL 107.85 TP 104.85, résultat -7.27 USD (Magic Panel)
+2026-11-27 10:32:08,005 [INFO] passage terminé : 15 décisions, 2 changement(s)
+2026-11-27 10:47:05,210 [INFO] CHANGEMENT AUDJPY A -> NE PAS POSER : INTERDIT règle 2 : AUD déjà en vente 2 fois
+2026-11-27 10:47:05,210 [INFO] CHANGEMENT AUDJPY POSITION -> RIEN : VENTE 0.29 lot @ 106.5 SL 107.85 TP 104.85, résultat +7.64 USD (Magic Panel)
+2026-11-27 10:47:05,210 [INFO] passage terminé : 15 décisions, 2 changement(s)
+2026-11-27 11:02:04,648 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 11:17:03,959 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 11:32:04,092 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 11:47:03,973 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 12:02:04,364 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 12:17:05,426 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 12:32:06,602 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 12:47:04,344 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 13:02:05,363 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 13:17:05,266 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 13:32:06,718 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 13:47:08,799 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 14:02:09,873 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 14:17:08,103 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 14:32:05,780 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 14:47:04,752 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 15:02:05,210 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 15:17:06,249 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 15:32:06,635 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 15:47:05,290 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 16:02:06,052 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 16:17:05,458 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 16:32:05,425 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 16:47:05,874 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 17:02:05,328 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 17:17:11,622 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 17:32:06,053 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 17:47:09,169 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 18:02:05,462 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 18:17:05,888 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 18:32:11,094 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 18:47:06,775 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 19:02:05,084 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 19:17:04,945 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 19:32:06,755 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 19:47:04,531 [INFO] passage terminé : 14 décisions, 0 changement(s)
+2026-11-27 20:02:04,344 [INFO] CHANGEMENT AUDCHF A -> ATTENDRE : vendredi après 20h serveur : aucun nouvel ordre avant le week-end
+2026-11-27 20:02:04,346 [INFO] CHANGEMENT EURUSD A -> ATTENDRE : vendredi après 20h serveur : aucun nouvel ordre avant le week-end
+2026-11-27 20:02:04,347 [INFO] CHANGEMENT XAUUSD A -> ATTENDRE : vendredi après 20h serveur : aucun nouvel ordre avant le week-end
+2026-11-27 20:02:04,351 [INFO] passage terminé : 13 décisions, 3 changement(s)
+2026-11-27 20:17:16,435 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-27 20:32:03,913 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-27 20:47:05,038 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-27 21:02:10,611 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-27 21:17:38,009 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-27 21:32:12,702 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-27 21:47:13,383 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-27 22:02:16,384 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-27 22:17:04,007 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-27 22:32:04,204 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-27 22:47:04,266 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-27 23:02:04,071 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-27 23:18:03,360 [INFO] CHANGEMENT AUDCHF A -> ATTENDRE : garde-fou du jour : référence du jour inconnue -> aucun nouvel ordre
+2026-11-27 23:18:03,362 [INFO] CHANGEMENT EURUSD A -> ATTENDRE : garde-fou du jour : référence du jour inconnue -> aucun nouvel ordre
+2026-11-27 23:18:03,362 [INFO] CHANGEMENT XAUUSD A -> ATTENDRE : garde-fou du jour : référence du jour inconnue -> aucun nouvel ordre
+2026-11-27 23:18:03,365 [INFO] passage terminé : 13 décisions, 3 changement(s)
+2026-11-27 23:33:03,407 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-27 23:47:03,518 [INFO] CHANGEMENT AUDCHF A -> ATTENDRE : vendredi après 20h serveur : aucun nouvel ordre avant le week-end
+2026-11-27 23:47:03,519 [INFO] CHANGEMENT EURUSD A -> ATTENDRE : vendredi après 20h serveur : aucun nouvel ordre avant le week-end
+2026-11-27 23:47:03,519 [INFO] CHANGEMENT XAUUSD A -> ATTENDRE : vendredi après 20h serveur : aucun nouvel ordre avant le week-end
+2026-11-27 23:47:03,523 [INFO] passage terminé : 13 décisions, 3 changement(s)
+2026-11-28 00:07:08,279 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 00:18:31,933 [INFO] CHANGEMENT AUDCHF A -> ATTENDRE : garde-fou du jour : référence du jour inconnue -> aucun nouvel ordre
+2026-11-28 00:18:31,937 [INFO] CHANGEMENT EURUSD A -> ATTENDRE : garde-fou du jour : référence du jour inconnue -> aucun nouvel ordre
+2026-11-28 00:18:31,943 [INFO] CHANGEMENT XAUUSD A -> ATTENDRE : garde-fou du jour : référence du jour inconnue -> aucun nouvel ordre
+2026-11-28 00:18:31,947 [INFO] passage terminé : 13 décisions, 3 changement(s)
+2026-11-28 00:33:04,010 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 00:47:23,314 [INFO] CHANGEMENT AUDCHF A -> ATTENDRE : vendredi après 20h serveur : aucun nouvel ordre avant le week-end
+2026-11-28 00:47:23,318 [INFO] CHANGEMENT EURUSD A -> ATTENDRE : vendredi après 20h serveur : aucun nouvel ordre avant le week-end
+2026-11-28 00:47:23,319 [INFO] CHANGEMENT XAUUSD A -> ATTENDRE : vendredi après 20h serveur : aucun nouvel ordre avant le week-end
+2026-11-28 00:47:23,328 [INFO] passage terminé : 13 décisions, 3 changement(s)
+2026-11-28 01:03:15,350 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 01:18:04,033 [INFO] CHANGEMENT AUDCHF A -> ATTENDRE : garde-fou du jour : référence du jour inconnue -> aucun nouvel ordre
+2026-11-28 01:18:04,034 [INFO] CHANGEMENT EURUSD A -> ATTENDRE : garde-fou du jour : référence du jour inconnue -> aucun nouvel ordre
+2026-11-28 01:18:04,034 [INFO] CHANGEMENT XAUUSD A -> ATTENDRE : garde-fou du jour : référence du jour inconnue -> aucun nouvel ordre
+2026-11-28 01:18:04,037 [INFO] passage terminé : 13 décisions, 3 changement(s)
+2026-11-28 01:33:04,064 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 01:47:04,769 [INFO] CHANGEMENT AUDCHF A -> ATTENDRE : vendredi après 20h serveur : aucun nouvel ordre avant le week-end
+2026-11-28 01:47:04,771 [INFO] CHANGEMENT EURUSD A -> ATTENDRE : vendredi après 20h serveur : aucun nouvel ordre avant le week-end
+2026-11-28 01:47:04,771 [INFO] CHANGEMENT XAUUSD A -> ATTENDRE : vendredi après 20h serveur : aucun nouvel ordre avant le week-end
+2026-11-28 01:47:04,773 [INFO] passage terminé : 13 décisions, 3 changement(s)
+2026-11-28 02:02:04,626 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 02:18:08,262 [INFO] CHANGEMENT AUDCHF A -> ATTENDRE : garde-fou du jour : référence du jour inconnue -> aucun nouvel ordre
+2026-11-28 02:18:08,264 [INFO] CHANGEMENT EURUSD A -> ATTENDRE : garde-fou du jour : référence du jour inconnue -> aucun nouvel ordre
+2026-11-28 02:18:08,264 [INFO] CHANGEMENT XAUUSD A -> ATTENDRE : garde-fou du jour : référence du jour inconnue -> aucun nouvel ordre
+2026-11-28 02:18:08,269 [INFO] passage terminé : 13 décisions, 3 changement(s)
+2026-11-28 02:33:05,059 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 02:47:03,984 [INFO] CHANGEMENT AUDCHF A -> ATTENDRE : vendredi après 20h serveur : aucun nouvel ordre avant le week-end
+2026-11-28 02:47:03,985 [INFO] CHANGEMENT EURUSD A -> ATTENDRE : vendredi après 20h serveur : aucun nouvel ordre avant le week-end
+2026-11-28 02:47:03,985 [INFO] CHANGEMENT XAUUSD A -> ATTENDRE : vendredi après 20h serveur : aucun nouvel ordre avant le week-end
+2026-11-28 02:47:03,987 [INFO] passage terminé : 13 décisions, 3 changement(s)
+2026-11-28 03:02:04,654 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 03:18:05,526 [INFO] CHANGEMENT AUDCHF A -> ATTENDRE : garde-fou du jour : référence du jour inconnue -> aucun nouvel ordre
+2026-11-28 03:18:05,527 [INFO] CHANGEMENT EURUSD A -> ATTENDRE : garde-fou du jour : référence du jour inconnue -> aucun nouvel ordre
+2026-11-28 03:18:05,527 [INFO] CHANGEMENT XAUUSD A -> ATTENDRE : garde-fou du jour : référence du jour inconnue -> aucun nouvel ordre
+2026-11-28 03:18:05,532 [INFO] passage terminé : 13 décisions, 3 changement(s)
+2026-11-28 03:33:06,042 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 03:47:22,433 [INFO] CHANGEMENT AUDCHF A -> ATTENDRE : vendredi après 20h serveur : aucun nouvel ordre avant le week-end
+2026-11-28 03:47:22,436 [INFO] CHANGEMENT EURUSD A -> ATTENDRE : vendredi après 20h serveur : aucun nouvel ordre avant le week-end
+2026-11-28 03:47:22,436 [INFO] CHANGEMENT XAUUSD A -> ATTENDRE : vendredi après 20h serveur : aucun nouvel ordre avant le week-end
+2026-11-28 03:47:22,440 [INFO] passage terminé : 13 décisions, 3 changement(s)
+2026-11-28 04:02:12,045 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 04:18:21,450 [INFO] CHANGEMENT AUDCHF A -> ATTENDRE : garde-fou du jour : référence du jour inconnue -> aucun nouvel ordre
+2026-11-28 04:18:21,452 [INFO] CHANGEMENT EURUSD A -> ATTENDRE : garde-fou du jour : référence du jour inconnue -> aucun nouvel ordre
+2026-11-28 04:18:21,453 [INFO] CHANGEMENT XAUUSD A -> ATTENDRE : garde-fou du jour : référence du jour inconnue -> aucun nouvel ordre
+2026-11-28 04:18:21,457 [INFO] passage terminé : 13 décisions, 3 changement(s)
+2026-11-28 13:25:09,906 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 13:33:04,838 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 13:47:03,637 [INFO] CHANGEMENT AUDCHF A -> ATTENDRE : vendredi après 20h serveur : aucun nouvel ordre avant le week-end
+2026-11-28 13:47:03,638 [INFO] CHANGEMENT EURUSD A -> ATTENDRE : vendredi après 20h serveur : aucun nouvel ordre avant le week-end
+2026-11-28 13:47:03,640 [INFO] CHANGEMENT XAUUSD A -> ATTENDRE : vendredi après 20h serveur : aucun nouvel ordre avant le week-end
+2026-11-28 13:47:03,643 [INFO] passage terminé : 13 décisions, 3 changement(s)
+2026-11-28 14:02:07,928 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 14:18:20,371 [INFO] CHANGEMENT AUDCHF A -> ATTENDRE : garde-fou du jour : référence du jour inconnue -> aucun nouvel ordre
+2026-11-28 14:18:20,374 [INFO] CHANGEMENT EURUSD A -> ATTENDRE : garde-fou du jour : référence du jour inconnue -> aucun nouvel ordre
+2026-11-28 14:18:20,374 [INFO] CHANGEMENT XAUUSD A -> ATTENDRE : garde-fou du jour : référence du jour inconnue -> aucun nouvel ordre
+2026-11-28 14:18:20,378 [INFO] passage terminé : 13 décisions, 3 changement(s)
+2026-11-28 14:33:09,654 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 14:47:06,884 [INFO] CHANGEMENT AUDCHF A -> ATTENDRE : vendredi après 20h serveur : aucun nouvel ordre avant le week-end
+2026-11-28 14:47:06,886 [INFO] CHANGEMENT EURUSD A -> ATTENDRE : vendredi après 20h serveur : aucun nouvel ordre avant le week-end
+2026-11-28 14:47:06,887 [INFO] CHANGEMENT XAUUSD A -> ATTENDRE : vendredi après 20h serveur : aucun nouvel ordre avant le week-end
+2026-11-28 14:47:06,891 [INFO] passage terminé : 13 décisions, 3 changement(s)
+2026-11-28 15:02:06,095 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 15:18:03,536 [INFO] CHANGEMENT AUDCHF A -> ATTENDRE : garde-fou du jour : référence du jour inconnue -> aucun nouvel ordre
+2026-11-28 15:18:03,539 [INFO] CHANGEMENT EURUSD A -> ATTENDRE : garde-fou du jour : référence du jour inconnue -> aucun nouvel ordre
+2026-11-28 15:18:03,540 [INFO] CHANGEMENT XAUUSD A -> ATTENDRE : garde-fou du jour : référence du jour inconnue -> aucun nouvel ordre
+2026-11-28 15:18:03,541 [INFO] passage terminé : 13 décisions, 3 changement(s)
+2026-11-28 15:33:05,494 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 15:48:03,357 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 16:03:03,424 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 16:18:03,545 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 16:33:03,730 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 16:48:03,643 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 17:03:03,599 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 17:18:03,499 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 18:48:00,333 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 19:03:03,690 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 19:18:03,740 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 19:33:06,400 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 19:48:08,045 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 20:03:15,797 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 20:18:03,525 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 20:33:03,863 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 20:48:03,708 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 21:03:02,643 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 21:18:04,351 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 21:33:02,684 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 21:48:03,445 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 22:03:02,736 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 22:18:02,676 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 22:33:03,386 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 22:48:04,361 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 23:03:02,649 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 23:20:10,243 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 23:33:03,198 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-28 23:48:03,241 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-29 00:03:03,262 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-29 00:18:03,253 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-29 00:33:03,842 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-29 00:48:03,766 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-29 01:03:03,723 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-29 01:18:03,616 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-29 14:27:36,285 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-29 14:33:07,722 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-29 14:48:04,912 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-29 15:03:03,692 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-29 15:18:03,015 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-29 15:33:04,319 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-29 15:48:03,039 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-29 16:03:03,071 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-29 16:18:03,103 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-29 16:33:04,032 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-29 16:48:03,125 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-29 17:03:03,075 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-29 17:18:03,053 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-29 17:33:04,280 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-29 17:48:03,203 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-29 18:03:03,109 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-29 18:18:04,071 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-11-29 18:55:25,656 [INFO] CHANGEMENT AUDCHF A -> RIEN : plan « en_veille » (décision humaine)
+2026-11-29 18:55:25,656 [INFO] CHANGEMENT EURUSD A -> RIEN : plan « en_veille » (décision humaine)
+2026-11-29 18:55:25,656 [INFO] CHANGEMENT NZDJPY A -> RIEN : plan « en_veille » (décision humaine)
+2026-11-29 18:55:25,656 [INFO] CHANGEMENT USDCAD A -> RIEN : plan « en_veille » (décision humaine)
+2026-11-29 18:55:25,656 [INFO] CHANGEMENT XAUUSD A -> RIEN : plan « en_veille » (décision humaine)
+2026-11-29 18:55:25,666 [INFO] passage terminé : 12 décisions, 5 changement(s)

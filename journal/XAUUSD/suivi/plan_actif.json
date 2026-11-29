@@ -1,65 +1,75 @@
 {
- "created": "2026-11-27 10:40",
- "created_server_date": "2026-11-27",
- "valid_until": "2026-11-27",
- "version": 19,
- "pip": 1.0,
+ "created": "2026-11-29 19:35",
+ "created_server_date": "2026-11-29",
+ "valid_until": "2026-12-04",
+ "version": 20,
+ "pip": 0.01,
  "timeframe": "D1",
  "pair": "XAUUSD",
- "bias": "Baisse D1 4/4 et H4 4/4 : cassure du plus bas annuel d'octobre (3 870,07) puis cible étendue du rapport 3 500 presque atteinte (plus bas 3 502,59 vendredi, volume 1,52 fois la moyenne). Sous le nuage D1 et W1, sous toutes les MM, RSI D1 23,5 / H4 19,1. Rapport du 16/11 : biais VENTE sur rebonds, pas de vente à la cassure (survente). Positionnement COT de l'or encore massivement acheteur (+179 548 au 03/11, pas de données plus récentes) : carburant de baisse, mais aussi risque de rebond violent.",
+ "bias": "Baisse D1 4/4 (prix 3 654 < MM20 3 829 < MM50 4 017 < MM100 < MM200), W1 : -9 % la semaine du 16/11 puis plus bas 3 426 mercredi 25/11 et rebond à 3 654 (cassure ratée, clôture au-dessus de 3 502). RSI D1 38. Biais du rapport : vente sur rebond tant que 3 760 tient, conviction faible.",
  "levels": {
-  "pwh": 3900.93,
-  "milieu_sem": 3701.76,
-  "zone_valeur_sem_bas": 3660.0,
-  "ema20_h4": 3671.4,
-  "ema50_h4": 3796.05,
-  "pwl": 3502.59,
-  "cible_3500": 3500.0,
-  "plus_bas_annuel_casse": 3870.07,
-  "atr_d1": 103.16
+  "pwh": 3689.53,
+  "milieu_sem": 3558.01,
+  "pwl": 3426.49,
+  "invalidation_rapport": 3760.0,
+  "ancien_support": 3870.0,
+  "haut_18_11": 3857.28,
+  "atr_d1": 104.93
  },
  "plans": [
   {
    "id": "A",
-   "nom": "Vente du rebond sur le milieu de la semaine / zone de valeur 3 660-3 700",
+   "nom": "Vente du rebond au-dessus du PWH (3 715 $)",
    "side": "sell",
    "type": "limit",
-   "entry": 3700.0,
-   "sl": 3830.0,
+   "entry": 3715.0,
+   "sl": 3875.0,
    "tp": [
-    3560.0,
-    3515.0
+    3570.0,
+    3440.0
    ],
    "lot": 0.01,
-   "lot_texte": "SELL LIMIT 0,01 lot = bouton 0,25 % de Magic Panel (le panneau arrondit vers le bas : 0,0192 -> 0,01 lot) ≈ 130 $ = 0,13 % jusqu'au SL (130 $ de prix) ; 2e dollar acheté (règle 2 : 2e pari ≤ 250 $) ; R/R 1,08 / 1,42",
-   "condition_texte": "POSÉ le 26/11 (ticket 593378642) : SELL LIMIT 0,01 lot @3 700,00, SL 3 830,00, TP 3 560,00. Le 27/11 à 10h40 serveur l'or est à 3 674 $ (+3,1 % ce matin, +110 $), à 26 $ de l'entrée, dans la zone du rapport (vente sur rejet H4 3 650-3 700, invalidation 3 760). VENDREDI 27/11 : le plan expire ce soir. RETIRER l'ordre avant 20h30 Paris (21h30 serveur) s'il n'est pas déclenché (rapport : aucune nouvelle entrée jeudi-vendredi ; week-end = risque d'écart d'ouverture dimanche soir). Nouveau plan dimanche 18h, confirmé lundi.",
+   "lot_texte": "SELL LIMIT 0,01 lot = 0,16 % (≈ 160 $) ; TP1 3 570 = +145 $ = +0,9 R ; TP2 3 440 = +1,7 R ; SL 160 $ = 1,5 ATR, au-dessus du sommet du 18/11 (3 857) et de l'ancien support 3 870 ; chances de déclenchement avant vendredi soir : 64 % avant vendredi soir (65 % depuis 2019) ; 42 % dès mardi soir",
+   "condition_texte": "À CONFIRMER LUNDI : biais vendeur du rapport (faible), MM D1 4/4 en baisse ; on vend un rebond de 0,58 ATR au-dessus du PWH 3 689. EN VEILLE (règle 2) : 3e achat de dollar si USDCAD A et EURUSD A sont posés. Les chances de déclenchement sont meilleures (64 % contre 60 % et 55 %), mais déclencher n'est pas gagner et la conviction du rapport est faible. Plan préparé le dimanche 29/11/2026, 18h45 Paris (19h45 serveur). NE PAS vendre au marché ; si le prix a déjà dépassé l'entrée, ne pas le poser.",
    "condition": {
     "type": "none"
    },
-   "invalidation_texte": "clôture D1 au-dessus de 3 860 avant déclenchement : on retire l'ordre",
+   "invalidation_texte": "clôture D1 au-dessus de 3 760 $ avant déclenchement (invalidation du rapport)",
    "invalidation": {
     "type": "d1_close_above",
-    "level": 3860.0
+    "level": 3760.0
    },
-   "statut": "en_attente"
+   "statut": "en_veille"
   }
  ],
  "positions_suivies": [],
  "evenements": [
   {
-   "quand_serveur": "2026-11-23 00:00",
-   "texte": "Calendrier de la semaine du 23/11 NON PUBLIÉ au 21/11 (le flux économique ne bascule que le week-end) : le suivi de 10h le lit lundi. Aucun nouvel ordre dans l'heure avant une annonce forte."
+   "quand_serveur": "2026-11-30 15:30",
+   "texte": "Lun. 30/11 14h30 Paris (15h30 serveur) : PIB du Canada (FORT pour le CAD). Aucun nouvel ordre de 13h30 à 14h30 Paris. Dim. 29/11 : réunions OPEP (pétrole, donc CAD)."
   },
   {
-   "quand_serveur": "2026-11-26 00:00",
-   "texte": "Jeudi 26/11 : Thanksgiving aux États-Unis, marchés US fermés, volumes faibles : cassures peu fiables, pas de nouvel ordre sur ce jour."
+   "quand_serveur": "2026-12-01 12:00",
+   "texte": "Mar. 01/12 11h00 Paris (12h00 serveur) : inflation flash zone euro (moyen) ; 16h00 Paris (17h00 serveur) : ISM manufacturier et JOLTS US (moyen)."
   },
   {
-   "quand_serveur": "2026-11-27 21:30",
-   "texte": "Vendredi 27/11 : retirer l'ordre non déclenché avant 20h30 Paris (21h30 serveur) ; actions US fermées à 19h00 Paris (20h00 serveur) ; nouveau rapport COT ce soir."
+   "quand_serveur": "2026-12-02 02:30",
+   "texte": "Mer. 02/12 01h30 Paris (02h30 serveur) : PIB de l'Australie (FORT) ; 08h30 Paris (09h30 serveur) : inflation suisse (FORT)."
+  },
+  {
+   "quand_serveur": "2026-12-03 17:00",
+   "texte": "Jeu. 03/12 16h00 Paris (17h00 serveur) : ISM des services US (moyen)."
+  },
+  {
+   "quand_serveur": "2026-12-04 15:30",
+   "texte": "Ven. 04/12 14h30 Paris (15h30 serveur) : emploi US (NFP, salaires, chômage) + emploi au Canada (FORT). Aucun nouvel ordre de 13h30 à 14h30 Paris. 16h00 : confiance Michigan."
+  },
+  {
+   "quand_serveur": "2026-12-04 21:30",
+   "texte": "Ven. 04/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans."
   }
  ],
- "regles": "Vendre l'or = dollar acheté : 2e pari avec EURUSD A (USDCAD fermé au SL le 25/11), maximum atteint ; 0,01 lot ≈ 130 $ respecte la règle 2 (≤ 250 $). Plus aucun autre achat de dollar possible. Interdit : tout achat d'or tant que EURUSD A est posé.",
+ "regles": "Vendre l'or = dollar acheté. Avec USDCAD A + EURUSD A, ce serait le 3e achat de dollar : INTERDIT par la règle 2. Posable seulement à la place d'un des deux.",
  "journal": [
   {
    "date": "2026-11-05",
@@ -164,6 +174,12 @@
    "version": 19,
    "decision": "A poursuit jusqu'à ce soir puis RETIRER avant 20h30 Paris s'il n'est pas déclenché (fin de semaine)",
    "resume": "or +3,1 % ce matin, à 26 $ de l'entrée ; à retirer ce soir s'il n'est pas déclenché"
+  },
+  {
+   "date": "2026-11-29",
+   "version": 20,
+   "decision": "préparation du dimanche pour la semaine du 30/11 : plan A en_veille « À CONFIRMER LUNDI » + raison de veille",
+   "resume": "Baisse D1 4/4 (prix 3 654 < MM20 3 829 < MM50 4 017 < MM100 < MM200), W1 : -9 % la semaine du 16/11 puis plus bas 3 426 mercredi 25/11 et rebond à 3 654 (cassure ratée, clôture au-dessus de 3 502). RSI D1 38. Biais du rapport : vente sur rebond tant que 3 760 tient, conviction faible."
   }
  ]
 }

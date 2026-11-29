@@ -1,84 +1,75 @@
 {
- "created": "2026-11-26 12:00",
- "created_server_date": "2026-11-26",
- "valid_until": "2026-11-27",
- "version": 12,
+ "created": "2026-11-29 19:35",
+ "created_server_date": "2026-11-29",
+ "valid_until": "2026-12-04",
+ "version": 13,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "USDCAD",
- "bias": "Cassure des sommets d'octobre (1,42936 / 1,42998) : clôtures D1 1,4298 (16/11), 1,4298 (17/11), 1,4327 (18/11), 1,4340 (19/11), 1,4349 (20/11), plus haut 1,43572 (jeudi). Prix au-dessus de toutes les MM, du nuage D1 (1,4016-1,4141) et du nuage W1 ; RSI D1 73,4 (suracheté), H4 62,7. Rapport du 16/11 : ACHAT USDCAD dans le top 3 (USD 9 vs CAD 3). On achète un repli sur l'ancien sommet 1,4300.",
+ "bias": "Hausse D1 4/4 (prix 1,42483 > MM20 1,42075 > MM50 1,41647 > MM100 1,40554 > MM200 1,39456), W1 au-dessus des MM20/50. Mais la semaine a rejeté le plus haut de 19 mois : 1,43843 lundi puis retour à 1,41897 mercredi (volume 1,40), clôture vendredi 1,42483 (volume 1,45). RSI D1 55. On achète un REPLI vers le bas de la semaine, pas le prix actuel.",
  "levels": {
-  "pwh": 1.43572,
-  "ancien_sommet_oct": 1.42998,
-  "milieu_sem": 1.43104,
-  "pwl": 1.42636,
-  "ema50_h4": 1.42682,
-  "ema200_h4": 1.41462,
-  "tenkan_d1": 1.42312,
-  "mm20_d1": 1.41419,
-  "atr_d1": 0.00678
+  "pwh": 1.43843,
+  "milieu_sem": 1.4287,
+  "pwl": 1.41897,
+  "plus_haut_19_11": 1.43572,
+  "mm20_d1": 1.42075,
+  "mm50_d1": 1.41647,
+  "atr_d1": 0.00651
  },
  "plans": [
   {
    "id": "A",
-   "nom": "Achat du retour sur l'ancien sommet 1,4300",
+   "nom": "Achat du repli au-dessus du plus bas de la semaine (1,4190)",
    "side": "buy",
    "type": "limit",
-   "entry": 1.43,
-   "sl": 1.4215,
+   "entry": 1.4205,
+   "sl": 1.4125,
    "tp": [
-    1.445
+    1.434,
+    1.438
    ],
-   "lot": 0.42,
-   "lot_texte": "RÉEL : BUY 0,42 lot @1,42998 (0,25 %), fermé au SL 1,42149 le 25/11 : -254,57 $ (-1 R)",
-   "condition_texte": "TERMINÉ AU SL le 25/11 à 18h56 serveur (17h56 Paris) : 0,42 lot acheté @1,42998, fermé @1,42149 : -254,57 $ (≈ -0,26 % du compte, ≈ -1 R). Plus aucun ordre ni position USDCAD.",
+   "lot": 0.44,
+   "lot_texte": "BUY LIMIT 0,44 lot = 0,25 % (≈ 247 $) ; TP1 1,4340 = +135 pip = +1,7 R ; TP2 1,4380 = +2,2 R ; SL 80 pip = 1,23 ATR, 65 pip sous le PWL ; chances de déclenchement avant vendredi soir : 60 % avant vendredi soir (61 % depuis 2019) ; 33 % dès mardi soir, 48 % mercredi soir",
+   "condition_texte": "À CONFIRMER LUNDI : dollar 9/10 contre huard 3/10 (rapport), MM D1 4/4 en hausse ; on achète un repli de 0,67 ATR juste au-dessus du plus bas de la semaine 1,41897. Plan préparé le dimanche 29/11/2026, 18h45 Paris (19h45 serveur). NE PAS acheter au marché ; si le prix a déjà dépassé l'entrée, ne pas le poser.",
    "condition": {
     "type": "none"
    },
-   "invalidation_texte": "position ouverte : c'est le SL 1,42150 qui protège (sous le PWL 1,42636 et la Tenkan D1 1,42312). Rapport : invalidation H4 sous 1,4195.",
-   "invalidation": {
-    "type": "h4_close_below",
-    "level": 1.4215
-   },
-   "statut": "annulé"
-  },
-  {
-   "id": "B",
-   "nom": "Achat de la cassure confirmée du plus haut (1,4375)",
-   "side": "buy",
-   "type": "stop",
-   "entry": 1.4375,
-   "sl": 1.429,
-   "tp": [
-    1.45
-   ],
-   "lot": 0.42,
-   "lot_texte": "BUY STOP 0.42 lot = 0.25 % (≈ 249 USD, SL à 85 pip ; pip ≈ 6.97 USD par lot) ; R/R 1.47",
-   "condition_texte": "ANNULÉ le 25/11 : clôture D1 du 24/11 à 1,42695 sous 1,4290 (invalidation), jamais posé.",
-   "condition": {
-    "type": "d1_close_above",
-    "level": 1.436
-   },
-   "invalidation_texte": "clôture D1 sous 1,4290 avant déclenchement",
+   "invalidation_texte": "clôture D1 sous 1,4150 avant déclenchement (le plus bas de la semaine serait cassé franchement)",
    "invalidation": {
     "type": "d1_close_below",
-    "level": 1.429
+    "level": 1.415
    },
-   "statut": "annulé"
+   "statut": "en_veille"
   }
  ],
  "positions_suivies": [],
  "evenements": [
   {
-   "quand_serveur": "2026-11-23 00:00",
-   "texte": "Calendrier de la semaine du 23/11 NON PUBLIÉ au 21/11 (le flux économique ne bascule que le week-end) : le suivi de 10h le lit lundi. Aucun nouvel ordre dans l'heure avant une annonce forte."
+   "quand_serveur": "2026-11-30 15:30",
+   "texte": "Lun. 30/11 14h30 Paris (15h30 serveur) : PIB du Canada (FORT pour le CAD). Aucun nouvel ordre de 13h30 à 14h30 Paris. Dim. 29/11 : réunions OPEP (pétrole, donc CAD)."
   },
   {
-   "quand_serveur": "2026-11-26 00:00",
-   "texte": "Jeudi 26/11 : Thanksgiving aux États-Unis, marchés US fermés, volumes faibles : cassures peu fiables, pas de nouvel ordre sur ce jour."
+   "quand_serveur": "2026-12-01 12:00",
+   "texte": "Mar. 01/12 11h00 Paris (12h00 serveur) : inflation flash zone euro (moyen) ; 16h00 Paris (17h00 serveur) : ISM manufacturier et JOLTS US (moyen)."
+  },
+  {
+   "quand_serveur": "2026-12-02 02:30",
+   "texte": "Mer. 02/12 01h30 Paris (02h30 serveur) : PIB de l'Australie (FORT) ; 08h30 Paris (09h30 serveur) : inflation suisse (FORT)."
+  },
+  {
+   "quand_serveur": "2026-12-03 17:00",
+   "texte": "Jeu. 03/12 16h00 Paris (17h00 serveur) : ISM des services US (moyen)."
+  },
+  {
+   "quand_serveur": "2026-12-04 15:30",
+   "texte": "Ven. 04/12 14h30 Paris (15h30 serveur) : emploi US (NFP, salaires, chômage) + emploi au Canada (FORT). Aucun nouvel ordre de 13h30 à 14h30 Paris. 16h00 : confiance Michigan."
+  },
+  {
+   "quand_serveur": "2026-12-04 21:30",
+   "texte": "Ven. 04/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans."
   }
  ],
- "regles": "Acheter USDCAD = USD acheté (1er pari) + CAD vendu (1er pari). XAUUSD A (vente d'or = 2e USD acheté, 250 $) autorisé ensemble : maximum. Interdit : vendre NZDCAD (CAD acheté).",
+ "regles": "Acheter USDCAD = dollar acheté (1er pari USD) + huard vendu (1er pari CAD).",
  "journal": [
   {
    "date": "2026-11-03",
@@ -147,6 +138,12 @@
    "version": 12,
    "decision": "A terminé au SL (-254,57 $ ≈ -0,26 %, -1 R) ; plus aucun plan USDCAD actif",
    "resume": "SL 1,42150 touché le 25/11 à 18h56 serveur, environ 3h30 après le PCE ; clôture D1 25/11 1,42132 (volume 1,40). L'invalidation H4 du rapport (sous 1,4195) n'a pas été touchée en clôture (plus bas H4 1,42007). Pas de nouveau plan : rapport = aucune nouvelle entrée jeudi-vendredi (Thanksgiving)."
+  },
+  {
+   "date": "2026-11-29",
+   "version": 13,
+   "decision": "préparation du dimanche pour la semaine du 30/11 : plan A en_veille « À CONFIRMER LUNDI »",
+   "resume": "Hausse D1 4/4 (prix 1,42483 > MM20 1,42075 > MM50 1,41647 > MM100 1,40554 > MM200 1,39456), W1 au-dessus des MM20/50. Mais la semaine a rejeté le plus haut de 19 mois : 1,43843 lundi puis retour à 1,41897 mercredi (volume 1,40), clôture vendredi 1,42483 (volume 1,45). RSI D1 55. On achète un REPLI v"
   }
  ]
 }

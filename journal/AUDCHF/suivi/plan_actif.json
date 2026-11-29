@@ -1,65 +1,73 @@
 {
- "created": "2026-11-27 10:40",
- "created_server_date": "2026-11-27",
- "valid_until": "2026-11-27",
- "version": 8,
+ "created": "2026-11-29 19:35",
+ "created_server_date": "2026-11-29",
+ "valid_until": "2026-12-04",
+ "version": 9,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "AUDCHF",
- "bias": "Baisse D1 (H4 4/4 ; D1 2/4 seulement car les MM longues sont encore au-dessus) : plus bas 0,55460 vendredi (volume 1,62), -2,3 % sur la semaine, prix sous le nuage D1 et sous la MM200 D1 0,5659, RSI D1 27,9 / H4 23. Double sommet D1 du 29/10 : cible 0,55622 atteinte. Rapport : écart AUD 3 / CHF 4 = pas de biais net.",
+ "bias": "Baisse D1 3/4 (prix 0,55564 < MM20 0,56375 < MM50 0,57337 ; MM200 0,56609), plus bas 0,54434 mercredi (volume 1,59) puis rebond. RSI D1 36. Paire absente des choix du rapport du 23/11.",
  "levels": {
-  "pwh": 0.56894,
-  "milieu_sem": 0.56177,
-  "tenkan_d1": 0.56288,
-  "kijun_d1": 0.5699,
-  "pwl": 0.5546,
-  "nuage_w1_haut": 0.55042,
-  "mm200_d1": 0.56588,
-  "creux_250j": 0.52428,
-  "atr_d1": 0.00533
+  "pwh": 0.56018,
+  "pwl": 0.54434,
+  "mm20_d1": 0.56375,
+  "ancienne_entree": 0.5628,
+  "atr_d1": 0.00562
  },
  "plans": [
   {
    "id": "A",
-   "nom": "Vente du rebond sur la Tenkan D1 / ouverture de jeudi 0,5629",
+   "nom": "Vente du rebond sous la MM20 D1 (0,5625)",
    "side": "sell",
    "type": "limit",
-   "entry": 0.5628,
+   "entry": 0.5625,
    "sl": 0.57,
    "tp": [
-    0.555,
-    0.5515
+    0.5525,
+    0.5455
    ],
-   "lot": 0.29,
-   "lot_texte": "SELL LIMIT 0.29 lot = 0.25 % (≈ 248 USD, SL à 72 pip ; pip ≈ 11.90 USD par lot) ; R/R 1.08 / 1.57",
-   "condition_texte": "POSÉ le 23/11 : SELL LIMIT 0,29 lot @0,56280, SL 0,57000, TP 0,55500. Le 27/11 le prix 0,5578 est 50 pip sous l'entrée, jamais atteinte cette semaine (plus proche 0,56018 lundi). VENDREDI 27/11 : le plan expire ce soir. RETIRER l'ordre avant 20h30 Paris (21h30 serveur) s'il n'est pas déclenché (rapport : aucune nouvelle entrée jeudi-vendredi ; week-end = risque d'écart d'ouverture dimanche soir). Nouveau plan dimanche 18h, confirmé lundi.",
+   "lot": 0.28,
+   "lot_texte": "SELL LIMIT 0,28 lot = 0,25 % (≈ 251 $) ; TP1 0,5525 = +100 pip = +1,3 R ; TP2 0,5455 = +2,3 R ; SL 75 pip = 1,33 ATR ; chances de déclenchement avant vendredi soir : 36 % avant vendredi soir (34 % depuis 2019)",
+   "condition_texte": "À CONFIRMER LUNDI : franc 6/10 contre AUD 2/10, MM D1 en baisse ; rebond de 1,2 ATR vers la MM20. EN VEILLE : même thème que la vente AUDJPY ouverte, pas dans les choix du rapport, inflation suisse mercredi, et 36 % de chances seulement. Plan préparé le dimanche 29/11/2026, 18h45 Paris (19h45 serveur). NE PAS vendre au marché ; si le prix a déjà dépassé l'entrée, ne pas le poser.",
    "condition": {
     "type": "none"
    },
-   "invalidation_texte": "clôture D1 au-dessus de 0,5660 avant déclenchement : on retire l'ordre",
+   "invalidation_texte": "clôture D1 au-dessus de 0,5660 avant déclenchement",
    "invalidation": {
     "type": "d1_close_above",
     "level": 0.566
    },
-   "statut": "en_attente"
+   "statut": "en_veille"
   }
  ],
  "positions_suivies": [],
  "evenements": [
   {
-   "quand_serveur": "2026-11-23 00:00",
-   "texte": "Calendrier de la semaine du 23/11 NON PUBLIÉ au 21/11 (le flux économique ne bascule que le week-end) : le suivi de 10h le lit lundi. Aucun nouvel ordre dans l'heure avant une annonce forte."
+   "quand_serveur": "2026-11-30 15:30",
+   "texte": "Lun. 30/11 14h30 Paris (15h30 serveur) : PIB du Canada (FORT pour le CAD). Aucun nouvel ordre de 13h30 à 14h30 Paris. Dim. 29/11 : réunions OPEP (pétrole, donc CAD)."
   },
   {
-   "quand_serveur": "2026-11-26 00:00",
-   "texte": "Jeudi 26/11 : Thanksgiving aux États-Unis, marchés US fermés, volumes faibles : cassures peu fiables, pas de nouvel ordre sur ce jour."
+   "quand_serveur": "2026-12-01 12:00",
+   "texte": "Mar. 01/12 11h00 Paris (12h00 serveur) : inflation flash zone euro (moyen) ; 16h00 Paris (17h00 serveur) : ISM manufacturier et JOLTS US (moyen)."
   },
   {
-   "quand_serveur": "2026-11-27 21:30",
-   "texte": "Vendredi 27/11 : retirer l'ordre non déclenché avant 20h30 Paris (21h30 serveur) ; actions US fermées à 19h00 Paris (20h00 serveur) ; nouveau rapport COT ce soir."
+   "quand_serveur": "2026-12-02 02:30",
+   "texte": "Mer. 02/12 01h30 Paris (02h30 serveur) : PIB de l'Australie (FORT) ; 08h30 Paris (09h30 serveur) : inflation suisse (FORT)."
+  },
+  {
+   "quand_serveur": "2026-12-03 17:00",
+   "texte": "Jeu. 03/12 16h00 Paris (17h00 serveur) : ISM des services US (moyen)."
+  },
+  {
+   "quand_serveur": "2026-12-04 15:30",
+   "texte": "Ven. 04/12 14h30 Paris (15h30 serveur) : emploi US (NFP, salaires, chômage) + emploi au Canada (FORT). Aucun nouvel ordre de 13h30 à 14h30 Paris. 16h00 : confiance Michigan."
+  },
+  {
+   "quand_serveur": "2026-12-04 21:30",
+   "texte": "Ven. 04/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans."
   }
  ],
- "regles": "Vendre AUDCHF = AUD vendu (2e : maximum, 2e pari à 250 $) + franc acheté (1er pari). Plus aucune autre vente AUD possible (AUDNZD, GBPAUD...). Alternative à EURJPY A pour le même pari « refuge fort ».",
+ "regles": "Vendre AUDCHF = AUD vendu (2e avec AUDJPY : autorisé, 2e à 250 $) + franc acheté (1er).",
  "journal": [
   {
    "date": "2026-11-04",
@@ -108,6 +116,12 @@
    "version": 8,
    "decision": "A poursuit jusqu'à ce soir puis RETIRER avant 20h30 Paris s'il n'est pas déclenché (fin de semaine)",
    "resume": "jamais atteint (plus proche 26 pip) ; à retirer ce soir (plan expiré)"
+  },
+  {
+   "date": "2026-11-29",
+   "version": 9,
+   "decision": "préparation du dimanche pour la semaine du 30/11 : plan A en_veille « À CONFIRMER LUNDI » + raison de veille",
+   "resume": "Baisse D1 3/4 (prix 0,55564 < MM20 0,56375 < MM50 0,57337 ; MM200 0,56609), plus bas 0,54434 mercredi (volume 1,59) puis rebond. RSI D1 36. Paire absente des choix du rapport du 23/11."
   }
  ]
 }
