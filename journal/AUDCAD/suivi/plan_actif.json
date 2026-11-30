@@ -1,8 +1,8 @@
 {
- "created": "2026-11-30 11:55",
+ "created": "2026-11-30 13:10",
  "created_server_date": "2026-11-30",
  "valid_until": "2026-12-04",
- "version": 1,
+ "version": 2,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "AUDCAD",
@@ -29,7 +29,7 @@
    ],
    "lot": 0.42,
    "lot_texte": "SELL LIMIT 0,42 lot = 0,25 % (≈ 250 $, bouton 0,25 % de Magic Panel) ; TP1 0,9435 = +85 pip = +1,0 R (juste avant le bas de lundi 0,94373) ; TP2 0,9365 = +155 pip = +1,8 R (juste avant le PWL 0,93543) ; SL 85 pip = 1,23 ATR, 52 pip au-dessus du PWH 0,95526 ; chances de déclenchement : ≈ 37 % avant vendredi soir (40 % à 0,9515, 34 % à 0,9525 ; mesuré sur 667 semaines depuis 2013) ; ≈ 13 % dès mardi soir, ≈ 26 % mercredi soir",
-   "condition_texte": "CONFIRMÉ lundi 30/11 (analyse du jour, après le rapport du 30/11) : SELL LIMIT posable MAINTENANT (avant 13h30 Paris) ; pas de nouvel ordre CAD de 13h30 à 14h30 Paris (PIB du Canada) ; l'ordre posé reste actif pendant le PIB australien (mer. 01h30 Paris) et l'emploi canadien (ven. 14h30). Prix 0,9443 : l'entrée est 77 pip plus haut, rien ne se passe tant que le prix n'y monte pas. NE PAS vendre au marché ; si le prix est déjà au-dessus de 0,9520, ne pas le poser. C'est le 2e AUD vendu (avec AUDJPY) : OK règle 2.",
+   "condition_texte": "POSÉ lundi 30/11 à 12h18 Paris (13h18 serveur) : SELL LIMIT 0,41 lot @0,95200, SL 0,96050, TP 0,94350 (ticket 595035305), risque ≈ 244 $ = 0,24 %. 2e AUD vendu (avec AUDJPY), 1er CAD acheté. Rien à faire : l'ordre attend que le prix remonte (0,9442 à la pose). Reste actif pendant le PIB canadien (lun. 14h30), le PIB australien (mer. 01h30) et l'emploi canadien (ven. 14h30). À retirer vendredi 04/12 avant 20h30 Paris s'il n'est pas déclenché.",
    "condition": {
     "type": "none"
    },
@@ -75,6 +75,12 @@
    "version": 1,
    "decision": "nouvelle analyse D1 du lundi 30/11 (demandée par l'utilisatrice après le rapport du 30/11) : plan A en_attente",
    "resume": "Baisse D1 (MM D1 3/4 en baisse : prix 0,94685 < MM20 0,96312 < MM50 0,97890 ; MM100 0,98336 > MM200 0,98040), W1 sous ses MM20 (0,98074) et MM50 (0,97212). RSI D1 29,9 (survente). Trois semaines de baisse ; mercredi 25/11 plus bas de 60 jours 0,93543 puis reprise (cassure ratée). On vend un REBOND v"
+  },
+  {
+   "date": "2026-11-30",
+   "version": 2,
+   "decision": "A posé par l'utilisatrice (SELL LIMIT 0,41 @0,9520, ticket 595035305)",
+   "resume": "prix 0,9442 ; risque 244 $ = 0,24 % ; Magic Panel 3/3 idées aujourd'hui"
   }
  ]
 }
