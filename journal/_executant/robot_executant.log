@@ -905,3 +905,11 @@
 2026-11-30 10:17:38,552 [INFO] passage terminé : 7 décisions, 2 changement(s)
 2026-11-30 10:21:35,150 [INFO] CHANGEMENT USDCAD A -> RIEN : plan « en_veille » (décision humaine)
 2026-11-30 10:21:35,158 [INFO] passage terminé : 6 décisions, 1 changement(s)
+2026-11-30 10:32:04,071 [INFO] passage terminé : 6 décisions, 0 changement(s)
+2026-11-30 10:47:04,392 [INFO] passage terminé : 6 décisions, 0 changement(s)
+2026-11-30 11:02:06,129 [INFO] CHANGEMENT EURUSD A -> RIEN : ordre déjà posé, conforme au plan
+2026-11-30 11:02:06,133 [INFO] passage terminé : 6 décisions, 1 changement(s)
+2026-11-30 11:06:53,915 [INFO] CHANGEMENT AUDCAD A -> POSER : SELL LIMIT 0.952 SL 0.9605 TP 0.9435 | 0.41 lot = 0.24 % (≈ 244 $) | prix à 76 pip de l'entrée
+2026-11-30 11:06:53,916 [INFO] CHANGEMENT XAUUSD A -> POSER : SELL LIMIT 3715.0 SL 3875.0 TP 3570.0 | 0.01 lot = 0.16 % (≈ 160 $) | prix à 617 pip de l'entrée
+2026-11-30 11:06:53,917 [INFO] CHANGEMENT EURCAD A -> RIEN : plan « en_veille » (décision humaine)
+2026-11-30 11:06:53,921 [INFO] passage terminé : 8 décisions, 3 changement(s)

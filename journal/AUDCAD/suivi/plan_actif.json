@@ -1,0 +1,80 @@
+{
+ "created": "2026-11-30 11:55",
+ "created_server_date": "2026-11-30",
+ "valid_until": "2026-12-04",
+ "version": 1,
+ "pip": 0.0001,
+ "timeframe": "D1",
+ "pair": "AUDCAD",
+ "bias": "Baisse D1 (MM D1 3/4 en baisse : prix 0,94685 < MM20 0,96312 < MM50 0,97890 ; MM100 0,98336 > MM200 0,98040), W1 sous ses MM20 (0,98074) et MM50 (0,97212). RSI D1 29,9 (survente). Trois semaines de baisse ; mercredi 25/11 plus bas de 60 jours 0,93543 puis reprise (cassure ratée). On vend un REBOND vers 0,9520, pas le prix actuel.",
+ "levels": {
+  "pwh": 0.95526,
+  "milieu_sem": 0.94534,
+  "pwl": 0.93543,
+  "haut_ven_27_11": 0.95132,
+  "mm20_d1": 0.96312,
+  "atr_d1": 0.0069
+ },
+ "plans": [
+  {
+   "id": "A",
+   "nom": "Vente du rebond sous le haut de la semaine passée (0,9520)",
+   "side": "sell",
+   "type": "limit",
+   "entry": 0.952,
+   "sl": 0.9605,
+   "tp": [
+    0.9435,
+    0.9365
+   ],
+   "lot": 0.42,
+   "lot_texte": "SELL LIMIT 0,42 lot = 0,25 % (≈ 250 $, bouton 0,25 % de Magic Panel) ; TP1 0,9435 = +85 pip = +1,0 R (juste avant le bas de lundi 0,94373) ; TP2 0,9365 = +155 pip = +1,8 R (juste avant le PWL 0,93543) ; SL 85 pip = 1,23 ATR, 52 pip au-dessus du PWH 0,95526 ; chances de déclenchement : ≈ 37 % avant vendredi soir (40 % à 0,9515, 34 % à 0,9525 ; mesuré sur 667 semaines depuis 2013) ; ≈ 13 % dès mardi soir, ≈ 26 % mercredi soir",
+   "condition_texte": "CONFIRMÉ lundi 30/11 (analyse du jour, après le rapport du 30/11) : SELL LIMIT posable MAINTENANT (avant 13h30 Paris) ; pas de nouvel ordre CAD de 13h30 à 14h30 Paris (PIB du Canada) ; l'ordre posé reste actif pendant le PIB australien (mer. 01h30 Paris) et l'emploi canadien (ven. 14h30). Prix 0,9443 : l'entrée est 77 pip plus haut, rien ne se passe tant que le prix n'y monte pas. NE PAS vendre au marché ; si le prix est déjà au-dessus de 0,9520, ne pas le poser. C'est le 2e AUD vendu (avec AUDJPY) : OK règle 2.",
+   "condition": {
+    "type": "none"
+   },
+   "invalidation_texte": "clôture D1 au-dessus de 0,9560 avant déclenchement (au-dessus du PWH et de la zone du rapport)",
+   "invalidation": {
+    "type": "d1_close_above",
+    "level": 0.956
+   },
+   "statut": "en_attente"
+  }
+ ],
+ "positions_suivies": [],
+ "evenements": [
+  {
+   "quand_serveur": "2026-11-30 15:00",
+   "texte": "Lun. 30/11 14h00 Paris (15h00 serveur) : inflation allemande provisoire (moyen, EUR) ; 14h30 Paris (15h30 serveur) : PIB du Canada (FORT pour le CAD). Aucun nouvel ordre CAD de 13h30 à 14h30 Paris. Lagarde parle (heure non publiée)."
+  },
+  {
+   "quand_serveur": "2026-12-01 10:15",
+   "texte": "Mar. 01/12 09h15 Paris (10h15 serveur) : Bullock, RBA (moyen à fort pour l'AUD) ; 11h00 Paris (12h00 serveur) : inflation flash zone euro (FORT pour l'EUR) ; 16h00 Paris (17h00 serveur) : ISM manufacturier et JOLTS US."
+  },
+  {
+   "quand_serveur": "2026-12-02 02:30",
+   "texte": "Mer. 02/12 01h30 Paris (02h30 serveur) : PIB de l'Australie (FORT) ; 14h15 Paris : ADP emploi privé US (moyen)."
+  },
+  {
+   "quand_serveur": "2026-12-03 17:00",
+   "texte": "Jeu. 03/12 16h00 Paris (17h00 serveur) : ISM des services US (moyen à fort)."
+  },
+  {
+   "quand_serveur": "2026-12-04 15:30",
+   "texte": "Ven. 04/12 14h30 Paris (15h30 serveur) : emploi canadien + emploi US (NFP), publiés à la même minute (TRÈS FORT). Aucun nouvel ordre de 13h30 à 14h30 Paris."
+  },
+  {
+   "quand_serveur": "2026-12-04 21:30",
+   "texte": "Ven. 04/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité du plan."
+  }
+ ],
+ "regles": "Vendre AUDCAD = AUD vendu (2e pari, avec la vente AUDJPY ; OK règle 2) + CAD acheté (1er pari). Rend USDCAD A interdit (règle 1 : CAD acheté ici, vendu là-bas).",
+ "journal": [
+  {
+   "date": "2026-11-30",
+   "version": 1,
+   "decision": "nouvelle analyse D1 du lundi 30/11 (demandée par l'utilisatrice après le rapport du 30/11) : plan A en_attente",
+   "resume": "Baisse D1 (MM D1 3/4 en baisse : prix 0,94685 < MM20 0,96312 < MM50 0,97890 ; MM100 0,98336 > MM200 0,98040), W1 sous ses MM20 (0,98074) et MM50 (0,97212). RSI D1 29,9 (survente). Trois semaines de baisse ; mercredi 25/11 plus bas de 60 jours 0,93543 puis reprise (cassure ratée). On vend un REBOND v"
+  }
+ ]
+}
