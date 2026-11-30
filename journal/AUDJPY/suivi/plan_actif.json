@@ -1,8 +1,8 @@
 {
- "created": "2026-11-30 11:15",
+ "created": "2026-11-30 15:30",
  "created_server_date": "2026-11-30",
  "valid_until": "2026-12-04",
- "version": 9,
+ "version": 10,
  "pip": 0.01,
  "timeframe": "D1",
  "pair": "AUDJPY",
@@ -34,7 +34,7 @@
    ],
    "lot": 0.29,
    "lot_texte": "RÉEL : SELL 0,29 lot @106,500 (ticket 590133581), risque jusqu'au SL ≈ 245 $ = 0,25 % (135 pip × 1,82 $/pip) ; TP 104,850 = +165 pip ≈ +300 $ = +1,2 R",
-   "condition_texte": "DÉCLENCHÉ vendredi 27/11 10h14 Paris : SELL 0,29 lot @106,500, SL 107,850, TP 104,850 (ticket 590133581). ATTENTION rapport du 30/11 : le scénario risk-off a échoué, le yen est passé dernier (3/10) et AUD remonte (4/10) ; AUDJPY est « à éviter » et « cohérente à l'achat » : notre vente va désormais CONTRE le rapport. Décision laissée à l'utilisatrice : garder avec le SL d'origine, ou fermer tout ou partie (la position est en gain ≈ +127 $, ≈ +0,5 R). Ne jamais rapprocher le SL (règle du 12/11). Elle bloque aussi (règle 1) les achats CADJPY et GBPJPY du rapport.",
+   "condition_texte": "DÉCLENCHÉ vendredi 27/11 10h14 Paris : SELL 0,29 lot @106,500, SL 107,850, TP 104,850 (ticket 590133581). ATTENTION rapport du 30/11 : le scénario risk-off a échoué, le yen est passé dernier (3/10) et AUD remonte (4/10) ; AUDJPY est « à éviter » et « cohérente à l'achat » : notre vente va désormais CONTRE le rapport. Décision laissée à l'utilisatrice : garder avec le SL d'origine, ou fermer tout ou partie (la position est en gain ≈ +127 $, ≈ +0,5 R). Ne jamais rapprocher le SL (règle du 12/11). Elle bloque aussi (règle 1) les achats CADJPY et GBPJPY du rapport. DÉCISION de l'utilisatrice (30/11, 14h40 Paris) : elle FERME la position elle-même ce soir vers 20h30 Paris (21h30 serveur), en gain, parce que le compte d'essai FTMO 1515301801 expire le 01/12 (une position ne se transfère pas) et que le rapport du 30/11 va contre cette vente. Le suivi du 01/12 relève le prix de sortie et le résultat en % et en R.",
    "condition": {
     "type": "none"
    },
@@ -137,6 +137,12 @@
    "version": 9,
    "decision": "A position ouverte ; le rapport du 30/11 est maintenant en sens contraire (décision à l'utilisatrice)",
    "resume": "+127 $ latents ; yen dernier du classement"
+  },
+  {
+   "date": "2026-11-30",
+   "version": 10,
+   "decision": "fermeture prévue par l'utilisatrice ce soir ~20h30 Paris (fin du compte d'essai le 01/12)",
+   "resume": "position en gain ≈ +150 $ à 14h40 Paris"
   }
  ]
 }
