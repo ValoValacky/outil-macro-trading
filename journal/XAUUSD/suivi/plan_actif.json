@@ -1,8 +1,8 @@
 {
- "created": "2026-11-30 11:55",
+ "created": "2026-11-30 12:40",
  "created_server_date": "2026-11-30",
  "valid_until": "2026-12-04",
- "version": 23,
+ "version": 24,
  "pip": 0.01,
  "timeframe": "D1",
  "pair": "XAUUSD",
@@ -30,7 +30,7 @@
    ],
    "lot": 0.01,
    "lot_texte": "SELL LIMIT 0,01 lot = 0,16 % (≈ 160 $) ; TP1 3 570 = +145 $ = +0,9 R ; TP2 3 440 = +1,7 R ; SL 160 $ = 1,5 ATR, au-dessus du sommet du 18/11 (3 857) et de l'ancien support 3 870 ; chances de déclenchement avant vendredi soir : 64 % avant vendredi soir (65 % depuis 2019) ; 42 % dès mardi soir",
-   "condition_texte": "À POSER (lundi 30/11, décision de l'utilisatrice) : USDCAD étant en veille, la vente d'or devient le 2e pari « dollar acheté » avec EURUSD (règle 2 OK). Désaccord signalé et accepté : le rapport du 30/11 vend plutôt dans 3 750-3 800 $ (après un passage au-dessus de 3 798), notre entrée 3 715 $ est plus basse (plus de chances d'être touchée, moins bon prix). SELL LIMIT posable maintenant ; aucune annonce forte avant ISM mardi 16h00 Paris. Prix ≈ 3 650 $ : l'entrée est 65 $ plus haut. Magic Panel bouton 0,25 % : vérifier que le lot affiché est 0,01 (0,01 lot = 160 $ = 0,16 %) ; s'il affiche 0,02 (320 $), ne pas valider. NE PAS vendre au marché ; si le prix est déjà au-dessus de 3 715 $, ne pas le poser.",
+   "condition_texte": "POSÉ lundi 30/11 à 11h18 Paris (12h18 serveur) : SELL LIMIT 0,01 lot @3 715,00, SL 3 875,00, TP 3 570,00 (ticket 595003236 ; posé à 3 715,51 puis corrigé à 3 715,00 à 11h19), risque 160 $ = 0,16 %. 2e pari « dollar acheté » avec EURUSD. Désaccord accepté : le rapport du 30/11 préfère vendre 3 750-3 800 $. Rien à faire : l'ordre attend que le prix monte. À retirer vendredi 04/12 avant 20h30 Paris s'il n'est pas déclenché.",
    "condition": {
     "type": "none"
    },
@@ -198,6 +198,12 @@
    "version": 23,
    "decision": "A à poser (en_attente) : 2e achat de dollar à la place d'USDCAD, accord de l'utilisatrice",
    "resume": "entrée 3 715 sous la zone du rapport (désaccord accepté)"
+  },
+  {
+   "date": "2026-11-30",
+   "version": 24,
+   "decision": "A posé par l'utilisatrice (SELL LIMIT 0,01 @3 715, ticket 595003236)",
+   "resume": "prix 3 657 ; risque 160 $ = 0,16 %"
   }
  ]
 }
