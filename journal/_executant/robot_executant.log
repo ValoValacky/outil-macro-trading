@@ -903,3 +903,5 @@
 2026-11-30 10:17:38,552 [INFO] CHANGEMENT EURUSD A -> POSER : SELL LIMIT 1.0985 SL 1.1075 TP 1.089 | 0.27 lot = 0.24 % (≈ 243 $) | prix à 64 pip de l'entrée
 2026-11-30 10:17:38,552 [INFO] CHANGEMENT USDCAD A -> POSER : BUY LIMIT 1.4205 SL 1.4125 TP 1.434 | 0.44 lot = 0.25 % (≈ 249 $) | prix à 57 pip de l'entrée
 2026-11-30 10:17:38,552 [INFO] passage terminé : 7 décisions, 2 changement(s)
+2026-11-30 10:21:35,150 [INFO] CHANGEMENT USDCAD A -> RIEN : plan « en_veille » (décision humaine)
+2026-11-30 10:21:35,158 [INFO] passage terminé : 6 décisions, 1 changement(s)

@@ -1,8 +1,8 @@
 {
- "created": "2026-11-30 11:05",
+ "created": "2026-11-30 11:15",
  "created_server_date": "2026-11-30",
  "valid_until": "2026-12-04",
- "version": 10,
+ "version": 11,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "AUDCHF",
@@ -28,7 +28,7 @@
    ],
    "lot": 0.28,
    "lot_texte": "SELL LIMIT 0,28 lot = 0,25 % (≈ 251 $) ; TP1 0,5525 = +100 pip = +1,3 R ; TP2 0,5455 = +2,3 R ; SL 75 pip = 1,33 ATR ; chances de déclenchement avant vendredi soir : 36 % avant vendredi soir (34 % depuis 2019)",
-   "condition_texte": "EN VEILLE (lundi 30/11) : même thème que la vente AUDJPY ouverte, inflation suisse mercredi 08h30 Paris, 36 % de chances seulement. Prix 0,5555, entrée 0,5625 (70 pip plus haut). Pas de nouveau rapport fondamental ce lundi à 10h (dernier : semaine du 23/11). NE PAS vendre au marché.",
+   "condition_texte": "EN VEILLE (lundi 30/11) : Rapport du 30/11 (Rapport_Forex_2026-11-30.pdf, déposé à 10h05, lu après le suivi de 10h) : CHF 6/10 contre AUD 4/10 (même sens que notre vente), mais AUDCHF n'est pas dans ses 6 paires ; AUD racheté après le CPI 4,9 %, inflation suisse mercredi 08h30 Paris. Reste en veille. NE PAS vendre au marché.",
    "condition": {
     "type": "none"
    },
@@ -128,6 +128,12 @@
    "version": 10,
    "decision": "A reste en veille (thème AUDJPY)",
    "resume": "prix 0,5555, entrée 0,5625"
+  },
+  {
+   "date": "2026-11-30",
+   "version": 11,
+   "decision": "A en veille ; rapport du 30/11 dans le même sens, paire non retenue",
+   "resume": "—"
   }
  ]
 }

@@ -1,8 +1,8 @@
 {
- "created": "2026-11-30 11:05",
+ "created": "2026-11-30 11:15",
  "created_server_date": "2026-11-30",
  "valid_until": "2026-12-04",
- "version": 24,
+ "version": 25,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "EURUSD",
@@ -30,7 +30,7 @@
    ],
    "lot": 0.27,
    "lot_texte": "SELL LIMIT 0,27 lot = 0,24 % (≈ 243 $) ; TP1 1,0890 = +95 pip = +1,05 R ; TP2 1,0830 = +1,7 R ; SL 90 pip = 1,39 ATR, au-dessus du PWH 1,10058 ; chances de déclenchement avant vendredi soir : 55 % avant vendredi soir (54 % depuis 2019) ; 29 % dès mardi soir, 41 % mercredi soir",
-   "condition_texte": "CONFIRMÉ lundi 30/11 (10h Paris) : prix 1,0923, entrée 1,0985 à 62 pip plus haut, plus haut de la nuit 1,09398 ; MM D1 et H4 4/4 en baisse ; DXY 104,1. Pas de nouveau rapport fondamental ce lundi à 10h (dernier : semaine du 23/11). À viser avant la Fed du 9/12 (saisonnalité de décembre contre le dollar). SELL LIMIT posable maintenant. NE PAS vendre au marché ; si le prix est déjà au-dessus de 1,0985, ne pas le poser.",
+   "condition_texte": "CONFIRMÉ (lundi 30/11) et CONFORME au rapport du 30/11 : VENTE EURUSD = trade n°2 du rapport, zone 1,0975-1,1000, stop 1,1065, TP1 1,0885, TP2 1,0810, objectifs avant le 9/12 ; notre entrée 1,0985 est dans sa zone, SL 1,1075 au-dessus du sien. Le rapport : sortie ou stop au point d'entrée dès le TP1 ; ne pas vendre dans la précipitation mardi 1/12 (HICP flash 11h00 Paris, FORT). SELL LIMIT posable aujourd'hui ; aucun nouvel ordre EUR mardi de 10h00 à 11h00 Paris (11h00-12h00 serveur). NE PAS vendre au marché ; si le prix est déjà au-dessus de 1,0985, ne pas le poser.",
    "condition": {
     "type": "none"
    },
@@ -204,6 +204,12 @@
    "version": 24,
    "decision": "A CONFIRMÉ (en_attente, à poser) : confirmation du lundi",
    "resume": "prix 1,0923, entrée 1,0985 à 62 pip ; 2e et dernier pari « dollar acheté » (règle 2) avec USDCAD A"
+  },
+  {
+   "date": "2026-11-30",
+   "version": 25,
+   "decision": "A confirmé, conforme au rapport du 30/11",
+   "resume": "rapport : même sens, entrée dans sa zone 1,0975-1,1000"
   }
  ]
 }

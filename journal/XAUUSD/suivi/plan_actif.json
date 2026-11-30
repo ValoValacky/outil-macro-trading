@@ -1,8 +1,8 @@
 {
- "created": "2026-11-30 11:05",
+ "created": "2026-11-30 11:15",
  "created_server_date": "2026-11-30",
  "valid_until": "2026-12-04",
- "version": 21,
+ "version": 22,
  "pip": 0.01,
  "timeframe": "D1",
  "pair": "XAUUSD",
@@ -30,7 +30,7 @@
    ],
    "lot": 0.01,
    "lot_texte": "SELL LIMIT 0,01 lot = 0,16 % (≈ 160 $) ; TP1 3 570 = +145 $ = +0,9 R ; TP2 3 440 = +1,7 R ; SL 160 $ = 1,5 ATR, au-dessus du sommet du 18/11 (3 857) et de l'ancien support 3 870 ; chances de déclenchement avant vendredi soir : 64 % avant vendredi soir (65 % depuis 2019) ; 42 % dès mardi soir",
-   "condition_texte": "EN VEILLE (lundi 30/11) : règle 2 : USDCAD A + EURUSD A confirmés = 2 paris « dollar acheté », vendre l'or serait le 3e. Peut remplacer EURUSD si tu préfères (meilleures chances 64 % mais conviction faible du rapport), jamais s'ajouter. Prix 3 652 $, entrée 3 715 $ (63 $ plus haut), plus haut de la nuit 3 704 $. Pas de nouveau rapport fondamental ce lundi à 10h (dernier : semaine du 23/11). NE PAS vendre au marché.",
+   "condition_texte": "EN VEILLE (lundi 30/11) : Rapport du 30/11 (Rapport_Forex_2026-11-30.pdf, déposé à 10h05, lu après le suivi de 10h) : or VENDEUR sur rejet, conviction faible, mais sa zone est 3 750-3 800 $ (idéalement après un passage au-dessus de 3 798 $), stop 3 875, TP1 3 640, TP2 3 530 ; invalidation déplacée à 3 875 $ (notre plan : clôture D1 au-dessus de 3 760, l'ancien chiffre). Notre entrée 3 715 $ est SOUS la zone du rapport : désaccord signalé, plan non modifié. Si USDCAD reste en veille, l'or redevient possible comme 2e achat de dollar (règle 2) : à décider avec l'utilisatrice. Écart de prix : rapport 3 636 $ spot, MT5 3 657 $. NE PAS vendre au marché.",
    "condition": {
     "type": "none"
    },
@@ -186,6 +186,12 @@
    "version": 21,
    "decision": "A reste en veille (règle 2)",
    "resume": "prix 3 652, entrée 3 715 ; plus haut de la nuit 3 704"
+  },
+  {
+   "date": "2026-11-30",
+   "version": 22,
+   "decision": "A en veille ; désaccord de zone avec le rapport du 30/11 signalé",
+   "resume": "rapport : zone 3 750-3 800, invalidation 3 875"
   }
  ]
 }
