@@ -1,8 +1,8 @@
 {
- "created": "2026-11-26 12:00",
- "created_server_date": "2026-11-26",
+ "created": "2026-11-30 11:05",
+ "created_server_date": "2026-11-30",
  "valid_until": "2026-11-27",
- "version": 4,
+ "version": 5,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "NZDCAD",
@@ -32,7 +32,7 @@
    ],
    "lot": 0.48,
    "lot_texte": "SELL LIMIT 0.48 lot = 0.25 % (≈ 251 USD, SL à 75 pip ; pip ≈ 6.97 USD par lot) ; R/R 1.07 / 1.47",
-   "condition_texte": "EN VEILLE : la règle 1 ne bloque plus (USDCAD fermé au SL le 25/11, plus de CAD vendu). Mais le rapport classe NZDCAD « à éviter », résultats officiels de l'élection néo-zélandaise vendredi 27/11, et aucune nouvelle entrée jeudi-vendredi (Thanksgiving). Prix 0,7792, entrée 0,7900 à 108 pip. NE PAS vendre au marché.",
+   "condition_texte": "EXPIRÉ le 27/11 (fin de validité), jamais posé ; non repris dans les plans de la semaine du 30/11. EN VEILLE : la règle 1 ne bloque plus (USDCAD fermé au SL le 25/11, plus de CAD vendu). Mais le rapport classe NZDCAD « à éviter », résultats officiels de l'élection néo-zélandaise vendredi 27/11, et aucune nouvelle entrée jeudi-vendredi (Thanksgiving). Prix 0,7792, entrée 0,7900 à 108 pip. NE PAS v",
    "condition": {
     "type": "none"
    },
@@ -41,7 +41,7 @@
     "type": "d1_close_above",
     "level": 0.799
    },
-   "statut": "en_veille"
+   "statut": "annulé"
   }
  ],
  "positions_suivies": [],
@@ -79,6 +79,12 @@
    "version": 4,
    "decision": "A reste en veille (raison mise à jour : règle 1 levée, mais paire à éviter + élection NZ + Thanksgiving)",
    "resume": "Clôture D1 25/11 0,77971 (plus bas 0,77632), entrée 0,7900 jamais approchée (plus proche 0,78554 lundi)."
+  },
+  {
+   "date": "2026-11-30",
+   "version": 5,
+   "decision": "plan expiré, annulé",
+   "resume": "fin de validité dépassée, pas de plan pour la semaine du 30/11"
   }
  ]
 }

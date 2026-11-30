@@ -1,8 +1,8 @@
 {
- "created": "2026-11-21 01:04",
- "created_server_date": "2026-11-21",
+ "created": "2026-11-30 11:05",
+ "created_server_date": "2026-11-30",
  "valid_until": "2026-11-27",
- "version": 3,
+ "version": 4,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "AUDNZD",
@@ -32,7 +32,7 @@
    ],
    "lot": 0.48,
    "lot_texte": "SELL LIMIT 0.48 lot = 0.25 % (≈ 249 USD, SL à 95 pip ; pip ≈ 5.47 USD par lot) ; R/R 1.26 / 1.68",
-   "condition_texte": "EN VEILLE : INTERDIT règle 1 (vendre AUDNZD = NZD acheté, GBPNZD ouvert vend le NZD) et règle 2 (3e AUD vendu avec AUDJPY A + AUDCHF A) ; rapport « à éviter » ; élection néo-zélandaise le 27/11. Posable seulement après la clôture de GBPNZD ET le retrait d'un plan AUD. NE PAS vendre au marché.",
+   "condition_texte": "EXPIRÉ le 27/11 (fin de validité), jamais posé ; non repris dans les plans de la semaine du 30/11. EN VEILLE : INTERDIT règle 1 (vendre AUDNZD = NZD acheté, GBPNZD ouvert vend le NZD) et règle 2 (3e AUD vendu avec AUDJPY A + AUDCHF A) ; rapport « à éviter » ; élection néo-zélandaise le 27/11. Posable seulement après la clôture de GBPNZD ET le retrait d'un plan AUD. NE PAS vendre au marché.",
    "condition": {
     "type": "none"
    },
@@ -41,7 +41,7 @@
     "type": "d1_close_above",
     "level": 1.225
    },
-   "statut": "en_veille"
+   "statut": "annulé"
   }
  ],
  "positions_suivies": [],
@@ -78,6 +78,12 @@
    "version": 3,
    "decision": "nouvelle analyse W1/D1 sur les clôtures du vendredi 20/11 (plans de la semaine du 23/11)",
    "resume": "Le plus haut depuis 2013 (1,2602 le 28/10) s'est retourné : -4,0 % en trois semaines, support 1,2200 cassé jeudi/vendredi. Mais vendre l'AUDNZD achète le NZD contre GBPNZD (règle 1) et ferait un 3e AUD vendu : plan A en veille."
+  },
+  {
+   "date": "2026-11-30",
+   "version": 4,
+   "decision": "plan expiré, annulé",
+   "resume": "fin de validité dépassée, pas de plan pour la semaine du 30/11"
   }
  ]
 }

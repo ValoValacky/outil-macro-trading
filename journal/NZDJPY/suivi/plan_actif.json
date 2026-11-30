@@ -1,8 +1,8 @@
 {
- "created": "2026-11-29 19:35",
- "created_server_date": "2026-11-29",
+ "created": "2026-11-30 11:05",
+ "created_server_date": "2026-11-30",
  "valid_until": "2026-12-04",
- "version": 3,
+ "version": 4,
  "pip": 0.01,
  "timeframe": "D1",
  "pair": "NZDJPY",
@@ -29,7 +29,7 @@
    ],
    "lot": 0.42,
    "lot_texte": "SELL LIMIT 0,42 lot = 0,25 % (≈ 250 $) ; TP1 86,55 = +140 pip = +1,5 R ; TP2 86,00 = +2,1 R ; SL 95 pip = 1,27 ATR, au-dessus du sommet du 19/11 (88,48) ; chances de déclenchement avant vendredi soir : 43 % avant vendredi soir (44 % depuis 2019)",
-   "condition_texte": "À CONFIRMER LUNDI : yen 6/10 contre kiwi 2/10, MM D1 4/4 en baisse ; on vend un rebond de 1 ATR sur la MM20 D1. EN VEILLE : la vente AUDJPY ouverte porte déjà ce thème à pleine taille ; à reconsidérer seulement si AUDJPY est clôturé. Plan préparé le dimanche 29/11/2026, 18h45 Paris (19h45 serveur). NE PAS vendre au marché ; si le prix a déjà dépassé l'entrée, ne pas le poser.",
+   "condition_texte": "EN VEILLE (lundi 30/11) : même thème que la vente AUDJPY ouverte (yen acheté contre devise risquée) ; à reconsidérer seulement si AUDJPY est clôturé. Prix 86,97, entrée 87,95 (98 pip plus haut). Pas de nouveau rapport fondamental ce lundi à 10h (dernier : semaine du 23/11). NE PAS vendre au marché.",
    "condition": {
     "type": "none"
    },
@@ -87,6 +87,12 @@
    "version": 3,
    "decision": "préparation du dimanche pour la semaine du 30/11 : plan A en_veille « À CONFIRMER LUNDI » + raison de veille",
    "resume": "Baisse D1 4/4 (prix 87,198 < MM20 87,915 < MM50 88,637 < MM100 < MM200), W1 : plus bas de 52 semaines 86,423 lundi 23/11, puis petite semaine verte (86,631 → 87,198). RSI D1 39. Paire n°4 du rapport (alternative à AUDJPY, pas un ajout à pleine taille)."
+  },
+  {
+   "date": "2026-11-30",
+   "version": 4,
+   "decision": "A reste en veille (thème AUDJPY)",
+   "resume": "prix 86,97, entrée 87,95"
   }
  ]
 }

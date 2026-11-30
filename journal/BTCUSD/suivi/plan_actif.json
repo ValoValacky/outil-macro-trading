@@ -1,8 +1,8 @@
 {
- "created": "2026-11-29 19:35",
- "created_server_date": "2026-11-29",
+ "created": "2026-11-30 11:05",
+ "created_server_date": "2026-11-30",
  "valid_until": "2026-12-04",
- "version": 3,
+ "version": 4,
  "pip": 1.0,
  "timeframe": "D1",
  "pair": "BTCUSD",
@@ -30,7 +30,7 @@
    ],
    "lot": 0.07,
    "lot_texte": "SELL LIMIT 0,07 lot = 0,25 % (≈ 252 $) ; TP1 58 000 = +4 800 $ = +1,3 R ; TP2 55 500 = +2,0 R ; SL 3 600 $ = 1,34 ATR, au-dessus du sommet du 15/11 (66 089) ; chances de déclenchement avant vendredi soir : 38 % avant vendredi soir (39 % depuis 2019), mesuré à partir de lundi 11h ; 15 % dès mardi soir",
-   "condition_texte": "À CONFIRMER LUNDI : biais défensif du rapport sous 62 000-68 000 $, MM D1 en baisse ; on vend un rebond de 1,3 ATR au-dessus du haut de vendredi 62 187. EN VEILLE (règle 2) : 3e achat de dollar. Chances de déclenchement les plus faibles des quatre idées en dollar (38 %). Plan préparé le dimanche 29/11/2026, 18h45 Paris (19h45 serveur). NE PAS vendre au marché ; si le prix a déjà dépassé l'entrée, ne pas le poser.",
+   "condition_texte": "EN VEILLE (lundi 30/11) : règle 2 (3e achat de dollar). Prix 59 290 $, entrée 62 800 $ (3 500 $ plus haut = 1,3 ATR), sous le baromètre 62 000 $ = risk-off du levier. Ordre bitcoin à retirer le vendredi avant 20h30 Paris s'il était posé. Pas de nouveau rapport fondamental ce lundi à 10h (dernier : semaine du 23/11). NE PAS vendre au marché.",
    "condition": {
     "type": "none"
    },
@@ -88,6 +88,12 @@
    "version": 3,
    "decision": "préparation du dimanche pour la semaine du 30/11 : plan A en_veille « À CONFIRMER LUNDI » + raison de veille",
    "resume": "Baisse D1 3/4 (clôture samedi 59 247 $ < MM20 64 377 < MM50 73 835 ; MM200 D1 71 741), RSI D1 26 : très étiré. Plus bas 57 262 $ mercredi (cassure du plancher de 57 735 ratée, clôture 60 250). Sous 62 000 $ = « risk-off renforcé » selon le rapport. Bougie de dimanche en cours ignorée (prix ≈ 59 900 "
+  },
+  {
+   "date": "2026-11-30",
+   "version": 4,
+   "decision": "A reste en veille (règle 2)",
+   "resume": "prix 59 290 $, sous 62 000 $ (baromètre risk-off)"
   }
  ]
 }

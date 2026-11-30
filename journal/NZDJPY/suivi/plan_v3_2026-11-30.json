@@ -1,0 +1,92 @@
+{
+ "created": "2026-11-29 19:35",
+ "created_server_date": "2026-11-29",
+ "valid_until": "2026-12-04",
+ "version": 3,
+ "pip": 0.01,
+ "timeframe": "D1",
+ "pair": "NZDJPY",
+ "bias": "Baisse D1 4/4 (prix 87,198 < MM20 87,915 < MM50 88,637 < MM100 < MM200), W1 : plus bas de 52 semaines 86,423 lundi 23/11, puis petite semaine verte (86,631 → 87,198). RSI D1 39. Paire n°4 du rapport (alternative à AUDJPY, pas un ajout à pleine taille).",
+ "levels": {
+  "pwh": 87.633,
+  "milieu_sem": 87.028,
+  "pwl": 86.423,
+  "mm20_d1": 87.915,
+  "haut_19_11": 88.48,
+  "atr_d1": 0.746
+ },
+ "plans": [
+  {
+   "id": "A",
+   "nom": "Vente du rebond sur la MM20 D1 (87,95)",
+   "side": "sell",
+   "type": "limit",
+   "entry": 87.95,
+   "sl": 88.9,
+   "tp": [
+    86.55,
+    86.0
+   ],
+   "lot": 0.42,
+   "lot_texte": "SELL LIMIT 0,42 lot = 0,25 % (≈ 250 $) ; TP1 86,55 = +140 pip = +1,5 R ; TP2 86,00 = +2,1 R ; SL 95 pip = 1,27 ATR, au-dessus du sommet du 19/11 (88,48) ; chances de déclenchement avant vendredi soir : 43 % avant vendredi soir (44 % depuis 2019)",
+   "condition_texte": "À CONFIRMER LUNDI : yen 6/10 contre kiwi 2/10, MM D1 4/4 en baisse ; on vend un rebond de 1 ATR sur la MM20 D1. EN VEILLE : la vente AUDJPY ouverte porte déjà ce thème à pleine taille ; à reconsidérer seulement si AUDJPY est clôturé. Plan préparé le dimanche 29/11/2026, 18h45 Paris (19h45 serveur). NE PAS vendre au marché ; si le prix a déjà dépassé l'entrée, ne pas le poser.",
+   "condition": {
+    "type": "none"
+   },
+   "invalidation_texte": "clôture D1 au-dessus de 88,50 avant déclenchement (au-dessus du sommet du 19/11)",
+   "invalidation": {
+    "type": "d1_close_above",
+    "level": 88.5
+   },
+   "statut": "en_veille"
+  }
+ ],
+ "positions_suivies": [],
+ "evenements": [
+  {
+   "quand_serveur": "2026-11-30 15:30",
+   "texte": "Lun. 30/11 14h30 Paris (15h30 serveur) : PIB du Canada (FORT pour le CAD). Aucun nouvel ordre de 13h30 à 14h30 Paris. Dim. 29/11 : réunions OPEP (pétrole, donc CAD)."
+  },
+  {
+   "quand_serveur": "2026-12-01 12:00",
+   "texte": "Mar. 01/12 11h00 Paris (12h00 serveur) : inflation flash zone euro (moyen) ; 16h00 Paris (17h00 serveur) : ISM manufacturier et JOLTS US (moyen)."
+  },
+  {
+   "quand_serveur": "2026-12-02 02:30",
+   "texte": "Mer. 02/12 01h30 Paris (02h30 serveur) : PIB de l'Australie (FORT) ; 08h30 Paris (09h30 serveur) : inflation suisse (FORT)."
+  },
+  {
+   "quand_serveur": "2026-12-03 17:00",
+   "texte": "Jeu. 03/12 16h00 Paris (17h00 serveur) : ISM des services US (moyen)."
+  },
+  {
+   "quand_serveur": "2026-12-04 15:30",
+   "texte": "Ven. 04/12 14h30 Paris (15h30 serveur) : emploi US (NFP, salaires, chômage) + emploi au Canada (FORT). Aucun nouvel ordre de 13h30 à 14h30 Paris. 16h00 : confiance Michigan."
+  },
+  {
+   "quand_serveur": "2026-12-04 21:30",
+   "texte": "Ven. 04/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans."
+  }
+ ],
+ "regles": "Vendre NZDJPY = kiwi vendu + yen acheté (2e achat de yen avec AUDJPY : autorisé par nos règles, mais le rapport limite le thème à 1,5 fois le risque).",
+ "journal": [
+  {
+   "date": "2026-11-18",
+   "version": 1,
+   "decision": "plan initial D1 en veille (tri des alertes MT5 du 18/11)",
+   "resume": "NZDJPY seule vente compatible avec les règles devises ; attendre un repli vers 88,00 sans clôture D1 > 88,40"
+  },
+  {
+   "date": "2026-11-23",
+   "version": 2,
+   "decision": "A reste en veille (raison mise à jour avec le rapport du 23/11 : alternative à AUDJPY A)",
+   "resume": "prix 87,22, entrée 88,00 à 78 pip au-dessus ; SL 88,90 au-delà de l'invalidation du rapport 88,30"
+  },
+  {
+   "date": "2026-11-29",
+   "version": 3,
+   "decision": "préparation du dimanche pour la semaine du 30/11 : plan A en_veille « À CONFIRMER LUNDI » + raison de veille",
+   "resume": "Baisse D1 4/4 (prix 87,198 < MM20 87,915 < MM50 88,637 < MM100 < MM200), W1 : plus bas de 52 semaines 86,423 lundi 23/11, puis petite semaine verte (86,631 → 87,198). RSI D1 39. Paire n°4 du rapport (alternative à AUDJPY, pas un ajout à pleine taille)."
+  }
+ ]
+}
