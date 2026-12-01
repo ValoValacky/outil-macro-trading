@@ -964,3 +964,7 @@
 2026-12-01 09:15:07,583 [INFO] passage terminé : 8 décisions, 1 changement(s)
 2026-12-01 09:30:27,303 [INFO] CHANGEMENT CADJPY A -> POSER : BUY LIMIT 111.4 SL 110.3 TP 112.6 | 0.36 lot = 0.25 % (≈ 248 $) | prix à 76 pip de l'entrée
 2026-12-01 09:30:27,303 [INFO] passage terminé : 8 décisions, 1 changement(s)
+2026-12-01 09:42:34,203 [INFO] CHANGEMENT CADJPY A -> REPOSER : ordre posé, écart : lot 0.26 au lieu de 0.36 (risque plus petit que prévu) ; TP 113.5 au lieu de 112.6 | risque réel 0.18 % -> retirer #595877085 et reposer BUY LIMIT 111.4 SL 110.3 TP 112.6 à 0.36 lot = 0.25 %
+2026-12-01 09:42:34,204 [INFO] passage terminé : 8 décisions, 1 changement(s)
+2026-12-01 09:42:56,501 [INFO] CHANGEMENT CADJPY A -> SIGNALER : ordre posé, écart : lot 0.26 au lieu de 0.36 (risque plus petit que prévu) | risque réel 0.18 %
+2026-12-01 09:42:56,501 [INFO] passage terminé : 8 décisions, 1 changement(s)

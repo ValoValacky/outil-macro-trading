@@ -1,8 +1,8 @@
 {
- "created": "2026-12-01 10:20",
+ "created": "2026-12-01 10:35",
  "created_server_date": "2026-12-01",
  "valid_until": "2026-12-04",
- "version": 2,
+ "version": 3,
  "pip": 0.01,
  "timeframe": "D1",
  "pair": "CADJPY",
@@ -27,12 +27,11 @@
    "entry": 111.4,
    "sl": 110.3,
    "tp": [
-    112.6,
     113.5
    ],
-   "lot": 0.36,
-   "lot_texte": "BUY LIMIT 0,36 lot = 0,25 % (≈ 250 $, bouton 0,25 % de Magic Panel ; 1 pip ≈ 6,26 $ par lot) ; TP1 112,60 = +120 pip = +1,1 R (objectif du rapport, au-dessus du haut de la semaine 112,19) ; TP2 113,50 = +210 pip = +1,9 R (juste avant le plus haut de 60 jours 113,66) ; SL 110 pip = 1,7 ATR, 13 pip sous le PWL 110,433 (stop du rapport) ; chances de déclenchement avant vendredi soir : ≈ 35 % (mesuré sur 669 semaines depuis 2014, départ mardi 11h serveur ; 35 % depuis 2019) ; ≈ 17 % dès mercredi soir ; swap acheteur positif (+0,88 point/nuit)",
-   "condition_texte": "DÉCIDÉ par l'utilisatrice le mardi 01/12 vers 09h30 Paris : à poser EN PLUS d'AUDCAD (2 fois le risque sur l'emploi canadien accepté). BUY LIMIT 111,40, SL 110,30, TP 112,60, bouton 0,25 % (≈ 0,36 lot). NE PAS acheter au marché (prix 112.148, entrée 75 pip plus bas) ; si le prix est déjà sous 111,40, ne pas le poser. Reste actif pendant l'ISM (mar. 16h00 Paris) et l'emploi canadien (ven. 14h30 Paris) ; pas de nouvel ordre de 13h30 à 14h30 Paris vendredi ; à retirer vendredi avant 20h30 Paris s'il n'est pas déclenché ; à retirer tout de suite si le Japon intervient. 2e CAD acheté (OK règle 2 à 250 $) : rend EURCAD interdit.",
+   "lot": 0.26,
+   "lot_texte": "RÉEL : BUY LIMIT 0,26 lot @111,400, SL 110,300, TP 113,500 (ticket 595877085, posé à la main, magic 0), risque ≈ 179 $ = 0,18 % (110 pip × 0,26 × 6,26 $) ; TP 113,50 = +210 pip ≈ +342 $ = +1,9 R (le TP1 du plan 112,60 n'a pas été mis) ; chances de déclenchement ≈ 35 % avant vendredi soir",
+   "condition_texte": "POSÉ mardi 01/12 à 09h34 Paris (10h34 serveur) par l'utilisatrice, en plus d'AUDCAD : BUY LIMIT 0,26 lot @111,400, SL 110,300, TP 113,500 (ticket 595877085). Écarts avec le plan : 0,26 lot au lieu de 0,36 (risque 0,18 % au lieu de 0,25 %, plus petit : OK) ; TP 113,50 (TP2) au lieu de 112,60 (TP1) ; ordre passé hors Magic Panel (magic 0). Rien à faire : l'ordre attend que le prix descende (112,10 à la vérification). À retirer vendredi avant 20h30 Paris s'il n'est pas déclenché, ou tout de suite si le Japon intervient.",
    "condition": {
     "type": "none"
    },
@@ -79,6 +78,12 @@
    "version": 2,
    "decision": "A en_attente : l'utilisatrice choisit de le poser en plus d'AUDCAD",
    "resume": "prix 112.148 ; 0,25 % ≈ 0,36 lot ; CAD acheté 2 fois (495 $), total 898 $ = 0,90 %"
+  },
+  {
+   "date": "2026-12-01",
+   "version": 3,
+   "decision": "A posé par l'utilisatrice (BUY LIMIT 0,26 @111,40, TP 113,50, ticket 595877085)",
+   "resume": "risque ≈ 179 $ = 0,18 % ; TP2 au lieu du TP1 ; ordre manuel hors Magic Panel"
   }
  ]
 }

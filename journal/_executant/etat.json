@@ -1,5 +1,5 @@
 {
- "CADJPY|A|": "POSER|BUY LIMIT . SL . TP . | . lot = . % (≈  $)",
+ "CADJPY|A|595877085": "SIGNALER|ordre posé, écart : lot . au lieu de . (risque plus petit que prévu) | risque réel . %",
  "AUDCAD|A|595035305": "RIEN|ordre déjà posé, conforme au plan",
  "AUDCHF|A|": "RIEN|plan « en_veille » (décision humaine)",
  "BTCUSD|A|": "RIEN|plan « en_veille » (décision humaine)",

@@ -1,4 +1,4 @@
-# Robot exécutant — dernier passage 01/12 10:30 serveur (09:30 Paris)
+# Robot exécutant — dernier passage 01/12 10:42 serveur (09:42 Paris)
 
 **MODE OBSERVATION. Aucun ordre n'a été envoyé.** Ce tableau dit ce que le robot ferait.
 
@@ -6,7 +6,7 @@ Compte 1515301801 | équité 99 849.70 USD | calendrier OK | garde-fou : ok (per
 
 | Action | Paire | Plan | Détail |
 |---|---|---|---|
-| **POSER** | CADJPY | A | BUY LIMIT 111.4 SL 110.3 TP 112.6 | 0.36 lot = 0.25 % (≈ 248 $) | prix à 76 pip de l'entrée |
+| **SIGNALER** | CADJPY | A | ordre posé, écart : lot 0.26 au lieu de 0.36 (risque plus petit que prévu) | risque réel 0.18 % |
 | **RIEN** | AUDCAD | A | ordre déjà posé, conforme au plan |
 | **RIEN** | AUDCHF | A | plan « en_veille » (décision humaine) |
 | **RIEN** | BTCUSD | A | plan « en_veille » (décision humaine) |
