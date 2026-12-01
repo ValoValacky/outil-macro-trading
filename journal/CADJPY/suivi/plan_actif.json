@@ -1,8 +1,8 @@
 {
- "created": "2026-12-01 11:05",
+ "created": "2026-12-01 10:20",
  "created_server_date": "2026-12-01",
  "valid_until": "2026-12-04",
- "version": 1,
+ "version": 2,
  "pip": 0.01,
  "timeframe": "D1",
  "pair": "CADJPY",
@@ -32,7 +32,7 @@
    ],
    "lot": 0.36,
    "lot_texte": "BUY LIMIT 0,36 lot = 0,25 % (≈ 250 $, bouton 0,25 % de Magic Panel ; 1 pip ≈ 6,26 $ par lot) ; TP1 112,60 = +120 pip = +1,1 R (objectif du rapport, au-dessus du haut de la semaine 112,19) ; TP2 113,50 = +210 pip = +1,9 R (juste avant le plus haut de 60 jours 113,66) ; SL 110 pip = 1,7 ATR, 13 pip sous le PWL 110,433 (stop du rapport) ; chances de déclenchement avant vendredi soir : ≈ 35 % (mesuré sur 669 semaines depuis 2014, départ mardi 11h serveur ; 35 % depuis 2019) ; ≈ 17 % dès mercredi soir ; swap acheteur positif (+0,88 point/nuit)",
-   "condition_texte": "EN VEILLE — À DÉCIDER PAR L'UTILISATRICE (analyse du mardi 01/12 à sa demande). Nos règles devises l'autorisent (CAD acheté 2e fois avec AUDCAD, à 250 $ ; JPY vendu 1re fois), MAIS : (1) le rapport limite à 1,5 fois le risque d'un trade deux idées qui achètent le CAD avant l'emploi canadien de vendredi (c'est pour ça qu'EURCAD est en veille) : AUDCAD + CADJPY = 2 fois ; (2) USDJPY à 159,8, tout près du seuil de 160 où le Japon intervient : une intervention ferait chuter CADJPY de plusieurs figures en quelques minutes (le stop pourrait être dépassé) ; (3) PIB canadien de lundi plus faible que prévu (-0,3 % contre -0,1 %). Deux choix : le poser EN PLUS d'AUDCAD (2 paris CAD, 0,49 % au total sur le CAD) ou À LA PLACE d'AUDCAD (retirer le SELL LIMIT 0,9520 d'abord). Si posé : BUY LIMIT 111,40, NE PAS acheter au marché (prix 112,13, entrée 73 pip plus bas) ; pas de nouvel ordre de 13h30 à 14h30 Paris vendredi ; retirer avant 20h30 Paris vendredi s'il n'est pas déclenché.",
+   "condition_texte": "DÉCIDÉ par l'utilisatrice le mardi 01/12 vers 09h30 Paris : à poser EN PLUS d'AUDCAD (2 fois le risque sur l'emploi canadien accepté). BUY LIMIT 111,40, SL 110,30, TP 112,60, bouton 0,25 % (≈ 0,36 lot). NE PAS acheter au marché (prix 112.148, entrée 75 pip plus bas) ; si le prix est déjà sous 111,40, ne pas le poser. Reste actif pendant l'ISM (mar. 16h00 Paris) et l'emploi canadien (ven. 14h30 Paris) ; pas de nouvel ordre de 13h30 à 14h30 Paris vendredi ; à retirer vendredi avant 20h30 Paris s'il n'est pas déclenché ; à retirer tout de suite si le Japon intervient. 2e CAD acheté (OK règle 2 à 250 $) : rend EURCAD interdit.",
    "condition": {
     "type": "none"
    },
@@ -40,7 +40,7 @@
    "invalidation": {
     "type": "none"
    },
-   "statut": "en_veille"
+   "statut": "en_attente"
   }
  ],
  "positions_suivies": [],
@@ -73,6 +73,12 @@
    "version": 1,
    "decision": "nouvelle analyse D1 du mardi 01/12 (demandée par l'utilisatrice après l'alerte QML achat CADJPY) : plan A en veille, décision à l'utilisatrice (en plus ou à la place d'AUDCAD)",
    "resume": "BUY LIMIT 111,40 / SL 110,30 / TP 112,60 ; 0,25 % ≈ 0,36 lot ; ≈ 35 % de chances avant vendredi ; USDJPY 159,8 près du seuil d'intervention"
+  },
+  {
+   "date": "2026-12-01",
+   "version": 2,
+   "decision": "A en_attente : l'utilisatrice choisit de le poser en plus d'AUDCAD",
+   "resume": "prix 112.148 ; 0,25 % ≈ 0,36 lot ; CAD acheté 2 fois (495 $), total 898 $ = 0,90 %"
   }
  ]
 }
