@@ -1,148 +1,144 @@
 {
- "created": "2026-11-30 15:30",
- "created_server_date": "2026-11-30",
- "valid_until": "2026-12-04",
- "version": 10,
- "pip": 0.01,
- "timeframe": "D1",
- "pair": "AUDJPY",
- "bias": "Baisse D1 4/4 (prix 106,042 < MM20 107,800 < MM50 109,419 < MM100 < MM200). Plus bas 104,376 mercredi (cassure du PWL 104,718 ratée, clôture 105,499), puis rebond jusqu'à 106,554 vendredi qui a rempli notre SELL LIMIT 106,50. RSI D1 35.",
- "levels": {
-  "pwh": 106.554,
-  "milieu_sem": 105.465,
-  "creux_fevrier_casse": 106.85,
-  "poc_semaine": 107.278,
-  "pwl": 104.376,
-  "nuage_w1_bas": 103.373,
-  "mm100_w1": 103.272,
-  "creux_250j": 102.095,
-  "ema50_h4": 107.468,
-  "atr_d1": 1.034,
-  "mm20_d1": 107.8
- },
- "plans": [
-  {
-   "id": "A",
-   "nom": "Vente du rebond sur la zone 106,2-106,85 (creux de février cassé, milieu de la semaine)",
-   "side": "sell",
-   "type": "limit",
-   "entry": 106.5,
-   "sl": 107.85,
-   "tp": [
-    104.85,
-    103.6
-   ],
-   "lot": 0.29,
-   "lot_texte": "RÉEL : SELL 0,29 lot @106,500 (ticket 590133581), risque jusqu'au SL ≈ 245 $ = 0,25 % (135 pip × 1,82 $/pip) ; TP 104,850 = +165 pip ≈ +300 $ = +1,2 R",
-   "condition_texte": "DÉCLENCHÉ vendredi 27/11 10h14 Paris : SELL 0,29 lot @106,500, SL 107,850, TP 104,850 (ticket 590133581). ATTENTION rapport du 30/11 : le scénario risk-off a échoué, le yen est passé dernier (3/10) et AUD remonte (4/10) ; AUDJPY est « à éviter » et « cohérente à l'achat » : notre vente va désormais CONTRE le rapport. Décision laissée à l'utilisatrice : garder avec le SL d'origine, ou fermer tout ou partie (la position est en gain ≈ +127 $, ≈ +0,5 R). Ne jamais rapprocher le SL (règle du 12/11). Elle bloque aussi (règle 1) les achats CADJPY et GBPJPY du rapport. DÉCISION de l'utilisatrice (30/11, 14h40 Paris) : elle FERME la position elle-même ce soir vers 20h30 Paris (21h30 serveur), en gain, parce que le compte d'essai FTMO 1515301801 expire le 01/12 (une position ne se transfère pas) et que le rapport du 30/11 va contre cette vente. Le suivi du 01/12 relève le prix de sortie et le résultat en % et en R.",
-   "condition": {
-    "type": "none"
-   },
-   "invalidation_texte": "position ouverte : c'est le SL 107,850 qui protège (135 pip = 1,3 ATR D1, au-dessus du sommet du 17/11 107,60)",
-   "invalidation": {
-    "type": "none"
-   },
-   "statut": "déclenché"
-  }
- ],
- "positions_suivies": [
-  {
-   "ticket": 590133581,
-   "sens": "sell",
-   "lot": 0.29,
-   "entree": 106.5,
-   "sl": 107.85,
-   "tp": 104.85,
-   "ouverte": "2026-11-27 11:14"
-  }
- ],
- "evenements": [
-  {
-   "quand_serveur": "2026-11-30 15:30",
-   "texte": "Lun. 30/11 14h30 Paris (15h30 serveur) : PIB du Canada (FORT pour le CAD). Aucun nouvel ordre de 13h30 à 14h30 Paris. Dim. 29/11 : réunions OPEP (pétrole, donc CAD)."
+  "created": "2026-12-01 09:57",
+  "created_server_date": "2026-12-01",
+  "valid_until": "2026-12-04",
+  "version": 11,
+  "pip": 0.01,
+  "timeframe": "D1",
+  "pair": "AUDJPY",
+  "bias": "Baisse D1 4/4 (prix 106,042 < MM20 107,800 < MM50 109,419 < MM100 < MM200). Plus bas 104,376 mercredi (cassure du PWL 104,718 ratée, clôture 105,499), puis rebond jusqu'à 106,554 vendredi qui a rempli notre SELL LIMIT 106,50. RSI D1 35.",
+  "levels": {
+    "pwh": 106.554,
+    "milieu_sem": 105.465,
+    "creux_fevrier_casse": 106.85,
+    "poc_semaine": 107.278,
+    "pwl": 104.376,
+    "nuage_w1_bas": 103.373,
+    "mm100_w1": 103.272,
+    "creux_250j": 102.095,
+    "ema50_h4": 107.468,
+    "atr_d1": 1.034,
+    "mm20_d1": 107.8
   },
-  {
-   "quand_serveur": "2026-12-01 12:00",
-   "texte": "Mar. 01/12 11h00 Paris (12h00 serveur) : inflation flash zone euro (moyen) ; 16h00 Paris (17h00 serveur) : ISM manufacturier et JOLTS US (moyen)."
-  },
-  {
-   "quand_serveur": "2026-12-02 02:30",
-   "texte": "Mer. 02/12 01h30 Paris (02h30 serveur) : PIB de l'Australie (FORT) ; 08h30 Paris (09h30 serveur) : inflation suisse (FORT)."
-  },
-  {
-   "quand_serveur": "2026-12-03 17:00",
-   "texte": "Jeu. 03/12 16h00 Paris (17h00 serveur) : ISM des services US (moyen)."
-  },
-  {
-   "quand_serveur": "2026-12-04 15:30",
-   "texte": "Ven. 04/12 14h30 Paris (15h30 serveur) : emploi US (NFP, salaires, chômage) + emploi au Canada (FORT). Aucun nouvel ordre de 13h30 à 14h30 Paris. 16h00 : confiance Michigan."
-  },
-  {
-   "quand_serveur": "2026-12-04 21:30",
-   "texte": "Ven. 04/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans."
-  }
- ],
- "regles": "Vendre AUDJPY = AUD vendu (1re vente) + yen acheté (1er pari). Seul plan JPY en attente. 2e vente AUD possible avec AUDCHF A (maximum, 2e à 250 $). Aucun autre pari AUD/JPY ensemble.",
- "journal": [
-  {
-   "date": "2026-11-17",
-   "version": 1,
-   "decision": "plan initial D1 (graphique apporté par l'utilisatrice, cassure de support)",
-   "resume": "A et B en veille : INTERDIT par les règles devises + paire à éviter selon le rapport du 16/11"
-  },
-  {
-   "date": "2026-11-20",
-   "version": 2,
-   "decision": "B armé (clôture D1 106,311) mais non posable (prix sous l'entrée, règle 2, paire à éviter)",
-   "resume": "prix 106,02, plus bas de semaine 105,774"
-  },
-  {
-   "date": "2026-11-21",
-   "version": 3,
-   "decision": "nouvelle analyse W1/D1 sur les clôtures du vendredi 20/11 (plans de la semaine du 23/11)",
-   "resume": "Baisse propre sur tous les repères, mais le prix est sur son plus bas (RSI D1 22, 1,0 ATR au-dessus du dernier fond). On ne vend pas ici : on vend un REBOND vers 106,50. Plan A posable (statut en_attente)."
-  },
-  {
-   "date": "2026-11-23",
-   "version": 4,
-   "decision": "A posé par l'utilisatrice (SELL LIMIT 0,29 lot @106,50, SL 107,851, TP 104,832)",
-   "resume": "prix 105,9, entrée 60 pip plus haut"
-  },
-  {
-   "date": "2026-11-27",
-   "version": 5,
-   "decision": "A poursuit jusqu'à ce soir puis RETIRER avant 20h30 Paris s'il n'est pas déclenché (fin de semaine)",
-   "resume": "rebond à 11 pip de l'entrée ; à retirer ce soir s'il n'est pas déclenché (choix possible : le retirer dès maintenant)"
-  },
-  {
-   "date": "2026-11-27",
-   "version": 6,
-   "decision": "A DÉCLENCHÉ à 11h14 serveur (SELL 0,29 lot @106,500)",
-   "resume": "prix 106,46 à 11h59 serveur, +5 $ ; risque 0,25 % jusqu'au SL ; week-end avec SL"
-  },
-  {
-   "date": "2026-11-29",
-   "version": 7,
-   "decision": "préparation de la semaine du 30/11 : position A gardée telle quelle (SL 107,850, TP 104,850), aucun nouveau plan AUDJPY",
-   "resume": "clôture ven. 106,042, prix dim. 106,12 (+69 $ latent, +0,28 R) ; ne pas rapprocher le SL ; NZDJPY et AUDCHF en veille (même thème)"
-  },
-  {
-   "date": "2026-11-30",
-   "version": 8,
-   "decision": "A position ouverte, rien à faire",
-   "resume": "prix 105,78, +132 $ latents ; SL/TP inchangés"
-  },
-  {
-   "date": "2026-11-30",
-   "version": 9,
-   "decision": "A position ouverte ; le rapport du 30/11 est maintenant en sens contraire (décision à l'utilisatrice)",
-   "resume": "+127 $ latents ; yen dernier du classement"
-  },
-  {
-   "date": "2026-11-30",
-   "version": 10,
-   "decision": "fermeture prévue par l'utilisatrice ce soir ~20h30 Paris (fin du compte d'essai le 01/12)",
-   "resume": "position en gain ≈ +150 $ à 14h40 Paris"
-  }
- ]
+  "plans": [
+    {
+      "id": "A",
+      "nom": "Vente du rebond sur la zone 106,2-106,85 (creux de février cassé, milieu de la semaine)",
+      "side": "sell",
+      "type": "limit",
+      "entry": 106.5,
+      "sl": 107.85,
+      "tp": [
+        104.85,
+        103.6
+      ],
+      "lot": 0.29,
+      "lot_texte": "RÉEL : SELL 0,29 lot @106,500 (ticket 590133581), risque jusqu'au SL ≈ 245 $ = 0,25 % (135 pip × 1,82 $/pip) ; TP 104,850 = +165 pip ≈ +300 $ = +1,2 R",
+      "condition_texte": "TERMINÉ : SELL 0,29 lot @106,500 (ticket 590133581, déclenché le 27/11) fermé à la main par l'utilisatrice le lundi 30/11 à 20h30 Paris (21h30 serveur) à 105,492, avant la fin du compte d'essai 1515301801 : +100,8 pip, +177,98 $ (swap compris) = +0,18 % du compte = +0,73 R (risque 245 $). Fermeture décidée aussi parce que le rapport du 30/11 classe AUDJPY « à éviter / cohérente à l'achat ».",
+      "condition": {
+        "type": "none"
+      },
+      "invalidation_texte": "position ouverte : c'est le SL 107,850 qui protège (135 pip = 1,3 ATR D1, au-dessus du sommet du 17/11 107,60)",
+      "invalidation": {
+        "type": "none"
+      },
+      "statut": "terminé"
+    }
+  ],
+  "positions_suivies": [],
+  "evenements": [
+    {
+      "quand_serveur": "2026-11-30 15:30",
+      "texte": "Lun. 30/11 14h30 Paris (15h30 serveur) : PIB du Canada (FORT pour le CAD). Aucun nouvel ordre de 13h30 à 14h30 Paris. Dim. 29/11 : réunions OPEP (pétrole, donc CAD)."
+    },
+    {
+      "quand_serveur": "2026-12-01 12:00",
+      "texte": "Mar. 01/12 11h00 Paris (12h00 serveur) : inflation flash zone euro (moyen) ; 16h00 Paris (17h00 serveur) : ISM manufacturier et JOLTS US (moyen)."
+    },
+    {
+      "quand_serveur": "2026-12-02 02:30",
+      "texte": "Mer. 02/12 01h30 Paris (02h30 serveur) : PIB de l'Australie (FORT) ; 08h30 Paris (09h30 serveur) : inflation suisse (FORT)."
+    },
+    {
+      "quand_serveur": "2026-12-03 17:00",
+      "texte": "Jeu. 03/12 16h00 Paris (17h00 serveur) : ISM des services US (moyen)."
+    },
+    {
+      "quand_serveur": "2026-12-04 15:30",
+      "texte": "Ven. 04/12 14h30 Paris (15h30 serveur) : emploi US (NFP, salaires, chômage) + emploi au Canada (FORT). Aucun nouvel ordre de 13h30 à 14h30 Paris. 16h00 : confiance Michigan."
+    },
+    {
+      "quand_serveur": "2026-12-04 21:30",
+      "texte": "Ven. 04/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans."
+    }
+  ],
+  "regles": "Vendre AUDJPY = AUD vendu (1re vente) + yen acheté (1er pari). Seul plan JPY en attente. 2e vente AUD possible avec AUDCHF A (maximum, 2e à 250 $). Aucun autre pari AUD/JPY ensemble.",
+  "journal": [
+    {
+      "date": "2026-11-17",
+      "version": 1,
+      "decision": "plan initial D1 (graphique apporté par l'utilisatrice, cassure de support)",
+      "resume": "A et B en veille : INTERDIT par les règles devises + paire à éviter selon le rapport du 16/11"
+    },
+    {
+      "date": "2026-11-20",
+      "version": 2,
+      "decision": "B armé (clôture D1 106,311) mais non posable (prix sous l'entrée, règle 2, paire à éviter)",
+      "resume": "prix 106,02, plus bas de semaine 105,774"
+    },
+    {
+      "date": "2026-11-21",
+      "version": 3,
+      "decision": "nouvelle analyse W1/D1 sur les clôtures du vendredi 20/11 (plans de la semaine du 23/11)",
+      "resume": "Baisse propre sur tous les repères, mais le prix est sur son plus bas (RSI D1 22, 1,0 ATR au-dessus du dernier fond). On ne vend pas ici : on vend un REBOND vers 106,50. Plan A posable (statut en_attente)."
+    },
+    {
+      "date": "2026-11-23",
+      "version": 4,
+      "decision": "A posé par l'utilisatrice (SELL LIMIT 0,29 lot @106,50, SL 107,851, TP 104,832)",
+      "resume": "prix 105,9, entrée 60 pip plus haut"
+    },
+    {
+      "date": "2026-11-27",
+      "version": 5,
+      "decision": "A poursuit jusqu'à ce soir puis RETIRER avant 20h30 Paris s'il n'est pas déclenché (fin de semaine)",
+      "resume": "rebond à 11 pip de l'entrée ; à retirer ce soir s'il n'est pas déclenché (choix possible : le retirer dès maintenant)"
+    },
+    {
+      "date": "2026-11-27",
+      "version": 6,
+      "decision": "A DÉCLENCHÉ à 11h14 serveur (SELL 0,29 lot @106,500)",
+      "resume": "prix 106,46 à 11h59 serveur, +5 $ ; risque 0,25 % jusqu'au SL ; week-end avec SL"
+    },
+    {
+      "date": "2026-11-29",
+      "version": 7,
+      "decision": "préparation de la semaine du 30/11 : position A gardée telle quelle (SL 107,850, TP 104,850), aucun nouveau plan AUDJPY",
+      "resume": "clôture ven. 106,042, prix dim. 106,12 (+69 $ latent, +0,28 R) ; ne pas rapprocher le SL ; NZDJPY et AUDCHF en veille (même thème)"
+    },
+    {
+      "date": "2026-11-30",
+      "version": 8,
+      "decision": "A position ouverte, rien à faire",
+      "resume": "prix 105,78, +132 $ latents ; SL/TP inchangés"
+    },
+    {
+      "date": "2026-11-30",
+      "version": 9,
+      "decision": "A position ouverte ; le rapport du 30/11 est maintenant en sens contraire (décision à l'utilisatrice)",
+      "resume": "+127 $ latents ; yen dernier du classement"
+    },
+    {
+      "date": "2026-11-30",
+      "version": 10,
+      "decision": "fermeture prévue par l'utilisatrice ce soir ~20h30 Paris (fin du compte d'essai le 01/12)",
+      "resume": "position en gain ≈ +150 $ à 14h40 Paris"
+    },
+    {
+      "date": "2026-12-01",
+      "version": 11,
+      "decision": "A terminé : position fermée le 30/11 20h30 Paris à 105,492",
+      "resume": "+177,98 $ = +0,18 % = +0,73 R ; plus aucun plan AUDJPY"
+    }
+  ]
 }
