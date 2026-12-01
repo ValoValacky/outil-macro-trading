@@ -960,3 +960,5 @@
 2026-11-30 21:47:04,130 [INFO] passage terminé : 7 décisions, 0 changement(s)
 2026-12-01 09:05:37,232 [WARNING] calendrier non rafraîchi (429 Client Error: Too Many Requests for url: https://nfs.faireconomy.media/ff_calendar_thisweek.json) ; cache gardé
 2026-12-01 09:05:37,296 [INFO] passage terminé : 7 décisions, 0 changement(s)
+2026-12-01 09:15:07,582 [INFO] CHANGEMENT CADJPY A -> RIEN : plan « en_veille » (décision humaine)
+2026-12-01 09:15:07,583 [INFO] passage terminé : 8 décisions, 1 changement(s)
