@@ -220,8 +220,11 @@ def calendrier(log) -> tuple[list[dict], bool]:
             cache = json.loads(f.read_text(encoding="utf-8"))
         except Exception:
             cache = None
-    frais = cache and (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(cache["fetched"])) < dt.timedelta(hours=6)
-    if not frais:
+    maintenant = dt.datetime.now(dt.timezone.utc)
+    frais = cache and (maintenant - dt.datetime.fromisoformat(cache["fetched"])) < dt.timedelta(hours=6)
+    essai_recent = bool(cache and cache.get("last_attempt")
+                        and (maintenant - dt.datetime.fromisoformat(cache["last_attempt"])) < dt.timedelta(minutes=45))
+    if not frais and not essai_recent:          # après un échec (429), pas de nouvel essai pendant 45 min (corrigé le 02/12)
         try:
             import requests
             r = requests.get(CAL_URL, timeout=15)
@@ -238,6 +241,12 @@ def calendrier(log) -> tuple[list[dict], bool]:
             f.write_text(json.dumps(cache, ensure_ascii=False), encoding="utf-8")
         except Exception as exc:
             log.warning(f"calendrier non rafraîchi ({exc}) ; cache {'gardé' if cache else 'ABSENT'}")
+            if cache:
+                cache["last_attempt"] = maintenant.isoformat()
+                try:
+                    f.write_text(json.dumps(cache, ensure_ascii=False), encoding="utf-8")
+                except Exception:
+                    pass
     return (cache["events"], True) if cache else ([], False)
 
 
@@ -346,6 +355,8 @@ def decider(mt5, cd, plan: dict, p: dict, ctx: dict) -> dict:
     d.update(lot=lot, risque=round(lot * ppl, 2), pct=round(lot * ppl / ctx["equite"] * 100, 2) if ctx["equite"] else None)
 
     if ordre:                                   # déjà posé : on contrôle, et on repose si le risque a dérivé
+        if lot <= 0:                            # défaut corrigé le 02/12 : lot du plan incalculable -> jamais « reposer à 0 lot »
+            return {**d, "action": "SIGNALER", "raison": "ordre posé mais lot du plan incalculable (symbole, SL ou calcul de profit indisponible) : rien à reposer, vérifier à la main"}
         ecarts, reposer = ecarts_ordre(ordre.volume_current, lot, info.volume_step, ordre.sl, sl, ordre.tp, tp1,
                                        2 * info.point * 10)
         r_reel = ordre.volume_current * perte_par_lot(mt5, sym, side, entry, ordre.sl or sl)
@@ -377,10 +388,10 @@ def decider(mt5, cd, plan: dict, p: dict, ctx: dict) -> dict:
     spread = tick.ask - tick.bid
     if spread > SPREAD_MAX_FRAC * abs(entry - sl):
         return {**d, "action": "ATTENDRE", "raison": f"spread {spread / (info.point * 10):.1f} pip > 10 % de la distance au stop"}
+    if ctx["srv_now"].weekday() == 4 and ctx["srv_now"].hour >= VENDREDI_STOP_H:    # avant le garde-fou (corrigé le 02/12 : alternance de raisons les 20/11 et 27/11)
+        return {**d, "action": "ATTENDRE", "raison": f"vendredi après {VENDREDI_STOP_H}h serveur : aucun nouvel ordre avant le week-end"}
     if ctx.get("garde") != "ok":
         return {**d, "action": "ATTENDRE", "raison": f"garde-fou du jour : {ctx.get('garde_txt', '?')} -> aucun nouvel ordre"}
-    if ctx["srv_now"].weekday() == 4 and ctx["srv_now"].hour >= VENDREDI_STOP_H:
-        return {**d, "action": "ATTENDRE", "raison": f"vendredi après {VENDREDI_STOP_H}h serveur : aucun nouvel ordre avant le week-end"}
     if typ == "stop" and barre and volume_faible(barre, (d1 if p["condition"]["type"].startswith("d1") else h4)[-1]):
         return {**d, "action": "ATTENDRE", "raison": f"bougie d'armement à volume faible ({barre[2]} < moyenne 20 {barre[3]:.0f}) : attendre la clôture suivante"}
     if not ctx["cal_dispo"]:
@@ -421,6 +432,12 @@ def executer(mt5, d: dict, reel: bool, log) -> str:
     if a in ("RETIRER", "REPOSER"):
         t = d.get("ticket_a_retirer") or d.get("ticket")
         rq = {"action": mt5.TRADE_ACTION_REMOVE, "order": int(t)}
+        if reel and a == "REPOSER":             # défaut corrigé le 02/12 : on ne retire l'ancien ordre que si la nouvelle pose est acceptée
+            d.setdefault("symbole", d.get("symbole") or d["paire"])
+            c = mt5.order_check(requete_pose(mt5, d))
+            if c is None or c.retcode not in (0, mt5.TRADE_RETCODE_DONE):
+                return (f"nouvelle pose refusée par le courtier à la vérification (retcode {getattr(c, 'retcode', None)} "
+                        f"{getattr(c, 'comment', mt5.last_error())}) -> ARRÊT : l'ancien ordre #{t} est GARDÉ")
         if reel:
             r = mt5.order_send(rq)
             etapes.append(f"retrait #{t} : retcode {getattr(r, 'retcode', None)} {getattr(r, 'comment', mt5.last_error())}")

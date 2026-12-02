@@ -155,3 +155,64 @@ def test_deconnecte_une_seule_ligne(tmp_path, monkeypatch):
     assert len(lignes) == 1 and lignes[0]["paire"] == "MT5" and "non connecté" in lignes[0]["raison"]
     r.main()                                                                # 2e passage déconnecté : plus rien d'écrit
     assert sum(1 for f in tmp_path.glob("decisions_*.jsonl") for _ in open(f, encoding="utf-8")) == 1
+
+
+# ---------------------------------------------------------------- audit du 02/12/2026 (défauts A, B, C)
+def _faux_mt5(profit=-100.0, check_retcode=0):
+    from types import SimpleNamespace as NS
+
+    class F:
+        TIMEFRAME_D1, TIMEFRAME_H4 = 16408, 16388
+        ORDER_TYPE_BUY, ORDER_TYPE_SELL = 0, 1
+        ORDER_TYPE_BUY_LIMIT, ORDER_TYPE_SELL_LIMIT, ORDER_TYPE_BUY_STOP, ORDER_TYPE_SELL_STOP = 2, 3, 4, 5
+        TRADE_ACTION_REMOVE, TRADE_ACTION_PENDING, ORDER_TIME_GTC, TRADE_RETCODE_DONE = 8, 5, 0, 10009
+
+        def __init__(self):
+            self.envois = []
+
+        def symbol_info(self, s): return NS(point=0.00001, volume_step=0.01, volume_min=0.01, volume_max=50, digits=5)
+        def symbol_info_tick(self, s): return NS(bid=1.0900, ask=1.0901)
+        def copy_rates_from_pos(self, *a): return None
+        def order_calc_profit(self, *a): return profit
+        def order_check(self, rq): return NS(retcode=check_retcode, comment="faux", margin=1.0)
+        def order_send(self, rq): self.envois.append(rq); return NS(retcode=10009, comment="done")
+        def last_error(self): return (0, "")
+    return F()
+
+
+def _plan_vente():
+    plan = {"pair": "EURUSD", "valid_until": "2099-01-01", "created": "2026-11-23 01:00", "created_server_date": "2026-11-23"}
+    p = {"id": "A", "side": "sell", "type": "limit", "entry": 1.1000, "sl": 1.1100, "tp": [1.0800], "statut": "en_attente",
+         "condition": {"type": "none"}}
+    return plan, p
+
+
+def test_ordre_pose_et_lot_incalculable_ne_repose_pas_a_zero():
+    from types import SimpleNamespace as NS
+    plan, p = _plan_vente()
+    ordre = NS(ticket=1, symbol="EURUSD", type=3, price_open=1.1000, volume_current=0.29, sl=1.11, tp=1.08)
+    ctx = {"symboles": {}, "ordres": [ordre], "ordres_rattaches": set(), "positions": [], "equite": 100000,
+           "srv_now": dt.datetime(2026, 12, 2, 12, 0), "garde": "ok", "garde_txt": "", "occupes": {}, "cal_dispo": True,
+           "evenements": [], "table": {}, "total": 0}
+    d = r.decider(_faux_mt5(profit=None), None, plan, p, ctx)        # calcul de profit indisponible -> lot 0
+    assert d["action"] == "SIGNALER" and "incalculable" in d["raison"]
+
+
+def test_vendredi_soir_une_seule_raison_meme_si_garde_inconnu():
+    plan, p = _plan_vente()
+    ctx = {"symboles": {}, "ordres": [], "ordres_rattaches": set(), "positions": [], "equite": 100000,
+           "srv_now": dt.datetime(2026, 11, 27, 21, 0), "garde": "bloque", "garde_txt": "référence du jour inconnue",
+           "occupes": {}, "cal_dispo": True, "evenements": [], "table": {}, "total": 0}
+    d = r.decider(_faux_mt5(), None, plan, p, ctx)
+    assert d["action"] == "ATTENDRE" and "vendredi" in d["raison"]
+    ctx["garde"] = "ok"
+    assert "vendredi" in r.decider(_faux_mt5(), None, plan, p, ctx)["raison"]     # même raison : plus d'alternance
+
+
+def test_reposer_reel_garde_l_ancien_ordre_si_la_nouvelle_pose_est_refusee():
+    import logging
+    m = _faux_mt5(check_retcode=10013)                                   # requête invalide
+    d = {"action": "REPOSER", "paire": "EURUSD", "plan": "A", "type": "SELL LIMIT", "entree": 1.1, "sl": 1.11, "tp": 1.08,
+         "lot": 0.3, "ticket_a_retirer": 99, "symbole": "EURUSD"}
+    txt = r.executer(m, d, True, logging.getLogger("t"))
+    assert "GARDÉ" in txt and m.envois == []                            # rien envoyé : l'ancien ordre n'est pas retiré
