@@ -100,6 +100,18 @@ def correspond(pair: str, side: str, typ: str, entry: float, o_symbol: str, o_ty
             and abs(o_price - entry) <= TOL_PRIX * entry)
 
 
+def position_du_plan(pair: str, side: str, entry: float, p_symbol: str, p_type: int, p_price: float) -> bool:
+    """Défaut n°1 corrigé le 02/12/2026 : un plan dont l'ordre s'est DÉCLENCHÉ devient une position (même sens, ouverte
+    au prix d'entrée du plan). Sans ce test le robot comptait cette position comme un « 2e pari » contre le plan lui-même
+    (fausses alertes « règle 2 » du 24/11 sur USDCAD et du 27/11 sur AUDJPY)."""
+    return (p_symbol.upper().startswith(pair) and p_type == (0 if side == "buy" else 1)
+            and abs(p_price - entry) <= TOL_PRIX * entry)
+
+
+class Deconnecte(Exception):
+    """MT5 n'est pas connecté au compte (défaut n°2 corrigé le 02/12/2026 : 21 lignes de bruit le 24/11 -> une seule)."""
+
+
 def condition(cond: dict, d1_closed: list[tuple], h4_closed: list[tuple]) -> tuple[bool | None, str, tuple | None]:
     """cond = {"type": ..., "level": ...} ; *_closed = [(time, close, volume, vol_moy20), ...] bougies clôturées
     depuis la création du plan. Retourne (remplie ?, détail, bougie qui l'a remplie)."""
@@ -276,6 +288,13 @@ def decider(mt5, cd, plan: dict, p: dict, ctx: dict) -> dict:
         ctx["ordres_rattaches"].add(ordre.ticket)
         d["ticket"] = ordre.ticket
     srv_date = ctx["srv_now"].date().isoformat()
+
+    if not ordre:                               # l'ordre du plan s'est-il déclenché ? (position ouverte à son prix d'entrée)
+        pos = next((po for po in ctx.get("positions", []) if position_du_plan(pair, side, entry, po.symbol, po.type, po.price_open)), None)
+        if pos is not None:
+            d["ticket"] = pos.ticket
+            return {**d, "action": "RIEN",
+                    "raison": f"plan déjà déclenché : position #{pos.ticket} ouverte @ {pos.price_open} (à passer en « déclenché » au prochain suivi)"}
 
     if plan.get("valid_until", "9999") < srv_date:
         return {**d, "action": "RETIRER" if ordre else "RIEN",
@@ -454,9 +473,13 @@ def main():
         import time; time.sleep(3)
     else:
         log.error(f"MT5 ne répond pas : {mt5.last_error()}"); sys.exit(1)
+    acc, cal_dispo, garde, garde_txt, deconnecte, decisions = None, False, "?", "?", False, []
     try:
         acc = mt5.account_info()
+        ti = mt5.terminal_info()
         t = mt5.symbol_info_tick("EURUSD")
+        if acc is None or t is None or not (ti and ti.connected):
+            raise Deconnecte()
         srv_now = dt.datetime.utcfromtimestamp(t.time)
         utc_now = dt.datetime.now(dt.timezone.utc)
         lignes = cd.lignes_compte()
@@ -468,7 +491,7 @@ def main():
                      f"perte du jour {max(perte, 0):.0f} $ ({max(perte, 0) / SEUIL_JOUR * 100:.0f} % du seuil {SEUIL_JOUR} $)")
         ordres = list(mt5.orders_get() or [])
         positions = list(mt5.positions_get() or [])
-        ctx = {"srv_now": srv_now, "utc_now": utc_now, "equite": acc.equity, "ordres": ordres,
+        ctx = {"srv_now": srv_now, "utc_now": utc_now, "equite": acc.equity, "ordres": ordres, "positions": positions,
                "table": cd.tableau(lignes), "total": sum(l["risque"] or 0 for l in lignes),
                "evenements": evenements, "cal_dispo": cal_dispo, "ordres_rattaches": set(),
                "symboles": {}, "garde": garde, "garde_txt": garde_txt, "occupes": {}}
@@ -517,6 +540,12 @@ def main():
                     except Exception as exc:
                         x["execution"] = f"échec : {exc}"
                         log.exception(f"exécution {x['paire']} {x['plan']}")
+    except Deconnecte:
+        deconnecte = True
+        srv_now = dt.datetime.utcnow() + dt.timedelta(hours=2)          # approximation (l'heure serveur est illisible)
+        decisions = [{"paire": "MT5", "plan": "-", "action": "SIGNALER",
+                      "raison": "MT5 non connecté au compte (déconnexion, compte changé ou EURUSD indisponible) : aucune décision ce passage"}]
+        log.error("MT5 non connecté au compte : passage sans décision (une seule ligne de signal)")
     finally:
         mt5.shutdown()
 
@@ -525,7 +554,7 @@ def main():
     decisions.sort(key=lambda x: (ordre_aff.get(x["action"], 9), x["paire"], str(x["plan"])))
     etat_f = OUT / "etat.json"
     avant = json.loads(etat_f.read_text(encoding="utf-8")) if etat_f.exists() else {}
-    apres, changements = {}, []
+    apres, changements = (dict(avant) if deconnecte else {}), []     # déconnecté : on GARDE l'état d'avant (pas de bruit au retour)
     for x in decisions:
         cle = f"{x['paire']}|{x['plan']}|{x.get('ticket', '')}"
         sig = x["action"] + "|" + "".join(c for c in x["raison"].split(" | prix à")[0] if not c.isdigit())
@@ -544,7 +573,8 @@ def main():
                   "réel": "**MODE RÉEL : les actions POSER / RETIRER / REPOSER ont été envoyées au courtier.**"}[mode]
     L = [f"# Robot exécutant — dernier passage {srv_now:%d/%m %H:%M} serveur ({(srv_now - dt.timedelta(hours=1)):%H:%M} Paris)",
          "", titre_mode, "",
-         f"Compte {acc.login} | équité {acc.equity:,.2f} {acc.currency} | calendrier {'OK' if cal_dispo else 'INDISPONIBLE'} | garde-fou : {garde} ({garde_txt})".replace(",", " "), "",
+         ("MT5 NON CONNECTÉ AU COMPTE : aucune décision ce passage (reconnecte MT5)." if acc is None else
+          f"Compte {acc.login} | équité {acc.equity:,.2f} {acc.currency} | calendrier {'OK' if cal_dispo else 'INDISPONIBLE'} | garde-fou : {garde} ({garde_txt})".replace(",", " ")), "",
          "| Action | Paire | Plan | Détail |", "|---|---|---|---|"]
     for x in decisions:
         ex = f" — **{x['execution']}**" if x.get("execution") else ""

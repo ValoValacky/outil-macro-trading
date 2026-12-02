@@ -108,3 +108,50 @@ def test_envoi_verrouille(tmp_path):
     assert not r.envoi_autorise(tmp_path)[0]
     (tmp_path / "autorisation.json").write_text('{"envoi_reel": true, "valide_par": "utilisatrice"}', encoding="utf-8")
     assert r.envoi_autorise(tmp_path)[0]
+
+
+# ---------------------------------------------------------------- corrections du 02/12/2026
+def test_position_du_plan_declenche():
+    # AUDJPY A du 27/11 : SELL LIMIT 106,50 déclenché -> position VENTE ouverte à 106,50
+    assert r.position_du_plan("AUDJPY", "sell", 106.5, "AUDJPY", 1, 106.50)
+    assert r.position_du_plan("AUDJPY", "sell", 106.5, "AUDJPY", 1, 106.49)           # petit glissement
+    assert not r.position_du_plan("AUDJPY", "sell", 106.5, "AUDJPY", 0, 106.50)       # sens contraire
+    assert not r.position_du_plan("AUDJPY", "sell", 106.5, "AUDJPY", 1, 108.00)       # autre niveau = autre pari
+    assert not r.position_du_plan("AUDJPY", "sell", 106.5, "EURJPY", 1, 106.50)       # autre paire
+
+
+def test_plan_declenche_pas_de_fausse_alerte_regle_2():
+    from types import SimpleNamespace as NS
+    class FauxMT5:
+        TIMEFRAME_D1, TIMEFRAME_H4 = 16408, 16388
+        def symbol_info(self, s): return NS(point=0.001, volume_step=0.01, volume_min=0.01, volume_max=50, digits=3)
+        def symbol_info_tick(self, s): return NS(bid=106.528, ask=106.540)
+    plan = {"pair": "AUDJPY", "valid_until": "2099-01-01", "created": "2026-11-23 01:00", "created_server_date": "2026-11-23"}
+    p = {"id": "A", "side": "sell", "type": "limit", "entry": 106.5, "sl": 107.85, "tp": [104.85], "statut": "en_attente", "condition": {"type": "none"}}
+    pos = NS(ticket=596000001, symbol="AUDJPY", type=1, price_open=106.50)
+    ctx = {"symboles": {}, "ordres": [], "ordres_rattaches": set(), "positions": [pos], "srv_now": dt.datetime(2026, 11, 27, 11, 32)}
+    d = r.decider(FauxMT5(), None, plan, p, ctx)
+    assert d["action"] == "RIEN" and "déjà déclenché" in d["raison"] and d["ticket"] == 596000001
+
+
+def test_deconnecte_une_seule_ligne(tmp_path, monkeypatch):
+    """MT5 lancé mais pas connecté au compte (24/11 : 21 lignes « symbole introuvable ») -> UNE ligne, état d'avant conservé."""
+    import sys, types, json
+    from types import SimpleNamespace as NS
+    faux = types.ModuleType("MetaTrader5")
+    faux.initialize = lambda **k: True
+    faux.account_info = lambda: None
+    faux.terminal_info = lambda: NS(connected=False)
+    faux.symbol_info_tick = lambda s: None
+    faux.shutdown = lambda: None
+    monkeypatch.setitem(sys.modules, "MetaTrader5", faux)
+    monkeypatch.setattr(r, "OUT", tmp_path)
+    (tmp_path / "etat.json").write_text(json.dumps({"AUDCAD|A|1": "RIEN|ordre déjà posé"}), encoding="utf-8")
+    monkeypatch.setattr(sys, "argv", ["robot_executant.py"])
+    r.main()
+    etat = json.loads((tmp_path / "etat.json").read_text(encoding="utf-8"))
+    assert etat["AUDCAD|A|1"] == "RIEN|ordre déjà posé"                     # l'état d'avant est gardé
+    lignes = [json.loads(l) for f in tmp_path.glob("decisions_*.jsonl") for l in open(f, encoding="utf-8")]
+    assert len(lignes) == 1 and lignes[0]["paire"] == "MT5" and "non connecté" in lignes[0]["raison"]
+    r.main()                                                                # 2e passage déconnecté : plus rien d'écrit
+    assert sum(1 for f in tmp_path.glob("decisions_*.jsonl") for _ in open(f, encoding="utf-8")) == 1

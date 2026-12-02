@@ -20,12 +20,12 @@ for f in sorted(D.glob("decisions_*.jsonl")):
         r["date"] = r["serveur"][:10]
         rows.append(r)
 rows = [r for r in rows if r["date"] <= fin]
-days_with_noise = {r["date"] for r in rows if "introuvable dans MT5" in (r.get("raison") or "")}
+days_with_noise = {r["date"] for r in rows if "introuvable dans MT5" in (r.get("raison") or "") or "non connecté au compte" in (r.get("raison") or "")}
 
 
 def categorie(r):
     a, raison, plan = r.get("action"), (r.get("raison") or ""), r.get("plan")
-    if "introuvable dans MT5" in raison or "référence du jour inconnue" in raison:
+    if "introuvable dans MT5" in raison or "non connecté au compte" in raison or "référence du jour inconnue" in raison:
         return "Bruit : MT5 déconnecté / référence du jour"
     if r["date"] in days_with_noise and (plan == "HORS PLAN" or "au lieu de 0.0 " in raison):
         return "Bruit : MT5 déconnecté / référence du jour"
