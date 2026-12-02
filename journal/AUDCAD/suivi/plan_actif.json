@@ -1,8 +1,8 @@
 {
-  "created": "2026-12-02 10:35",
+  "created": "2026-12-02 12:05",
   "created_server_date": "2026-12-02",
   "valid_until": "2026-12-04",
-  "version": 3,
+  "version": 4,
   "pip": 0.0001,
   "timeframe": "D1",
   "pair": "AUDCAD",
@@ -28,8 +28,8 @@
         0.9365
       ],
       "lot": 0.42,
-      "lot_texte": "SELL LIMIT bouton 0,25 % de Magic Panel ≈ 0,41-0,42 lot ≈ 245 $ ; TP1 0,9435 = +1,0 R ; SL 85 pip = 1,2 ATR",
-      "condition_texte": "À REPOSER sur le nouveau compte 1515470133 (mercredi 02/12) : l'ancien SELL LIMIT (ticket 595035305) a disparu avec le compte 1515301801, sans s'être déclenché (plus haut depuis le plan 0,94984). Même ordre : SELL LIMIT 0,9520, SL 0,9605, TP 0,9435, bouton 0,25 %. Prix 0,9461 : entrée 59 pip plus haut ; rien ne se passe tant que le prix n'y monte pas. NE PAS vendre au marché ; si le prix est déjà au-dessus de 0,9520, ne pas le poser. PIB australien plus faible que prévu (0,3 % contre 0,5 %) : même sens que la vente. Reste actif pendant l'emploi canadien (ven. 14h30 Paris). À retirer vendredi 04/12 avant 20h30 Paris s'il n'est pas déclenché.",
+      "lot_texte": "RÉEL : SELL LIMIT 0,41 lot @0,95200, SL 0,96050, TP 0,94350 (ticket 596732890, Magic Panel), risque ≈ 244 $ = 0,24 %",
+      "condition_texte": "POSÉ mercredi 02/12 à 11h09 Paris (12h09 serveur) sur le nouveau compte 1515470133 : SELL LIMIT 0,41 lot @0,95200, SL 0,96050, TP 0,94350 (ticket 596732890), risque ≈ 244 $ = 0,24 %, conforme au plan. Rien à faire : l'ordre attend que le prix remonte (0,9452 à la pose, 68 pip plus bas). Reste actif pendant l'emploi canadien (ven. 14h30 Paris). À retirer vendredi 04/12 avant 20h30 Paris s'il n'est pas déclenché.",
       "condition": {
         "type": "none"
       },
@@ -87,6 +87,12 @@
       "version": 3,
       "decision": "A à reposer sur le nouveau compte (ordre perdu avec l'ancien, jamais déclenché)",
       "resume": "prix 0,9461 ; PIB AUD 0,3 % < 0,5 %"
+    },
+    {
+      "date": "2026-12-02",
+      "version": 4,
+      "decision": "A reposé par l'utilisatrice sur le nouveau compte (SELL LIMIT 0,41 @0,9520, ticket 596732890)",
+      "resume": "conforme au plan"
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
- "AUDCAD|A|": "POSER|SELL LIMIT . SL . TP . | . lot = . % (≈  $)",
- "CADJPY|A|": "POSER|BUY LIMIT . SL . TP . | . lot = . % (≈  $)",
- "XAUUSD|A|": "POSER|SELL LIMIT . SL . TP . | . lot = . % (≈  $)",
- "EURUSD|A|": "NE PAS POSER|TP déjà dépassé par le prix",
+ "AUDCAD|A|596732890": "RIEN|ordre déjà posé, conforme au plan",
  "AUDCHF|A|": "RIEN|plan « en_veille » (décision humaine)",
  "BTCUSD|A|": "RIEN|plan « en_veille » (décision humaine)",
+ "CADJPY|A|596728127": "RIEN|ordre déjà posé, conforme au plan",
  "EURCAD|A|": "RIEN|plan « en_veille » (décision humaine)",
- "USDCAD|A|": "RIEN|plan « en_veille » (décision humaine)"
+ "EURUSD|A|": "RIEN|plan « en_veille » (décision humaine)",
+ "USDCAD|A|": "RIEN|plan « en_veille » (décision humaine)",
+ "XAUUSD|A|596735451": "RIEN|ordre déjà posé, conforme au plan"
 }

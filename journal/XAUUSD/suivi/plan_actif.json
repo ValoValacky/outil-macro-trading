@@ -1,8 +1,8 @@
 {
-  "created": "2026-12-02 10:35",
+  "created": "2026-12-02 12:05",
   "created_server_date": "2026-12-02",
   "valid_until": "2026-12-04",
-  "version": 25,
+  "version": 26,
   "pip": 0.01,
   "timeframe": "D1",
   "pair": "XAUUSD",
@@ -29,8 +29,8 @@
         3440.0
       ],
       "lot": 0.01,
-      "lot_texte": "SELL LIMIT 0,01 lot = 0,16 % (≈ 160 $) ; TP1 3 570 = +145 $ = +0,9 R ; TP2 3 440 = +1,7 R ; SL 160 $ = 1,5 ATR, au-dessus du sommet du 18/11 (3 857) et de l'ancien support 3 870 ; chances de déclenchement avant vendredi soir : 64 % avant vendredi soir (65 % depuis 2019) ; 42 % dès mardi soir",
-      "condition_texte": "À REPOSER sur le nouveau compte 1515470133 (mercredi 02/12) : l'ancien SELL LIMIT (ticket 595003236) a disparu avec le compte 1515301801, sans s'être déclenché (plus haut depuis le plan 3 677 $). Même ordre : SELL LIMIT 3 715, SL 3 875, TP 3 570, 0,01 lot (le minimum ; bouton 0,25 % donne 0,01 lot) = 0,16 % ≈ 160 $. Prix 3 625 $ : entrée 90 $ plus haut. NE PAS vendre au marché ; si le prix est déjà au-dessus de 3 715, ne pas le poser. 1er pari « dollar acheté » (EURUSD pas reposé). Désaccord accepté : le rapport préfère vendre 3 750-3 800 $. À retirer vendredi 04/12 avant 20h30 Paris s'il n'est pas déclenché.",
+      "lot_texte": "RÉEL : SELL LIMIT 0,01 lot @3 715,00, SL 3 875,00, TP 3 570,00 (ticket 596735451, Magic Panel), risque 160 $ = 0,16 %",
+      "condition_texte": "POSÉ mercredi 02/12 à 11h15 Paris (12h15 serveur) sur le nouveau compte 1515470133 : SELL LIMIT 0,01 lot @3 715,00, SL 3 875,00, TP 3 570,00 (ticket 596735451), risque 160 $ = 0,16 %, conforme au plan. 1er pari « dollar acheté ». Rien à faire : l'ordre attend que le prix monte (3 624 à la pose, 91 $ plus bas). Désaccord accepté : le rapport préfère vendre 3 750-3 800 $. À retirer vendredi 04/12 avant 20h30 Paris s'il n'est pas déclenché.",
       "condition": {
         "type": "none"
       },
@@ -210,6 +210,12 @@
       "version": 25,
       "decision": "A à reposer sur le nouveau compte (ordre perdu avec l'ancien, jamais déclenché)",
       "resume": "prix 3 625 $"
+    },
+    {
+      "date": "2026-12-02",
+      "version": 26,
+      "decision": "A reposé par l'utilisatrice sur le nouveau compte (SELL LIMIT 0,01 @3 715, ticket 596735451)",
+      "resume": "conforme au plan"
     }
   ]
 }
