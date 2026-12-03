@@ -54,7 +54,7 @@ sys.path.insert(0, str(HERE))
 TERMINAL = r"C:\Program Files\FTMO Global Markets MT5 Terminal\terminal64.exe"
 JOURNAL = HERE.parent
 OUT = JOURNAL / "_executant"
-RISQUE_PCT = 0.25                      # % de l'équité par plan (bouton Magic Panel)
+RISQUE_PCT = 0.5                       # % de l'équité par plan (bouton Magic Panel ; 0,25 avant le 03/12/2026)
 TOL_PRIX = 0.002                       # un ordre « correspond » au plan si son prix est à 0,2 % de l'entrée
 CAL_URL = "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
 TYPES = {("buy", "limit"): 2, ("sell", "limit"): 3, ("buy", "stop"): 4, ("sell", "stop"): 5}
@@ -335,7 +335,7 @@ def decider(mt5, cd, plan: dict, p: dict, ctx: dict) -> dict:
             if excl_txt:
                 return {**d, "action": "RIEN", "raison": f"plan « {statut} », condition remplie mais {excl_txt} : non posable"}
             ppl0 = perte_par_lot(mt5, sym, side, entry, sl)
-            v0 = cd.verdict_nouveau(pair, side == "buy", ctx["equite"] * RISQUE_PCT / 100, ctx["table"], ctx["total"])
+            v0 = cd.verdict_nouveau(pair, side == "buy", ctx["equite"] * float(p.get("risque_pct", RISQUE_PCT)) / 100, ctx["table"], ctx["total"])
             if v0.startswith("INTERDIT") and ppl0 > 0:
                 return {**d, "action": "RIEN", "raison": f"plan « {statut} », condition remplie mais {v0} : non posable"}
             return {**d, "action": "SIGNALER", "raison": f"plan « {statut} » mais sa condition est remplie ({cond_txt}), le prix et les règles le permettent : à valider au suivi"}
@@ -348,8 +348,8 @@ def decider(mt5, cd, plan: dict, p: dict, ctx: dict) -> dict:
             return {**d, "action": "SIGNALER", "raison": f"ordre posé avant l'armement ({cond_txt})"}
         return {**d, "action": "ATTENDRE", "raison": cond_txt}
 
-    # calcul du lot voulu (0,25 % de l'équité)
-    risque_voulu = ctx["equite"] * RISQUE_PCT / 100
+    # calcul du lot voulu : % du plan (champ « risque_pct ») sinon RISQUE_PCT (0,5 % depuis le 03/12/2026)
+    risque_voulu = ctx["equite"] * float(p.get("risque_pct", RISQUE_PCT)) / 100
     ppl = perte_par_lot(mt5, sym, side, entry, sl)
     lot = lot_pour_risque(risque_voulu, ppl, info.volume_step, info.volume_min, info.volume_max)
     d.update(lot=lot, risque=round(lot * ppl, 2), pct=round(lot * ppl / ctx["equite"] * 100, 2) if ctx["equite"] else None)

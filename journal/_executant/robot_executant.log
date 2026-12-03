@@ -1136,3 +1136,14 @@
 2026-12-03 00:32:09,507 [INFO] passage terminé : 8 décisions, 0 changement(s)
 2026-12-03 09:58:45,836 [WARNING] calendrier non rafraîchi (429 Client Error: Too Many Requests for url: https://nfs.faireconomy.media/ff_calendar_thisweek.json) ; cache gardé
 2026-12-03 09:58:45,883 [INFO] passage terminé : 8 décisions, 0 changement(s)
+2026-12-03 11:06:26,848 [INFO] CHANGEMENT XAUUSD A -> RIEN : plan déjà déclenché : position #596735451 ouverte @ 3715.1 (à passer en « déclenché » au prochain suivi)
+2026-12-03 11:06:26,848 [INFO] CHANGEMENT XAUUSD POSITION -> RIEN : VENTE 0.01 lot @ 3715.1 SL 3875.0 TP 3570.0, résultat +1.40 USD (Magic Panel)
+2026-12-03 11:06:26,850 [INFO] passage terminé : 6 décisions, 2 changement(s)
+2026-12-03 11:17:04,209 [INFO] CHANGEMENT XAUUSD POSITION -> RIEN : VENTE 0.01 lot @ 3715.1 SL 3875.0 TP 3570.0, résultat -1.70 USD (Magic Panel)
+2026-12-03 11:17:04,210 [INFO] passage terminé : 6 décisions, 1 changement(s)
+2026-12-03 11:24:57,642 [INFO] CHANGEMENT AUDCAD A -> SIGNALER : ordre posé, écart : lot 0.41 au lieu de 0.83 (risque plus petit que prévu) | risque réel 0.24 %
+2026-12-03 11:24:57,642 [INFO] CHANGEMENT CADJPY A -> SIGNALER : ordre posé, écart : lot 0.36 au lieu de 0.72 (risque plus petit que prévu) | risque réel 0.25 %
+2026-12-03 11:24:57,642 [INFO] passage terminé : 6 décisions, 2 changement(s)
+2026-12-03 11:25:50,651 [INFO] CHANGEMENT AUDCAD A -> RIEN : ordre déjà posé, conforme au plan
+2026-12-03 11:25:50,651 [INFO] CHANGEMENT CADJPY A -> RIEN : ordre déjà posé, conforme au plan
+2026-12-03 11:25:50,662 [INFO] passage terminé : 5 décisions, 2 changement(s)

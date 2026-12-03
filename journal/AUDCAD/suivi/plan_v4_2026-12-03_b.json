@@ -1,0 +1,98 @@
+{
+  "created": "2026-12-02 12:05",
+  "created_server_date": "2026-12-02",
+  "valid_until": "2026-12-04",
+  "version": 4,
+  "pip": 0.0001,
+  "timeframe": "D1",
+  "pair": "AUDCAD",
+  "bias": "Baisse D1 (MM D1 3/4 en baisse : prix 0,94685 < MM20 0,96312 < MM50 0,97890 ; MM100 0,98336 > MM200 0,98040), W1 sous ses MM20 (0,98074) et MM50 (0,97212). RSI D1 29,9 (survente). Trois semaines de baisse ; mercredi 25/11 plus bas de 60 jours 0,93543 puis reprise (cassure ratée). On vend un REBOND vers 0,9520, pas le prix actuel.",
+  "levels": {
+    "pwh": 0.95526,
+    "milieu_sem": 0.94534,
+    "pwl": 0.93543,
+    "haut_ven_27_11": 0.95132,
+    "mm20_d1": 0.96312,
+    "atr_d1": 0.0069
+  },
+  "plans": [
+    {
+      "id": "A",
+      "nom": "Vente du rebond sous le haut de la semaine passée (0,9520)",
+      "side": "sell",
+      "type": "limit",
+      "entry": 0.952,
+      "sl": 0.9605,
+      "tp": [
+        0.9435,
+        0.9365
+      ],
+      "lot": 0.42,
+      "lot_texte": "RÉEL : SELL LIMIT 0,41 lot @0,95200, SL 0,96050, TP 0,94350 (ticket 596732890, Magic Panel), risque ≈ 244 $ = 0,24 %",
+      "condition_texte": "POSÉ mercredi 02/12 à 11h09 Paris (12h09 serveur) sur le nouveau compte 1515470133 : SELL LIMIT 0,41 lot @0,95200, SL 0,96050, TP 0,94350 (ticket 596732890), risque ≈ 244 $ = 0,24 %, conforme au plan. Rien à faire : l'ordre attend que le prix remonte (0,9452 à la pose, 68 pip plus bas). Reste actif pendant l'emploi canadien (ven. 14h30 Paris). À retirer vendredi 04/12 avant 20h30 Paris s'il n'est pas déclenché.",
+      "condition": {
+        "type": "none"
+      },
+      "invalidation_texte": "clôture D1 au-dessus de 0,9560 avant déclenchement (au-dessus du PWH et de la zone du rapport)",
+      "invalidation": {
+        "type": "d1_close_above",
+        "level": 0.956
+      },
+      "statut": "en_attente"
+    }
+  ],
+  "positions_suivies": [],
+  "evenements": [
+    {
+      "quand_serveur": "2026-11-30 15:00",
+      "texte": "Lun. 30/11 14h00 Paris (15h00 serveur) : inflation allemande provisoire (moyen, EUR) ; 14h30 Paris (15h30 serveur) : PIB du Canada (FORT pour le CAD). Aucun nouvel ordre CAD de 13h30 à 14h30 Paris. Lagarde parle (heure non publiée)."
+    },
+    {
+      "quand_serveur": "2026-12-01 10:15",
+      "texte": "Mar. 01/12 09h15 Paris (10h15 serveur) : Bullock, RBA (moyen à fort pour l'AUD) ; 11h00 Paris (12h00 serveur) : inflation flash zone euro (FORT pour l'EUR) ; 16h00 Paris (17h00 serveur) : ISM manufacturier et JOLTS US."
+    },
+    {
+      "quand_serveur": "2026-12-02 02:30",
+      "texte": "Mer. 02/12 01h30 Paris (02h30 serveur) : PIB de l'Australie (FORT) ; 14h15 Paris : ADP emploi privé US (moyen)."
+    },
+    {
+      "quand_serveur": "2026-12-03 17:00",
+      "texte": "Jeu. 03/12 16h00 Paris (17h00 serveur) : ISM des services US (moyen à fort)."
+    },
+    {
+      "quand_serveur": "2026-12-04 15:30",
+      "texte": "Ven. 04/12 14h30 Paris (15h30 serveur) : emploi canadien + emploi US (NFP), publiés à la même minute (TRÈS FORT). Aucun nouvel ordre de 13h30 à 14h30 Paris."
+    },
+    {
+      "quand_serveur": "2026-12-04 21:30",
+      "texte": "Ven. 04/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité du plan."
+    }
+  ],
+  "regles": "Vendre AUDCAD = AUD vendu (2e pari, avec la vente AUDJPY ; OK règle 2) + CAD acheté (1er pari). Rend USDCAD A interdit (règle 1 : CAD acheté ici, vendu là-bas).",
+  "journal": [
+    {
+      "date": "2026-11-30",
+      "version": 1,
+      "decision": "nouvelle analyse D1 du lundi 30/11 (demandée par l'utilisatrice après le rapport du 30/11) : plan A en_attente",
+      "resume": "Baisse D1 (MM D1 3/4 en baisse : prix 0,94685 < MM20 0,96312 < MM50 0,97890 ; MM100 0,98336 > MM200 0,98040), W1 sous ses MM20 (0,98074) et MM50 (0,97212). RSI D1 29,9 (survente). Trois semaines de baisse ; mercredi 25/11 plus bas de 60 jours 0,93543 puis reprise (cassure ratée). On vend un REBOND v"
+    },
+    {
+      "date": "2026-11-30",
+      "version": 2,
+      "decision": "A posé par l'utilisatrice (SELL LIMIT 0,41 @0,9520, ticket 595035305)",
+      "resume": "prix 0,9442 ; risque 244 $ = 0,24 % ; Magic Panel 3/3 idées aujourd'hui"
+    },
+    {
+      "date": "2026-12-02",
+      "version": 3,
+      "decision": "A à reposer sur le nouveau compte (ordre perdu avec l'ancien, jamais déclenché)",
+      "resume": "prix 0,9461 ; PIB AUD 0,3 % < 0,5 %"
+    },
+    {
+      "date": "2026-12-02",
+      "version": 4,
+      "decision": "A reposé par l'utilisatrice sur le nouveau compte (SELL LIMIT 0,41 @0,9520, ticket 596732890)",
+      "resume": "conforme au plan"
+    }
+  ]
+}

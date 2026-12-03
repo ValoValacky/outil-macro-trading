@@ -1,0 +1,107 @@
+{
+  "created": "2026-12-03 10:55",
+  "created_server_date": "2026-12-03",
+  "valid_until": "2026-12-04",
+  "version": 6,
+  "pip": 0.01,
+  "timeframe": "D1",
+  "pair": "CADJPY",
+  "bias": "Range de deux mois entre 110,16 (30/09) et 113,66 (04/11). D1 mitigé : prix 111,79 (clôture lundi) ≈ MM20 111,85 ≈ MM50 111,76, sous MM100 112,88 et MM200 114,02 (scan : MM D1 baisse 3/4) ; W1 sous ses MM20 (112,55) et MM50 (113,84). RSI D1 50. Semaine passée « Rallye LUN » : bas lundi 110,433, haut mercredi 112,135. H4 en hausse (prix au-dessus des MM20/50/100/200 H4). Le rapport du 30/11 en fait son trade n°1 (CAD 7/10 contre JPY 3/10). On achète un REPLI vers 111,40, pas le prix actuel.",
+  "levels": {
+    "pwh": 112.135,
+    "milieu_sem": 111.284,
+    "pwl": 110.433,
+    "bas_lundi_30_11": 111.647,
+    "haut_60j": 113.662,
+    "bas_60j": 110.163,
+    "mm20_d1": 111.853,
+    "mm100_d1": 112.882,
+    "atr_d1": 0.648
+  },
+  "plans": [
+    {
+      "id": "A",
+      "nom": "Achat du repli dans la zone du rapport (111,40), au-dessus du milieu de la semaine passée",
+      "side": "buy",
+      "type": "limit",
+      "entry": 111.4,
+      "sl": 110.3,
+      "tp": [
+        113.5
+      ],
+      "lot": 0.26,
+      "lot_texte": "RÉEL : BUY LIMIT 0,36 lot @111,400, SL 110,300, TP 113,500 (ticket 596728127, Magic Panel), risque ≈ 245 $ = 0,25 % (110 pip × 0,36 × 6,20 $) ; TP = +210 pip ≈ +469 $ = +1,9 R",
+      "condition_texte": "POSÉ mercredi 02/12 à 10h59 Paris (11h59 serveur) sur le nouveau compte 1515470133 : BUY LIMIT 0,36 lot @111,400, SL 110,300, TP 113,500 (ticket 596728127, Magic Panel v4.1, prix tapés au clavier), risque ≈ 245 $ = 0,25 %, conforme au plan. Rien à faire : l'ordre attend que le prix descende (113,14 à la pose, 174 pip plus haut). À retirer vendredi avant 20h30 Paris s'il n'est pas déclenché, ou tout de suite si le Japon intervient, si le VIX repasse au-dessus de 28 ou si le bitcoin clôture sous 58 525 $. ALERTE jeudi 03/12 : le bitcoin est à 55 930 $ (plus bas 55 835), sous le seuil 58 525 $ du rapport, mais la bougie D1 n'est pas fermée (clôture mercredi 59 101 $). Si la clôture D1 de jeudi (23h Paris, minuit serveur) reste sous 58 525 $ : retirer ce BUY LIMIT vendredi matin (règle du rapport : retour du risk-off, réduire CADJPY). Décision à l'utilisatrice.",
+      "condition": {
+        "type": "none"
+      },
+      "invalidation_texte": "ne pas poser / retirer si le Japon intervient (chute brutale d'USDJPY), si le VIX repasse au-dessus de 28 ou si le bitcoin clôture sous 58 525 $ (rapport : retour du risk-off, réduire CADJPY) ; après déclenchement, c'est le SL 110,30 qui protège",
+      "invalidation": {
+        "type": "none"
+      },
+      "statut": "en_attente"
+    }
+  ],
+  "positions_suivies": [],
+  "evenements": [
+    {
+      "quand_serveur": "2026-12-01 17:00",
+      "texte": "Mar. 01/12 16h00 Paris (17h00 serveur) : ISM manufacturier et JOLTS US (moyen à fort, USDJPY)."
+    },
+    {
+      "quand_serveur": "2026-12-02 02:30",
+      "texte": "Mer. 02/12 01h30 Paris (02h30 serveur) : PIB australien (risque global) ; 14h15 Paris : ADP US."
+    },
+    {
+      "quand_serveur": "2026-12-03 17:00",
+      "texte": "Jeu. 03/12 16h00 Paris (17h00 serveur) : ISM des services US (moyen à fort)."
+    },
+    {
+      "quand_serveur": "2026-12-04 15:30",
+      "texte": "Ven. 04/12 14h30 Paris (15h30 serveur) : emploi canadien + NFP US (TRÈS FORT). Aucun nouvel ordre de 13h30 à 14h30 Paris."
+    },
+    {
+      "quand_serveur": "2026-12-04 21:30",
+      "texte": "Ven. 04/12 : retirer l'ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité."
+    }
+  ],
+  "regles": "Acheter CADJPY = CAD acheté (2e pari avec AUDCAD : OK règle 2 à 250 $, total CAD 495 $ < 750 $) + yen vendu (1er pari, AUDJPY fermé). Rend EURCAD A interdit (3e CAD acheté) et tout achat de yen interdit (règle 1). Rapport : CADJPY + GBPJPY ≤ 1,5 fois le risque ; AUDCAD + EURCAD ≤ 1,5 fois (même logique pour AUDCAD + CADJPY).",
+  "journal": [
+    {
+      "date": "2026-12-01",
+      "version": 1,
+      "decision": "nouvelle analyse D1 du mardi 01/12 (demandée par l'utilisatrice après l'alerte QML achat CADJPY) : plan A en veille, décision à l'utilisatrice (en plus ou à la place d'AUDCAD)",
+      "resume": "BUY LIMIT 111,40 / SL 110,30 / TP 112,60 ; 0,25 % ≈ 0,36 lot ; ≈ 35 % de chances avant vendredi ; USDJPY 159,8 près du seuil d'intervention"
+    },
+    {
+      "date": "2026-12-01",
+      "version": 2,
+      "decision": "A en_attente : l'utilisatrice choisit de le poser en plus d'AUDCAD",
+      "resume": "prix 112.148 ; 0,25 % ≈ 0,36 lot ; CAD acheté 2 fois (495 $), total 898 $ = 0,90 %"
+    },
+    {
+      "date": "2026-12-01",
+      "version": 3,
+      "decision": "A posé par l'utilisatrice (BUY LIMIT 0,26 @111,40, TP 113,50, ticket 595877085)",
+      "resume": "risque ≈ 179 $ = 0,18 % ; TP2 au lieu du TP1 ; ordre manuel hors Magic Panel"
+    },
+    {
+      "date": "2026-12-02",
+      "version": 4,
+      "decision": "A à reposer sur le nouveau compte (ordre perdu avec l'ancien, jamais déclenché)",
+      "resume": "prix 112,86 ; entrée 146 pip plus bas"
+    },
+    {
+      "date": "2026-12-02",
+      "version": 5,
+      "decision": "A reposé par l'utilisatrice sur le nouveau compte (BUY LIMIT 0,36 @111,40, ticket 596728127)",
+      "resume": "risque ≈ 245 $ = 0,25 % ; conforme au plan"
+    },
+    {
+      "date": "2026-12-03",
+      "version": 6,
+      "decision": "A poursuit (ordre posé conforme) + alerte bitcoin sous 58 525 $ en séance",
+      "resume": "prix 112,67, entrée 111,40 à 127 pip ; retrait prévu si clôture D1 BTC < 58 525 $ ce soir"
+    }
+  ]
+}

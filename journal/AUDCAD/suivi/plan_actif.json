@@ -1,8 +1,8 @@
 {
-  "created": "2026-12-02 12:05",
-  "created_server_date": "2026-12-02",
+  "created": "2026-12-03 12:15",
+  "created_server_date": "2026-12-03",
   "valid_until": "2026-12-04",
-  "version": 4,
+  "version": 5,
   "pip": 0.0001,
   "timeframe": "D1",
   "pair": "AUDCAD",
@@ -38,7 +38,8 @@
         "type": "d1_close_above",
         "level": 0.956
       },
-      "statut": "en_attente"
+      "statut": "en_attente",
+      "risque_pct": 0.25
     }
   ],
   "positions_suivies": [],
@@ -93,6 +94,12 @@
       "version": 4,
       "decision": "A reposé par l'utilisatrice sur le nouveau compte (SELL LIMIT 0,41 @0,9520, ticket 596732890)",
       "resume": "conforme au plan"
+    },
+    {
+      "date": "2026-12-03",
+      "version": 5,
+      "decision": "risque_pct 0,25 fixé (plan d'avant la règle 0,5 % du 03/12 : niveaux et lot gardés jusqu'à la fin de validité)",
+      "resume": "règle entrées proches + 0,5 % validée par l'utilisatrice le 03/12"
     }
   ]
 }

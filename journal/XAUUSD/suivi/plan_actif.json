@@ -1,8 +1,8 @@
 {
-  "created": "2026-12-02 12:05",
-  "created_server_date": "2026-12-02",
+  "created": "2026-12-03 12:15",
+  "created_server_date": "2026-12-03",
   "valid_until": "2026-12-04",
-  "version": 26,
+  "version": 27,
   "pip": 0.01,
   "timeframe": "D1",
   "pair": "XAUUSD",
@@ -30,7 +30,7 @@
       ],
       "lot": 0.01,
       "lot_texte": "RÉEL : SELL LIMIT 0,01 lot @3 715,00, SL 3 875,00, TP 3 570,00 (ticket 596735451, Magic Panel), risque 160 $ = 0,16 %",
-      "condition_texte": "POSÉ mercredi 02/12 à 11h15 Paris (12h15 serveur) sur le nouveau compte 1515470133 : SELL LIMIT 0,01 lot @3 715,00, SL 3 875,00, TP 3 570,00 (ticket 596735451), risque 160 $ = 0,16 %, conforme au plan. 1er pari « dollar acheté ». Rien à faire : l'ordre attend que le prix monte (3 624 à la pose, 91 $ plus bas). Désaccord accepté : le rapport préfère vendre 3 750-3 800 $. À retirer vendredi 04/12 avant 20h30 Paris s'il n'est pas déclenché.",
+      "condition_texte": "DÉCLENCHÉ jeudi 03/12 vers 11h Paris : position VENTE 0,01 lot @3 715,1 (ticket 596735451, Magic Panel), SL 3 875, TP 3 570, risque 160 $ = 0,16 %. Rien à faire : le stop et l'objectif sont posés. À garder pendant le week-end ou à fermer vendredi avant 21h30 serveur : décision au suivi de vendredi.",
       "condition": {
         "type": "none"
       },
@@ -39,7 +39,8 @@
         "type": "d1_close_above",
         "level": 3760.0
       },
-      "statut": "en_attente"
+      "statut": "déclenché",
+      "risque_pct": 0.25
     }
   ],
   "positions_suivies": [],
@@ -216,6 +217,12 @@
       "version": 26,
       "decision": "A reposé par l'utilisatrice sur le nouveau compte (SELL LIMIT 0,01 @3 715, ticket 596735451)",
       "resume": "conforme au plan"
+    },
+    {
+      "date": "2026-12-03",
+      "version": 27,
+      "decision": "A DÉCLENCHÉ : vente 0,01 @3 715,1 (ticket 596735451) ; risque_pct 0,25 fixé (plan d'avant la règle 0,5 % du 03/12 : niveaux et lot gardés jusqu'à la fin de validité)",
+      "resume": "règle entrées proches + 0,5 % validée par l'utilisatrice le 03/12"
     }
   ]
 }
