@@ -1,8 +1,8 @@
 {
-  "created": "2026-12-02 10:35",
-  "created_server_date": "2026-12-02",
+  "created": "2026-12-03 10:55",
+  "created_server_date": "2026-12-03",
   "valid_until": "2026-12-04",
-  "version": 26,
+  "version": 27,
   "pip": 0.0001,
   "timeframe": "D1",
   "pair": "EURUSD",
@@ -30,7 +30,7 @@
       ],
       "lot": 0.27,
       "lot_texte": "SELL LIMIT 0,27 lot = 0,24 % (≈ 243 $) ; TP1 1,0890 = +95 pip = +1,05 R ; TP2 1,0830 = +1,7 R ; SL 90 pip = 1,39 ATR, au-dessus du PWH 1,10058 ; chances de déclenchement avant vendredi soir : 55 % avant vendredi soir (54 % depuis 2019) ; 29 % dès mardi soir, 41 % mercredi soir",
-      "condition_texte": "EN VEILLE (mercredi 02/12, changement de compte) : le SELL LIMIT 1,0985 a disparu avec l'ancien compte 1515301801 (jamais déclenché : plus haut depuis le plan 1,09256). Pas reposé sur le nouveau compte 1515470133 : le TP1 1,0890 est déjà dépassé par le prix (plus bas 1,08512 ce matin, clôture mardi 1,08570) : la baisse visée s'est faite sans nous ; l'entrée est 120 pip au-dessus (≈ 2 ATR), à 2 jours et demi de la fin de validité avec le NFP vendredi. Le robot dit aussi NE PAS POSER (TP déjà dépassé). Même sens que le rapport et que l'inflation zone euro plus faible que prévu (3,7 % contre 3,8 %, sous-jacente 2,4 % contre 2,6 %) : décision à l'utilisatrice si elle veut quand même le reposer (SELL LIMIT 1,0985, SL 1,1075, TP 1,0890, bouton 0,25 %). NE PAS vendre au marché.",
+      "condition_texte": "ANNULÉ (jeudi 03/12) : TP1 1,0890 et TP2 1,0830 déjà dépassés par le prix sans nous (plus bas 1,08116 ce matin, prix 1,0821) ; l'entrée 1,0985 est 164 pip plus haut (≈ 2,7 ATR) à un jour et demi de la fin, avec le NFP vendredi 14h30 Paris. Rien à poser. Nouveau plan lundi 07/12 avec le nouveau rapport.",
       "condition": {
         "type": "none"
       },
@@ -39,7 +39,7 @@
         "type": "d1_close_above",
         "level": 1.106
       },
-      "statut": "en_veille"
+      "statut": "annulé"
     }
   ],
   "positions_suivies": [],
@@ -216,6 +216,12 @@
       "version": 26,
       "decision": "A en veille : ordre perdu avec l'ancien compte, pas reposé (TP1 1,0890 déjà dépassé, entrée 120 pip plus haut)",
       "resume": "nouveau compte 1515470133 (100 000 USD, vide) ; prix 1,0865"
+    },
+    {
+      "date": "2026-12-03",
+      "version": 27,
+      "decision": "A annulé : TP1 et TP2 dépassés sans nous, entrée 164 pip plus haut",
+      "resume": "prix 1,0821, plus bas 1,08116 jeudi ; même sens que le rapport (baisse faite)"
     }
   ]
 }

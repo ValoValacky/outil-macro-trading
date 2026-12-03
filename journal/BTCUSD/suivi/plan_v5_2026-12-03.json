@@ -1,0 +1,105 @@
+{
+ "created": "2026-11-30 11:15",
+ "created_server_date": "2026-11-30",
+ "valid_until": "2026-12-04",
+ "version": 5,
+ "pip": 1.0,
+ "timeframe": "D1",
+ "pair": "BTCUSD",
+ "bias": "Baisse D1 3/4 (clôture samedi 59 247 $ < MM20 64 377 < MM50 73 835 ; MM200 D1 71 741), RSI D1 26 : très étiré. Plus bas 57 262 $ mercredi (cassure du plancher de 57 735 ratée, clôture 60 250). Sous 62 000 $ = « risk-off renforcé » selon le rapport. Bougie de dimanche en cours ignorée (prix ≈ 59 900 $).",
+ "levels": {
+  "pwh": 64555.64,
+  "milieu_sem": 60908.72,
+  "pwl": 57261.81,
+  "haut_ven_27_11": 62187.3,
+  "haut_15_11": 66088.87,
+  "mm200_w1": 68000.0,
+  "atr_d1": 2680.5
+ },
+ "plans": [
+  {
+   "id": "A",
+   "nom": "Vente du rebond vers 62 800 $ (au-dessus du haut de vendredi)",
+   "side": "sell",
+   "type": "limit",
+   "entry": 62800.0,
+   "sl": 66400.0,
+   "tp": [
+    58000.0,
+    55500.0
+   ],
+   "lot": 0.07,
+   "lot_texte": "SELL LIMIT 0,07 lot = 0,25 % (≈ 252 $) ; TP1 58 000 = +4 800 $ = +1,3 R ; TP2 55 500 = +2,0 R ; SL 3 600 $ = 1,34 ATR, au-dessus du sommet du 15/11 (66 089) ; chances de déclenchement avant vendredi soir : 38 % avant vendredi soir (39 % depuis 2019), mesuré à partir de lundi 11h ; 15 % dès mardi soir",
+   "condition_texte": "EN VEILLE (lundi 30/11) : Rapport du 30/11 (Rapport_Forex_2026-11-30.pdf, déposé à 10h05, lu après le suivi de 10h) : bitcoin biais défensif tant qu'il reste sous 64 600 $ (nouveau seuil, résistance = plus haut de lundi 64 603) ; supports 59 517, 58 525, 55 130, 53 205 $. Une clôture D1 sous 58 525 $ = retour du risk-off ; au-dessus de 64 600 $ avec flux ETF positifs = risk-on confirmé. ETF : -5,78 Md$ en novembre (record). Notre vente 62 800 / SL 66 400 / invalidation 64 600 va dans le même sens. Toujours en veille règle 2 tant que deux achats de dollar sont prévus. Écart : rapport 58 695 $ dim., MT5 59 400 $. NE PAS vendre au marché.",
+   "condition": {
+    "type": "none"
+   },
+   "invalidation_texte": "clôture D1 au-dessus de 64 600 $ avant déclenchement (au-dessus du PWH)",
+   "invalidation": {
+    "type": "d1_close_above",
+    "level": 64600.0
+   },
+   "statut": "en_veille"
+  }
+ ],
+ "positions_suivies": [],
+ "evenements": [
+  {
+   "quand_serveur": "2026-11-30 15:30",
+   "texte": "Lun. 30/11 14h30 Paris (15h30 serveur) : PIB du Canada (FORT pour le CAD). Aucun nouvel ordre de 13h30 à 14h30 Paris. Dim. 29/11 : réunions OPEP (pétrole, donc CAD)."
+  },
+  {
+   "quand_serveur": "2026-12-01 12:00",
+   "texte": "Mar. 01/12 11h00 Paris (12h00 serveur) : inflation flash zone euro (moyen) ; 16h00 Paris (17h00 serveur) : ISM manufacturier et JOLTS US (moyen)."
+  },
+  {
+   "quand_serveur": "2026-12-02 02:30",
+   "texte": "Mer. 02/12 01h30 Paris (02h30 serveur) : PIB de l'Australie (FORT) ; 08h30 Paris (09h30 serveur) : inflation suisse (FORT)."
+  },
+  {
+   "quand_serveur": "2026-12-03 17:00",
+   "texte": "Jeu. 03/12 16h00 Paris (17h00 serveur) : ISM des services US (moyen)."
+  },
+  {
+   "quand_serveur": "2026-12-04 15:30",
+   "texte": "Ven. 04/12 14h30 Paris (15h30 serveur) : emploi US (NFP, salaires, chômage) + emploi au Canada (FORT). Aucun nouvel ordre de 13h30 à 14h30 Paris. 16h00 : confiance Michigan."
+  },
+  {
+   "quand_serveur": "2026-12-04 21:30",
+   "texte": "Ven. 04/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans."
+  }
+ ],
+ "regles": "Vendre BTCUSD = dollar acheté : 3e achat de dollar avec USDCAD A + EURUSD A, INTERDIT par la règle 2.",
+ "journal": [
+  {
+   "date": "2026-11-23",
+   "version": 1,
+   "decision": "première analyse D1 du bitcoin (demandée le 23/11) : A et B en veille (règle 2, 3e dollar acheté)",
+   "resume": "Chute de 21 % en 20 jours (81 187 → 57 735 $), sous toutes les moyennes D1 et sous la MM200 hebdomadaire (68 012 $), RSI D1 26 : tendance baissière mais très étirée. Le rapport du 23/11 est défensif sous 68 000 $ (résistance 66 000-68 000 $). On vend un REBOND vers 64 500 $ (POC de la semaine passée), jamais au marché. Plans A et B EN VEILLE : vendre le bitcoin = 3e dollar acheté (USDCAD + EURUSD déjà posés), interdit par la règle 2."
+  },
+  {
+   "date": "2026-11-26",
+   "version": 2,
+   "decision": "A et B restent en veille (raison mise à jour : règle 2 levée, mais pas de nouvelle entrée jeudi-vendredi et retrait vendredi 20h30)",
+   "resume": "Clôture D1 25/11 60 250 $ (plus bas 57 261,81 $ mercredi, sous le PWL 57 735 mais clôture au-dessus) ; prix ≈ 60 870 $ sous le seuil 62 000 $ du rapport = risk-off renforcé."
+  },
+  {
+   "date": "2026-11-29",
+   "version": 3,
+   "decision": "préparation du dimanche pour la semaine du 30/11 : plan A en_veille « À CONFIRMER LUNDI » + raison de veille",
+   "resume": "Baisse D1 3/4 (clôture samedi 59 247 $ < MM20 64 377 < MM50 73 835 ; MM200 D1 71 741), RSI D1 26 : très étiré. Plus bas 57 262 $ mercredi (cassure du plancher de 57 735 ratée, clôture 60 250). Sous 62 000 $ = « risk-off renforcé » selon le rapport. Bougie de dimanche en cours ignorée (prix ≈ 59 900 "
+  },
+  {
+   "date": "2026-11-30",
+   "version": 4,
+   "decision": "A reste en veille (règle 2)",
+   "resume": "prix 59 290 $, sous 62 000 $ (baromètre risk-off)"
+  },
+  {
+   "date": "2026-11-30",
+   "version": 5,
+   "decision": "A en veille ; même sens que le rapport du 30/11 (seuils 58 525 / 64 600)",
+   "resume": "prix 59 400"
+  }
+ ]
+}
