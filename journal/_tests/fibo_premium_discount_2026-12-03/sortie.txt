@@ -1,0 +1,77 @@
+EURGBP ok
+EURAUD ok
+EURNZD ok
+EURUSD ok
+EURCAD ok
+EURCHF ok
+EURJPY ok
+GBPAUD ok
+GBPNZD ok
+GBPUSD ok
+GBPCAD ok
+GBPCHF ok
+GBPJPY ok
+AUDNZD ok
+AUDUSD ok
+AUDCAD ok
+AUDCHF ok
+AUDJPY ok
+NZDUSD ok
+NZDCAD ok
+NZDCHF ok
+NZDJPY ok
+USDCAD ok
+USDCHF ok
+USDJPY ok
+CADCHF ok
+CADJPY ok
+CHFJPY ok
+XAUUSD ok
+
+### Jambe de 10 jours D1 | objectif = retour au haut/bas de la jambe
+| Niveau | Zone | Ordres posables | Servis | Gagnants parmi servis | R moyen par ordre posé | marge 95 % | R moyen par ordre servi | 2015-2020 | 2021-2026 |
+|---|---|---|---|---|---|---|---|---|---|
+| **38.2 %** | premium | 11981 | 62 % | 59 % | -0.002 | ± 0.010 | -0.004 | +0.001 | -0.006 |
+| 45 % (témoin) | premium | 13260 | 56 % | 55 % | -0.001 | ± 0.010 | -0.002 | +0.003 | -0.005 |
+| **50.0 %** | milieu | 14097 | 52 % | 52 % | +0.001 | ± 0.010 | +0.002 | +0.007 | -0.005 |
+| 55 % (témoin) | discount | 14841 | 48 % | 48 % | -0.001 | ± 0.011 | -0.003 | +0.004 | -0.006 |
+| **61.8 %** | discount | 15664 | 42 % | 43 % | -0.003 | ± 0.011 | -0.007 | +0.007 | -0.013 |
+| 67 % (témoin) | discount | 16230 | 38 % | 38 % | -0.007 | ± 0.012 | -0.017 | +0.005 | -0.018 |
+| **70.5 %** | discount | 16575 | 36 % | 36 % | -0.006 | ± 0.012 | -0.016 | +0.004 | -0.016 |
+| **78.6 %** | discount | 17156 | 31 % | 28 % | -0.005 | ± 0.014 | -0.017 | +0.006 | -0.017 |
+
+### Jambe de 10 jours D1 | objectif = 2 R
+| Niveau | Zone | Ordres posables | Servis | Gagnants parmi servis | R moyen par ordre posé | marge 95 % | R moyen par ordre servi | 2015-2020 | 2021-2026 |
+|---|---|---|---|---|---|---|---|---|---|
+| **38.2 %** | premium | 11981 | 62 % | 47 % | -0.007 | ± 0.013 | -0.011 | -0.007 | -0.006 |
+| 45 % (témoin) | premium | 13260 | 56 % | 45 % | -0.005 | ± 0.013 | -0.008 | -0.003 | -0.006 |
+| **50.0 %** | milieu | 14097 | 52 % | 44 % | -0.001 | ± 0.013 | -0.001 | -0.001 | +0.000 |
+| 55 % (témoin) | discount | 14841 | 48 % | 42 % | -0.002 | ± 0.013 | -0.004 | -0.000 | -0.004 |
+| **61.8 %** | discount | 15664 | 42 % | 40 % | -0.000 | ± 0.013 | -0.001 | +0.009 | -0.010 |
+| 67 % (témoin) | discount | 16230 | 38 % | 37 % | -0.005 | ± 0.012 | -0.014 | +0.004 | -0.014 |
+| **70.5 %** | discount | 16575 | 36 % | 36 % | -0.005 | ± 0.012 | -0.013 | +0.005 | -0.015 |
+| **78.6 %** | discount | 17156 | 31 % | 35 % | +0.002 | ± 0.012 | +0.005 | +0.013 | -0.010 |
+
+### Jambe de 20 jours D1 | objectif = retour au haut/bas de la jambe
+| Niveau | Zone | Ordres posables | Servis | Gagnants parmi servis | R moyen par ordre posé | marge 95 % | R moyen par ordre servi | 2015-2020 | 2021-2026 |
+|---|---|---|---|---|---|---|---|---|---|
+| **38.2 %** | premium | 11847 | 50 % | 55 % | -0.004 | ± 0.008 | -0.009 | -0.000 | -0.008 |
+| 45 % (témoin) | premium | 13165 | 44 % | 52 % | -0.005 | ± 0.008 | -0.011 | -0.002 | -0.008 |
+| **50.0 %** | milieu | 14053 | 40 % | 50 % | -0.003 | ± 0.008 | -0.008 | +0.002 | -0.009 |
+| 55 % (témoin) | discount | 14789 | 36 % | 48 % | -0.004 | ± 0.008 | -0.010 | -0.001 | -0.007 |
+| **61.8 %** | discount | 15638 | 31 % | 44 % | -0.005 | ± 0.009 | -0.017 | -0.003 | -0.007 |
+| 67 % (témoin) | discount | 16197 | 27 % | 41 % | -0.004 | ± 0.009 | -0.016 | -0.000 | -0.009 |
+| **70.5 %** | discount | 16541 | 25 % | 39 % | -0.005 | ± 0.009 | -0.020 | -0.001 | -0.009 |
+| **78.6 %** | discount | 17162 | 21 % | 32 % | -0.005 | ± 0.010 | -0.025 | +0.006 | -0.016 |
+
+### Jambe de 20 jours D1 | objectif = 2 R
+| Niveau | Zone | Ordres posables | Servis | Gagnants parmi servis | R moyen par ordre posé | marge 95 % | R moyen par ordre servi | 2015-2020 | 2021-2026 |
+|---|---|---|---|---|---|---|---|---|---|
+| **38.2 %** | premium | 11847 | 50 % | 48 % | -0.005 | ± 0.009 | -0.009 | -0.003 | -0.006 |
+| 45 % (témoin) | premium | 13165 | 44 % | 48 % | -0.004 | ± 0.009 | -0.008 | -0.002 | -0.005 |
+| **50.0 %** | milieu | 14053 | 40 % | 47 % | -0.001 | ± 0.009 | -0.001 | +0.002 | -0.003 |
+| 55 % (témoin) | discount | 14789 | 36 % | 46 % | +0.001 | ± 0.009 | +0.003 | +0.002 | -0.000 |
+| **61.8 %** | discount | 15638 | 31 % | 43 % | -0.005 | ± 0.009 | -0.015 | -0.002 | -0.007 |
+| 67 % (témoin) | discount | 16197 | 27 % | 41 % | -0.004 | ± 0.009 | -0.013 | +0.001 | -0.008 |
+| **70.5 %** | discount | 16541 | 25 % | 39 % | -0.006 | ± 0.009 | -0.024 | -0.003 | -0.009 |
+| **78.6 %** | discount | 17162 | 21 % | 36 % | -0.006 | ± 0.009 | -0.029 | +0.003 | -0.015 |
