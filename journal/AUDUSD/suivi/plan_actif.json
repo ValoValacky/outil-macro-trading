@@ -1,87 +1,62 @@
 {
-  "created": "2026-11-23 10:50",
-  "created_server_date": "2026-11-23",
-  "valid_until": "2026-11-20",
-  "version": 9,
+  "created": "2026-12-04 18:19",
+  "created_server_date": "2026-12-04",
+  "valid_until": "2026-12-11",
+  "version": 10,
   "pip": 0.0001,
-  "pair": "AUDUSD",
   "timeframe": "D1",
-  "bias": "W1 baissier depuis le sommet de mai (0,7278) : sommets plus bas 0,7238 (sept.) → 0,7068 (oct.). Le 06/11, clôture D1 sous le plancher de septembre-octobre 0,6894 (volume 1,5 fois la moyenne) ; prix 0,6824 sur le bas du nuage W1 (0,6825), sous toutes les moyennes D1, RSI D1 34, RSI H4 28. Les deux dernières bougies baissières se font sur un volume faible (0,56-0,58 fois). On vend un retour sur le plancher cassé, pas le plus bas.",
+  "pair": "AUDUSD",
+  "bias": "Baisse H4 (CHoCH baissier le 04/12 04h), D1 en transition mais sous toutes les moyennes, plus bas de la semaine 0,65538 (04/12), clôture H4 0,65893. Plan d'avance de 3e priorité. Rapport USD du 04/12 (écrit AVANT le NFP) : dollar haussier (DXY ~104,9, ISM services 55,8 %, Fed de Warsh en hausse de taux, 10 ans > 5 %) ; scénario central 65 % = continuation, alternatif 35 % = « vendre la nouvelle » si NFP décevant. MT5 après le NFP de 14h30 Paris : dollar en baisse brutale (EURUSD +50 pip, or +80 $, USDJPY -65 pip) puis retour partiel : le chiffre exact n'a pas pu être confirmé ici, seule la réaction du marché est certaine. Le rapport du lundi 07/12 peut tout changer.",
   "levels": {
-    "sommet_29_10": 0.70679,
-    "kijun_d1": 0.69413,
-    "haut_09_11": 0.69307,
-    "plancher_casse": 0.6894,
-    "tenkan_d1": 0.69245,
-    "bas_nuage_w1": 0.68249,
-    "bas_12_11": 0.68147,
-    "mm100_w1": 0.6703,
-    "mm200_w1": 0.66614
+    "milieu_sem_prec": 0.66202,
+    "dernier_sommet_H4": 0.66619,
+    "bas_sem": 0.65538,
+    "pwh": 0.66816,
+    "atr_d1": 0.00529
   },
   "plans": [
     {
       "id": "A",
-      "nom": "Vente du retour sur le plancher cassé 0,6890-0,6905",
+      "nom": "Vente du rebond vers 0,6610 (sous le milieu de la semaine passée 0,6620)",
       "side": "sell",
       "type": "limit",
-      "entry": 0.6895,
-      "sl": 0.6965,
+      "entry": 0.661,
+      "sl": 0.6675,
       "tp": [
-        0.6815,
-        0.674
+        0.656,
+        0.65
       ],
-      "lot_texte": "SELL LIMIT 0,35 lot = 0,25 % (risque 245 USD sur 100 000 USD, SL à 70 pip); 2e dollar acheté avec EURUSD A (règle 2, 0,25 % max : OK)",
-      "condition_texte": "EXPIRÉ le 20/11 (fin de semaine), jamais déclenché ni posé. EXPIRE CE SOIR (vendredi 20/11, fin de semaine) : retirer l'ordre avant 20h30 Paris (21h30 serveur) ; nouveau plan lundi après l'analyse. NE PAS vendre au marché. Prix 0,6668, entrée 0,6895 : 227 pip plus haut, jamais atteinte.",
+      "lot": 0.38,
+      "lot_texte": "SELL LIMIT 0,38 lot = 0,25 % (≈ 247 $, 2e pari dollar acheté) ; TP1 0,6560 = +50 pip = +0,8 R ; TP2 0,6500 = +110 pip = +1,7 R ; SL 65 pip = 1,23 ATR, au-dessus du dernier sommet H4 0,66619 ; entrée à 0,37 ATR du cours ; chances de déclenchement avant vendredi soir : 77 % (80 % depuis 2019 en baisse D1), 31 % dès lundi seulement",
+      "condition_texte": "À CONFIRMER LUNDI : plan d'AVANCE en veille, priorité 3. Structure H4 CONCORDANTE EN IMPULSION. Dépend du rapport de lundi sur l'AUD (l'Australie n'est pas dans le rapport USD). Jamais avec EURUSD A ni GBPUSD A (règle 2). NE PAS vendre au marché.",
+      "invalidation_texte": "clôture D1 au-dessus de 0,6670 avant déclenchement (au-dessus du dernier sommet H4)",
+      "invalidation": {
+        "type": "d1_close_above",
+        "level": 0.667
+      },
+      "statut": "en_veille",
+      "risque_pct": 0.25,
       "condition": {
         "type": "none"
-      },
-      "invalidation_texte": "clôture D1 au-dessus de 0,6965 (au-dessus de la Kijun D1)",
-      "invalidation": {
-        "type": "d1_close_above",
-        "level": 0.6965
-      },
-      "statut": "annulé",
-      "lot": 0.35,
-      "ordre_reel": "SELL LIMIT 0.35 lot @0.6895 SL 0.6965 TP 0.6815 (ticket 584987862, magic 20260900, posé le 2026-11-16 13:04 serveur) ; seul TP1 posé, TP2 0.6740 à gérer à la main"
-    },
-    {
-      "id": "B",
-      "nom": "Vente de la poursuite sous 0,6800",
-      "side": "sell",
-      "type": "stop",
-      "entry": 0.679,
-      "sl": 0.69,
-      "tp": [
-        0.67,
-        0.658
-      ],
-      "lot_texte": "SELL STOP 0,22 lot = 0,25 % (risque 242 USD sur 100 000 USD, SL à 110 pip); jamais en même temps que A",
-      "condition_texte": "EXPIRÉ le 20/11 (fin de semaine), jamais déclenché ni posé. Armé le 13/11 mais jamais posable (prix déjà sous l'entrée 0,6790). TP1 théorique 0,6700 touché le 19/11 sans nous. Expire ce soir.",
-      "condition": {
-        "type": "d1_close_below",
-        "level": 0.68
-      },
-      "invalidation_texte": "clôture D1 au-dessus de 0,6900 (retour au-dessus du plancher cassé)",
-      "invalidation": {
-        "type": "d1_close_above",
-        "level": 0.69
-      },
-      "statut": "annulé",
-      "lot": 0.22
+      }
     }
   ],
   "positions_suivies": [],
   "evenements": [
     {
-      "quand_serveur": "2026-11-13 15:30",
-      "texte": "PPI américain (USD, FORT), 14h30 Paris : aucun NOUVEL ordre de 13h30 à 15h30 Paris (14h30-16h30 serveur)"
+      "quand_serveur": "2026-12-07 10:00",
+      "texte": "Lun. 07/12 : nouveau rapport fondamental du lundi + confirmation de 10h Paris. Rien ne se pose avant. Les plans ci-dessous sont des PLANS D'AVANCE (préparés le vendredi 04/12 avec le rapport USD exceptionnel)."
     },
     {
-      "quand_serveur": "2026-11-16 00:00",
-      "texte": "semaine du 16/11 : calendrier AUD/JPY/USD à vérifier lundi (emploi australien et ventes au détail US possibles)"
+      "quand_serveur": "2026-12-09 21:00",
+      "texte": "Mer. 09/12 20h00 Paris (21h00 serveur) : décision de la Fed (FOMC, hausse de 25 pb attendue à 91 % selon le rapport USD) + projections et graphique à points ; conférence de presse ensuite. Aucun nouvel ordre de 19h à 20h Paris (règle 7)."
+    },
+    {
+      "quand_serveur": "2026-12-11 21:30",
+      "texte": "Ven. 11/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans."
     }
   ],
-  "regles": "Compte 1515301801 en USD (100 000) depuis le 16/11. Contrôle devise par devise : 1 seul sens par devise ; 2 paris max dans le même sens (le 1er à 500 USD = 0,5 %, le 2e à 250 USD = 0,25 %) ; 750 USD max par devise ; 2 000 USD max au total, ordres en attente compris. Tous les lots de ce plan sont à 0,25 % (250 USD). Compte vide au 16/11 : aucune position, aucun ordre. Règle SL du 12/11 : SL >= 1,2 ATR D1, jamais collé à un niveau. Heures en Paris (serveur = Paris + 1 h). Vendre AUDUSD = AUD vendu + dollar acheté (2e dollar acheté avec EURUSD A : maximum atteint, donc USDJPY A/B interdits). AUD vendu 2 fois avec GBPAUD A (acheté) : maximum atteint aussi.",
+  "regles": "Vendre AUDUSD = dollar australien vendu (1er pari AUD, AUDCAD A est retiré ce soir) + dollar acheté (2e pari USD).",
   "journal": [
     {
       "date": "2026-11-12",
@@ -136,6 +111,12 @@
       "version": 9,
       "decision": "bilan de semaine : A et B expirés le 20/11 ; B aurait touché son TP1 0,6700 sans nous",
       "resume": "prix 0,6652 ; rapport du 23/11 : VENTE AUDUSD n°5 demi-taille (3e AUD vendu avec AUDJPY A + AUDCHF A : règle 2)"
+    },
+    {
+      "date": "2026-12-04",
+      "version": 10,
+      "decision": "plan d'AVANCE de la semaine du 07/12 écrit le vendredi 04/12 (rapport USD exceptionnel NFP) : statut en_veille, À CONFIRMER LUNDI",
+      "resume": "Vente du rebond vers 0,6610 (sous le milieu de la semaine passée 0,6620) ; entrée 0.661, SL 0.6675, lot 0.38"
     }
   ]
 }
