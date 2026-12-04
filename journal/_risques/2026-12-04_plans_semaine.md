@@ -1,4 +1,4 @@
-# Plans d'AVANCE pour la semaine du 07/12/2026 (préparés le vendredi 04/12 à ~17h30 Paris)
+﻿# Plans d'AVANCE pour la semaine du 07/12/2026 (préparés le vendredi 04/12 à ~17h30 Paris)
 
 Pourquoi un vendredi : le rapport fondamental USD exceptionnel du 04/12 (NFP) a été demandé aujourd'hui ; on s'en sert pour préparer en avance la préparation du dimanche et la confirmation du lundi. **Rien n'est posé** : tout reste « en veille, à confirmer lundi » après le rapport du lundi 07/12. La tâche du dimanche 18h refera les mesures avec les clôtures finales.
 
@@ -43,9 +43,8 @@ Risque à 0,25 % car chaque vente de ces paires est le **2e pari « dollar achet
 ## Règles devises (controle_devises.py, 04/12)
 USD : 1 pari acheté (or, 160 $) ; AUD : 1 vendu (AUDCAD, 245 $, à retirer ce soir) ; CAD : 1 acheté (245 $) ; total 405 $ = 0,41 % du compte, garde-fou à 0 %. Après retrait de l'AUDCAD ce soir : 160 $ seulement. Un plan USD de plus = 2e pari dollar acheté (maximum).
 
-## COT (deux caches, derniers chiffres : 17/11 — en retard de 2 semaines, à ne pas interpréter)
-Les deux fichiers COT et COT_LW s'arrêtent au 17/11 (rafraîchis le 29/11 mais sans les rapports du 24/11 et du 01/12) : EUR long 116 k / short 193 k (foule vendeuse d'euro), GBP 72 k / 43 k, AUD 80 k / 42 k, JPY 93 k / 117 k, USD 21 k / 22 k. Chiffres trop anciens pour appuyer un plan : à rafraîchir avant dimanche.
-
+## COT (deux caches rafraîchis le 04/12 à 17h45 Paris, positions du mardi 24/11)
+Fonds à levier, achats / ventes (net) : EUR 125 k / 181 k (-56 k, la vente d'euro a baissé de 21 k en une semaine) ; GBP 73 k / 46 k (+27 k) ; AUD 76 k / 40 k (+36 k) ; JPY 98 k / 106 k (-8 k, très réduit) ; CAD 36 k / 108 k (-72 k) ; NZD 14 k / 35 k (-21 k) ; CHF 8 k / 25 k (-17 k) ; USD 20 k / 21 k (neutre) ; BTC 4,8 k / 5,7 k (-0,9 k). Les positions du 01/12 sortent ce soir ~21h30 Paris : relancer le rafraîchissement demain ou dimanche matin. Lecture : contexte, pas un signal (nos tests COT n'ont montré aucun avantage fiable).
 ## Contexte DXY / or / US500
 DXY.cash : MM D1 hausse 4/4 (105,1 sur le scan, vente QML H1 en attente) ; or : MM D1 baisse 4/4 mais H4 haussier depuis le 03/12 ; US500 : MM H4 baisse 3/4.
 
@@ -57,3 +56,4 @@ DXY.cash : MM D1 hausse 4/4 (105,1 sur le scan, vente QML H1 en attente) ; or : 
 
 ## Ce qui n'est PAS fait aujourd'hui (la tâche du dimanche 18h les fait)
 PDF « Analyse <PAIRE> D1 », chapitres des contes, page « Dimanche » de la maquette Raficomi (dont la version « à confirmer lundi »), et le rafraîchissement du COT.
+
