@@ -2,7 +2,7 @@
   "created": "2026-12-04 10:35",
   "created_server_date": "2026-12-04",
   "valid_until": "2026-12-04",
-  "version": 28,
+  "version": 29,
   "pip": 0.01,
   "timeframe": "D1",
   "pair": "XAUUSD",
@@ -30,7 +30,7 @@
       ],
       "lot": 0.01,
       "lot_texte": "RÉEL : SELL LIMIT 0,01 lot @3 715,00, SL 3 875,00, TP 3 570,00 (ticket 596735451, Magic Panel), risque 160 $ = 0,16 %",
-      "condition_texte": "DÉCLENCHÉ jeudi 03/12 vers 11h Paris : position VENTE 0,01 lot @3 715,1 (ticket 596735451), SL 3 875, TP 3 570, risque 160 $ = 0,16 %. Vendredi 04/12 (prix 3 640, +74 $ ≈ +0,46 R) : le plan GARDE la position avec SL et TP en place (perte maximale connue 160 $ = 0,16 %, hors trou d'ouverture dimanche soir). Choix de l'utilisatrice : la garder le week-end, ou la fermer au marché avant 21h30 serveur (20h30 Paris) si elle ne veut rien porter. NFP 14h30 Paris (15h30 serveur) : l'or peut bouger de 30 à 60 $ en quelques minutes. Ne pas rapprocher le SL.",
+      "condition_texte": "DÉCLENCHÉ jeudi 03/12 vers 11h Paris : position VENTE 0,01 lot @3 715,1 (ticket 596735451), SL 3 875, TP 3 570, risque 160 $ = 0,16 %. Vendredi 04/12 (prix 3 640, +74 $ ≈ +0,46 R) : le plan GARDE la position avec SL et TP en place (perte maximale connue 160 $ = 0,16 %, hors trou d'ouverture dimanche soir). DÉCISION DE L'UTILISATRICE (vendredi 04/12) : elle GARDE la position pendant le week-end, SL 3 875 et TP 3 570 en place. Ne pas rapprocher le SL.",
       "condition": {
         "type": "none"
       },
@@ -229,6 +229,12 @@
       "version": 28,
       "decision": "A poursuit (position ouverte +74 $) : gardée avec SL 3 875 / TP 3 570 ; option fermer avant le week-end laissée à l'utilisatrice",
       "resume": "décision du vendredi"
+    },
+    {
+      "date": "2026-12-04",
+      "version": 29,
+      "decision": "position gardée le week-end (choix de l'utilisatrice), SL 3 875 / TP 3 570 inchangés",
+      "resume": "réponse de l'utilisatrice au suivi du vendredi"
     }
   ]
 }
