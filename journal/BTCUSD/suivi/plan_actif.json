@@ -1,40 +1,43 @@
 {
-  "created": "2026-12-04 18:19",
-  "created_server_date": "2026-12-04",
+  "created": "2026-12-06 19:06",
+  "created_server_date": "2026-12-06",
   "valid_until": "2026-12-11",
-  "version": 7,
+  "version": 8,
   "pip": 1.0,
   "timeframe": "D1",
   "pair": "BTCUSD",
-  "bias": "Baisse D1 (nouveau plus bas 50 820 le 03/12) et H4 (BOS baissier le 04/12 08h), clôture H4 51 861, plus bas 50 092. Vendre le bitcoin = acheter du dollar : même idée que le rapport USD, mais le bitcoin n'est PAS dans ce rapport (section Bitcoin attendue lundi). Rapport USD du 04/12 (écrit AVANT le NFP) : dollar haussier (DXY ~104,9, ISM services 55,8 %, Fed de Warsh en hausse de taux, 10 ans > 5 %) ; scénario central 65 % = continuation, alternatif 35 % = « vendre la nouvelle » si NFP décevant. MT5 après le NFP de 14h30 Paris : dollar en baisse brutale (EURUSD +50 pip, or +80 $, USDJPY -65 pip) puis retour partiel : le chiffre exact n'a pas pu être confirmé ici, seule la réaction du marché est certaine. Le rapport du lundi 07/12 peut tout changer.",
+  "bias": "Effondrement : −25,8 % sur 5 jours. Jeudi 03/12 clôture 53 554 (sous 58 525, seuil du rapport), vendredi 47 998, samedi plus bas 40 822 et clôture 43 668, dimanche rebond à ≈ 46 650 (bougie en cours ignorée). Sous MM20 D1 58 887, MM50 69 922, MM20 W1 71 281. Prix réalisé 53 205 (« jamais cassé en clôture dans ce cycle » selon le rapport) cassé jeudi. H4 : BOS baissier le 04/12, correction de 45 % (40 822 → 47 286). Rapport du 30/11 : biais défensif sous 64 600, sous 58 525 Galaxy cite 48 500 puis 28 200.",
   "levels": {
-    "dernier_sommet_H4": 54330.8,
-    "bas_H4": 50091.68,
-    "plus_bas_D1": 50819.81,
-    "atr_d1": 3185.56
+    "pwh": 61474.31,
+    "milieu_sem": 54469.63,
+    "pwl": 47464.95,
+    "dernier_sommet_H4": 55029.16,
+    "plus_bas_samedi": 40822.48,
+    "prix_realise": 53205.0,
+    "atr_d1": 3717.66
   },
   "plans": [
     {
       "id": "A",
-      "nom": "Vente du rebond vers 53 000 $ (sous le dernier sommet H4 54 331)",
+      "nom": "Vente du rebond sous l'ancien plus bas de vendredi (47 700)",
       "side": "sell",
       "type": "limit",
-      "entry": 53000.0,
-      "sl": 56850.0,
+      "entry": 47700.0,
+      "sl": 55400.0,
       "tp": [
-        50300.0,
-        47500.0
+        41300.0,
+        38000.0
       ],
-      "lot": 0.06,
-      "lot_texte": "SELL LIMIT 0,06 lot = 0,23 % (≈ 231 $, 3e pari dollar acheté si les autres existent : donc EN VEILLE) ; TP1 50 300 = +2 700 $ = +0,7 R ; TP2 47 500 = +1,4 R ; SL 3 850 $ = 1,21 ATR, au-dessus du dernier sommet H4 (+0,1 ATR) ; entrée à 0,34 ATR du cours ; chances de déclenchement : non mesurées (bitcoin 24h/24, mesure du script faite pour les paires seulement)",
-      "condition_texte": "À CONFIRMER LUNDI : plan d'avance EN VEILLE. Structure H4 CONCORDANTE EN IMPULSION, mais vendre le bitcoin = dollar acheté : posable seulement À LA PLACE d'un autre pari dollar (règle 2, max 2 avec la vente d'or) ou si l'or est fermé. NE PAS vendre au marché.",
-      "invalidation_texte": "clôture D1 au-dessus de 55 500 $ avant déclenchement (le rebond dépasserait le dernier sommet H4)",
+      "lot": 0.03,
+      "risque_pct": 0.23,
+      "lot_texte": "SELL LIMIT 0,03 lot = 0,23 % (≈ 231 $) ; entrée à 0,28 ATR du prix de dimanche (≈ 1 050 $ au-dessus de 46 650), juste au-dessus du PWL 47 465 ; SL 7 700 $ = 2,07 ATR, au-dessus du dernier sommet H4 55 029 (+0,1 ATR) ; TP1 41 300 = +6 400 = +0,83 R (avant le plus bas 40 822) ; TP2 38 000 = +1,26 R ; chances de déclenchement avant vendredi soir 84 % (53 % dès lundi)",
+      "condition_texte": "À CONFIRMER LUNDI : EN VEILLE, règle 2 (vendre le bitcoin = acheter le dollar : 3e pari USD avec l'or et EURUSD A) ; de plus le gain visé au TP1 (0,83 R) est plus petit que le risque. Structure H4 CONCORDANTE EN CORRECTION. Retrait obligatoire vendredi avant 20h30 Paris (marché ouvert le week-end).",
+      "invalidation_texte": "clôture D1 au-dessus de 54 500 avant déclenchement (retour au milieu de la semaine passée)",
       "invalidation": {
         "type": "d1_close_above",
-        "level": 55500.0
+        "level": 54500.0
       },
       "statut": "en_veille",
-      "risque_pct": 0.25,
       "condition": {
         "type": "none"
       }
@@ -43,19 +46,35 @@
   "positions_suivies": [],
   "evenements": [
     {
-      "quand_serveur": "2026-12-07 10:00",
-      "texte": "Lun. 07/12 : nouveau rapport fondamental du lundi + confirmation de 10h Paris. Rien ne se pose avant. Les plans ci-dessous sont des PLANS D'AVANCE (préparés le vendredi 04/12 avec le rapport USD exceptionnel)."
+      "quand_serveur": "2026-12-07 11:00",
+      "texte": "Lun. 07/12 10h00 Paris (11h00 serveur) : nouveau rapport fondamental + confirmation du lundi. Rien ne se pose avant. Les plans ci-dessous sont « à confirmer lundi »."
+    },
+    {
+      "quand_serveur": "2026-12-08 05:30",
+      "texte": "Mar. 08/12 04h30 Paris* (05h30 serveur) : décision de la RBA (Australie), statu quo très attendu. FORT pour l'AUD. (* heure habituelle, à confirmer avec le rapport de lundi)"
+    },
+    {
+      "quand_serveur": "2026-12-09 03:00",
+      "texte": "Mer. 09/12 02h00 Paris* (03h00 serveur) : décision de la RBNZ (Nouvelle-Zélande), ≈ 21 pb de hausse dans les prix."
+    },
+    {
+      "quand_serveur": "2026-12-09 16:45",
+      "texte": "Mer. 09/12 15h45 Paris* (16h45 serveur) : décision de la Banque du Canada (hausse à 2,75 % ≈ 80 %). FORT pour le CAD : aucun nouvel ordre AUDCAD/USDCAD de 14h45 à 15h45 Paris (règle 7)."
     },
     {
       "quand_serveur": "2026-12-09 21:00",
-      "texte": "Mer. 09/12 20h00 Paris (21h00 serveur) : décision de la Fed (FOMC, hausse de 25 pb attendue à 91 % selon le rapport USD) + projections et graphique à points ; conférence de presse ensuite. Aucun nouvel ordre de 19h à 20h Paris (règle 7)."
+      "texte": "Mer. 09/12 20h00 Paris (21h00 serveur) : décision de la Fed (hausse de 25 pb attendue à 91 %) + projections et graphique à points, conférence de presse 20h30. Aucun nouvel ordre de 19h à 20h Paris (règle 7)."
+    },
+    {
+      "quand_serveur": "2026-12-10 10:30",
+      "texte": "Jeu. 10/12 09h30 Paris* (10h30 serveur) : décision de la BNS (Suisse), statu quo attendu."
     },
     {
       "quand_serveur": "2026-12-11 21:30",
-      "texte": "Ven. 11/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans."
+      "texte": "Ven. 11/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans. Bitcoin : retrait obligatoire (marché ouvert le week-end)."
     }
   ],
-  "regles": "Vendre BTCUSD = bitcoin vendu + dollar acheté (compte dans les paris dollar, règle 2).",
+  "regles": "Vendre le bitcoin = dollar acheté (ce serait le 3e pari USD : interdit, règle 2).",
   "journal": [
     {
       "date": "2026-11-23",
@@ -98,6 +117,12 @@
       "version": 7,
       "decision": "plan d'AVANCE de la semaine du 07/12 écrit le vendredi 04/12 (rapport USD exceptionnel NFP) : statut en_veille, À CONFIRMER LUNDI",
       "resume": "Vente du rebond vers 53 000 $ (sous le dernier sommet H4 54 331) ; entrée 53000.0, SL 56850.0, lot 0.06"
+    },
+    {
+      "date": "2026-12-06",
+      "version": 8,
+      "decision": "préparation du dimanche 06/12 pour la semaine du 07/12 : plan A en_veille « À CONFIRMER LUNDI »",
+      "resume": "Vente du rebond sous l'ancien plus bas de vendredi (47 700) ; LIMIT sell entrée 47700.0, SL 55400.0, TP [41300.0, 38000.0], lot 0.03 (0.23 %) ; EN VEILLE : règle 2 (3e dollar acheté) + rapport gain/risque faible (0,83 R au TP1)."
     }
   ]
 }

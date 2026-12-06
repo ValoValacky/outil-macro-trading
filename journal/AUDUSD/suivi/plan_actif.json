@@ -1,41 +1,41 @@
 {
-  "created": "2026-12-04 18:19",
-  "created_server_date": "2026-12-04",
+  "created": "2026-12-06 19:06",
+  "created_server_date": "2026-12-06",
   "valid_until": "2026-12-11",
-  "version": 10,
+  "version": 11,
   "pip": 0.0001,
   "timeframe": "D1",
   "pair": "AUDUSD",
-  "bias": "Baisse H4 (CHoCH baissier le 04/12 04h), D1 en transition mais sous toutes les moyennes, plus bas de la semaine 0,65538 (04/12), clôture H4 0,65893. Plan d'avance de 3e priorité. Rapport USD du 04/12 (écrit AVANT le NFP) : dollar haussier (DXY ~104,9, ISM services 55,8 %, Fed de Warsh en hausse de taux, 10 ans > 5 %) ; scénario central 65 % = continuation, alternatif 35 % = « vendre la nouvelle » si NFP décevant. MT5 après le NFP de 14h30 Paris : dollar en baisse brutale (EURUSD +50 pip, or +80 $, USDJPY -65 pip) puis retour partiel : le chiffre exact n'a pas pu être confirmé ici, seule la réaction du marché est certaine. Le rapport du lundi 07/12 peut tout changer.",
+  "bias": "Baisse W1 (sous MM20 W1 0,6973) et D1 (prix 0,6583 < MM20 0,6697 < MM50 0,6868). Vendredi : mèche à 0,65538 sous le plus bas du 25/11 (0,65587) mais clôture 0,6583 au-dessus : cassure non confirmée en clôture D1. H4 : CHoCH baissier le 04/12, correction de 42 %. Rapport du 30/11 : AUDUSD « à éviter » (CPI 4,9 % et courts chargés contre Fed) ; le rapport USD ne parle pas de l'AUD.",
   "levels": {
-    "milieu_sem_prec": 0.66202,
+    "pwh": 0.66619,
+    "milieu_sem": 0.66078,
+    "pwl": 0.65538,
     "dernier_sommet_H4": 0.66619,
-    "bas_sem": 0.65538,
-    "pwh": 0.66816,
     "atr_d1": 0.00529
   },
   "plans": [
     {
       "id": "A",
-      "nom": "Vente du rebond vers 0,6610 (sous le milieu de la semaine passée 0,6620)",
+      "nom": "Vente du rebond sous le milieu de semaine (0,6605)",
       "side": "sell",
       "type": "limit",
-      "entry": 0.661,
-      "sl": 0.6675,
+      "entry": 0.6605,
+      "sl": 0.6669,
       "tp": [
         0.656,
         0.65
       ],
-      "lot": 0.38,
-      "lot_texte": "SELL LIMIT 0,38 lot = 0,25 % (≈ 247 $, 2e pari dollar acheté) ; TP1 0,6560 = +50 pip = +0,8 R ; TP2 0,6500 = +110 pip = +1,7 R ; SL 65 pip = 1,23 ATR, au-dessus du dernier sommet H4 0,66619 ; entrée à 0,37 ATR du cours ; chances de déclenchement avant vendredi soir : 77 % (80 % depuis 2019 en baisse D1), 31 % dès lundi seulement",
-      "condition_texte": "À CONFIRMER LUNDI : plan d'AVANCE en veille, priorité 3. Structure H4 CONCORDANTE EN IMPULSION. Dépend du rapport de lundi sur l'AUD (l'Australie n'est pas dans le rapport USD). Jamais avec EURUSD A ni GBPUSD A (règle 2). NE PAS vendre au marché.",
-      "invalidation_texte": "clôture D1 au-dessus de 0,6670 avant déclenchement (au-dessus du dernier sommet H4)",
+      "lot": 0.39,
+      "risque_pct": 0.25,
+      "lot_texte": "SELL LIMIT 0,39 lot = 0,25 % (≈ 250 $) ; entrée à 0,41 ATR (22 pip au-dessus de 0,6583) ; SL 64 pip = 1,21 ATR, au-dessus du sommet H4 0,66619 ; TP1 0,6560 = +45 pip = +0,70 R (avant le plus bas 0,65538) ; TP2 0,6500 = +105 pip = +1,64 R ; chances avant vendredi soir 75 % (28 % dès lundi)",
+      "condition_texte": "À CONFIRMER LUNDI : EN VEILLE, règle 2 (3e dollar acheté) et 2e pari AUD vendu avec AUDCAD A ; le rapport du 30/11 classait AUDUSD « à éviter ». RBA mardi 04h30 Paris. Structure H4 CONCORDANTE EN CORRECTION.",
+      "invalidation_texte": "clôture D1 au-dessus de 0,6662 avant déclenchement (dernier sommet H4)",
       "invalidation": {
         "type": "d1_close_above",
-        "level": 0.667
+        "level": 0.6662
       },
       "statut": "en_veille",
-      "risque_pct": 0.25,
       "condition": {
         "type": "none"
       }
@@ -44,19 +44,35 @@
   "positions_suivies": [],
   "evenements": [
     {
-      "quand_serveur": "2026-12-07 10:00",
-      "texte": "Lun. 07/12 : nouveau rapport fondamental du lundi + confirmation de 10h Paris. Rien ne se pose avant. Les plans ci-dessous sont des PLANS D'AVANCE (préparés le vendredi 04/12 avec le rapport USD exceptionnel)."
+      "quand_serveur": "2026-12-07 11:00",
+      "texte": "Lun. 07/12 10h00 Paris (11h00 serveur) : nouveau rapport fondamental + confirmation du lundi. Rien ne se pose avant. Les plans ci-dessous sont « à confirmer lundi »."
+    },
+    {
+      "quand_serveur": "2026-12-08 05:30",
+      "texte": "Mar. 08/12 04h30 Paris* (05h30 serveur) : décision de la RBA (Australie), statu quo très attendu. FORT pour l'AUD. (* heure habituelle, à confirmer avec le rapport de lundi)"
+    },
+    {
+      "quand_serveur": "2026-12-09 03:00",
+      "texte": "Mer. 09/12 02h00 Paris* (03h00 serveur) : décision de la RBNZ (Nouvelle-Zélande), ≈ 21 pb de hausse dans les prix."
+    },
+    {
+      "quand_serveur": "2026-12-09 16:45",
+      "texte": "Mer. 09/12 15h45 Paris* (16h45 serveur) : décision de la Banque du Canada (hausse à 2,75 % ≈ 80 %). FORT pour le CAD : aucun nouvel ordre AUDCAD/USDCAD de 14h45 à 15h45 Paris (règle 7)."
     },
     {
       "quand_serveur": "2026-12-09 21:00",
-      "texte": "Mer. 09/12 20h00 Paris (21h00 serveur) : décision de la Fed (FOMC, hausse de 25 pb attendue à 91 % selon le rapport USD) + projections et graphique à points ; conférence de presse ensuite. Aucun nouvel ordre de 19h à 20h Paris (règle 7)."
+      "texte": "Mer. 09/12 20h00 Paris (21h00 serveur) : décision de la Fed (hausse de 25 pb attendue à 91 %) + projections et graphique à points, conférence de presse 20h30. Aucun nouvel ordre de 19h à 20h Paris (règle 7)."
+    },
+    {
+      "quand_serveur": "2026-12-10 10:30",
+      "texte": "Jeu. 10/12 09h30 Paris* (10h30 serveur) : décision de la BNS (Suisse), statu quo attendu."
     },
     {
       "quand_serveur": "2026-12-11 21:30",
-      "texte": "Ven. 11/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans."
+      "texte": "Ven. 11/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans. Bitcoin : retrait obligatoire (marché ouvert le week-end)."
     }
   ],
-  "regles": "Vendre AUDUSD = dollar australien vendu (1er pari AUD, AUDCAD A est retiré ce soir) + dollar acheté (2e pari USD).",
+  "regles": "Vendre AUDUSD = AUD vendu (2e pari avec AUDCAD A) + dollar acheté (3e pari : interdit, règle 2).",
   "journal": [
     {
       "date": "2026-11-12",
@@ -117,6 +133,12 @@
       "version": 10,
       "decision": "plan d'AVANCE de la semaine du 07/12 écrit le vendredi 04/12 (rapport USD exceptionnel NFP) : statut en_veille, À CONFIRMER LUNDI",
       "resume": "Vente du rebond vers 0,6610 (sous le milieu de la semaine passée 0,6620) ; entrée 0.661, SL 0.6675, lot 0.38"
+    },
+    {
+      "date": "2026-12-06",
+      "version": 11,
+      "decision": "préparation du dimanche 06/12 pour la semaine du 07/12 : plan A en_veille « À CONFIRMER LUNDI »",
+      "resume": "Vente du rebond sous le milieu de semaine (0,6605) ; LIMIT sell entrée 0.6605, SL 0.6669, TP [0.656, 0.65], lot 0.39 (0.25 %) ; EN VEILLE : règle 2 (3e dollar acheté) + rapport du 30/11 « à éviter » ; AUDCAD A vend déjà l'AUD."
     }
   ]
 }

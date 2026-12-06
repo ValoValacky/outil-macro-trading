@@ -1,0 +1,103 @@
+{
+  "created": "2026-12-04 18:19",
+  "created_server_date": "2026-12-04",
+  "valid_until": "2026-12-11",
+  "version": 7,
+  "pip": 1.0,
+  "timeframe": "D1",
+  "pair": "BTCUSD",
+  "bias": "Baisse D1 (nouveau plus bas 50 820 le 03/12) et H4 (BOS baissier le 04/12 08h), clôture H4 51 861, plus bas 50 092. Vendre le bitcoin = acheter du dollar : même idée que le rapport USD, mais le bitcoin n'est PAS dans ce rapport (section Bitcoin attendue lundi). Rapport USD du 04/12 (écrit AVANT le NFP) : dollar haussier (DXY ~104,9, ISM services 55,8 %, Fed de Warsh en hausse de taux, 10 ans > 5 %) ; scénario central 65 % = continuation, alternatif 35 % = « vendre la nouvelle » si NFP décevant. MT5 après le NFP de 14h30 Paris : dollar en baisse brutale (EURUSD +50 pip, or +80 $, USDJPY -65 pip) puis retour partiel : le chiffre exact n'a pas pu être confirmé ici, seule la réaction du marché est certaine. Le rapport du lundi 07/12 peut tout changer.",
+  "levels": {
+    "dernier_sommet_H4": 54330.8,
+    "bas_H4": 50091.68,
+    "plus_bas_D1": 50819.81,
+    "atr_d1": 3185.56
+  },
+  "plans": [
+    {
+      "id": "A",
+      "nom": "Vente du rebond vers 53 000 $ (sous le dernier sommet H4 54 331)",
+      "side": "sell",
+      "type": "limit",
+      "entry": 53000.0,
+      "sl": 56850.0,
+      "tp": [
+        50300.0,
+        47500.0
+      ],
+      "lot": 0.06,
+      "lot_texte": "SELL LIMIT 0,06 lot = 0,23 % (≈ 231 $, 3e pari dollar acheté si les autres existent : donc EN VEILLE) ; TP1 50 300 = +2 700 $ = +0,7 R ; TP2 47 500 = +1,4 R ; SL 3 850 $ = 1,21 ATR, au-dessus du dernier sommet H4 (+0,1 ATR) ; entrée à 0,34 ATR du cours ; chances de déclenchement : non mesurées (bitcoin 24h/24, mesure du script faite pour les paires seulement)",
+      "condition_texte": "À CONFIRMER LUNDI : plan d'avance EN VEILLE. Structure H4 CONCORDANTE EN IMPULSION, mais vendre le bitcoin = dollar acheté : posable seulement À LA PLACE d'un autre pari dollar (règle 2, max 2 avec la vente d'or) ou si l'or est fermé. NE PAS vendre au marché.",
+      "invalidation_texte": "clôture D1 au-dessus de 55 500 $ avant déclenchement (le rebond dépasserait le dernier sommet H4)",
+      "invalidation": {
+        "type": "d1_close_above",
+        "level": 55500.0
+      },
+      "statut": "en_veille",
+      "risque_pct": 0.25,
+      "condition": {
+        "type": "none"
+      }
+    }
+  ],
+  "positions_suivies": [],
+  "evenements": [
+    {
+      "quand_serveur": "2026-12-07 10:00",
+      "texte": "Lun. 07/12 : nouveau rapport fondamental du lundi + confirmation de 10h Paris. Rien ne se pose avant. Les plans ci-dessous sont des PLANS D'AVANCE (préparés le vendredi 04/12 avec le rapport USD exceptionnel)."
+    },
+    {
+      "quand_serveur": "2026-12-09 21:00",
+      "texte": "Mer. 09/12 20h00 Paris (21h00 serveur) : décision de la Fed (FOMC, hausse de 25 pb attendue à 91 % selon le rapport USD) + projections et graphique à points ; conférence de presse ensuite. Aucun nouvel ordre de 19h à 20h Paris (règle 7)."
+    },
+    {
+      "quand_serveur": "2026-12-11 21:30",
+      "texte": "Ven. 11/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans."
+    }
+  ],
+  "regles": "Vendre BTCUSD = bitcoin vendu + dollar acheté (compte dans les paris dollar, règle 2).",
+  "journal": [
+    {
+      "date": "2026-11-23",
+      "version": 1,
+      "decision": "première analyse D1 du bitcoin (demandée le 23/11) : A et B en veille (règle 2, 3e dollar acheté)",
+      "resume": "Chute de 21 % en 20 jours (81 187 → 57 735 $), sous toutes les moyennes D1 et sous la MM200 hebdomadaire (68 012 $), RSI D1 26 : tendance baissière mais très étirée. Le rapport du 23/11 est défensif sous 68 000 $ (résistance 66 000-68 000 $). On vend un REBOND vers 64 500 $ (POC de la semaine passée), jamais au marché. Plans A et B EN VEILLE : vendre le bitcoin = 3e dollar acheté (USDCAD + EURUSD déjà posés), interdit par la règle 2."
+    },
+    {
+      "date": "2026-11-26",
+      "version": 2,
+      "decision": "A et B restent en veille (raison mise à jour : règle 2 levée, mais pas de nouvelle entrée jeudi-vendredi et retrait vendredi 20h30)",
+      "resume": "Clôture D1 25/11 60 250 $ (plus bas 57 261,81 $ mercredi, sous le PWL 57 735 mais clôture au-dessus) ; prix ≈ 60 870 $ sous le seuil 62 000 $ du rapport = risk-off renforcé."
+    },
+    {
+      "date": "2026-11-29",
+      "version": 3,
+      "decision": "préparation du dimanche pour la semaine du 30/11 : plan A en_veille « À CONFIRMER LUNDI » + raison de veille",
+      "resume": "Baisse D1 3/4 (clôture samedi 59 247 $ < MM20 64 377 < MM50 73 835 ; MM200 D1 71 741), RSI D1 26 : très étiré. Plus bas 57 262 $ mercredi (cassure du plancher de 57 735 ratée, clôture 60 250). Sous 62 000 $ = « risk-off renforcé » selon le rapport. Bougie de dimanche en cours ignorée (prix ≈ 59 900 "
+    },
+    {
+      "date": "2026-11-30",
+      "version": 4,
+      "decision": "A reste en veille (règle 2)",
+      "resume": "prix 59 290 $, sous 62 000 $ (baromètre risk-off)"
+    },
+    {
+      "date": "2026-11-30",
+      "version": 5,
+      "decision": "A en veille ; même sens que le rapport du 30/11 (seuils 58 525 / 64 600)",
+      "resume": "prix 59 400"
+    },
+    {
+      "date": "2026-12-03",
+      "version": 6,
+      "decision": "A annulé : TP1 58 000 dépassé sans nous, entrée 6 870 $ plus haut",
+      "resume": "BTC 55 930 $ (plus bas 55 835), sous le signal 58 525 $ du rapport en séance (clôture D1 ce soir à confirmer)"
+    },
+    {
+      "date": "2026-12-04",
+      "version": 7,
+      "decision": "plan d'AVANCE de la semaine du 07/12 écrit le vendredi 04/12 (rapport USD exceptionnel NFP) : statut en_veille, À CONFIRMER LUNDI",
+      "resume": "Vente du rebond vers 53 000 $ (sous le dernier sommet H4 54 331) ; entrée 53000.0, SL 56850.0, lot 0.06"
+    }
+  ]
+}

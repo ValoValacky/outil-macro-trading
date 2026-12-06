@@ -1,42 +1,42 @@
 {
-  "created": "2026-12-04 18:19",
-  "created_server_date": "2026-12-04",
+  "created": "2026-12-06 19:06",
+  "created_server_date": "2026-12-06",
   "valid_until": "2026-12-11",
-  "version": 28,
+  "version": 29,
   "pip": 0.0001,
   "timeframe": "D1",
   "pair": "EURUSD",
-  "bias": "Baisse D1 et H4 (hauts et creux descendants), BOS baissier H4 le 01/12, plus bas de la semaine 1,07897 (04/12 12h serveur), clôture H4 1,08353. Le NFP a fait rebondir le prix à 1,0860 avant retour à 1,0835 : on vend un REBOND, pas le prix actuel. Rapport USD du 04/12 (écrit AVANT le NFP) : dollar haussier (DXY ~104,9, ISM services 55,8 %, Fed de Warsh en hausse de taux, 10 ans > 5 %) ; scénario central 65 % = continuation, alternatif 35 % = « vendre la nouvelle » si NFP décevant. MT5 après le NFP de 14h30 Paris : dollar en baisse brutale (EURUSD +50 pip, or +80 $, USDJPY -65 pip) puis retour partiel : le chiffre exact n'a pas pu être confirmé ici, seule la réaction du marché est certaine. Le rapport du lundi 07/12 peut tout changer.",
+  "bias": "Baisse W1 (5 semaines sur 6 en baisse, sous MM20 W1 1,1316) et D1 (hauts et creux descendants, prix 1,0827 < MM20 1,0971 < MM50 1,1117 < MM200 1,1455). Vendredi : plus bas de 20 mois 1,0790 au NFP puis clôture 1,0827. H4 : BOS baissier le 01/12, correction de 40 % en cours (1,07897 → 1,08444). Rapport du 30/11 : VENTE n°2 (USD 8/10, EUR 5/10, horizon court avant le 9/12) ; rapport USD du 04/12 : baissier sous 1,0965, cassure de 1,0800 → 1,0720. Saisonnalité de décembre contraire (EURUSD monte dans 68 % des décembres). Le rapport de lundi peut tout changer.",
   "levels": {
-    "haut_NFP_04_12": 1.08599,
-    "pwl": 1.0881,
+    "pwh": 1.09398,
+    "milieu_sem": 1.08648,
+    "pwl": 1.07897,
     "dernier_sommet_H4": 1.09256,
-    "bas_sem": 1.07897,
-    "ouverture_sem": 1.09385,
+    "haut_correction_H4": 1.08444,
     "atr_d1": 0.0059
   },
   "plans": [
     {
       "id": "A",
-      "nom": "Vente du rebond sous le haut du NFP (1,0858), dans le sens du rapport USD",
+      "nom": "Vente du rebond sous le milieu de la semaine (1,0855), dans le sens des deux rapports",
       "side": "sell",
       "type": "limit",
-      "entry": 1.0858,
-      "sl": 1.0935,
+      "entry": 1.0855,
+      "sl": 1.0932,
       "tp": [
-        1.08,
+        1.0795,
         1.0725
       ],
       "lot": 0.32,
-      "lot_texte": "SELL LIMIT 0,32 lot = 0,25 % (≈ 247 $) car 2e pari « dollar acheté » avec la vente d'or (règle 2) ; 0,64 lot = 0,5 % si l'or est fermé avant ; TP1 1,0800 = +58 pip = +0,75 R ; TP2 1,0725 = +133 pip = +1,7 R ; SL 77 pip = 1,3 ATR, au-dessus du dernier sommet H4 1,09256 (+0,1 ATR) ; entrée à 0,42 ATR du cours ; chances de déclenchement avant vendredi soir : 80 % (82 % depuis 2019 en baisse D1), 47 % dès lundi, 72 % mercredi soir",
-      "condition_texte": "À CONFIRMER LUNDI : plan d'avance du 04/12. Structure H4 CONCORDANTE EN IMPULSION avec le rapport USD (vente). Priorité 1. Ne se pose que si le rapport de lundi garde la vente EURUSD / le dollar fort ; ne se pose JAMAIS avec GBPUSD A ni AUDUSD A (3e dollar acheté, règle 2). NE PAS vendre au marché.",
+      "risque_pct": 0.25,
+      "lot_texte": "SELL LIMIT 0,32 lot = 0,25 % (≈ 246 $) car 2e pari « dollar acheté » avec la vente d'or ouverte (règle 2) ; 0,64 lot = 0,5 % si l'or est fermé avant ; entrée à 0,47 ATR du cours (28 pip au-dessus de 1,0827) ; SL 77 pip = 1,3 ATR, au-dessus du dernier sommet H4 1,09256 (+0,1 ATR) ; TP1 1,0795 = +60 pip = +0,78 R (juste avant le plus bas 1,0790) ; TP2 1,0725 = +130 pip = +1,69 R (cible du rapport USD 1,0720) ; chances de déclenchement avant vendredi soir 71 % (75 % depuis 2019 en baisse D1), 33 % dès lundi, 63 % mercredi soir",
+      "condition_texte": "À CONFIRMER LUNDI : vente d'un rebond dans une baisse H4/D1 propre, dans le sens du rapport du 30/11 (vente n°2) et du rapport USD du 04/12. Structure H4 CONCORDANTE EN CORRECTION. Priorité 1, posable avec AUDCAD A. Ne se pose JAMAIS avec GBPUSD A, AUDUSD A ni BTCUSD A (3e dollar acheté, règle 2). Pas de pose de 19h à 20h Paris mercredi (Fed). NE PAS vendre au marché.",
       "invalidation_texte": "clôture D1 au-dessus de 1,0930 avant déclenchement (au-dessus du dernier sommet H4, la baisse est remise en cause)",
       "invalidation": {
         "type": "d1_close_above",
         "level": 1.093
       },
       "statut": "en_veille",
-      "risque_pct": 0.25,
       "condition": {
         "type": "none"
       }
@@ -45,19 +45,35 @@
   "positions_suivies": [],
   "evenements": [
     {
-      "quand_serveur": "2026-12-07 10:00",
-      "texte": "Lun. 07/12 : nouveau rapport fondamental du lundi + confirmation de 10h Paris. Rien ne se pose avant. Les plans ci-dessous sont des PLANS D'AVANCE (préparés le vendredi 04/12 avec le rapport USD exceptionnel)."
+      "quand_serveur": "2026-12-07 11:00",
+      "texte": "Lun. 07/12 10h00 Paris (11h00 serveur) : nouveau rapport fondamental + confirmation du lundi. Rien ne se pose avant. Les plans ci-dessous sont « à confirmer lundi »."
+    },
+    {
+      "quand_serveur": "2026-12-08 05:30",
+      "texte": "Mar. 08/12 04h30 Paris* (05h30 serveur) : décision de la RBA (Australie), statu quo très attendu. FORT pour l'AUD. (* heure habituelle, à confirmer avec le rapport de lundi)"
+    },
+    {
+      "quand_serveur": "2026-12-09 03:00",
+      "texte": "Mer. 09/12 02h00 Paris* (03h00 serveur) : décision de la RBNZ (Nouvelle-Zélande), ≈ 21 pb de hausse dans les prix."
+    },
+    {
+      "quand_serveur": "2026-12-09 16:45",
+      "texte": "Mer. 09/12 15h45 Paris* (16h45 serveur) : décision de la Banque du Canada (hausse à 2,75 % ≈ 80 %). FORT pour le CAD : aucun nouvel ordre AUDCAD/USDCAD de 14h45 à 15h45 Paris (règle 7)."
     },
     {
       "quand_serveur": "2026-12-09 21:00",
-      "texte": "Mer. 09/12 20h00 Paris (21h00 serveur) : décision de la Fed (FOMC, hausse de 25 pb attendue à 91 % selon le rapport USD) + projections et graphique à points ; conférence de presse ensuite. Aucun nouvel ordre de 19h à 20h Paris (règle 7)."
+      "texte": "Mer. 09/12 20h00 Paris (21h00 serveur) : décision de la Fed (hausse de 25 pb attendue à 91 %) + projections et graphique à points, conférence de presse 20h30. Aucun nouvel ordre de 19h à 20h Paris (règle 7)."
+    },
+    {
+      "quand_serveur": "2026-12-10 10:30",
+      "texte": "Jeu. 10/12 09h30 Paris* (10h30 serveur) : décision de la BNS (Suisse), statu quo attendu."
     },
     {
       "quand_serveur": "2026-12-11 21:30",
-      "texte": "Ven. 11/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans."
+      "texte": "Ven. 11/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans. Bitcoin : retrait obligatoire (marché ouvert le week-end)."
     }
   ],
-  "regles": "Vendre EURUSD = euro vendu (1er pari EUR) + dollar acheté (2e pari USD avec la vente d'or : le maximum).",
+  "regles": "Vendre EURUSD = euro vendu (1er pari EUR, 246 $) + dollar acheté (2e pari USD avec la vente d'or : le maximum).",
   "journal": [
     {
       "date": "2026-11-03",
@@ -216,6 +232,12 @@
       "version": 28,
       "decision": "plan d'AVANCE de la semaine du 07/12 écrit le vendredi 04/12 (rapport USD exceptionnel NFP) : statut en_veille, À CONFIRMER LUNDI",
       "resume": "Vente du rebond sous le haut du NFP (1,0858), dans le sens du rapport USD ; entrée 1.0858, SL 1.0935, lot 0.32"
+    },
+    {
+      "date": "2026-12-06",
+      "version": 29,
+      "decision": "préparation du dimanche 06/12 pour la semaine du 07/12 : plan A en_veille « À CONFIRMER LUNDI »",
+      "resume": "Vente du rebond sous le milieu de la semaine (1,0855), dans le sens des deux rapports ; LIMIT sell entrée 1.0855, SL 1.0932, TP [1.0795, 1.0725], lot 0.32 (0.25 %) ; POSABLE (priorité 1) : 2e et dernier pari « dollar acheté » avec la vente d'or (règle 2)."
     }
   ]
 }

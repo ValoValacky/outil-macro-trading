@@ -1,75 +1,78 @@
 {
-  "created": "2026-12-03 12:15",
-  "created_server_date": "2026-12-03",
-  "valid_until": "2026-12-04",
-  "version": 5,
+  "created": "2026-12-06 19:06",
+  "created_server_date": "2026-12-06",
+  "valid_until": "2026-12-11",
+  "version": 6,
   "pip": 0.0001,
   "timeframe": "D1",
   "pair": "AUDCAD",
-  "bias": "Baisse D1 (MM D1 3/4 en baisse : prix 0,94685 < MM20 0,96312 < MM50 0,97890 ; MM100 0,98336 > MM200 0,98040), W1 sous ses MM20 (0,98074) et MM50 (0,97212). RSI D1 29,9 (survente). Trois semaines de baisse ; mercredi 25/11 plus bas de 60 jours 0,93543 puis reprise (cassure ratée). On vend un REBOND vers 0,9520, pas le prix actuel.",
+  "bias": "Baisse W1 (sous MM20 W1 0,9804) et D1 (hauts et creux descendants, prix 0,9368 < MM20 0,9553 < MM50 0,9737, BOS baissier le 16/11). Vendredi : mèche à 0,93514 sous le plus bas du 25/11 (0,93543), clôture 0,9368 juste au-dessus. H4 : CHoCH baissier le 04/12 sous 0,94072, jambe de 161 %. Rapport du 30/11 : VENTE n°3 (AUD 4/10 contre CAD 7/10 : RBA immobile le 8/12, BoC en hausse le 9/12, Brent 95 $) ; hors dollar donc hors saisonnalité de décembre.",
   "levels": {
-    "pwh": 0.95526,
-    "milieu_sem": 0.94534,
-    "pwl": 0.93543,
-    "haut_ven_27_11": 0.95132,
-    "mm20_d1": 0.96312,
-    "atr_d1": 0.0069
+    "pwh": 0.94984,
+    "milieu_sem": 0.94249,
+    "pwl": 0.93514,
+    "dernier_sommet_H4": 0.94984,
+    "atr_d1": 0.00661
   },
   "plans": [
     {
       "id": "A",
-      "nom": "Vente du rebond sous le haut de la semaine passée (0,9520)",
+      "nom": "Vente du rebond à 0,9390, dans la baisse H4 (rapport du 30/11 : vente n°3)",
       "side": "sell",
       "type": "limit",
-      "entry": 0.952,
-      "sl": 0.9605,
+      "entry": 0.939,
+      "sl": 0.9505,
       "tp": [
-        0.9435,
-        0.9365
+        0.93,
+        0.9225
       ],
-      "lot": 0.42,
-      "lot_texte": "RÉEL : SELL LIMIT 0,41 lot @0,95200, SL 0,96050, TP 0,94350 (ticket 596732890, Magic Panel), risque ≈ 244 $ = 0,24 %",
-      "condition_texte": "POSÉ mercredi 02/12 à 11h09 Paris (12h09 serveur) sur le nouveau compte 1515470133 : SELL LIMIT 0,41 lot @0,95200, SL 0,96050, TP 0,94350 (ticket 596732890), risque ≈ 244 $ = 0,24 %, conforme au plan. Rien à faire : l'ordre attend que le prix remonte (0,9452 à la pose, 68 pip plus bas). Reste actif pendant l'emploi canadien (ven. 14h30 Paris). À retirer vendredi 04/12 avant 20h30 Paris s'il n'est pas déclenché.",
-      "condition": {
-        "type": "none"
-      },
-      "invalidation_texte": "clôture D1 au-dessus de 0,9560 avant déclenchement (au-dessus du PWH et de la zone du rapport)",
+      "lot": 0.61,
+      "risque_pct": 0.5,
+      "lot_texte": "SELL LIMIT 0,61 lot = 0,5 % (≈ 493 $ ; 1 pip = 7,03 $ par lot) ; entrée à 0,33 ATR du cours (22 pip au-dessus de 0,9368) ; SL 115 pip = 1,74 ATR, au-dessus du dernier sommet H4 0,94984 (+0,1 ATR) ; TP1 0,9300 = +90 pip = +0,78 R ; TP2 0,9225 = +165 pip = +1,43 R ; chances de déclenchement avant vendredi soir 80 % (40 % dès lundi, 73 % mercredi soir)",
+      "condition_texte": "À CONFIRMER LUNDI : vente d'AUDCAD hors dollar, dans le sens du rapport du 30/11 (RBA immobile mardi contre BoC en hausse mercredi). Structure H4 CONCORDANTE EN IMPULSION : entrée LIMIT proche seulement. Posable avec EURUSD A (1er pari AUD vendu, 1er CAD acheté). Aucune pose de 03h30 à 04h30 Paris mardi (RBA) ni de 14h45 à 15h45 mercredi (BoC). NE PAS vendre au marché.",
+      "invalidation_texte": "clôture D1 au-dessus de 0,9498 avant déclenchement (dernier sommet H4)",
       "invalidation": {
         "type": "d1_close_above",
-        "level": 0.956
+        "level": 0.9498
       },
-      "statut": "en_attente",
-      "risque_pct": 0.25
+      "statut": "en_veille",
+      "condition": {
+        "type": "none"
+      }
     }
   ],
   "positions_suivies": [],
   "evenements": [
     {
-      "quand_serveur": "2026-11-30 15:00",
-      "texte": "Lun. 30/11 14h00 Paris (15h00 serveur) : inflation allemande provisoire (moyen, EUR) ; 14h30 Paris (15h30 serveur) : PIB du Canada (FORT pour le CAD). Aucun nouvel ordre CAD de 13h30 à 14h30 Paris. Lagarde parle (heure non publiée)."
+      "quand_serveur": "2026-12-07 11:00",
+      "texte": "Lun. 07/12 10h00 Paris (11h00 serveur) : nouveau rapport fondamental + confirmation du lundi. Rien ne se pose avant. Les plans ci-dessous sont « à confirmer lundi »."
     },
     {
-      "quand_serveur": "2026-12-01 10:15",
-      "texte": "Mar. 01/12 09h15 Paris (10h15 serveur) : Bullock, RBA (moyen à fort pour l'AUD) ; 11h00 Paris (12h00 serveur) : inflation flash zone euro (FORT pour l'EUR) ; 16h00 Paris (17h00 serveur) : ISM manufacturier et JOLTS US."
+      "quand_serveur": "2026-12-08 05:30",
+      "texte": "Mar. 08/12 04h30 Paris* (05h30 serveur) : décision de la RBA (Australie), statu quo très attendu. FORT pour l'AUD. (* heure habituelle, à confirmer avec le rapport de lundi)"
     },
     {
-      "quand_serveur": "2026-12-02 02:30",
-      "texte": "Mer. 02/12 01h30 Paris (02h30 serveur) : PIB de l'Australie (FORT) ; 14h15 Paris : ADP emploi privé US (moyen)."
+      "quand_serveur": "2026-12-09 03:00",
+      "texte": "Mer. 09/12 02h00 Paris* (03h00 serveur) : décision de la RBNZ (Nouvelle-Zélande), ≈ 21 pb de hausse dans les prix."
     },
     {
-      "quand_serveur": "2026-12-03 17:00",
-      "texte": "Jeu. 03/12 16h00 Paris (17h00 serveur) : ISM des services US (moyen à fort)."
+      "quand_serveur": "2026-12-09 16:45",
+      "texte": "Mer. 09/12 15h45 Paris* (16h45 serveur) : décision de la Banque du Canada (hausse à 2,75 % ≈ 80 %). FORT pour le CAD : aucun nouvel ordre AUDCAD/USDCAD de 14h45 à 15h45 Paris (règle 7)."
     },
     {
-      "quand_serveur": "2026-12-04 15:30",
-      "texte": "Ven. 04/12 14h30 Paris (15h30 serveur) : emploi canadien + emploi US (NFP), publiés à la même minute (TRÈS FORT). Aucun nouvel ordre de 13h30 à 14h30 Paris."
+      "quand_serveur": "2026-12-09 21:00",
+      "texte": "Mer. 09/12 20h00 Paris (21h00 serveur) : décision de la Fed (hausse de 25 pb attendue à 91 %) + projections et graphique à points, conférence de presse 20h30. Aucun nouvel ordre de 19h à 20h Paris (règle 7)."
     },
     {
-      "quand_serveur": "2026-12-04 21:30",
-      "texte": "Ven. 04/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité du plan."
+      "quand_serveur": "2026-12-10 10:30",
+      "texte": "Jeu. 10/12 09h30 Paris* (10h30 serveur) : décision de la BNS (Suisse), statu quo attendu."
+    },
+    {
+      "quand_serveur": "2026-12-11 21:30",
+      "texte": "Ven. 11/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans. Bitcoin : retrait obligatoire (marché ouvert le week-end)."
     }
   ],
-  "regles": "Vendre AUDCAD = AUD vendu (2e pari, avec la vente AUDJPY ; OK règle 2) + CAD acheté (1er pari). Rend USDCAD A interdit (règle 1 : CAD acheté ici, vendu là-bas).",
+  "regles": "Vendre AUDCAD = AUD vendu (1er pari, 493 $) + CAD acheté (1er pari, 493 $). Ni l'un ni l'autre ne dépasse 750 $.",
   "journal": [
     {
       "date": "2026-11-30",
@@ -100,6 +103,12 @@
       "version": 5,
       "decision": "risque_pct 0,25 fixé (plan d'avant la règle 0,5 % du 03/12 : niveaux et lot gardés jusqu'à la fin de validité)",
       "resume": "règle entrées proches + 0,5 % validée par l'utilisatrice le 03/12"
+    },
+    {
+      "date": "2026-12-06",
+      "version": 6,
+      "decision": "préparation du dimanche 06/12 pour la semaine du 07/12 : plan A en_veille « À CONFIRMER LUNDI »",
+      "resume": "Vente du rebond à 0,9390, dans la baisse H4 (rapport du 30/11 : vente n°3) ; LIMIT sell entrée 0.939, SL 0.9505, TP [0.93, 0.9225], lot 0.61 (0.5 %) ; POSABLE (priorité 2) : 1er pari AUD vendu et 1er CAD acheté, hors dollar."
     }
   ]
 }
