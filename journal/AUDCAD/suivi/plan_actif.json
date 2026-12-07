@@ -1,8 +1,8 @@
 {
- "created": "2026-12-07 11:30",
+ "created": "2026-12-07 12:40",
  "created_server_date": "2026-12-07",
  "valid_until": "2026-12-11",
- "version": 7,
+ "version": 8,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "AUDCAD",
@@ -29,7 +29,7 @@
    "lot": 0.71,
    "risque_pct": 0.5,
    "lot_texte": "SELL LIMIT 0,71 lot = 0,5 % (≈ 500 $ ; 1 pip = 7,04 $ par lot) ; le rapport conseille une DEMI-TAILLE avant la BoC : bouton 0,25 % = 0,36 lot (≈ 253 $), à toi de choisir ; entrée à 0,32 ATR du cours (22 pip au-dessus de 0,9383) ; SL 100 pip = 1,42 ATR, au-dessus du dernier sommet H4 0,94984 (+0,1 ATR) et du stop du rapport 0,9480 ; TP1 0,9325 = +80 pip = +0,8 R (juste avant 0,9320 du rapport) ; TP2 0,9265 = +140 pip = +1,4 R (avant 0,9260 du rapport) ; chances de déclenchement avant vendredi soir 81 % (42 % dès lundi, 67 % mardi soir)",
-   "condition_texte": "CONFIRMÉ ET MODIFIÉ le 07/12 (rapport du 07/12 : VENTE AUDCAD n°2, zone 0,9400-0,9430 ; RBA immobile mardi, BoC en hausse mercredi). Entrée remontée de 0,9390 à 0,9405 : le prix (0,9383) était à 7 pip de l'ancienne entrée, presque au marché. Structure H4 CONCORDANTE EN IMPULSION. SELL LIMIT à poser maintenant ; il restera actif pendant la RBA (mardi 04h30 Paris). Pas de nouvelle pose de 14h45 à 21h00 Paris mercredi (BoC + Fed). Si la BoC ne monte pas : le rapport coupe la vente. NE PAS vendre au marché ; si le prix est déjà au-dessus de 0,9405, ne pas le poser.",
+   "condition_texte": "CHOISI PAR L'UTILISATRICE le 07/12 (combinaison AUDCAD + bitcoin + CADJPY, accord rapport + MT5) (rapport du 07/12 : VENTE AUDCAD n°2, zone 0,9400-0,9430 ; RBA immobile mardi, BoC en hausse mercredi). Entrée remontée de 0,9390 à 0,9405 : le prix (0,9383) était à 7 pip de l'ancienne entrée, presque au marché. Structure H4 CONCORDANTE EN IMPULSION. SELL LIMIT à poser maintenant ; il restera actif pendant la RBA (mardi 04h30 Paris). Pas de nouvelle pose de 14h45 à 21h00 Paris mercredi (BoC + Fed). Si la BoC ne monte pas : le rapport coupe la vente. NE PAS vendre au marché ; si le prix est déjà au-dessus de 0,9405, ne pas le poser.",
    "invalidation_texte": "clôture D1 au-dessus de 0,9498 avant déclenchement (dernier sommet H4) ; rapport : clôture H4 au-dessus de 0,9480, RBA offensive ou BoC sans hausse",
    "invalidation": {
     "type": "d1_close_above",
@@ -123,6 +123,12 @@
    "version": 7,
    "decision": "A CONFIRMÉ + MODIFIÉ (en_attente) : SELL LIMIT 0,9405 / SL 0,9505 / TP 0,9325-0,9265, 0,5 % (rapport du 07/12 : vente n°2)",
    "resume": "entrée 0,9390 → 0,9405 (prix 0,9383 à 7 pip de l'ancienne entrée) ; TP alignés sur le rapport ; à poser"
+  },
+  {
+   "date": "2026-12-07",
+   "version": 8,
+   "decision": "A choisi par l'utilisatrice (accord rapport + MT5 : 5/6) : à poser",
+   "resume": "combinaison AUDCAD + bitcoin + CADJPY"
   }
  ]
 }

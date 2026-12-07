@@ -1,0 +1,127 @@
+{
+ "lundi": "2026-12-07",
+ "cree": "2026-12-07 ~11h45 Paris",
+ "paires": [
+  {
+   "paire": "EURUSD",
+   "rapport": "à éviter",
+   "sens_rapport": "achat",
+   "sens_mt5": "vente",
+   "rapport_trade": false,
+   "raison": "MT5 vendeur (structure H4/D1, MM, force) ; rapport : rachats de courts EUR + saison de décembre (confirmée sur MT5 : 69 % de hausse)",
+   "prix_lundi": 1.08571,
+   "atr_lundi": 0.006112,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": -1,
+    "MM H4": -1,
+    "MM D1": -1,
+    "Force 20 j": -1
+   }
+  },
+  {
+   "paire": "GBPUSD",
+   "rapport": "à éviter",
+   "sens_rapport": "achat",
+   "sens_mt5": "vente",
+   "rapport_trade": false,
+   "raison": "MT5 vendeur ; rapport : Fed contre BoE, PIB britannique ; saison neutre sur MT5",
+   "prix_lundi": 1.29977,
+   "atr_lundi": 0.007381,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": -1,
+    "MM H4": -1,
+    "MM D1": -1,
+    "Force 20 j": -1
+   }
+  },
+  {
+   "paire": "AUDUSD",
+   "rapport": "à éviter",
+   "sens_rapport": "achat",
+   "sens_mt5": "vente",
+   "rapport_trade": false,
+   "raison": "MT5 vendeur ; rapport : courts AUD extrêmes, saison ; saison neutre sur MT5",
+   "prix_lundi": 0.66,
+   "atr_lundi": 0.005462,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": -1,
+    "MM H4": -1,
+    "MM D1": -1,
+    "Force 20 j": -1
+   }
+  },
+  {
+   "paire": "CADCHF",
+   "rapport": "achat n°1",
+   "sens_rapport": "achat",
+   "sens_mt5": "vente",
+   "rapport_trade": true,
+   "raison": "technique MT5 d'accord ; saison MT5 contre (35 % de hausse en décembre) ; non pris : règle 2 (3e CAD avec AUDCAD et CADJPY)",
+   "prix_lundi": 0.59891,
+   "atr_lundi": 0.003889,
+   "mesures_lundi": {
+    "H4": 1,
+    "D1": 1,
+    "MM H4": 1,
+    "MM D1": 1,
+    "Force 20 j": 1
+   },
+   "blocage": "saison de décembre contraire (MT5 : 35 % de hausse) + règle 2 (3e CAD acheté)"
+  },
+  {
+   "paire": "USDCHF",
+   "rapport": "achat n°3",
+   "sens_rapport": "achat",
+   "sens_mt5": "vente",
+   "rapport_trade": true,
+   "raison": "technique MT5 d'accord ; saison MT5 contre (35 %) ; pas de stop structurel proche ; 3e dollar (règle 2)",
+   "prix_lundi": 0.85152,
+   "atr_lundi": 0.00623,
+   "mesures_lundi": {
+    "H4": 1,
+    "D1": 1,
+    "MM H4": 1,
+    "MM D1": 1,
+    "Force 20 j": 1
+   },
+   "blocage": "saison contraire (35 %) + pas de stop structurel proche + règle 2 (3e dollar)"
+  },
+  {
+   "paire": "EURCHF",
+   "rapport": "achat n°4",
+   "sens_rapport": "achat",
+   "sens_mt5": "vente",
+   "rapport_trade": true,
+   "raison": "structure D1 BAISSIÈRE sur MT5 ; saison MT5 contre (38 %)",
+   "prix_lundi": 0.9245,
+   "atr_lundi": 0.005121,
+   "mesures_lundi": {
+    "H4": 1,
+    "D1": -1,
+    "MM H4": 0,
+    "MM D1": 0,
+    "Force 20 j": 1
+   }
+  },
+  {
+   "paire": "XAUUSD",
+   "rapport": "neutre-haussier, vente « à couper »",
+   "sens_rapport": "achat",
+   "sens_mt5": "vente",
+   "rapport_trade": false,
+   "raison": "rapport acheteur sur repli ; MT5 D1 baissier mais H4 haussier ; vente d'or ouverte",
+   "prix_lundi": 3782.01,
+   "atr_lundi": 121.247143,
+   "mesures_lundi": {
+    "H4": 1,
+    "D1": -1,
+    "MM H4": 0,
+    "MM D1": -1,
+    "Force 20 j": 0
+   }
+  }
+ ]
+}

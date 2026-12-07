@@ -1,6 +1,7 @@
 {
  "AUDCAD|A|": "POSER|SELL LIMIT . SL . TP . | . lot = . % (≈  $)",
  "BTCUSD|A|": "POSER|SELL LIMIT . SL . TP . | . lot = . % (≈  $)",
+ "CADJPY|A|": "POSER|BUY LIMIT . SL . TP . | . lot = . % (≈  $)",
  "AUDUSD|A|": "RIEN|plan « en_veille » (décision humaine)",
  "EURUSD|A|": "RIEN|plan « en_veille » (décision humaine)",
  "GBPUSD|A|": "RIEN|plan « en_veille » (décision humaine)",

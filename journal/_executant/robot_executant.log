@@ -1370,3 +1370,8 @@
 2026-12-07 10:38:01,831 [INFO] CHANGEMENT AUDCAD A -> POSER : SELL LIMIT 0.9405 SL 0.9505 TP 0.9325 | 0.71 lot = 0.5 % (≈ 499 $) | prix à 22 pip de l'entrée
 2026-12-07 10:38:01,832 [INFO] CHANGEMENT BTCUSD A -> POSER : SELL LIMIT 49500.0 SL 55400.0 TP 42700.0 | 0.04 lot = 0.24 % (≈ 236 $) | prix à 12226 pip de l'entrée
 2026-12-07 10:38:01,835 [INFO] passage terminé : 6 décisions, 2 changement(s)
+2026-12-07 10:47:03,963 [INFO] passage terminé : 6 décisions, 0 changement(s)
+2026-12-07 11:02:04,989 [INFO] passage terminé : 6 décisions, 0 changement(s)
+2026-12-07 11:17:04,195 [INFO] passage terminé : 6 décisions, 0 changement(s)
+2026-12-07 11:28:32,026 [INFO] CHANGEMENT CADJPY A -> POSER : BUY LIMIT 112.65 SL 111.75 TP 113.6 | 0.44 lot = 0.25 % (≈ 247 $) | prix à 19 pip de l'entrée
+2026-12-07 11:28:32,028 [INFO] passage terminé : 7 décisions, 1 changement(s)
