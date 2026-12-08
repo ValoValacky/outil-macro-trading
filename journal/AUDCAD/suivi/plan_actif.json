@@ -1,8 +1,8 @@
 {
- "created": "2026-12-07 12:40",
- "created_server_date": "2026-12-07",
+ "created": "2026-12-08 11:05",
+ "created_server_date": "2026-12-08",
  "valid_until": "2026-12-11",
- "version": 8,
+ "version": 9,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "AUDCAD",
@@ -23,13 +23,12 @@
    "entry": 0.9405,
    "sl": 0.9505,
    "tp": [
-    0.9325,
     0.9265
    ],
    "lot": 0.71,
    "risque_pct": 0.5,
-   "lot_texte": "SELL LIMIT 0,71 lot = 0,5 % (≈ 500 $ ; 1 pip = 7,04 $ par lot) ; le rapport conseille une DEMI-TAILLE avant la BoC : bouton 0,25 % = 0,36 lot (≈ 253 $), à toi de choisir ; entrée à 0,32 ATR du cours (22 pip au-dessus de 0,9383) ; SL 100 pip = 1,42 ATR, au-dessus du dernier sommet H4 0,94984 (+0,1 ATR) et du stop du rapport 0,9480 ; TP1 0,9325 = +80 pip = +0,8 R (juste avant 0,9320 du rapport) ; TP2 0,9265 = +140 pip = +1,4 R (avant 0,9260 du rapport) ; chances de déclenchement avant vendredi soir 81 % (42 % dès lundi, 67 % mardi soir)",
-   "condition_texte": "CHOISI PAR L'UTILISATRICE le 07/12 (combinaison AUDCAD + bitcoin + CADJPY, accord rapport + MT5) (rapport du 07/12 : VENTE AUDCAD n°2, zone 0,9400-0,9430 ; RBA immobile mardi, BoC en hausse mercredi). Entrée remontée de 0,9390 à 0,9405 : le prix (0,9383) était à 7 pip de l'ancienne entrée, presque au marché. Structure H4 CONCORDANTE EN IMPULSION. SELL LIMIT à poser maintenant ; il restera actif pendant la RBA (mardi 04h30 Paris). Pas de nouvelle pose de 14h45 à 21h00 Paris mercredi (BoC + Fed). Si la BoC ne monte pas : le rapport coupe la vente. NE PAS vendre au marché ; si le prix est déjà au-dessus de 0,9405, ne pas le poser.",
+   "lot_texte": "RÉEL : SELL LIMIT 0,71 lot @0,9405, SL 0,9505, TP 0,9265 (ticket 599580245, Magic Panel) = 0,5 % (≈ 498 $) ; TP recopié 0,9265 (= ancien TP2, +140 pip = +1,4 R) au lieu de 0,9325 ; SL 100 pip = 1,41 ATR",
+   "condition_texte": "POSÉ par l'utilisatrice le 07/12 (SELL LIMIT 0,71 @0,9405, ticket 599580245), pas encore déclenché (plus haut depuis le plan 0,93919, 13 pip sous l'entrée). 08/12 : RBA sans surprise, AUD toujours la plus faible (20 j −2,62 %). Structure H4 CONCORDANTE EN IMPULSION. L'ordre reste actif pendant la BoC (mer. 15h45 Paris) : si la BoC ne monte pas, le rapport coupe les achats de CAD (on en reparle). NE PAS vendre au marché. Retrait vendredi 11/12 avant 20h30 Paris s'il n'est pas déclenché.",
    "invalidation_texte": "clôture D1 au-dessus de 0,9498 avant déclenchement (dernier sommet H4) ; rapport : clôture H4 au-dessus de 0,9480, RBA offensive ou BoC sans hausse",
    "invalidation": {
     "type": "d1_close_above",
@@ -129,6 +128,12 @@
    "version": 8,
    "decision": "A choisi par l'utilisatrice (accord rapport + MT5 : 5/6) : à poser",
    "resume": "combinaison AUDCAD + bitcoin + CADJPY"
+  },
+  {
+   "date": "2026-12-08",
+   "version": 9,
+   "decision": "A poursuit (SELL LIMIT posé, non déclenché) ; TP recopié : 0,9265 (TP choisi dans MT5)",
+   "resume": "robot : fausse alerte REPOSER (TP 0,9265 au lieu de 0,9325) corrigée par recopie (règle 3 bis du 02/12)"
   }
  ]
 }

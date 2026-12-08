@@ -1,8 +1,8 @@
 {
- "created": "2026-12-07 12:40",
- "created_server_date": "2026-12-07",
+ "created": "2026-12-08 11:05",
+ "created_server_date": "2026-12-08",
  "valid_until": "2026-12-11",
- "version": 32,
+ "version": 33,
  "pip": 0.01,
  "timeframe": "D1",
  "pair": "XAUUSD",
@@ -25,11 +25,10 @@
    "entry": 3715.0,
    "sl": 3875.0,
    "tp": [
-    3570.0,
-    3440.0
+    3585.1
    ],
    "lot": 0.01,
-   "lot_texte": "RÉEL : SELL LIMIT 0,01 lot @3 715,00, SL 3 875,00, TP 3 570,00 (ticket 596735451, Magic Panel), risque 160 $ = 0,16 %",
+   "lot_texte": "RÉEL : VENTE 0,01 lot @3 715,1 (ticket 596735451, Magic Panel), SL 3 875,0, TP 3 585,1 (TP recopié depuis MT5, au lieu de 3 570), risque 160 $ = 0,16 % ; gain au TP 130 $ = +0,81 R",
    "condition_texte": "DÉCLENCHÉ jeudi 03/12 : VENTE 0,01 lot @3 715,1 (ticket 596735451), SL 3 875, TP 3 570, risque 160 $ = 0,16 %. 07/12 : le RAPPORT DU 07/12 ABANDONNE LA VENTE D'OR (biais NEUTRE à HAUSSIER, achat sur repli 3 680-3 700, « position à couper si encore ouverte ») ET la structure H4 est HAUSSIÈRE (BOS haussier le 04/12 20h au-dessus de 3 777,85). Plus haut lundi 3 822,8 = 52 $ du SL. Signalé : je ne la ferme jamais seul, à toi de décider (garder avec le SL 3 875 = perte max 160 $ = 0,16 %, ou fermer). Aucun nouveau plan sur l'or : un achat serait interdit par la règle 1 tant que la vente est ouverte. Ne pas rapprocher le SL. | 07/12 12h30 : DÉCISION DE L'UTILISATRICE : position GARDÉE jusqu'au SL (3 875) ou au TP (3 570) ; si aucun des deux n'est touché, on décide vendredi 11/12. Surveillée dans journal/_surveillance (rapport acheteur contre MT5 D1 vendeur).",
    "condition": {
     "type": "none"
@@ -265,6 +264,12 @@
    "version": 32,
    "decision": "position gardée jusqu'au SL ou au TP (décision de l'utilisatrice) ; point vendredi 11/12",
    "resume": "surveillance rapport/MT5"
+  },
+  {
+   "date": "2026-12-08",
+   "version": 33,
+   "decision": "position gardée (décision du 07/12) ; TP recopié : 3 585,1 (TP réel dans MT5)",
+   "resume": "H4 toujours haussier (CONTRAIRE), D1 baissier ; point vendredi 11/12"
   }
  ]
 }

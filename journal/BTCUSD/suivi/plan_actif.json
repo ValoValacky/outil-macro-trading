@@ -1,8 +1,8 @@
 {
- "created": "2026-12-07 12:40",
- "created_server_date": "2026-12-07",
+ "created": "2026-12-08 11:05",
+ "created_server_date": "2026-12-08",
  "valid_until": "2026-12-11",
- "version": 10,
+ "version": 11,
  "pip": 1.0,
  "timeframe": "D1",
  "pair": "BTCUSD",
@@ -23,15 +23,14 @@
    "side": "sell",
    "type": "limit",
    "entry": 49500.0,
-   "sl": 55400.0,
+   "sl": 54500.0,
    "tp": [
-    42700.0,
     41100.0
    ],
    "lot": 0.04,
    "risque_pct": 0.25,
-   "lot_texte": "SELL LIMIT 0,04 lot = 0,25 % (≈ 236 $ ; 1 $ de mouvement = 0,04 $), 2e pari « dollar acheté » avec la vente d'or (règle 2) ; entrée à 0,32 ATR du cours (≈ 1 100 $ au-dessus de 48 400), dans la zone H4 proche 48 763-49 725 ; SL 5 900 $ = 1,53 ATR, au-dessus du dernier sommet H4 55 029 (+0,1 ATR) ; TP1 42 700 = +6 800 = +1,15 R (avant le support 42 657 du rapport) ; TP2 41 100 = +8 400 = +1,42 R (avant le plus bas 41 000) ; swap ≈ 1,6 $/nuit (triple le vendredi) ; chances de déclenchement avant vendredi soir 81 % (48 % dès lundi)",
-   "condition_texte": "CHOISI PAR L'UTILISATRICE le 07/12 (combinaison AUDCAD + bitcoin + CADJPY, accord rapport + MT5) (rapport du 07/12 : bitcoin BAISSIER sous 52 000 $, résistances 48 000-50 000 puis 52 000 ; flux ETF −1,8 Md$, peur extrême 8). L'ancienne entrée 47 700 était déjà dépassée (prix 48 400) : remontée à 49 500. Structure H4 CONCORDANTE EN CORRECTION (50 %). Posable grâce à EURUSD A laissé en veille (rapport « à éviter ») : 2e dollar acheté avec l'or, à 0,25 %. NE PAS vendre au marché ; si le prix est déjà au-dessus de 49 500, ne pas le poser. Retrait OBLIGATOIRE vendredi 11/12 avant 20h30 Paris s'il n'est pas déclenché.",
+   "lot_texte": "RÉEL : SELL LIMIT 0,04 lot @49 500, SL 54 500, TP 41 100 (ticket 599589525, Magic Panel) = 0,20 % (≈ 200 $) ; SL recopié 54 500 (5 000 $ = 1,32 ATR) au lieu de 55 400, TP recopié 41 100 (+8 400 $ = +1,68 R) ; attention : SL 529 $ SOUS le dernier sommet H4 55 029 (invalidation structurelle) ; 2e pari « dollar acheté » avec la vente d'or (règle 2)",
+   "condition_texte": "POSÉ par l'utilisatrice le 07/12 (SELL LIMIT 0,04 @49 500, ticket 599589525), pas encore déclenché (plus haut depuis le plan 48 727, 773 $ sous l'entrée). Structure H4 CONCORDANTE EN CORRECTION (56 %). NE PAS vendre au marché. Retrait OBLIGATOIRE vendredi 11/12 avant 20h30 Paris s'il n'est pas déclenché (marché ouvert le week-end).",
    "invalidation_texte": "clôture D1 au-dessus de 52 000 (prix réalisé, rapport) avant déclenchement",
    "invalidation": {
     "type": "d1_close_above",
@@ -143,6 +142,12 @@
    "version": 10,
    "decision": "A choisi par l'utilisatrice (accord rapport + MT5 : 4/5) : à poser",
    "resume": "combinaison AUDCAD + bitcoin + CADJPY"
+  },
+  {
+   "date": "2026-12-08",
+   "version": 11,
+   "decision": "A poursuit (SELL LIMIT posé, non déclenché) ; SL recopié : 54 500, TP recopié : 41 100 (valeurs choisies dans MT5)",
+   "resume": "robot : fausse alerte REPOSER corrigée par recopie ; SL réel sous le sommet H4 55 029 signalé, décision à l'utilisatrice"
   }
  ]
 }
