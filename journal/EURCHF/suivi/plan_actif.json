@@ -1,8 +1,8 @@
 {
-  "created": "2026-12-10 11:05",
+  "created": "2026-12-10 15:15",
   "created_server_date": "2026-12-10",
   "valid_until": "2026-12-11",
-  "version": 3,
+  "version": 4,
   "pip": 0.0001,
   "timeframe": "D1",
   "pair": "EURCHF",
@@ -39,7 +39,7 @@
         "type": "h4_close_below",
         "level": 0.9235
       },
-      "statut": "déclenché",
+      "statut": "terminé",
       "condition": {
         "type": "none"
       }
@@ -53,7 +53,11 @@
       "entry": 0.9272,
       "sl": 0.9167,
       "tp": 0.933,
-      "ouverte": "2026-12-10 07:30"
+      "ouverte": "2026-12-10 07:30",
+      "fermee": "2026-12-10 12:22",
+      "prix_sortie": 0.93298,
+      "raison": "TP",
+      "resultat_usd": 267.48
     }
   ],
   "evenements": [
@@ -105,6 +109,12 @@
       "version": 3,
       "decision": "A DÉCLENCHÉ : achat 0,40 @0,9272 jeu. 10/12 07:30 serveur (ticket 601150603)",
       "resume": "statut passé en déclenché ; BNS à 0 % ; TP 0,9330 à 23 pip"
+    },
+    {
+      "date": "2026-12-10",
+      "version": 4,
+      "decision": "A TERMINÉ : TP 0,9330 touché à 12:22 serveur (11h22 Paris), sortie 0,93298",
+      "resume": "+267,48 $ = +0,27 % = +0,54 R (1 R = 491 $) ; plus haut du jour 0,93412 après la sortie ; le CHF n'est plus vendu sur le compte"
     }
   ]
 }
