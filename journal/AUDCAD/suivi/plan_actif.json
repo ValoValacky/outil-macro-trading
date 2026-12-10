@@ -1,139 +1,155 @@
 {
- "created": "2026-12-08 11:05",
- "created_server_date": "2026-12-08",
- "valid_until": "2026-12-11",
- "version": 9,
- "pip": 0.0001,
- "timeframe": "D1",
- "pair": "AUDCAD",
- "bias": "Baisse W1 (sous MM20 W1 0,9804) et D1 (hauts et creux descendants, prix 0,9368 < MM20 0,9553 < MM50 0,9737, BOS baissier le 16/11). Vendredi : mèche à 0,93514 sous le plus bas du 25/11 (0,93543), clôture 0,9368 juste au-dessus. H4 : CHoCH baissier le 04/12 sous 0,94072, jambe de 161 %. Rapport du 30/11 : VENTE n°3 (AUD 4/10 contre CAD 7/10 : RBA immobile le 8/12, BoC en hausse le 9/12, Brent 95 $) ; hors dollar donc hors saisonnalité de décembre. | 07/12 : rapport du 07/12 VENTE n°2 (AUD 3/10 contre CAD 8/10), vente sur retracement seulement (courts AUD extrêmes, score 6,5).",
- "levels": {
-  "pwh": 0.94984,
-  "milieu_sem": 0.94249,
-  "pwl": 0.93514,
-  "dernier_sommet_H4": 0.94984,
-  "atr_d1": 0.00661
- },
- "plans": [
-  {
-   "id": "A",
-   "nom": "Vente du rebond à 0,9405 (zone du rapport 0,9400-0,9430), dans la baisse H4 — vente n°2 du rapport du 07/12",
-   "side": "sell",
-   "type": "limit",
-   "entry": 0.9405,
-   "sl": 0.9505,
-   "tp": [
-    0.9265
-   ],
-   "lot": 0.71,
-   "risque_pct": 0.5,
-   "lot_texte": "RÉEL : SELL LIMIT 0,71 lot @0,9405, SL 0,9505, TP 0,9265 (ticket 599580245, Magic Panel) = 0,5 % (≈ 498 $) ; TP recopié 0,9265 (= ancien TP2, +140 pip = +1,4 R) au lieu de 0,9325 ; SL 100 pip = 1,41 ATR",
-   "condition_texte": "POSÉ par l'utilisatrice le 07/12 (SELL LIMIT 0,71 @0,9405, ticket 599580245), pas encore déclenché (plus haut depuis le plan 0,93919, 13 pip sous l'entrée). 08/12 : RBA sans surprise, AUD toujours la plus faible (20 j −2,62 %). Structure H4 CONCORDANTE EN IMPULSION. L'ordre reste actif pendant la BoC (mer. 15h45 Paris) : si la BoC ne monte pas, le rapport coupe les achats de CAD (on en reparle). NE PAS vendre au marché. Retrait vendredi 11/12 avant 20h30 Paris s'il n'est pas déclenché.",
-   "invalidation_texte": "clôture D1 au-dessus de 0,9498 avant déclenchement (dernier sommet H4) ; rapport : clôture H4 au-dessus de 0,9480, RBA offensive ou BoC sans hausse",
-   "invalidation": {
-    "type": "d1_close_above",
-    "level": 0.9498
-   },
-   "statut": "en_attente",
-   "condition": {
-    "type": "none"
-   }
-  }
- ],
- "positions_suivies": [],
- "evenements": [
-  {
-   "quand_serveur": "2026-12-08 01:50",
-   "texte": "Mar. 08/12 00h50 Paris (01h50 serveur) : PIB japonais T3 (moyen)."
+  "created": "2026-12-10 11:05",
+  "created_server_date": "2026-12-10",
+  "valid_until": "2026-12-11",
+  "version": 10,
+  "pip": 0.0001,
+  "timeframe": "D1",
+  "pair": "AUDCAD",
+  "bias": "Baisse W1 (sous MM20 W1 0,9804) et D1 (hauts et creux descendants, prix 0,9368 < MM20 0,9553 < MM50 0,9737, BOS baissier le 16/11). Vendredi : mèche à 0,93514 sous le plus bas du 25/11 (0,93543), clôture 0,9368 juste au-dessus. H4 : CHoCH baissier le 04/12 sous 0,94072, jambe de 161 %. Rapport du 30/11 : VENTE n°3 (AUD 4/10 contre CAD 7/10 : RBA immobile le 8/12, BoC en hausse le 9/12, Brent 95 $) ; hors dollar donc hors saisonnalité de décembre. | 07/12 : rapport du 07/12 VENTE n°2 (AUD 3/10 contre CAD 8/10), vente sur retracement seulement (courts AUD extrêmes, score 6,5).",
+  "levels": {
+    "pwh": 0.94984,
+    "milieu_sem": 0.94249,
+    "pwl": 0.93514,
+    "dernier_sommet_H4": 0.94984,
+    "atr_d1": 0.00661
   },
-  {
-   "quand_serveur": "2026-12-08 05:30",
-   "texte": "Mar. 08/12 04h30 Paris (05h30 serveur) : décision RBA (statu quo 99,6 %), conférence de Bullock 05h30 Paris. FORT pour l'AUD (courts AUD extrêmes : rachat brutal possible si la RBA surprend)."
-  },
-  {
-   "quand_serveur": "2026-12-09 03:00",
-   "texte": "Mer. 09/12 02h00 Paris (03h00 serveur) : décision RBNZ (hausse à 3,00 % à 88 %)."
-  },
-  {
-   "quand_serveur": "2026-12-09 16:45",
-   "texte": "Mer. 09/12 15h45 Paris (16h45 serveur) : décision Banque du Canada (hausse à 2,75 % ≈ 92-95 %), conférence 16h30. TRÈS FORT pour le CAD. Si la BoC ne monte pas, le rapport coupe tous les achats de CAD."
-  },
-  {
-   "quand_serveur": "2026-12-09 21:00",
-   "texte": "Mer. 09/12 20h00 Paris (21h00 serveur) : Fed (hausse 25 pb ≈ 95 %), projections 2027, conférence de Warsh 20h30. Aucun nouvel ordre de 15h45 à 21h00 Paris (rapport) ; règle 7 : rien de 19h à 20h."
-  },
-  {
-   "quand_serveur": "2026-12-10 10:30",
-   "texte": "Jeu. 10/12 09h30 Paris (10h30 serveur) : décision BNS (0 %, hausse 17 %). FORT pour le CHF."
-  },
-  {
-   "quand_serveur": "2026-12-10 15:30",
-   "texte": "Jeu. 10/12 14h30 Paris (15h30 serveur) : inflation US (CPI) + inscriptions au chômage. TRÈS FORT pour le dollar et l'or."
-  },
-  {
-   "quand_serveur": "2026-12-11 09:00",
-   "texte": "Ven. 11/12 08h00 Paris (09h00 serveur) : PIB britannique ; 14h30 Paris ventes au détail US ; échéance du financement de l'État fédéral US."
-  },
-  {
-   "quand_serveur": "2026-12-11 21:30",
-   "texte": "Ven. 11/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans. Bitcoin : retrait obligatoire (marché ouvert le week-end)."
-  }
- ],
- "regles": "Vendre AUDCAD = AUD vendu (1er pari, 500 $) + CAD acheté (1er pari, 500 $). Ni l'un ni l'autre ne dépasse 750 $.",
- "journal": [
-  {
-   "date": "2026-11-30",
-   "version": 1,
-   "decision": "nouvelle analyse D1 du lundi 30/11 (demandée par l'utilisatrice après le rapport du 30/11) : plan A en_attente",
-   "resume": "Baisse D1 (MM D1 3/4 en baisse : prix 0,94685 < MM20 0,96312 < MM50 0,97890 ; MM100 0,98336 > MM200 0,98040), W1 sous ses MM20 (0,98074) et MM50 (0,97212). RSI D1 29,9 (survente). Trois semaines de baisse ; mercredi 25/11 plus bas de 60 jours 0,93543 puis reprise (cassure ratée). On vend un REBOND v"
-  },
-  {
-   "date": "2026-11-30",
-   "version": 2,
-   "decision": "A posé par l'utilisatrice (SELL LIMIT 0,41 @0,9520, ticket 595035305)",
-   "resume": "prix 0,9442 ; risque 244 $ = 0,24 % ; Magic Panel 3/3 idées aujourd'hui"
-  },
-  {
-   "date": "2026-12-02",
-   "version": 3,
-   "decision": "A à reposer sur le nouveau compte (ordre perdu avec l'ancien, jamais déclenché)",
-   "resume": "prix 0,9461 ; PIB AUD 0,3 % < 0,5 %"
-  },
-  {
-   "date": "2026-12-02",
-   "version": 4,
-   "decision": "A reposé par l'utilisatrice sur le nouveau compte (SELL LIMIT 0,41 @0,9520, ticket 596732890)",
-   "resume": "conforme au plan"
-  },
-  {
-   "date": "2026-12-03",
-   "version": 5,
-   "decision": "risque_pct 0,25 fixé (plan d'avant la règle 0,5 % du 03/12 : niveaux et lot gardés jusqu'à la fin de validité)",
-   "resume": "règle entrées proches + 0,5 % validée par l'utilisatrice le 03/12"
-  },
-  {
-   "date": "2026-12-06",
-   "version": 6,
-   "decision": "préparation du dimanche 06/12 pour la semaine du 07/12 : plan A en_veille « À CONFIRMER LUNDI »",
-   "resume": "Vente du rebond à 0,9390, dans la baisse H4 (rapport du 30/11 : vente n°3) ; LIMIT sell entrée 0.939, SL 0.9505, TP [0.93, 0.9225], lot 0.61 (0.5 %) ; POSABLE (priorité 2) : 1er pari AUD vendu et 1er CAD acheté, hors dollar."
-  },
-  {
-   "date": "2026-12-07",
-   "version": 7,
-   "decision": "A CONFIRMÉ + MODIFIÉ (en_attente) : SELL LIMIT 0,9405 / SL 0,9505 / TP 0,9325-0,9265, 0,5 % (rapport du 07/12 : vente n°2)",
-   "resume": "entrée 0,9390 → 0,9405 (prix 0,9383 à 7 pip de l'ancienne entrée) ; TP alignés sur le rapport ; à poser"
-  },
-  {
-   "date": "2026-12-07",
-   "version": 8,
-   "decision": "A choisi par l'utilisatrice (accord rapport + MT5 : 5/6) : à poser",
-   "resume": "combinaison AUDCAD + bitcoin + CADJPY"
-  },
-  {
-   "date": "2026-12-08",
-   "version": 9,
-   "decision": "A poursuit (SELL LIMIT posé, non déclenché) ; TP recopié : 0,9265 (TP choisi dans MT5)",
-   "resume": "robot : fausse alerte REPOSER (TP 0,9265 au lieu de 0,9325) corrigée par recopie (règle 3 bis du 02/12)"
-  }
- ]
+  "plans": [
+    {
+      "id": "A",
+      "nom": "Vente du rebond à 0,9405 (zone du rapport 0,9400-0,9430), dans la baisse H4 — vente n°2 du rapport du 07/12",
+      "side": "sell",
+      "type": "limit",
+      "entry": 0.9405,
+      "sl": 0.9505,
+      "tp": [
+        0.9265
+      ],
+      "lot": 0.71,
+      "risque_pct": 0.5,
+      "lot_texte": "RÉEL : SELL LIMIT 0,71 lot @0,9405, SL 0,9505, TP 0,9265 (ticket 599580245, Magic Panel) = 0,5 % (≈ 498 $) ; TP recopié 0,9265 (= ancien TP2, +140 pip = +1,4 R) au lieu de 0,9325 ; SL 100 pip = 1,41 ATR",
+      "condition_texte": "DÉCLENCHÉ mercredi 09/12 16h45 serveur (15h45 Paris, à l'heure de la BoC) : VENTE 0,71 lot @0,94047, SL 0,9505, TP 0,9265, risque ≈ 497 $ = 0,5 %. BoC : hausse à 2,75 % mais sans promesse de nouvelle hausse (CAD en baisse ensuite) ; la règle du rapport « couper si la BoC ne monte pas » ne s'applique donc pas. Structure H4 toujours baissière (BOS 04/12), correction de 65 % (plus haut 0,94436) ; dernier sommet H4 0,94984. Ne pas rapprocher le SL.",
+      "invalidation_texte": "position ouverte : le SL 0,9505 fait le travail ; à signaler si clôture H4 au-dessus de 0,94984 (dernier sommet H4, structure retournée) ou au-dessus de 0,9480 (invalidation du rapport)",
+      "invalidation": {
+        "type": "h4_close_above",
+        "level": 0.9498
+      },
+      "statut": "déclenché",
+      "condition": {
+        "type": "none"
+      }
+    }
+  ],
+  "positions_suivies": [
+    {
+      "ticket": 599580245,
+      "side": "sell",
+      "lot": 0.71,
+      "entry": 0.94047,
+      "sl": 0.9505,
+      "tp": 0.9265,
+      "ouverte": "2026-12-09 16:45"
+    }
+  ],
+  "evenements": [
+    {
+      "quand_serveur": "2026-12-08 01:50",
+      "texte": "Mar. 08/12 00h50 Paris (01h50 serveur) : PIB japonais T3 (moyen)."
+    },
+    {
+      "quand_serveur": "2026-12-08 05:30",
+      "texte": "Mar. 08/12 04h30 Paris (05h30 serveur) : décision RBA (statu quo 99,6 %), conférence de Bullock 05h30 Paris. FORT pour l'AUD (courts AUD extrêmes : rachat brutal possible si la RBA surprend)."
+    },
+    {
+      "quand_serveur": "2026-12-09 03:00",
+      "texte": "Mer. 09/12 02h00 Paris (03h00 serveur) : décision RBNZ (hausse à 3,00 % à 88 %)."
+    },
+    {
+      "quand_serveur": "2026-12-09 16:45",
+      "texte": "Mer. 09/12 15h45 Paris (16h45 serveur) : décision Banque du Canada (hausse à 2,75 % ≈ 92-95 %), conférence 16h30. TRÈS FORT pour le CAD. Si la BoC ne monte pas, le rapport coupe tous les achats de CAD."
+    },
+    {
+      "quand_serveur": "2026-12-09 21:00",
+      "texte": "Mer. 09/12 20h00 Paris (21h00 serveur) : Fed (hausse 25 pb ≈ 95 %), projections 2027, conférence de Warsh 20h30. Aucun nouvel ordre de 15h45 à 21h00 Paris (rapport) ; règle 7 : rien de 19h à 20h."
+    },
+    {
+      "quand_serveur": "2026-12-10 10:30",
+      "texte": "Jeu. 10/12 09h30 Paris (10h30 serveur) : décision BNS (0 %, hausse 17 %). FORT pour le CHF."
+    },
+    {
+      "quand_serveur": "2026-12-10 15:30",
+      "texte": "Jeu. 10/12 14h30 Paris (15h30 serveur) : inflation US (CPI) + inscriptions au chômage. TRÈS FORT pour le dollar et l'or."
+    },
+    {
+      "quand_serveur": "2026-12-11 09:00",
+      "texte": "Ven. 11/12 08h00 Paris (09h00 serveur) : PIB britannique ; 14h30 Paris ventes au détail US ; échéance du financement de l'État fédéral US."
+    },
+    {
+      "quand_serveur": "2026-12-11 21:30",
+      "texte": "Ven. 11/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans. Bitcoin : retrait obligatoire (marché ouvert le week-end)."
+    }
+  ],
+  "regles": "Vendre AUDCAD = AUD vendu (1er pari, 500 $) + CAD acheté (1er pari, 500 $). Ni l'un ni l'autre ne dépasse 750 $.",
+  "journal": [
+    {
+      "date": "2026-11-30",
+      "version": 1,
+      "decision": "nouvelle analyse D1 du lundi 30/11 (demandée par l'utilisatrice après le rapport du 30/11) : plan A en_attente",
+      "resume": "Baisse D1 (MM D1 3/4 en baisse : prix 0,94685 < MM20 0,96312 < MM50 0,97890 ; MM100 0,98336 > MM200 0,98040), W1 sous ses MM20 (0,98074) et MM50 (0,97212). RSI D1 29,9 (survente). Trois semaines de baisse ; mercredi 25/11 plus bas de 60 jours 0,93543 puis reprise (cassure ratée). On vend un REBOND v"
+    },
+    {
+      "date": "2026-11-30",
+      "version": 2,
+      "decision": "A posé par l'utilisatrice (SELL LIMIT 0,41 @0,9520, ticket 595035305)",
+      "resume": "prix 0,9442 ; risque 244 $ = 0,24 % ; Magic Panel 3/3 idées aujourd'hui"
+    },
+    {
+      "date": "2026-12-02",
+      "version": 3,
+      "decision": "A à reposer sur le nouveau compte (ordre perdu avec l'ancien, jamais déclenché)",
+      "resume": "prix 0,9461 ; PIB AUD 0,3 % < 0,5 %"
+    },
+    {
+      "date": "2026-12-02",
+      "version": 4,
+      "decision": "A reposé par l'utilisatrice sur le nouveau compte (SELL LIMIT 0,41 @0,9520, ticket 596732890)",
+      "resume": "conforme au plan"
+    },
+    {
+      "date": "2026-12-03",
+      "version": 5,
+      "decision": "risque_pct 0,25 fixé (plan d'avant la règle 0,5 % du 03/12 : niveaux et lot gardés jusqu'à la fin de validité)",
+      "resume": "règle entrées proches + 0,5 % validée par l'utilisatrice le 03/12"
+    },
+    {
+      "date": "2026-12-06",
+      "version": 6,
+      "decision": "préparation du dimanche 06/12 pour la semaine du 07/12 : plan A en_veille « À CONFIRMER LUNDI »",
+      "resume": "Vente du rebond à 0,9390, dans la baisse H4 (rapport du 30/11 : vente n°3) ; LIMIT sell entrée 0.939, SL 0.9505, TP [0.93, 0.9225], lot 0.61 (0.5 %) ; POSABLE (priorité 2) : 1er pari AUD vendu et 1er CAD acheté, hors dollar."
+    },
+    {
+      "date": "2026-12-07",
+      "version": 7,
+      "decision": "A CONFIRMÉ + MODIFIÉ (en_attente) : SELL LIMIT 0,9405 / SL 0,9505 / TP 0,9325-0,9265, 0,5 % (rapport du 07/12 : vente n°2)",
+      "resume": "entrée 0,9390 → 0,9405 (prix 0,9383 à 7 pip de l'ancienne entrée) ; TP alignés sur le rapport ; à poser"
+    },
+    {
+      "date": "2026-12-07",
+      "version": 8,
+      "decision": "A choisi par l'utilisatrice (accord rapport + MT5 : 5/6) : à poser",
+      "resume": "combinaison AUDCAD + bitcoin + CADJPY"
+    },
+    {
+      "date": "2026-12-08",
+      "version": 9,
+      "decision": "A poursuit (SELL LIMIT posé, non déclenché) ; TP recopié : 0,9265 (TP choisi dans MT5)",
+      "resume": "robot : fausse alerte REPOSER (TP 0,9265 au lieu de 0,9325) corrigée par recopie (règle 3 bis du 02/12)"
+    },
+    {
+      "date": "2026-12-10",
+      "version": 10,
+      "decision": "A DÉCLENCHÉ : vente 0,71 @0,94047 mer. 09/12 16:45 serveur (ticket 599580245)",
+      "resume": "statut passé en déclenché ; BoC +25 pb à 2,75 % (sans promesse de suite) ; H4 baissier, correction 65 %"
+    }
+  ]
 }

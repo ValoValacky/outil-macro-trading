@@ -1,0 +1,275 @@
+{
+ "created": "2026-12-08 11:05",
+ "created_server_date": "2026-12-08",
+ "valid_until": "2026-12-11",
+ "version": 33,
+ "pip": 0.01,
+ "timeframe": "D1",
+ "pair": "XAUUSD",
+ "bias": "D1 baissière (BOS le 16/11, hauts et creux descendants, prix 3 790 > MM20 3 745 mais < MM50 3 954 < MM200 4 336). W1 : rebond de 3 426 (25/11) à 3 790 (+3,7 % sur 5 j), vendredi clôture au plus haut de la semaine (3 794). H4 : CHoCH HAUSSIER le 03/12 (contraire au rapport), creux montants 3 570 → 3 630. Rapport du 30/11 : vente sur rejet H4 dans 3 750-3 800, stop 3 875, invalidation clôture H4 > 3 875, conviction faible. | 07/12 : rapport du 07/12 = or NEUTRE à HAUSSIER, conviction faible ; invalidation de l'achat sous 3 612,80.",
+ "levels": {
+  "pwh": 3794.09,
+  "milieu_sem": 3682.34,
+  "pwl": 3570.58,
+  "dernier_sommet_H4": 3777.85,
+  "dernier_creux_H4": 3630.41,
+  "invalidation_rapport": 3875.0,
+  "atr_d1": 114.46
+ },
+ "plans": [
+  {
+   "id": "A",
+   "nom": "Vente du rebond au-dessus du PWH (3 715 $)",
+   "side": "sell",
+   "type": "limit",
+   "entry": 3715.0,
+   "sl": 3875.0,
+   "tp": [
+    3585.1
+   ],
+   "lot": 0.01,
+   "lot_texte": "RÉEL : VENTE 0,01 lot @3 715,1 (ticket 596735451, Magic Panel), SL 3 875,0, TP 3 585,1 (TP recopié depuis MT5, au lieu de 3 570), risque 160 $ = 0,16 % ; gain au TP 130 $ = +0,81 R",
+   "condition_texte": "DÉCLENCHÉ jeudi 03/12 : VENTE 0,01 lot @3 715,1 (ticket 596735451), SL 3 875, TP 3 570, risque 160 $ = 0,16 %. 07/12 : le RAPPORT DU 07/12 ABANDONNE LA VENTE D'OR (biais NEUTRE à HAUSSIER, achat sur repli 3 680-3 700, « position à couper si encore ouverte ») ET la structure H4 est HAUSSIÈRE (BOS haussier le 04/12 20h au-dessus de 3 777,85). Plus haut lundi 3 822,8 = 52 $ du SL. Signalé : je ne la ferme jamais seul, à toi de décider (garder avec le SL 3 875 = perte max 160 $ = 0,16 %, ou fermer). Aucun nouveau plan sur l'or : un achat serait interdit par la règle 1 tant que la vente est ouverte. Ne pas rapprocher le SL. | 07/12 12h30 : DÉCISION DE L'UTILISATRICE : position GARDÉE jusqu'au SL (3 875) ou au TP (3 570) ; si aucun des deux n'est touché, on décide vendredi 11/12. Surveillée dans journal/_surveillance (rapport acheteur contre MT5 D1 vendeur).",
+   "condition": {
+    "type": "none"
+   },
+   "invalidation_texte": "position ouverte : le SL 3 875 fait le travail (invalidation du rapport : clôture H4 au-dessus de 3 875)",
+   "invalidation": {
+    "type": "d1_close_above",
+    "level": 3760.0
+   },
+   "statut": "déclenché",
+   "risque_pct": 0.25
+  }
+ ],
+ "positions_suivies": [],
+ "evenements": [
+  {
+   "quand_serveur": "2026-12-08 01:50",
+   "texte": "Mar. 08/12 00h50 Paris (01h50 serveur) : PIB japonais T3 (moyen)."
+  },
+  {
+   "quand_serveur": "2026-12-08 05:30",
+   "texte": "Mar. 08/12 04h30 Paris (05h30 serveur) : décision RBA (statu quo 99,6 %), conférence de Bullock 05h30 Paris. FORT pour l'AUD (courts AUD extrêmes : rachat brutal possible si la RBA surprend)."
+  },
+  {
+   "quand_serveur": "2026-12-09 03:00",
+   "texte": "Mer. 09/12 02h00 Paris (03h00 serveur) : décision RBNZ (hausse à 3,00 % à 88 %)."
+  },
+  {
+   "quand_serveur": "2026-12-09 16:45",
+   "texte": "Mer. 09/12 15h45 Paris (16h45 serveur) : décision Banque du Canada (hausse à 2,75 % ≈ 92-95 %), conférence 16h30. TRÈS FORT pour le CAD. Si la BoC ne monte pas, le rapport coupe tous les achats de CAD."
+  },
+  {
+   "quand_serveur": "2026-12-09 21:00",
+   "texte": "Mer. 09/12 20h00 Paris (21h00 serveur) : Fed (hausse 25 pb ≈ 95 %), projections 2027, conférence de Warsh 20h30. Aucun nouvel ordre de 15h45 à 21h00 Paris (rapport) ; règle 7 : rien de 19h à 20h."
+  },
+  {
+   "quand_serveur": "2026-12-10 10:30",
+   "texte": "Jeu. 10/12 09h30 Paris (10h30 serveur) : décision BNS (0 %, hausse 17 %). FORT pour le CHF."
+  },
+  {
+   "quand_serveur": "2026-12-10 15:30",
+   "texte": "Jeu. 10/12 14h30 Paris (15h30 serveur) : inflation US (CPI) + inscriptions au chômage. TRÈS FORT pour le dollar et l'or."
+  },
+  {
+   "quand_serveur": "2026-12-11 09:00",
+   "texte": "Ven. 11/12 08h00 Paris (09h00 serveur) : PIB britannique ; 14h30 Paris ventes au détail US ; échéance du financement de l'État fédéral US."
+  },
+  {
+   "quand_serveur": "2026-12-11 21:30",
+   "texte": "Ven. 11/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans. Bitcoin : retrait obligatoire (marché ouvert le week-end)."
+  }
+ ],
+ "regles": "Vendre l'or = dollar acheté (1er pari USD, 160 $). Avec EURUSD A, le dollar est acheté 2 fois : le maximum (règle 2).",
+ "journal": [
+  {
+   "date": "2026-11-05",
+   "version": 1,
+   "decision": "plan initial H4",
+   "resume": "XAUUSD 4119, journée au-dessus de la valeur d'hier, POC du jour 4124,5, singles 4097-4100"
+  },
+  {
+   "date": "2026-11-06",
+   "version": 2,
+   "decision": "A annulé (H4 sous 4054), C armé (non posé), B posé en attente",
+   "resume": "or 4067, plus bas 4035,80 ce matin ; NFP 15h30"
+  },
+  {
+   "date": "2026-11-10",
+   "version": 3,
+   "decision": "C en veille (règle 1), B posé mais expire ce soir : à retirer",
+   "resume": "D1 09/11 clôture 4139,54, prix 4102 ; ordre B à 100 $ du prix ; CPI US 15h30"
+  },
+  {
+   "date": "2026-11-10",
+   "version": 4,
+   "decision": "B retiré par l'utilisatrice, C expiré : plus aucun plan or actif",
+   "resume": "or 4074 à 13h18 serveur ; nouvelle analyse nécessaire pour retrader l'or"
+  },
+  {
+   "date": "2026-11-10",
+   "version": 5,
+   "decision": "nouvelle analyse H4 (10/11 après-midi)",
+   "resume": "A BUY LIMIT 4032 bas du range (à poser après 15h30 Paris) ; B vente 4195 en veille (règle 1) ; anciens plans clos"
+  },
+  "2026-11-10 15:40 v6 : après CPI : A maintenu avec un filtre (H4 de 16h serveur au-dessus de 4025) ; B en veille règle 1.",
+  "2026-11-10 19:05 v7 : A annulé (plancher percé, contre-tendance) ; nouveau D SELL LIMIT 4055 / SL 4090 / TP 3975-3900 si H4 clôture < 4025.",
+  {
+   "date": "2026-11-11",
+   "version": 8,
+   "decision": "D déclenché (SELL 0,12 lot @4055,04 posé sans attendre le filtre H4) ; B en veille règle 2",
+   "resume": "Position réelle ouverte le 11/11 07h15 serveur à 4055,04 (SL 4090, TP 3975), +55 EUR ; aucune clôture H4 sous 4025 n'avait eu lieu (filtre non respecté)"
+  },
+  {
+   "date": "2026-11-12",
+   "version": 9,
+   "decision": "D terminé au TP1 (+856,32 EUR) ; B en veille (trop loin, expire demain)",
+   "resume": "or 3951 à 12h35 serveur, plus bas 3924 ; B ne serait plus interdit (règle 2 libérée) mais 244 $ au-dessus du prix"
+  },
+  {
+   "date": "2026-11-12",
+   "version": 10,
+   "decision": "nouvelle analyse H4 (12/11) : A SELL LIMIT 3998 à poser, B SELL STOP 3860 en veille",
+   "resume": "or 3946 après le TP de D (+856 EUR) ; tendance H4 et D1 baissières ; un seul pari dollar acheté possible (règle 2)"
+  },
+  {
+   "date": "2026-11-12",
+   "version": 11,
+   "decision": "A posé (SELL LIMIT 3997,60, 0,09 lot, SL 4042,30, TP 3923,39)",
+   "resume": "ordre réel vérifié dans MT5 ; conforme au plan (TP un peu plus bas, sous le plus bas du jour 3924,43)"
+  },
+  {
+   "date": "2026-11-13",
+   "version": 12,
+   "decision": "A annulé : SELL LIMIT 3997,60 retiré par l'utilisatrice (expiration du plan ce soir)",
+   "resume": "plus aucun ordre en attente sur la paire ; nouvelles analyses lundi"
+  },
+  {
+   "date": "2026-11-16",
+   "version": 13,
+   "decision": "fin de semaine : B expiré (armé seulement après expiration, clôture H4 3869 le 16/11 00h serveur)",
+   "resume": "prix 3862 ; plus bas de l'année 3870 cassé"
+  },
+  {
+   "date": "2026-11-21",
+   "version": 14,
+   "decision": "nouvelle analyse W1/D1 sur les clôtures du vendredi 20/11 (plans de la semaine du 23/11)",
+   "resume": "Chute de 9,3 % en une semaine, RSI H4 19 / D1 23 : vendre ici serait courir après le prix. Plan A = vendre un rebond vers 3 700 (statut en_attente, 0,02 lot). Entrée à 1,6 ATR au-dessus : peu de chance de déclenchement, c'est volontaire."
+  },
+  {
+   "date": "2026-11-23",
+   "version": 15,
+   "decision": "A en veille : remplacé par EURUSD A (choix de l'utilisatrice, règle 2)",
+   "resume": "prix 3 620, entrée 3 700 jamais posée ; aucun ordre or dans MT5"
+  },
+  {
+   "date": "2026-11-26",
+   "version": 16,
+   "decision": "A reste en veille (raison mise à jour : règle 2 levée, mais pas de nouvelle entrée jeudi-vendredi selon le rapport)",
+   "resume": "Clôture D1 25/11 3 581,03 (plus bas 3 426,49 après le PCE, sous le support 3 525,81 du rapport puis rachat) ; entrée 3 700 non atteinte (plus proche 3 689,53 lundi)."
+  },
+  {
+   "date": "2026-11-26",
+   "version": 17,
+   "decision": "A passe en_attente : l'utilisatrice choisit de le poser (0,01 lot, bouton 0,25 %), à retirer vendredi avant 20h30 Paris s'il n'est pas déclenché",
+   "resume": "Prix 3 558, entrée 3 700 à 1,26 ATR, chances ≈ 14 % avant vendredi soir. Règle 2 OK (2e dollar acheté, 130 $). Rapport : pas de nouvelle entrée jeudi-vendredi (désaccord signalé, décision de l'utilisatrice)."
+  },
+  {
+   "date": "2026-11-26",
+   "version": 18,
+   "decision": "A posé par l'utilisatrice (SELL LIMIT 0,01 lot @3 700, SL 3 830, TP 3 560, ticket 593378642)",
+   "resume": "vu dans MT5 : posé à 14h07 serveur, conforme ; risque ≈ 130 $ = 0,13 %"
+  },
+  {
+   "date": "2026-11-27",
+   "version": 19,
+   "decision": "A poursuit jusqu'à ce soir puis RETIRER avant 20h30 Paris s'il n'est pas déclenché (fin de semaine)",
+   "resume": "or +3,1 % ce matin, à 26 $ de l'entrée ; à retirer ce soir s'il n'est pas déclenché"
+  },
+  {
+   "date": "2026-11-29",
+   "version": 20,
+   "decision": "préparation du dimanche pour la semaine du 30/11 : plan A en_veille « À CONFIRMER LUNDI » + raison de veille",
+   "resume": "Baisse D1 4/4 (prix 3 654 < MM20 3 829 < MM50 4 017 < MM100 < MM200), W1 : -9 % la semaine du 16/11 puis plus bas 3 426 mercredi 25/11 et rebond à 3 654 (cassure ratée, clôture au-dessus de 3 502). RSI D1 38. Biais du rapport : vente sur rebond tant que 3 760 tient, conviction faible."
+  },
+  {
+   "date": "2026-11-30",
+   "version": 21,
+   "decision": "A reste en veille (règle 2)",
+   "resume": "prix 3 652, entrée 3 715 ; plus haut de la nuit 3 704"
+  },
+  {
+   "date": "2026-11-30",
+   "version": 22,
+   "decision": "A en veille ; désaccord de zone avec le rapport du 30/11 signalé",
+   "resume": "rapport : zone 3 750-3 800, invalidation 3 875"
+  },
+  {
+   "date": "2026-11-30",
+   "version": 23,
+   "decision": "A à poser (en_attente) : 2e achat de dollar à la place d'USDCAD, accord de l'utilisatrice",
+   "resume": "entrée 3 715 sous la zone du rapport (désaccord accepté)"
+  },
+  {
+   "date": "2026-11-30",
+   "version": 24,
+   "decision": "A posé par l'utilisatrice (SELL LIMIT 0,01 @3 715, ticket 595003236)",
+   "resume": "prix 3 657 ; risque 160 $ = 0,16 %"
+  },
+  {
+   "date": "2026-12-02",
+   "version": 25,
+   "decision": "A à reposer sur le nouveau compte (ordre perdu avec l'ancien, jamais déclenché)",
+   "resume": "prix 3 625 $"
+  },
+  {
+   "date": "2026-12-02",
+   "version": 26,
+   "decision": "A reposé par l'utilisatrice sur le nouveau compte (SELL LIMIT 0,01 @3 715, ticket 596735451)",
+   "resume": "conforme au plan"
+  },
+  {
+   "date": "2026-12-03",
+   "version": 27,
+   "decision": "A DÉCLENCHÉ : vente 0,01 @3 715,1 (ticket 596735451) ; risque_pct 0,25 fixé (plan d'avant la règle 0,5 % du 03/12 : niveaux et lot gardés jusqu'à la fin de validité)",
+   "resume": "règle entrées proches + 0,5 % validée par l'utilisatrice le 03/12"
+  },
+  {
+   "date": "2026-12-04",
+   "version": 28,
+   "decision": "A poursuit (position ouverte +74 $) : gardée avec SL 3 875 / TP 3 570 ; option fermer avant le week-end laissée à l'utilisatrice",
+   "resume": "décision du vendredi"
+  },
+  {
+   "date": "2026-12-04",
+   "version": 29,
+   "decision": "position gardée le week-end (choix de l'utilisatrice), SL 3 875 / TP 3 570 inchangés",
+   "resume": "réponse de l'utilisatrice au suivi du vendredi"
+  },
+  {
+   "date": "2026-12-06",
+   "version": 30,
+   "decision": "préparation du dimanche 06/12 : position gardée (−0,47 R), structure H4 CONTRAIRE signalée, aucun nouveau plan",
+   "resume": "prix 3 790, plus haut de la semaine 3 794 ; SL 3 875 à 85 $ ; rapport : zone de vente 3 750-3 800"
+  },
+  {
+   "date": "2026-12-07",
+   "version": 31,
+   "decision": "position gardée (décision à prendre par l'utilisatrice) : rapport du 07/12 contraire (« à couper ») + H4 haussier",
+   "resume": "SL 3 875 à 0,7 ATR, plus haut du jour 3 822,8"
+  },
+  {
+   "date": "2026-12-07",
+   "version": 32,
+   "decision": "position gardée jusqu'au SL ou au TP (décision de l'utilisatrice) ; point vendredi 11/12",
+   "resume": "surveillance rapport/MT5"
+  },
+  {
+   "date": "2026-12-08",
+   "version": 33,
+   "decision": "position gardée (décision du 07/12) ; TP recopié : 3 585,1 (TP réel dans MT5)",
+   "resume": "H4 toujours haussier (CONTRAIRE), D1 baissier ; point vendredi 11/12"
+  }
+ ]
+}

@@ -1,12 +1,12 @@
 {
- "created": "2026-12-08 11:05",
- "created_server_date": "2026-12-08",
+ "created": "2026-12-09 22:55",
+ "created_server_date": "2026-12-09",
  "valid_until": "2026-12-11",
- "version": 33,
+ "version": 34,
  "pip": 0.01,
  "timeframe": "D1",
  "pair": "XAUUSD",
- "bias": "D1 baissière (BOS le 16/11, hauts et creux descendants, prix 3 790 > MM20 3 745 mais < MM50 3 954 < MM200 4 336). W1 : rebond de 3 426 (25/11) à 3 790 (+3,7 % sur 5 j), vendredi clôture au plus haut de la semaine (3 794). H4 : CHoCH HAUSSIER le 03/12 (contraire au rapport), creux montants 3 570 → 3 630. Rapport du 30/11 : vente sur rejet H4 dans 3 750-3 800, stop 3 875, invalidation clôture H4 > 3 875, conviction faible. | 07/12 : rapport du 07/12 = or NEUTRE à HAUSSIER, conviction faible ; invalidation de l'achat sous 3 612,80.",
+ "bias": "D1 baissière (BOS le 16/11, hauts et creux descendants, prix 3 790 > MM20 3 745 mais < MM50 3 954 < MM200 4 336). W1 : rebond de 3 426 (25/11) à 3 790 (+3,7 % sur 5 j), vendredi clôture au plus haut de la semaine (3 794). H4 : CHoCH HAUSSIER le 03/12 (contraire au rapport), creux montants 3 570 → 3 630. Rapport du 30/11 : vente sur rejet H4 dans 3 750-3 800, stop 3 875, invalidation clôture H4 > 3 875, conviction faible. | 07/12 : rapport du 07/12 = or NEUTRE à HAUSSIER, conviction faible ; invalidation de l'achat sous 3 612,80. | 09/12 : vente or fermée (-107,68 $). H4 haussier (BOS 04/12), rejet de la chute post-Fed à 3 717,63 ; D1 baissier. Aucune position or.",
  "levels": {
   "pwh": 3794.09,
   "milieu_sem": 3682.34,
@@ -29,7 +29,7 @@
    ],
    "lot": 0.01,
    "lot_texte": "RÉEL : VENTE 0,01 lot @3 715,1 (ticket 596735451, Magic Panel), SL 3 875,0, TP 3 585,1 (TP recopié depuis MT5, au lieu de 3 570), risque 160 $ = 0,16 % ; gain au TP 130 $ = +0,81 R",
-   "condition_texte": "DÉCLENCHÉ jeudi 03/12 : VENTE 0,01 lot @3 715,1 (ticket 596735451), SL 3 875, TP 3 570, risque 160 $ = 0,16 %. 07/12 : le RAPPORT DU 07/12 ABANDONNE LA VENTE D'OR (biais NEUTRE à HAUSSIER, achat sur repli 3 680-3 700, « position à couper si encore ouverte ») ET la structure H4 est HAUSSIÈRE (BOS haussier le 04/12 20h au-dessus de 3 777,85). Plus haut lundi 3 822,8 = 52 $ du SL. Signalé : je ne la ferme jamais seul, à toi de décider (garder avec le SL 3 875 = perte max 160 $ = 0,16 %, ou fermer). Aucun nouveau plan sur l'or : un achat serait interdit par la règle 1 tant que la vente est ouverte. Ne pas rapprocher le SL. | 07/12 12h30 : DÉCISION DE L'UTILISATRICE : position GARDÉE jusqu'au SL (3 875) ou au TP (3 570) ; si aucun des deux n'est touché, on décide vendredi 11/12. Surveillée dans journal/_surveillance (rapport acheteur contre MT5 D1 vendeur).",
+   "condition_texte": "DÉCLENCHÉ jeudi 03/12 : VENTE 0,01 lot @3 715,1 (ticket 596735451), SL 3 875, TP 3 570, risque 160 $ = 0,16 %. 07/12 : le RAPPORT DU 07/12 ABANDONNE LA VENTE D'OR (biais NEUTRE à HAUSSIER, achat sur repli 3 680-3 700, « position à couper si encore ouverte ») ET la structure H4 est HAUSSIÈRE (BOS haussier le 04/12 20h au-dessus de 3 777,85). Plus haut lundi 3 822,8 = 52 $ du SL. Signalé : je ne la ferme jamais seul, à toi de décider (garder avec le SL 3 875 = perte max 160 $ = 0,16 %, ou fermer). Aucun nouveau plan sur l'or : un achat serait interdit par la règle 1 tant que la vente est ouverte. Ne pas rapprocher le SL. | 07/12 12h30 : DÉCISION DE L'UTILISATRICE : position GARDÉE jusqu'au SL (3 875) ou au TP (3 570) ; si aucun des deux n'est touché, on décide vendredi 11/12. Surveillée dans journal/_surveillance (rapport acheteur contre MT5 D1 vendeur). | 09/12 22h47 serveur : FERMÉE par l'utilisatrice sur ma recommandation (rapport contraire + H4 haussier + réaction à la Fed rejetée). Clôture 3 821,64 : -106,54 $ (+ commission -0,03, swap -1,11) = -107,68 $ = -0,11 % du compte (≈ -0,67 R). Elle avait été conseillée à 3 790 (-76 $) ; la fermeture a eu lieu après un pic à 3 821.",
    "condition": {
     "type": "none"
    },
@@ -38,7 +38,7 @@
     "type": "d1_close_above",
     "level": 3760.0
    },
-   "statut": "déclenché",
+   "statut": "terminé",
    "risque_pct": 0.25
   }
  ],
@@ -81,7 +81,7 @@
    "texte": "Ven. 11/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans. Bitcoin : retrait obligatoire (marché ouvert le week-end)."
   }
  ],
- "regles": "Vendre l'or = dollar acheté (1er pari USD, 160 $). Avec EURUSD A, le dollar est acheté 2 fois : le maximum (règle 2).",
+ "regles": "Plus aucune position or : un achat redevient possible (règle 1 levée) ; vente seulement après clôture H4 sous 3 630,41.",
  "journal": [
   {
    "date": "2026-11-05",
@@ -270,6 +270,12 @@
    "version": 33,
    "decision": "position gardée (décision du 07/12) ; TP recopié : 3 585,1 (TP réel dans MT5)",
    "resume": "H4 toujours haussier (CONTRAIRE), D1 baissier ; point vendredi 11/12"
+  },
+  {
+   "date": "2026-12-09",
+   "version": 34,
+   "decision": "vente or FERMÉE par l'utilisatrice sur recommandation (ticket 596735451) : -107,68 $ = -0,11 %",
+   "resume": "clôture 3 821,64 à 22h47 serveur ; rapport (neutre à haussier, « à couper »), H4 haussier, chute post-Fed rejetée (creux 3 717,63). Prochaine analyse : jeudi 10/12 après le CPI (14h30 Paris) : achat seulement sur repli 3 725-3 753 ou clôture H4 > 3 823 avec volume > moyenne ; vente seulement après clôture H4 < 3 630."
   }
  ]
 }

@@ -1,0 +1,6 @@
+{"serveur": "2026-12-10 00:47", "paire": "CADJPY", "plan": "POSITION", "action": "RIEN", "ticket": 599590408, "raison": "ACHAT 0.44 lot @ 112.649 SL 111.75 TP 113.95, résultat -9.29 USD (Magic Panel)"}
+{"serveur": "2026-12-10 01:16", "paire": "CADJPY", "plan": "POSITION", "action": "RIEN", "ticket": 599590408, "raison": "ACHAT 0.44 lot @ 112.649 SL 111.75 TP 113.95, résultat +15.57 USD (Magic Panel)"}
+{"serveur": "2026-12-10 11:02", "paire": "BTCUSD", "plan": "POSITION", "action": "RIEN", "ticket": 599589525, "raison": "VENTE 0.04 lot @ 49517.06 SL 54500.0 TP 41100.0, résultat +79.37 USD (Magic Panel)"}
+{"serveur": "2026-12-10 11:02", "paire": "CADJPY", "plan": "POSITION", "action": "RIEN", "ticket": 599590408, "raison": "ACHAT 0.44 lot @ 112.649 SL 111.75 TP 113.95, résultat -41.21 USD (Magic Panel)"}
+{"serveur": "2026-12-10 11:02", "paire": "EURCHF", "plan": "A", "statut_plan": "en_attente", "type": "BUY LIMIT", "entree": 0.9272, "sl": 0.9167, "tp": 0.933, "ticket": 601150603, "action": "RIEN", "raison": "plan déjà déclenché : position #601150603 ouverte @ 0.9272 (à passer en « déclenché » au prochain suivi)"}
+{"serveur": "2026-12-10 11:02", "paire": "EURCHF", "plan": "POSITION", "action": "RIEN", "ticket": 601150603, "raison": "ACHAT 0.4 lot @ 0.9272 SL 0.9167 TP 0.933, résultat +159.53 USD (Magic Panel)"}

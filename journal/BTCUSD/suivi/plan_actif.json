@@ -1,153 +1,169 @@
 {
- "created": "2026-12-08 11:05",
- "created_server_date": "2026-12-08",
- "valid_until": "2026-12-11",
- "version": 11,
- "pip": 1.0,
- "timeframe": "D1",
- "pair": "BTCUSD",
- "bias": "Effondrement : −25,8 % sur 5 jours. Jeudi 03/12 clôture 53 554 (sous 58 525, seuil du rapport), vendredi 47 998, samedi plus bas 40 822 et clôture 43 668, dimanche rebond à ≈ 46 650 (bougie en cours ignorée). Sous MM20 D1 58 887, MM50 69 922, MM20 W1 71 281. Prix réalisé 53 205 (« jamais cassé en clôture dans ce cycle » selon le rapport) cassé jeudi. H4 : BOS baissier le 04/12, correction de 45 % (40 822 → 47 286). Rapport du 30/11 : biais défensif sous 64 600, sous 58 525 Galaxy cite 48 500 puis 28 200. | 07/12 : rapport du 07/12 = capitulation, biais BAISSIER sous 52 000 $ (prix réalisé cassé pour la 1re fois depuis 2023), rebond de survente.",
- "levels": {
-  "pwh": 61474.31,
-  "milieu_sem": 54469.63,
-  "pwl": 47464.95,
-  "dernier_sommet_H4": 55029.16,
-  "plus_bas_samedi": 40822.48,
-  "prix_realise": 53205.0,
-  "atr_d1": 3717.66
- },
- "plans": [
-  {
-   "id": "A",
-   "nom": "Vente du rebond dans la résistance 48 000-50 000 $ (49 500), sous le prix réalisé 52 000 $ — rapport du 07/12",
-   "side": "sell",
-   "type": "limit",
-   "entry": 49500.0,
-   "sl": 54500.0,
-   "tp": [
-    41100.0
-   ],
-   "lot": 0.04,
-   "risque_pct": 0.25,
-   "lot_texte": "RÉEL : SELL LIMIT 0,04 lot @49 500, SL 54 500, TP 41 100 (ticket 599589525, Magic Panel) = 0,20 % (≈ 200 $) ; SL recopié 54 500 (5 000 $ = 1,32 ATR) au lieu de 55 400, TP recopié 41 100 (+8 400 $ = +1,68 R) ; attention : SL 529 $ SOUS le dernier sommet H4 55 029 (invalidation structurelle) ; 2e pari « dollar acheté » avec la vente d'or (règle 2)",
-   "condition_texte": "POSÉ par l'utilisatrice le 07/12 (SELL LIMIT 0,04 @49 500, ticket 599589525), pas encore déclenché (plus haut depuis le plan 48 727, 773 $ sous l'entrée). Structure H4 CONCORDANTE EN CORRECTION (56 %). NE PAS vendre au marché. Retrait OBLIGATOIRE vendredi 11/12 avant 20h30 Paris s'il n'est pas déclenché (marché ouvert le week-end).",
-   "invalidation_texte": "clôture D1 au-dessus de 52 000 (prix réalisé, rapport) avant déclenchement",
-   "invalidation": {
-    "type": "d1_close_above",
-    "level": 52000.0
-   },
-   "statut": "en_attente",
-   "condition": {
-    "type": "none"
-   }
-  }
- ],
- "positions_suivies": [],
- "evenements": [
-  {
-   "quand_serveur": "2026-12-08 01:50",
-   "texte": "Mar. 08/12 00h50 Paris (01h50 serveur) : PIB japonais T3 (moyen)."
+  "created": "2026-12-10 11:05",
+  "created_server_date": "2026-12-10",
+  "valid_until": "2026-12-11",
+  "version": 12,
+  "pip": 1.0,
+  "timeframe": "D1",
+  "pair": "BTCUSD",
+  "bias": "Effondrement : −25,8 % sur 5 jours. Jeudi 03/12 clôture 53 554 (sous 58 525, seuil du rapport), vendredi 47 998, samedi plus bas 40 822 et clôture 43 668, dimanche rebond à ≈ 46 650 (bougie en cours ignorée). Sous MM20 D1 58 887, MM50 69 922, MM20 W1 71 281. Prix réalisé 53 205 (« jamais cassé en clôture dans ce cycle » selon le rapport) cassé jeudi. H4 : BOS baissier le 04/12, correction de 45 % (40 822 → 47 286). Rapport du 30/11 : biais défensif sous 64 600, sous 58 525 Galaxy cite 48 500 puis 28 200. | 07/12 : rapport du 07/12 = capitulation, biais BAISSIER sous 52 000 $ (prix réalisé cassé pour la 1re fois depuis 2023), rebond de survente.",
+  "levels": {
+    "pwh": 61474.31,
+    "milieu_sem": 54469.63,
+    "pwl": 47464.95,
+    "dernier_sommet_H4": 55029.16,
+    "plus_bas_samedi": 40822.48,
+    "prix_realise": 53205.0,
+    "atr_d1": 3717.66
   },
-  {
-   "quand_serveur": "2026-12-08 05:30",
-   "texte": "Mar. 08/12 04h30 Paris (05h30 serveur) : décision RBA (statu quo 99,6 %), conférence de Bullock 05h30 Paris. FORT pour l'AUD (courts AUD extrêmes : rachat brutal possible si la RBA surprend)."
-  },
-  {
-   "quand_serveur": "2026-12-09 03:00",
-   "texte": "Mer. 09/12 02h00 Paris (03h00 serveur) : décision RBNZ (hausse à 3,00 % à 88 %)."
-  },
-  {
-   "quand_serveur": "2026-12-09 16:45",
-   "texte": "Mer. 09/12 15h45 Paris (16h45 serveur) : décision Banque du Canada (hausse à 2,75 % ≈ 92-95 %), conférence 16h30. TRÈS FORT pour le CAD. Si la BoC ne monte pas, le rapport coupe tous les achats de CAD."
-  },
-  {
-   "quand_serveur": "2026-12-09 21:00",
-   "texte": "Mer. 09/12 20h00 Paris (21h00 serveur) : Fed (hausse 25 pb ≈ 95 %), projections 2027, conférence de Warsh 20h30. Aucun nouvel ordre de 15h45 à 21h00 Paris (rapport) ; règle 7 : rien de 19h à 20h."
-  },
-  {
-   "quand_serveur": "2026-12-10 10:30",
-   "texte": "Jeu. 10/12 09h30 Paris (10h30 serveur) : décision BNS (0 %, hausse 17 %). FORT pour le CHF."
-  },
-  {
-   "quand_serveur": "2026-12-10 15:30",
-   "texte": "Jeu. 10/12 14h30 Paris (15h30 serveur) : inflation US (CPI) + inscriptions au chômage. TRÈS FORT pour le dollar et l'or."
-  },
-  {
-   "quand_serveur": "2026-12-11 09:00",
-   "texte": "Ven. 11/12 08h00 Paris (09h00 serveur) : PIB britannique ; 14h30 Paris ventes au détail US ; échéance du financement de l'État fédéral US."
-  },
-  {
-   "quand_serveur": "2026-12-11 21:30",
-   "texte": "Ven. 11/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans. Bitcoin : retrait obligatoire (marché ouvert le week-end)."
-  }
- ],
- "regles": "Vendre le bitcoin = dollar acheté (2e pari USD avec la vente d'or : 0,25 %, le maximum de la règle 2).",
- "journal": [
-  {
-   "date": "2026-11-23",
-   "version": 1,
-   "decision": "première analyse D1 du bitcoin (demandée le 23/11) : A et B en veille (règle 2, 3e dollar acheté)",
-   "resume": "Chute de 21 % en 20 jours (81 187 → 57 735 $), sous toutes les moyennes D1 et sous la MM200 hebdomadaire (68 012 $), RSI D1 26 : tendance baissière mais très étirée. Le rapport du 23/11 est défensif sous 68 000 $ (résistance 66 000-68 000 $). On vend un REBOND vers 64 500 $ (POC de la semaine passée), jamais au marché. Plans A et B EN VEILLE : vendre le bitcoin = 3e dollar acheté (USDCAD + EURUSD déjà posés), interdit par la règle 2."
-  },
-  {
-   "date": "2026-11-26",
-   "version": 2,
-   "decision": "A et B restent en veille (raison mise à jour : règle 2 levée, mais pas de nouvelle entrée jeudi-vendredi et retrait vendredi 20h30)",
-   "resume": "Clôture D1 25/11 60 250 $ (plus bas 57 261,81 $ mercredi, sous le PWL 57 735 mais clôture au-dessus) ; prix ≈ 60 870 $ sous le seuil 62 000 $ du rapport = risk-off renforcé."
-  },
-  {
-   "date": "2026-11-29",
-   "version": 3,
-   "decision": "préparation du dimanche pour la semaine du 30/11 : plan A en_veille « À CONFIRMER LUNDI » + raison de veille",
-   "resume": "Baisse D1 3/4 (clôture samedi 59 247 $ < MM20 64 377 < MM50 73 835 ; MM200 D1 71 741), RSI D1 26 : très étiré. Plus bas 57 262 $ mercredi (cassure du plancher de 57 735 ratée, clôture 60 250). Sous 62 000 $ = « risk-off renforcé » selon le rapport. Bougie de dimanche en cours ignorée (prix ≈ 59 900 "
-  },
-  {
-   "date": "2026-11-30",
-   "version": 4,
-   "decision": "A reste en veille (règle 2)",
-   "resume": "prix 59 290 $, sous 62 000 $ (baromètre risk-off)"
-  },
-  {
-   "date": "2026-11-30",
-   "version": 5,
-   "decision": "A en veille ; même sens que le rapport du 30/11 (seuils 58 525 / 64 600)",
-   "resume": "prix 59 400"
-  },
-  {
-   "date": "2026-12-03",
-   "version": 6,
-   "decision": "A annulé : TP1 58 000 dépassé sans nous, entrée 6 870 $ plus haut",
-   "resume": "BTC 55 930 $ (plus bas 55 835), sous le signal 58 525 $ du rapport en séance (clôture D1 ce soir à confirmer)"
-  },
-  {
-   "date": "2026-12-04",
-   "version": 7,
-   "decision": "plan d'AVANCE de la semaine du 07/12 écrit le vendredi 04/12 (rapport USD exceptionnel NFP) : statut en_veille, À CONFIRMER LUNDI",
-   "resume": "Vente du rebond vers 53 000 $ (sous le dernier sommet H4 54 331) ; entrée 53000.0, SL 56850.0, lot 0.06"
-  },
-  {
-   "date": "2026-12-06",
-   "version": 8,
-   "decision": "préparation du dimanche 06/12 pour la semaine du 07/12 : plan A en_veille « À CONFIRMER LUNDI »",
-   "resume": "Vente du rebond sous l'ancien plus bas de vendredi (47 700) ; LIMIT sell entrée 47700.0, SL 55400.0, TP [41300.0, 38000.0], lot 0.03 (0.23 %) ; EN VEILLE : règle 2 (3e dollar acheté) + rapport gain/risque faible (0,83 R au TP1)."
-  },
-  {
-   "date": "2026-12-07",
-   "version": 9,
-   "decision": "A MODIFIÉ + CONFIRMÉ (en_attente) : SELL LIMIT 49 500 / SL 55 400 / TP 42 700-41 100, 0,04 lot = 0,25 %",
-   "resume": "entrée 47 700 dépassée (prix 48 400) → 49 500 dans la résistance 48-50k du rapport ; invalidation 52 000"
-  },
-  {
-   "date": "2026-12-07",
-   "version": 10,
-   "decision": "A choisi par l'utilisatrice (accord rapport + MT5 : 4/5) : à poser",
-   "resume": "combinaison AUDCAD + bitcoin + CADJPY"
-  },
-  {
-   "date": "2026-12-08",
-   "version": 11,
-   "decision": "A poursuit (SELL LIMIT posé, non déclenché) ; SL recopié : 54 500, TP recopié : 41 100 (valeurs choisies dans MT5)",
-   "resume": "robot : fausse alerte REPOSER corrigée par recopie ; SL réel sous le sommet H4 55 029 signalé, décision à l'utilisatrice"
-  }
- ]
+  "plans": [
+    {
+      "id": "A",
+      "nom": "Vente du rebond dans la résistance 48 000-50 000 $ (49 500), sous le prix réalisé 52 000 $ — rapport du 07/12",
+      "side": "sell",
+      "type": "limit",
+      "entry": 49500.0,
+      "sl": 54500.0,
+      "tp": [
+        41100.0
+      ],
+      "lot": 0.04,
+      "risque_pct": 0.25,
+      "lot_texte": "RÉEL : SELL LIMIT 0,04 lot @49 500, SL 54 500, TP 41 100 (ticket 599589525, Magic Panel) = 0,20 % (≈ 200 $) ; SL recopié 54 500 (5 000 $ = 1,32 ATR) au lieu de 55 400, TP recopié 41 100 (+8 400 $ = +1,68 R) ; attention : SL 529 $ SOUS le dernier sommet H4 55 029 (invalidation structurelle) ; 2e pari « dollar acheté » avec la vente d'or (règle 2)",
+      "condition_texte": "DÉCLENCHÉ mercredi 09/12 14h42 serveur (13h42 Paris) : VENTE 0,04 lot @49 517,06, SL 54 500, TP 41 100, risque ≈ 199 $ = 0,2 %. Clôture D1 du 09/12 : 49 924 (sous 52 000, prix réalisé : biais du rapport intact). Structure H4 baissière (BOS 04/12), correction de 72 % (plus haut 51 056). Marché ouvert le week-end : décider vendredi avant 20h30 Paris si la position reste ouverte (swap ≈ 2 $/nuit, triple le vendredi). Ne pas rapprocher le SL (il est 529 $ sous le dernier sommet H4 55 029).",
+      "invalidation_texte": "position ouverte : le SL 54 500 fait le travail ; à signaler si clôture D1 au-dessus de 52 000 (prix réalisé, rapport)",
+      "invalidation": {
+        "type": "d1_close_above",
+        "level": 52000.0
+      },
+      "statut": "déclenché",
+      "condition": {
+        "type": "none"
+      }
+    }
+  ],
+  "positions_suivies": [
+    {
+      "ticket": 599589525,
+      "side": "sell",
+      "lot": 0.04,
+      "entry": 49517.06,
+      "sl": 54500.0,
+      "tp": 41100.0,
+      "ouverte": "2026-12-09 14:42"
+    }
+  ],
+  "evenements": [
+    {
+      "quand_serveur": "2026-12-08 01:50",
+      "texte": "Mar. 08/12 00h50 Paris (01h50 serveur) : PIB japonais T3 (moyen)."
+    },
+    {
+      "quand_serveur": "2026-12-08 05:30",
+      "texte": "Mar. 08/12 04h30 Paris (05h30 serveur) : décision RBA (statu quo 99,6 %), conférence de Bullock 05h30 Paris. FORT pour l'AUD (courts AUD extrêmes : rachat brutal possible si la RBA surprend)."
+    },
+    {
+      "quand_serveur": "2026-12-09 03:00",
+      "texte": "Mer. 09/12 02h00 Paris (03h00 serveur) : décision RBNZ (hausse à 3,00 % à 88 %)."
+    },
+    {
+      "quand_serveur": "2026-12-09 16:45",
+      "texte": "Mer. 09/12 15h45 Paris (16h45 serveur) : décision Banque du Canada (hausse à 2,75 % ≈ 92-95 %), conférence 16h30. TRÈS FORT pour le CAD. Si la BoC ne monte pas, le rapport coupe tous les achats de CAD."
+    },
+    {
+      "quand_serveur": "2026-12-09 21:00",
+      "texte": "Mer. 09/12 20h00 Paris (21h00 serveur) : Fed (hausse 25 pb ≈ 95 %), projections 2027, conférence de Warsh 20h30. Aucun nouvel ordre de 15h45 à 21h00 Paris (rapport) ; règle 7 : rien de 19h à 20h."
+    },
+    {
+      "quand_serveur": "2026-12-10 10:30",
+      "texte": "Jeu. 10/12 09h30 Paris (10h30 serveur) : décision BNS (0 %, hausse 17 %). FORT pour le CHF."
+    },
+    {
+      "quand_serveur": "2026-12-10 15:30",
+      "texte": "Jeu. 10/12 14h30 Paris (15h30 serveur) : inflation US (CPI) + inscriptions au chômage. TRÈS FORT pour le dollar et l'or."
+    },
+    {
+      "quand_serveur": "2026-12-11 09:00",
+      "texte": "Ven. 11/12 08h00 Paris (09h00 serveur) : PIB britannique ; 14h30 Paris ventes au détail US ; échéance du financement de l'État fédéral US."
+    },
+    {
+      "quand_serveur": "2026-12-11 21:30",
+      "texte": "Ven. 11/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans. Bitcoin : retrait obligatoire (marché ouvert le week-end)."
+    }
+  ],
+  "regles": "Vendre le bitcoin = dollar acheté (2e pari USD avec la vente d'or : 0,25 %, le maximum de la règle 2).",
+  "journal": [
+    {
+      "date": "2026-11-23",
+      "version": 1,
+      "decision": "première analyse D1 du bitcoin (demandée le 23/11) : A et B en veille (règle 2, 3e dollar acheté)",
+      "resume": "Chute de 21 % en 20 jours (81 187 → 57 735 $), sous toutes les moyennes D1 et sous la MM200 hebdomadaire (68 012 $), RSI D1 26 : tendance baissière mais très étirée. Le rapport du 23/11 est défensif sous 68 000 $ (résistance 66 000-68 000 $). On vend un REBOND vers 64 500 $ (POC de la semaine passée), jamais au marché. Plans A et B EN VEILLE : vendre le bitcoin = 3e dollar acheté (USDCAD + EURUSD déjà posés), interdit par la règle 2."
+    },
+    {
+      "date": "2026-11-26",
+      "version": 2,
+      "decision": "A et B restent en veille (raison mise à jour : règle 2 levée, mais pas de nouvelle entrée jeudi-vendredi et retrait vendredi 20h30)",
+      "resume": "Clôture D1 25/11 60 250 $ (plus bas 57 261,81 $ mercredi, sous le PWL 57 735 mais clôture au-dessus) ; prix ≈ 60 870 $ sous le seuil 62 000 $ du rapport = risk-off renforcé."
+    },
+    {
+      "date": "2026-11-29",
+      "version": 3,
+      "decision": "préparation du dimanche pour la semaine du 30/11 : plan A en_veille « À CONFIRMER LUNDI » + raison de veille",
+      "resume": "Baisse D1 3/4 (clôture samedi 59 247 $ < MM20 64 377 < MM50 73 835 ; MM200 D1 71 741), RSI D1 26 : très étiré. Plus bas 57 262 $ mercredi (cassure du plancher de 57 735 ratée, clôture 60 250). Sous 62 000 $ = « risk-off renforcé » selon le rapport. Bougie de dimanche en cours ignorée (prix ≈ 59 900 "
+    },
+    {
+      "date": "2026-11-30",
+      "version": 4,
+      "decision": "A reste en veille (règle 2)",
+      "resume": "prix 59 290 $, sous 62 000 $ (baromètre risk-off)"
+    },
+    {
+      "date": "2026-11-30",
+      "version": 5,
+      "decision": "A en veille ; même sens que le rapport du 30/11 (seuils 58 525 / 64 600)",
+      "resume": "prix 59 400"
+    },
+    {
+      "date": "2026-12-03",
+      "version": 6,
+      "decision": "A annulé : TP1 58 000 dépassé sans nous, entrée 6 870 $ plus haut",
+      "resume": "BTC 55 930 $ (plus bas 55 835), sous le signal 58 525 $ du rapport en séance (clôture D1 ce soir à confirmer)"
+    },
+    {
+      "date": "2026-12-04",
+      "version": 7,
+      "decision": "plan d'AVANCE de la semaine du 07/12 écrit le vendredi 04/12 (rapport USD exceptionnel NFP) : statut en_veille, À CONFIRMER LUNDI",
+      "resume": "Vente du rebond vers 53 000 $ (sous le dernier sommet H4 54 331) ; entrée 53000.0, SL 56850.0, lot 0.06"
+    },
+    {
+      "date": "2026-12-06",
+      "version": 8,
+      "decision": "préparation du dimanche 06/12 pour la semaine du 07/12 : plan A en_veille « À CONFIRMER LUNDI »",
+      "resume": "Vente du rebond sous l'ancien plus bas de vendredi (47 700) ; LIMIT sell entrée 47700.0, SL 55400.0, TP [41300.0, 38000.0], lot 0.03 (0.23 %) ; EN VEILLE : règle 2 (3e dollar acheté) + rapport gain/risque faible (0,83 R au TP1)."
+    },
+    {
+      "date": "2026-12-07",
+      "version": 9,
+      "decision": "A MODIFIÉ + CONFIRMÉ (en_attente) : SELL LIMIT 49 500 / SL 55 400 / TP 42 700-41 100, 0,04 lot = 0,25 %",
+      "resume": "entrée 47 700 dépassée (prix 48 400) → 49 500 dans la résistance 48-50k du rapport ; invalidation 52 000"
+    },
+    {
+      "date": "2026-12-07",
+      "version": 10,
+      "decision": "A choisi par l'utilisatrice (accord rapport + MT5 : 4/5) : à poser",
+      "resume": "combinaison AUDCAD + bitcoin + CADJPY"
+    },
+    {
+      "date": "2026-12-08",
+      "version": 11,
+      "decision": "A poursuit (SELL LIMIT posé, non déclenché) ; SL recopié : 54 500, TP recopié : 41 100 (valeurs choisies dans MT5)",
+      "resume": "robot : fausse alerte REPOSER corrigée par recopie ; SL réel sous le sommet H4 55 029 signalé, décision à l'utilisatrice"
+    },
+    {
+      "date": "2026-12-10",
+      "version": 12,
+      "decision": "A DÉCLENCHÉ : vente 0,04 @49 517 mer. 09/12 14:42 serveur (ticket 599589525)",
+      "resume": "statut passé en déclenché ; clôture D1 09/12 49 924 < 52 000"
+    }
+  ]
 }

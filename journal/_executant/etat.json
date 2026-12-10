@@ -1,9 +1,12 @@
 {
- "AUDCAD|A|599580245": "RIEN|ordre déjà posé, conforme au plan",
+ "AUDCAD|A|599580245": "RIEN|plan déjà déclenché : position # ouverte @ . (à passer en « déclenché » au prochain suivi)",
+ "AUDCAD|POSITION|599580245": "RIEN|VENTE . lot @ . SL . TP ., résultat -. USD (Magic Panel)",
  "AUDUSD|A|": "RIEN|plan « en_veille » (décision humaine)",
- "BTCUSD|A|599589525": "RIEN|ordre déjà posé, conforme au plan",
- "CADJPY|POSITION|599590408": "RIEN|ACHAT . lot @ . SL . TP ., résultat +. USD (Magic Panel)",
+ "BTCUSD|A|599589525": "RIEN|plan déjà déclenché : position # ouverte @ . (à passer en « déclenché » au prochain suivi)",
+ "BTCUSD|POSITION|599589525": "RIEN|VENTE . lot @ . SL . TP ., résultat +. USD (Magic Panel)",
+ "CADJPY|POSITION|599590408": "RIEN|ACHAT . lot @ . SL . TP ., résultat -. USD (Magic Panel)",
+ "EURCHF|A|601150603": "RIEN|plan déjà déclenché : position # ouverte @ . (à passer en « déclenché » au prochain suivi)",
+ "EURCHF|POSITION|601150603": "RIEN|ACHAT . lot @ . SL . TP ., résultat +. USD (Magic Panel)",
  "EURUSD|A|": "RIEN|plan « en_veille » (décision humaine)",
- "GBPUSD|A|": "RIEN|plan « en_veille » (décision humaine)",
- "XAUUSD|POSITION|596735451": "RIEN|VENTE . lot @ . SL . TP ., résultat -. USD (Magic Panel)"
+ "GBPUSD|A|": "RIEN|plan « en_veille » (décision humaine)"
 }
