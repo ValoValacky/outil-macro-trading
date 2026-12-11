@@ -94,6 +94,29 @@ def test_reposer_cas_gbpnzd():
     assert e and not rep
 
 
+def test_tp2_du_plan_accepte():
+    # bilan du 11/12 : AUDCAD posé au TP2 0,9265 (plan TP1 0,9325 / TP2 0,9265) -> conforme
+    assert r.ecarts_ordre(0.71, 0.71, 0.01, 0.9505, 0.9505, 0.9265, [0.9325, 0.9265], 0.0002) == ([], False)
+    # CADJPY TP2 113,95
+    assert r.ecarts_ordre(0.44, 0.44, 0.01, 111.75, 111.75, 113.95, [113.60, 113.95], 0.02) == ([], False)
+    # TP hors de la liste -> toujours un écart à reposer
+    e, rep = r.ecarts_ordre(0.44, 0.44, 0.01, 111.75, 111.75, 114.50, [113.60, 113.95], 0.02)
+    assert rep and "113.6 ou 113.95" in e[0]
+    # BTCUSD : SL 54 500 au lieu de 55 400 -> toujours signalé (vrai écart utile)
+    assert r.ecarts_ordre(0.04, 0.04, 0.01, 54500, 55400, 41100, [42700, 41100], 2.0)[1]
+
+
+def test_ordre_recent():
+    import datetime as dt
+    from types import SimpleNamespace as NS
+    now = dt.datetime(2026, 12, 9, 12, 47)
+    pose = int((now - dt.timedelta(minutes=10) - dt.datetime(1970, 1, 1)).total_seconds())
+    vieux = int((now - dt.timedelta(minutes=90) - dt.datetime(1970, 1, 1)).total_seconds())
+    assert r.ordre_recent(NS(time_setup=pose), now)          # EURCHF 09/12 : posé 10 min avant -> pas d'alerte
+    assert not r.ordre_recent(NS(time_setup=vieux), now)     # NZDJPY / CADJPY : toujours signalés après 1 h
+    assert not r.ordre_recent(NS(time_setup=0), now)
+
+
 def test_garde_jour():
     assert r.garde_jour(0) == "ok"
     assert r.garde_jour(1199) == "ok"

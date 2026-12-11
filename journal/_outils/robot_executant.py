@@ -68,6 +68,7 @@ SEUIL_JOUR = 3000                      # perte du jour : seuil du garde-fou (60 
 ALERTE_JOUR = 0.40                     # à 40 % du seuil : plus de nouvel ordre
 VENDREDI_STOP_H = 20                   # vendredi, heure serveur : plus de nouvel ordre après
 AUTORISATION = "autorisation.json"
+DELAI_RECOPIE_MIN = 60                 # ordre posé à la main : 60 min pour que le suivi recopie le plan avant toute alerte
 
 
 # ----------------------------------------------------------------------------- fonctions pures (testées)
@@ -171,9 +172,11 @@ def juge_sl(dist: float, atr_d1: float | None) -> tuple[str, float | None]:
 
 
 def ecarts_ordre(lot_ordre: float, lot_plan: float, step: float, sl_ordre: float, sl_plan: float,
-                 tp_ordre: float, tp_plan: float | None, tol_prix: float) -> tuple[list[str], bool]:
+                 tp_ordre: float, tp_plan, tol_prix: float) -> tuple[list[str], bool]:
     """Écarts entre un ordre posé et son plan. Renvoie (liste, faut_reposer). On repose si le lot dépasse le plan
-    (risque trop gros) ou si le SL/TP diffère ; un lot plus petit est seulement signalé."""
+    (risque trop gros) ou si le SL/TP diffère ; un lot plus petit est seulement noté (sans alerte, corrigé le 11/12).
+    tp_plan : un prix ou la LISTE des TP du plan. Défaut corrigé le 11/12/2026 (bilan du stagiaire) : le robot ne
+    connaissait que le TP1 ; un ordre posé au TP2 du plan (AUDCAD 0,9265, CADJPY 113,95, EURUSD 1,0865) est conforme."""
     e, reposer = [], False
     if lot_ordre > lot_plan + step + 1e-9:
         e.append(f"lot {lot_ordre} au lieu de {lot_plan} (risque trop gros)"); reposer = True
@@ -181,9 +184,17 @@ def ecarts_ordre(lot_ordre: float, lot_plan: float, step: float, sl_ordre: float
         e.append(f"lot {lot_ordre} au lieu de {lot_plan} (risque plus petit que prévu)")
     if abs(sl_ordre - sl_plan) > tol_prix:
         e.append(f"SL {sl_ordre} au lieu de {sl_plan}"); reposer = True
-    if tp_plan and abs(tp_ordre - tp_plan) > tol_prix:
-        e.append(f"TP {tp_ordre} au lieu de {tp_plan}"); reposer = True
+    tps = [t for t in (tp_plan if isinstance(tp_plan, (list, tuple)) else [tp_plan]) if t]
+    if tps and not any(abs(tp_ordre - t) <= tol_prix for t in tps):
+        e.append(f"TP {tp_ordre} au lieu de {' ou '.join(str(t) for t in tps)}"); reposer = True
     return e, reposer
+
+
+def ordre_recent(o, srv_now: dt.datetime, minutes: int = DELAI_RECOPIE_MIN) -> bool:
+    """Défaut corrigé le 11/12/2026 (bilan du stagiaire, EURCHF 09/12) : un ordre posé à la main il y a moins d'une
+    heure n'est pas encore recopié dans plan_actif.json par le suivi -> pas d'alerte pendant ce délai."""
+    t = getattr(o, "time_setup", 0) or 0
+    return bool(t) and srv_now - dt.datetime.utcfromtimestamp(int(t)) < dt.timedelta(minutes=minutes)
 
 
 def garde_jour(perte: float | None) -> str:
@@ -327,6 +338,8 @@ def decider(mt5, cd, plan: dict, p: dict, ctx: dict) -> dict:
     statut = p.get("statut")
     if statut not in STATUTS_POSABLES:          # en_veille et autres : décision humaine
         if ordre:
+            if ordre_recent(ordre, ctx["srv_now"]):
+                return {**d, "action": "RIEN", "raison": f"ordre posé il y a moins de {DELAI_RECOPIE_MIN} min, plan encore « {statut} » : à recopier au suivi"}
             return {**d, "action": "SIGNALER", "raison": f"un ordre est posé alors que le plan est « {statut} »"}
         if cond_ok and p.get("condition", {}).get("type", "none") != "none":
             ok, txt = cote_ok(side, typ, entry, tick.bid, tick.ask)
@@ -357,15 +370,17 @@ def decider(mt5, cd, plan: dict, p: dict, ctx: dict) -> dict:
     if ordre:                                   # déjà posé : on contrôle, et on repose si le risque a dérivé
         if lot <= 0:                            # défaut corrigé le 02/12 : lot du plan incalculable -> jamais « reposer à 0 lot »
             return {**d, "action": "SIGNALER", "raison": "ordre posé mais lot du plan incalculable (symbole, SL ou calcul de profit indisponible) : rien à reposer, vérifier à la main"}
-        ecarts, reposer = ecarts_ordre(ordre.volume_current, lot, info.volume_step, ordre.sl, sl, ordre.tp, tp1,
+        ecarts, reposer = ecarts_ordre(ordre.volume_current, lot, info.volume_step, ordre.sl, sl, ordre.tp, tps,
                                        2 * info.point * 10)
         r_reel = ordre.volume_current * perte_par_lot(mt5, sym, side, entry, ordre.sl or sl)
         d["risque_reel_pct"] = round(r_reel / ctx["equite"] * 100, 2) if ctx["equite"] else None
         if not ecarts:
             return {**d, "action": "RIEN", "raison": "ordre déjà posé, conforme au plan"}
         txt_e = " ; ".join(ecarts) + f" | risque réel {d['risque_reel_pct']} %"
-        if not reposer:
-            return {**d, "action": "SIGNALER", "raison": "ordre posé, écart : " + txt_e}
+        if not reposer:                         # seulement un lot plus petit : risque moindre, noté sans alerte (11/12)
+            return {**d, "action": "RIEN", "raison": "ordre posé, conforme sauf : " + txt_e}
+        if ordre_recent(ordre, ctx["srv_now"]):
+            return {**d, "action": "RIEN", "raison": f"ordre posé il y a moins de {DELAI_RECOPIE_MIN} min, écart : {txt_e} : à recopier ou corriger au suivi"}
         ok, txt = cote_ok(side, typ, entry, tick.bid, tick.ask)
         if not ok:
             return {**d, "action": "SIGNALER", "raison": f"ordre posé, écart : {txt_e} ; à reposer mais {txt} : le garder ou le retirer (humain)"}
@@ -543,6 +558,10 @@ def main():
                     decisions.append({"paire": plan.get("pair"), "plan": p.get("id"), "action": "SIGNALER", "raison": f"erreur : {exc}"})
         for o in ctx["ordres"]:
             if o.ticket not in ctx["ordres_rattaches"]:
+                if ordre_recent(o, srv_now):
+                    decisions.append({"paire": o.symbol, "plan": "HORS PLAN", "action": "RIEN", "ticket": o.ticket,
+                                      "raison": f"{NOM_TYPE.get(o.type, o.type)} {o.volume_current} lot @ {o.price_open} posé il y a moins de {DELAI_RECOPIE_MIN} min : alerte dans 1 h si aucun plan ne le reprend"})
+                    continue
                 qui = cd.QUI.get(o.magic, f"magic {o.magic}")
                 decisions.append({"paire": o.symbol, "plan": "HORS PLAN", "action": "SIGNALER", "ticket": o.ticket,
                                   "raison": f"{NOM_TYPE.get(o.type, o.type)} {o.volume_current} lot @ {o.price_open} (SL {o.sl}, TP {o.tp}) posé par {qui} : aucun plan actif ne correspond"})
