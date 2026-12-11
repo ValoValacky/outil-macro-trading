@@ -159,6 +159,19 @@ def analyse(sym, biais, digits):
     der_h = hs[-1][2] if hs else None; der_b = bs[-1][2] if bs else None
     lignes.insert(0, f"{sym} : dernière clôture H4 {fmt(prix, digits)} | ATR D1 {fmt(a, digits)}")
     # zone d'entrée proche (règle du 03/12) + repère structurel
+    # RÈGLE MT5 PRIORITAIRE (11/12/2026) : si H4 ET D1 cassent dans le même sens, contre le rapport
+    # (ou rapport « à éviter »), on suit MT5 : SELL/BUY LIMIT possible à 0,25 % seulement.
+    sens4 = 1 if tend4.startswith("HAUSS") else -1 if tend4.startswith("BAISS") else 0
+    tend1 = res["D1"][0]
+    sens1 = 1 if tend1.startswith("HAUSS") else -1 if tend1.startswith("BAISS") else 0
+    aligne = sens4 != 0 and sens4 == sens1
+    sens_rap = 1 if biais == "achat" else -1 if biais == "vente" else 0
+    mt5_prio = biais in ("achat", "vente", "eviter") and aligne and sens4 != sens_rap
+    biais_rap = biais
+    if biais == "eviter" and not aligne:
+        lignes.append("  Rapport « à éviter » et H4/D1 pas d'accord entre eux -> PAS DE TRADE (règle MT5 prioritaire non remplie)")
+    if mt5_prio:
+        biais = "achat" if sens4 > 0 else "vente"
     if biais in ("achat", "vente"):
         if biais == "achat":
             z1, z2 = prix - 0.5 * a, prix - 0.25 * a
@@ -169,13 +182,20 @@ def analyse(sym, biais, digits):
             inval = der_h
             ok_t = tend4.startswith("BAISS")
         jambe = res["H4"][4]
-        if ok_t and jambe == "correction":
+        if mt5_prio:
+            rap = "« à éviter »" if biais_rap == "eviter" else biais_rap.upper()
+            etat = (f"H4 en correction ({jambe_pct:.0f} % de la dernière jambe) : zone logique pour un ordre LIMIT" if jambe == "correction"
+                    else "H4 en impulsion : entrée LIMIT proche seulement, pas au marché")
+            verdict = (f"MT5 PRIORITAIRE ({biais.upper()}) : rapport {rap} mais H4 ET D1 cassés dans le même sens ({biais}) : "
+                       f"{'BUY' if biais == 'achat' else 'SELL'} LIMIT possible, risque 0,25 % seulement, trade marqué « MT5 contre le rapport » ; {etat}")
+        elif ok_t and jambe == "correction":
             verdict = f"CONCORDANT, EN CORRECTION : la structure H4 a cassé dans le sens du rapport et corrige ({jambe_pct:.0f} % de la dernière jambe) : zone logique pour un ordre LIMIT"
         elif ok_t:
             verdict = "CONCORDANT, EN IMPULSION : la structure H4 va dans le sens du rapport ; le prix est en plein mouvement : entrée LIMIT proche seulement, pas au marché"
         else:
-            verdict = "CONTRAIRE : la dernière cassure H4 va contre le rapport : ne pas poser avant une cassure H4 dans le bon sens (ou raison écrite)"
-        lignes.append(f"  Biais du rapport : {biais.upper()} -> {verdict}")
+            verdict = ("CONTRAIRE : la dernière cassure H4 va contre le rapport, mais le D1 ne confirme pas : pas de trade "
+                       "(ni dans le sens du rapport ni contre) avant une cassure H4 dans le sens du rapport ou un D1 aligné sur le H4")
+        lignes.append(f"  Biais du rapport : {(biais_rap or '').upper()} | structures H4 {['baisse','indéterminée','hausse'][sens4+1]} / D1 {['baisse','indéterminée','hausse'][sens1+1]} -> {verdict}")
         lignes.append(f"  Zone d'entrée proche (0,25-0,5 ATR D1) : {fmt(min(z1, z2), digits)} – {fmt(max(z1, z2), digits)}")
         if inval is not None:
             dist = abs(prix - inval) / a
@@ -195,7 +215,7 @@ def analyse(sym, biais, digits):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("paires", nargs="+", help="PAIRE ou PAIRE=achat / PAIRE=vente")
+    ap.add_argument("paires", nargs="+", help="PAIRE ou PAIRE=achat / PAIRE=vente / PAIRE=eviter (rapport « à éviter »)")
     ap.add_argument("--md", help="ajoute le résultat à ce fichier markdown")
     args = ap.parse_args()
     if not mt5.initialize(path=TERMINAL):
