@@ -1,0 +1,159 @@
+{
+ "created": "2026-12-08 11:05",
+ "created_server_date": "2026-12-08",
+ "valid_until": "2026-12-11",
+ "version": 10,
+ "pip": 0.01,
+ "timeframe": "D1",
+ "pair": "CADJPY",
+ "bias": "Hausse H4 et D1 : D1 CHoCH haussier le 02/11 au-dessus de 112,928, creux montants 110,163 → 110,433 ; H4 CHoCH haussier le 25/11, creux montants 110,433 → 112,268, sommet 113,341 (02/12). Prix 112,84 > MM20 D1 111,85 ≈ MM50 111,83 mais < MM200 D1 113,99 (plafond de long terme) ; W1 au-dessus de la MM20 W1 112,59. Volume de la montée 01-04/12 = 0,93 à 1,15 × la moyenne 20 j (achats réels, pas de cassure de niveau clé à confirmer). Rapport du 07/12 : ACHAT n°5 (CAD 8/10 contre JPY 4/10, BoC en hausse mercredi ; yen sans rôle de refuge), taille réduite (BoJ en hausse le 18/12, intervention japonaise au-dessus d'USDJPY 161). COT (positions du 01/12, nos caches = rapport) : fonds à levier CAD −64 356 (rachats probables), JPY −25 512 (−17 830 : ventes de yen accrues). Saison MT5 : décembre monte 58 % des années, 2e semaine 68 %.",
+ "levels": {
+  "dernier_creux_H4": 112.268,
+  "sommet_H4": 113.341,
+  "plus_haut_D1": 113.662,
+  "mm200_d1": 113.991,
+  "pwh": 113.341,
+  "milieu_sem": 112.494,
+  "pwl": 111.647,
+  "invalidation_rapport": 111.8,
+  "atr_d1": 0.69
+ },
+ "plans": [
+  {
+   "id": "A",
+   "nom": "Achat du repli dans la zone du rapport (112,40-112,80), au-dessus du dernier creux H4 112,268",
+   "side": "buy",
+   "type": "limit",
+   "entry": 112.65,
+   "sl": 111.75,
+   "tp": [
+    113.95
+   ],
+   "lot": 0.44,
+   "risque_pct": 0.25,
+   "lot_texte": "RÉEL : ACHAT 0,44 lot @112,649 (BUY LIMIT déclenché lun. 07/12 17h54 serveur, ticket 599590408), SL 111,75 (90 pip = 1,24 ATR), TP 113,95 (+130 pip = +1,45 R) = 0,25 % (≈ 246 $) ; TP recopié 113,95 (TP choisi dans MT5)",
+   "condition_texte": "DÉCLENCHÉ lundi 07/12 17h54 serveur (16h54 Paris) : achat 0,44 @112,649, SL 111,75, TP 113,95. Structure H4 toujours haussière (CHoCH 25/11), correction de 93 % de la dernière jambe : le dernier creux H4 112,268 est à 0,5 ATR sous le prix (clôture H4 dessous = structure retournée, à signaler). BoC mer. 15h45 Paris : si elle ne monte pas, le rapport coupe les achats de CAD. Ne pas rapprocher le SL.",
+   "invalidation_texte": "position ouverte : le SL 111,75 fait le travail ; à signaler si clôture H4 sous 112,268 (dernier creux H4) ou BoC sans hausse",
+   "invalidation": {
+    "type": "d1_close_below",
+    "level": 112.27
+   },
+   "statut": "déclenché",
+   "condition": {
+    "type": "none"
+   }
+  }
+ ],
+ "positions_suivies": [
+  {
+   "ticket": 599590408,
+   "side": "buy",
+   "lot": 0.44,
+   "entry": 112.649,
+   "sl": 111.75,
+   "tp": 113.95,
+   "ouverte": "2026-12-07 17:54"
+  }
+ ],
+ "evenements": [
+  {
+   "quand_serveur": "2026-12-08 01:50",
+   "texte": "Mar. 08/12 00h50 Paris (01h50 serveur) : PIB japonais T3 (moyen)."
+  },
+  {
+   "quand_serveur": "2026-12-08 05:30",
+   "texte": "Mar. 08/12 04h30 Paris (05h30 serveur) : décision RBA (statu quo 99,6 %), conférence de Bullock 05h30 Paris. FORT pour l'AUD (courts AUD extrêmes : rachat brutal possible si la RBA surprend)."
+  },
+  {
+   "quand_serveur": "2026-12-09 03:00",
+   "texte": "Mer. 09/12 02h00 Paris (03h00 serveur) : décision RBNZ (hausse à 3,00 % à 88 %)."
+  },
+  {
+   "quand_serveur": "2026-12-09 16:45",
+   "texte": "Mer. 09/12 15h45 Paris (16h45 serveur) : décision Banque du Canada (hausse à 2,75 % ≈ 92-95 %), conférence 16h30. TRÈS FORT pour le CAD. Si la BoC ne monte pas, le rapport coupe tous les achats de CAD."
+  },
+  {
+   "quand_serveur": "2026-12-09 21:00",
+   "texte": "Mer. 09/12 20h00 Paris (21h00 serveur) : Fed (hausse 25 pb ≈ 95 %), projections 2027, conférence de Warsh 20h30. Aucun nouvel ordre de 15h45 à 21h00 Paris (rapport) ; règle 7 : rien de 19h à 20h."
+  },
+  {
+   "quand_serveur": "2026-12-10 10:30",
+   "texte": "Jeu. 10/12 09h30 Paris (10h30 serveur) : décision BNS (0 %, hausse 17 %). FORT pour le CHF."
+  },
+  {
+   "quand_serveur": "2026-12-10 15:30",
+   "texte": "Jeu. 10/12 14h30 Paris (15h30 serveur) : inflation US (CPI) + inscriptions au chômage. TRÈS FORT pour le dollar et l'or."
+  },
+  {
+   "quand_serveur": "2026-12-11 09:00",
+   "texte": "Ven. 11/12 08h00 Paris (09h00 serveur) : PIB britannique ; 14h30 Paris ventes au détail US ; échéance du financement de l'État fédéral US."
+  },
+  {
+   "quand_serveur": "2026-12-11 21:30",
+   "texte": "Ven. 11/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans. Bitcoin : retrait obligatoire (marché ouvert le week-end)."
+  }
+ ],
+ "regles": "Acheter CADJPY = CAD acheté (2e pari avec AUDCAD : 0,25 % ; CAD = 499 + 247 = 746 $, sous le plafond de 750 $) + JPY vendu (1er pari).",
+ "journal": [
+  {
+   "date": "2026-12-01",
+   "version": 1,
+   "decision": "nouvelle analyse D1 du mardi 01/12 (demandée par l'utilisatrice après l'alerte QML achat CADJPY) : plan A en veille, décision à l'utilisatrice (en plus ou à la place d'AUDCAD)",
+   "resume": "BUY LIMIT 111,40 / SL 110,30 / TP 112,60 ; 0,25 % ≈ 0,36 lot ; ≈ 35 % de chances avant vendredi ; USDJPY 159,8 près du seuil d'intervention"
+  },
+  {
+   "date": "2026-12-01",
+   "version": 2,
+   "decision": "A en_attente : l'utilisatrice choisit de le poser en plus d'AUDCAD",
+   "resume": "prix 112.148 ; 0,25 % ≈ 0,36 lot ; CAD acheté 2 fois (495 $), total 898 $ = 0,90 %"
+  },
+  {
+   "date": "2026-12-01",
+   "version": 3,
+   "decision": "A posé par l'utilisatrice (BUY LIMIT 0,26 @111,40, TP 113,50, ticket 595877085)",
+   "resume": "risque ≈ 179 $ = 0,18 % ; TP2 au lieu du TP1 ; ordre manuel hors Magic Panel"
+  },
+  {
+   "date": "2026-12-02",
+   "version": 4,
+   "decision": "A à reposer sur le nouveau compte (ordre perdu avec l'ancien, jamais déclenché)",
+   "resume": "prix 112,86 ; entrée 146 pip plus bas"
+  },
+  {
+   "date": "2026-12-02",
+   "version": 5,
+   "decision": "A reposé par l'utilisatrice sur le nouveau compte (BUY LIMIT 0,36 @111,40, ticket 596728127)",
+   "resume": "risque ≈ 245 $ = 0,25 % ; conforme au plan"
+  },
+  {
+   "date": "2026-12-03",
+   "version": 6,
+   "decision": "A poursuit (ordre posé conforme) + alerte bitcoin sous 58 525 $ en séance",
+   "resume": "prix 112,67, entrée 111,40 à 127 pip ; retrait prévu si clôture D1 BTC < 58 525 $ ce soir"
+  },
+  {
+   "date": "2026-12-03",
+   "version": 7,
+   "decision": "risque_pct 0,25 fixé (plan d'avant la règle 0,5 % du 03/12 : niveaux et lot gardés jusqu'à la fin de validité)",
+   "resume": "règle entrées proches + 0,5 % validée par l'utilisatrice le 03/12"
+  },
+  {
+   "date": "2026-12-04",
+   "version": 8,
+   "decision": "A annulé : bitcoin clôturé sous 58 525 $ (53 554 $ jeudi), BUY LIMIT 111,40 à retirer",
+   "resume": "invalidation du plan atteinte ; ordre réel encore posé : à retirer par l'utilisatrice"
+  },
+  {
+   "date": "2026-12-07",
+   "version": 9,
+   "decision": "nouveau plan de la semaine du 07/12 : A BUY LIMIT 112,65 / SL 111,75 / TP 113,60-113,95, 0,25 % (choisi par l'utilisatrice)",
+   "resume": "analyse complète règle du 07/12 (paire du rapport analysée directement)"
+  },
+  {
+   "date": "2026-12-08",
+   "version": 10,
+   "decision": "A DÉCLENCHÉ : achat 0,44 @112,649 lun. 07/12 17:54 serveur ; TP recopié : 113,95",
+   "resume": "statut passé en déclenché (règle 3 bis b)"
+  }
+ ]
+}

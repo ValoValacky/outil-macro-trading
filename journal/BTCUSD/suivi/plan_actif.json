@@ -1,8 +1,8 @@
 {
-  "created": "2026-12-10 11:05",
-  "created_server_date": "2026-12-10",
+  "created": "2026-12-11 11:15",
+  "created_server_date": "2026-12-11",
   "valid_until": "2026-12-11",
-  "version": 12,
+  "version": 13,
   "pip": 1.0,
   "timeframe": "D1",
   "pair": "BTCUSD",
@@ -30,7 +30,7 @@
       "lot": 0.04,
       "risque_pct": 0.25,
       "lot_texte": "RÉEL : SELL LIMIT 0,04 lot @49 500, SL 54 500, TP 41 100 (ticket 599589525, Magic Panel) = 0,20 % (≈ 200 $) ; SL recopié 54 500 (5 000 $ = 1,32 ATR) au lieu de 55 400, TP recopié 41 100 (+8 400 $ = +1,68 R) ; attention : SL 529 $ SOUS le dernier sommet H4 55 029 (invalidation structurelle) ; 2e pari « dollar acheté » avec la vente d'or (règle 2)",
-      "condition_texte": "DÉCLENCHÉ mercredi 09/12 14h42 serveur (13h42 Paris) : VENTE 0,04 lot @49 517,06, SL 54 500, TP 41 100, risque ≈ 199 $ = 0,2 %. Clôture D1 du 09/12 : 49 924 (sous 52 000, prix réalisé : biais du rapport intact). Structure H4 baissière (BOS 04/12), correction de 72 % (plus haut 51 056). Marché ouvert le week-end : décider vendredi avant 20h30 Paris si la position reste ouverte (swap ≈ 2 $/nuit, triple le vendredi). Ne pas rapprocher le SL (il est 529 $ sous le dernier sommet H4 55 029).",
+      "condition_texte": "DÉCLENCHÉ mercredi 09/12 14h42 serveur (13h42 Paris) : VENTE 0,04 lot @49 517,06, SL 54 500, TP 41 100, risque ≈ 199 $ = 0,2 %. Clôture D1 du 09/12 : 49 924 (sous 52 000, prix réalisé : biais du rapport intact). Structure H4 baissière (BOS 04/12), correction de 72 % (plus haut 51 056). Marché ouvert le week-end : décider vendredi avant 20h30 Paris si la position reste ouverte (swap ≈ 2 $/nuit, triple le vendredi). Ne pas rapprocher le SL (il est 529 $ sous le dernier sommet H4 55 029). | 11/12 : position +116 $ (prix 46 600, clôture D1 jeudi 47 311). H4 et D1 baissiers, sous 52 000 et sous 62 000 (baromètre : risk-off renforcé). SL 54 500 actif tout le week-end (le bitcoin cote le samedi et le dimanche), swap ≈ 2 $/nuit, triple ce soir. Garder avec le SL (perte max 199 $ = 0,2 %) ou fermer avant 20h30 Paris : décision de l'utilisatrice.",
       "invalidation_texte": "position ouverte : le SL 54 500 fait le travail ; à signaler si clôture D1 au-dessus de 52 000 (prix réalisé, rapport)",
       "invalidation": {
         "type": "d1_close_above",
@@ -164,6 +164,12 @@
       "version": 12,
       "decision": "A DÉCLENCHÉ : vente 0,04 @49 517 mer. 09/12 14:42 serveur (ticket 599589525)",
       "resume": "statut passé en déclenché ; clôture D1 09/12 49 924 < 52 000"
+    },
+    {
+      "date": "2026-12-11",
+      "version": 13,
+      "decision": "A poursuit (position ouverte +116 $ = +0,58 R) ; marché ouvert le week-end : décision avant 20h30 Paris",
+      "resume": "suivi du vendredi 11/12 (10h Paris)"
     }
   ]
 }

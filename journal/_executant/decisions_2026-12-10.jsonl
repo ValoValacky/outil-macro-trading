@@ -4,3 +4,12 @@
 {"serveur": "2026-12-10 11:02", "paire": "CADJPY", "plan": "POSITION", "action": "RIEN", "ticket": 599590408, "raison": "ACHAT 0.44 lot @ 112.649 SL 111.75 TP 113.95, résultat -41.21 USD (Magic Panel)"}
 {"serveur": "2026-12-10 11:02", "paire": "EURCHF", "plan": "A", "statut_plan": "en_attente", "type": "BUY LIMIT", "entree": 0.9272, "sl": 0.9167, "tp": 0.933, "ticket": 601150603, "action": "RIEN", "raison": "plan déjà déclenché : position #601150603 ouverte @ 0.9272 (à passer en « déclenché » au prochain suivi)"}
 {"serveur": "2026-12-10 11:02", "paire": "EURCHF", "plan": "POSITION", "action": "RIEN", "ticket": 601150603, "raison": "ACHAT 0.4 lot @ 0.9272 SL 0.9167 TP 0.933, résultat +159.53 USD (Magic Panel)"}
+{"serveur": "2026-12-10 14:17", "paire": "CADJPY", "plan": "POSITION", "action": "RIEN", "ticket": 599590408, "raison": "ACHAT 0.44 lot @ 112.649 SL 111.75 TP 113.95, résultat +14.20 USD (Magic Panel)"}
+{"serveur": "2026-12-10 15:47", "paire": "CADJPY", "plan": "POSITION", "action": "RIEN", "ticket": 599590408, "raison": "ACHAT 0.44 lot @ 112.649 SL 111.75 TP 113.95, résultat -14.47 USD (Magic Panel)"}
+{"serveur": "2026-12-10 16:17", "paire": "AUDCAD", "plan": "POSITION", "action": "RIEN", "ticket": 599580245, "raison": "VENTE 0.71 lot @ 0.94047 SL 0.9505 TP 0.9265, résultat +9.91 USD (Magic Panel)"}
+{"serveur": "2026-12-10 16:32", "paire": "AUDCAD", "plan": "POSITION", "action": "RIEN", "ticket": 599580245, "raison": "VENTE 0.71 lot @ 0.94047 SL 0.9505 TP 0.9265, résultat -68.83 USD (Magic Panel)"}
+{"serveur": "2026-12-10 17:02", "paire": "AUDCAD", "plan": "POSITION", "action": "RIEN", "ticket": 599580245, "raison": "VENTE 0.71 lot @ 0.94047 SL 0.9505 TP 0.9265, résultat +8.89 USD (Magic Panel)"}
+{"serveur": "2026-12-10 17:17", "paire": "AUDCAD", "plan": "POSITION", "action": "RIEN", "ticket": 599580245, "raison": "VENTE 0.71 lot @ 0.94047 SL 0.9505 TP 0.9265, résultat -14.32 USD (Magic Panel)"}
+{"serveur": "2026-12-10 17:32", "paire": "AUDCAD", "plan": "POSITION", "action": "RIEN", "ticket": 599580245, "raison": "VENTE 0.71 lot @ 0.94047 SL 0.9505 TP 0.9265, résultat +7.40 USD (Magic Panel)"}
+{"serveur": "2026-12-10 17:47", "paire": "AUDCAD", "plan": "POSITION", "action": "RIEN", "ticket": 599580245, "raison": "VENTE 0.71 lot @ 0.94047 SL 0.9505 TP 0.9265, résultat -40.46 USD (Magic Panel)"}
+{"serveur": "2026-12-10 18:17", "paire": "AUDCAD", "plan": "POSITION", "action": "RIEN", "ticket": 599580245, "raison": "VENTE 0.71 lot @ 0.94047 SL 0.9505 TP 0.9265, résultat +36.02 USD (Magic Panel)"}

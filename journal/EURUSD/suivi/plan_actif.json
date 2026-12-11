@@ -1,257 +1,263 @@
 {
- "created": "2026-12-07 11:30",
- "created_server_date": "2026-12-07",
- "valid_until": "2026-12-11",
- "version": 30,
- "pip": 0.0001,
- "timeframe": "D1",
- "pair": "EURUSD",
- "bias": "Baisse W1 (5 semaines sur 6 en baisse, sous MM20 W1 1,1316) et D1 (hauts et creux descendants, prix 1,0827 < MM20 1,0971 < MM50 1,1117 < MM200 1,1455). Vendredi : plus bas de 20 mois 1,0790 au NFP puis clôture 1,0827. H4 : BOS baissier le 01/12, correction de 40 % en cours (1,07897 → 1,08444). Rapport du 30/11 : VENTE n°2 (USD 8/10, EUR 5/10, horizon court avant le 9/12) ; rapport USD du 04/12 : baissier sous 1,0965, cassure de 1,0800 → 1,0720. Saisonnalité de décembre contraire (EURUSD monte dans 68 % des décembres). Le rapport de lundi peut tout changer.",
- "levels": {
-  "pwh": 1.09398,
-  "milieu_sem": 1.08648,
-  "pwl": 1.07897,
-  "dernier_sommet_H4": 1.09256,
-  "haut_correction_H4": 1.08444,
-  "atr_d1": 0.0059
- },
- "plans": [
-  {
-   "id": "A",
-   "nom": "Vente du rebond sous le milieu de la semaine (1,0855), dans le sens des deux rapports",
-   "side": "sell",
-   "type": "limit",
-   "entry": 1.0855,
-   "sl": 1.0932,
-   "tp": [
-    1.0795,
-    1.0725
-   ],
-   "lot": 0.32,
-   "risque_pct": 0.25,
-   "lot_texte": "SELL LIMIT 0,32 lot = 0,25 % (≈ 246 $) car 2e pari « dollar acheté » avec la vente d'or ouverte (règle 2) ; 0,64 lot = 0,5 % si l'or est fermé avant ; entrée à 0,47 ATR du cours (28 pip au-dessus de 1,0827) ; SL 77 pip = 1,3 ATR, au-dessus du dernier sommet H4 1,09256 (+0,1 ATR) ; TP1 1,0795 = +60 pip = +0,78 R (juste avant le plus bas 1,0790) ; TP2 1,0725 = +130 pip = +1,69 R (cible du rapport USD 1,0720) ; chances de déclenchement avant vendredi soir 71 % (75 % depuis 2019 en baisse D1), 33 % dès lundi, 63 % mercredi soir",
-   "condition_texte": "EN VEILLE (non confirmé le 07/12) : le rapport du 07/12 classe EURUSD « à éviter » (rachats de courts EUR +27 810, saisonnalité haussière 68 %, Fed déjà dans les prix). De plus, le prix (1,0856) est déjà monté à l'entrée 1,0855 ce matin (plus haut 1,0860) : poser maintenant reviendrait à vendre au marché. Sa place de 2e pari dollar est donnée au bitcoin (rapport : biais baissier net). Ne se pose pas sans ta décision. NE PAS vendre au marché.",
-   "invalidation_texte": "clôture D1 au-dessus de 1,0930 avant déclenchement (au-dessus du dernier sommet H4, la baisse est remise en cause)",
-   "invalidation": {
-    "type": "d1_close_above",
-    "level": 1.093
-   },
-   "statut": "en_veille",
-   "condition": {
-    "type": "none"
-   }
-  }
- ],
- "positions_suivies": [],
- "evenements": [
-  {
-   "quand_serveur": "2026-12-08 01:50",
-   "texte": "Mar. 08/12 00h50 Paris (01h50 serveur) : PIB japonais T3 (moyen)."
+  "created": "2026-12-11 11:15",
+  "created_server_date": "2026-12-11",
+  "valid_until": "2026-12-11",
+  "version": 31,
+  "pip": 0.0001,
+  "timeframe": "D1",
+  "pair": "EURUSD",
+  "bias": "Baisse W1 (5 semaines sur 6 en baisse, sous MM20 W1 1,1316) et D1 (hauts et creux descendants, prix 1,0827 < MM20 1,0971 < MM50 1,1117 < MM200 1,1455). Vendredi : plus bas de 20 mois 1,0790 au NFP puis clôture 1,0827. H4 : BOS baissier le 01/12, correction de 40 % en cours (1,07897 → 1,08444). Rapport du 30/11 : VENTE n°2 (USD 8/10, EUR 5/10, horizon court avant le 9/12) ; rapport USD du 04/12 : baissier sous 1,0965, cassure de 1,0800 → 1,0720. Saisonnalité de décembre contraire (EURUSD monte dans 68 % des décembres). Le rapport de lundi peut tout changer.",
+  "levels": {
+    "pwh": 1.09398,
+    "milieu_sem": 1.08648,
+    "pwl": 1.07897,
+    "dernier_sommet_H4": 1.09256,
+    "haut_correction_H4": 1.08444,
+    "atr_d1": 0.0059
   },
-  {
-   "quand_serveur": "2026-12-08 05:30",
-   "texte": "Mar. 08/12 04h30 Paris (05h30 serveur) : décision RBA (statu quo 99,6 %), conférence de Bullock 05h30 Paris. FORT pour l'AUD (courts AUD extrêmes : rachat brutal possible si la RBA surprend)."
-  },
-  {
-   "quand_serveur": "2026-12-09 03:00",
-   "texte": "Mer. 09/12 02h00 Paris (03h00 serveur) : décision RBNZ (hausse à 3,00 % à 88 %)."
-  },
-  {
-   "quand_serveur": "2026-12-09 16:45",
-   "texte": "Mer. 09/12 15h45 Paris (16h45 serveur) : décision Banque du Canada (hausse à 2,75 % ≈ 92-95 %), conférence 16h30. TRÈS FORT pour le CAD. Si la BoC ne monte pas, le rapport coupe tous les achats de CAD."
-  },
-  {
-   "quand_serveur": "2026-12-09 21:00",
-   "texte": "Mer. 09/12 20h00 Paris (21h00 serveur) : Fed (hausse 25 pb ≈ 95 %), projections 2027, conférence de Warsh 20h30. Aucun nouvel ordre de 15h45 à 21h00 Paris (rapport) ; règle 7 : rien de 19h à 20h."
-  },
-  {
-   "quand_serveur": "2026-12-10 10:30",
-   "texte": "Jeu. 10/12 09h30 Paris (10h30 serveur) : décision BNS (0 %, hausse 17 %). FORT pour le CHF."
-  },
-  {
-   "quand_serveur": "2026-12-10 15:30",
-   "texte": "Jeu. 10/12 14h30 Paris (15h30 serveur) : inflation US (CPI) + inscriptions au chômage. TRÈS FORT pour le dollar et l'or."
-  },
-  {
-   "quand_serveur": "2026-12-11 09:00",
-   "texte": "Ven. 11/12 08h00 Paris (09h00 serveur) : PIB britannique ; 14h30 Paris ventes au détail US ; échéance du financement de l'État fédéral US."
-  },
-  {
-   "quand_serveur": "2026-12-11 21:30",
-   "texte": "Ven. 11/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans. Bitcoin : retrait obligatoire (marché ouvert le week-end)."
-  }
- ],
- "regles": "Vendre EURUSD = euro vendu (1er pari EUR, 246 $) + dollar acheté (2e pari USD avec la vente d'or : le maximum).",
- "journal": [
-  {
-   "date": "2026-11-03",
-   "version": 1,
-   "decision": "plan initial",
-   "resume": "neutre, plans A/B, SELL du robot ouvert à 1,11961"
-  },
-  {
-   "date": "2026-11-04",
-   "version": 2,
-   "decision": "A annulé, B en veille, C et D ajoutés",
-   "resume": "SELL du robot stoppé à 1,12311 (-241 EUR) ; EURUSD +75 pip dans la nuit (dollar faible), prix 1,1260 au sommet du canal"
-  },
-  {
-   "date": "2026-11-04",
-   "version": 3,
-   "decision": "D annulé, C à demi-risque",
-   "resume": "USDCAD acheté déclenché : on évite les paris opposés sur le dollar"
-  },
-  {
-   "date": "2026-11-09",
-   "version": 4,
-   "decision": "tous les plans expirés (bilan de semaine)",
-   "resume": "plan expiré le 06/11 (B jamais armé, C manqué à 2 pip, ordre C retiré vendredi) ; nouveau plan à faire après l'analyse du lundi"
-  },
-  {
-   "date": "2026-11-09",
-   "version": 5,
-   "decision": "nouveau plan de la semaine (analyse du lundi)",
-   "resume": "A Vente du haut du range (en_attente) ; B Vente de la cassure du plancher (en_veille) ; C Achat sur le plancher (contre-tendance) (en_veille)"
-  },
-  {
-   "date": "2026-11-10",
-   "version": 6,
-   "decision": "A en veille (règle 1, achat du robot), B annulé (clôture D1 1,12237 > 1,1200), C en veille",
-   "resume": "robot structure-bot BUY 0,8 lot @ 1,12203 à 00:46 ; prix 1,1235 à 27 pip de l'entrée A ; CPI US 15h30"
-  },
-  "2026-11-10 15:40 v7 : robot EURUSD stoppé après CPI ; C autorisé à 0,25 % ; A en veille (règle 1 euro).",
-  "2026-11-10 19:05 v8 : C annulé (contre-tendance) ; vente EURUSD bloquée par EURNZD (règle 1).",
-  {
-   "date": "2026-11-11",
-   "version": 9,
-   "decision": "A reste en veille (règle 1 : EURNZD B achète l'euro ; règle 2 : ce serait le 3e dollar acheté)",
-   "resume": "D1 10/11 clôture 1,11637 (-56 pip après l'inflation US) ; prix 1,1141, 37 pip au-dessus du plancher 1,1105"
-  },
-  {
-   "date": "2026-11-12",
-   "version": 10,
-   "decision": "A reste en veille (règle 1) ; range cassé par le bas (clôture D1 1,10890 < 1,1105)",
-   "resume": "prix 1,1098 ; entrée A 1,1262 à 164 pip ; aucun nouveau plan sans analyse"
-  },
-  {
-   "date": "2026-11-14",
-   "version": 11,
-   "decision": "nouveau plan de la semaine (analyse D1 du week-end) : anciens plans terminés ; A vente 1,1100 et B vente cassure 1,0975 en veille (règle 1, EURNZD)",
-   "resume": "clôture hebdo 1,10212 ; range cassé par le bas ; RSI W1 29 ; COT au 03/11 (rapport du 10/11 décalé)"
-  },
-  {
-   "date": "2026-11-16",
-   "version": 12,
-   "decision": "compte bloqué (FTMO) : rien à poser ; règle 1 levée (EURNZD fermée) : A redevient posable à 0,25 % sur un nouveau compte",
-   "resume": "prix 1,1024 ; rapport fondamental du 16/11 : vente EURUSD demi-taille, même sens que A"
-  },
-  {
-   "date": "2026-11-16",
-   "version": 13,
-   "decision": "nouveau compte 1515301801 (100 000 USD) : plan A redevient posable à 0,25 % (lot recalculé en USD)",
-   "resume": "prix 1,1021 ; nouveau compte 1515301801 branché"
-  },
-  {
-   "date": "2026-11-16",
-   "version": 14,
-   "decision": "plans A et B recalculés en dollars (0,25 % de 100 000 USD = 250 USD, pip 10 USD par lot)",
-   "resume": "lots arrondis vers le bas comme Magic Panel ; A inchangé à 0,29 lot, B passe de 0,52 à 0,29 lot (le SL de 85 pip est plus serré que sur l'ancien compte en euros, mais le risque en dollars est le même)"
-  },
-  {
-   "date": "2026-11-16",
-   "version": 15,
-   "decision": "A posé chez le courtier sur le compte 1515301801, conforme au plan",
-   "resume": "ordre réel vérifié dans MT5 (compte USD 100 000, trading automatique autorisé)"
-  },
-  {
-   "date": "2026-11-19",
-   "version": 16,
-   "decision": "A poursuit (SELL LIMIT 1,1100 posé) ; B armé par la clôture 18/11 1,09739 mais non posable (volume 0,96, jamais avec A, règle 2)",
-   "resume": "prix 1,0996 ; structure-bot (magic 20260801) a acheté 5,15 lot EURUSD le 18/11 16h49 serveur, stoppé en 2 min (-190,55 $ + 25,76 $ de frais) : règle 1 cassée pendant 2 min"
-  },
-  {
-   "date": "2026-11-20",
-   "version": 17,
-   "decision": "fin de semaine : A à retirer ce soir (expire), B non posable (prix sous l'entrée)",
-   "resume": "prix 1,0969 ; A à 131 pip, jamais atteint ; B armé mais jamais posable"
-  },
-  {
-   "date": "2026-11-23",
-   "version": 18,
-   "decision": "bilan de semaine : A et B expirés le 20/11 (jamais déclenchés) ; aucun plan EURUSD pour la semaine du 23/11",
-   "resume": "prix 1,0995 ; pertes robots du 18/11 : HORIIZON -203,75 $ et structure-bot -190,55 $ (+ ≈17 $ de frais) ; rapport du 23/11 : VENTE EURUSD n°2 (zone 1,1000-1,1030) -> analyse à demander"
-  },
-  {
-   "date": "2026-11-23",
-   "version": 19,
-   "decision": "nouvelle analyse D1 du lundi 23/11 (demandée pour comparer avec la vente d'or) : A et B en veille (règle 2, 3e dollar acheté)",
-   "resume": "Baisse D1 (MM D1 4/4, H4 3/4) et double sommet D1 actif (cou 1,11045 cassé, cible 1,09396). Depuis six jours le prix tourne juste sous 1,1000 (plafond 1,0999-1,1031, plancher 1,0953) : on vend un retour sur 1,1000-1,1030, la zone du rapport, jamais au marché. Plan A EN VEILLE : ce serait le 3e dollar acheté avec USDCAD A et la vente d'or (règle 2) ; il ne se pose qu'À LA PLACE de la vente d'or."
-  },
-  {
-   "date": "2026-11-23",
-   "version": 20,
-   "decision": "A choisi par l'utilisatrice à la place de la vente d'or : en_attente (à poser) ; B reste en veille",
-   "resume": "prix 1,0983, entrée 1,1015 à 32 pip ; règle 2 : 2e dollar acheté avec USDCAD A ; SL éloigné de 1,1090 à 1,1095 avant la pose (1,2 ATR même avec l'ATR 66 pip du robot), lot 0,31 ; SL éloigné de 1,1090 à 1,1095 avant la pose (1,2 ATR même avec l'ATR 66 pip du robot), lot 0,31"
-  },
-  {
-   "date": "2026-11-23",
-   "version": 21,
-   "decision": "A posé (SELL LIMIT 0,31 lot @1,1015, SL 1,1095, TP 1,0865 au lieu de 1,0945 : R/R 1,88)",
-   "resume": "vu dans MT5 (capture de l'utilisatrice)"
-  },
-  {
-   "date": "2026-11-27",
-   "version": 22,
-   "decision": "A poursuit jusqu'à ce soir puis RETIRER avant 20h30 Paris s'il n'est pas déclenché (fin de semaine)",
-   "resume": "jamais atteint (plus proche 22 pip) ; à retirer ce soir (plan expiré)"
-  },
-  {
-   "date": "2026-11-29",
-   "version": 23,
-   "decision": "préparation du dimanche pour la semaine du 30/11 : plan A en_veille « À CONFIRMER LUNDI »",
-   "resume": "Baisse D1 4/4 (prix 1,09319 < MM20 1,10580 < MM50 1,11741 < MM100 < MM200), W1 : cinq semaines de baisse, plus bas de 52 semaines 1,08810 lundi 23/11. Vendredi la clôture repasse sous l'ancien plus bas 1,0953. RSI D1 33. On vend un REBOND vers 1,0985, pas le prix actuel."
-  },
-  {
-   "date": "2026-11-30",
-   "version": 24,
-   "decision": "A CONFIRMÉ (en_attente, à poser) : confirmation du lundi",
-   "resume": "prix 1,0923, entrée 1,0985 à 62 pip ; 2e et dernier pari « dollar acheté » (règle 2) avec USDCAD A"
-  },
-  {
-   "date": "2026-11-30",
-   "version": 25,
-   "decision": "A confirmé, conforme au rapport du 30/11",
-   "resume": "rapport : même sens, entrée dans sa zone 1,0975-1,1000"
-  },
-  {
-   "date": "2026-12-02",
-   "version": 26,
-   "decision": "A en veille : ordre perdu avec l'ancien compte, pas reposé (TP1 1,0890 déjà dépassé, entrée 120 pip plus haut)",
-   "resume": "nouveau compte 1515470133 (100 000 USD, vide) ; prix 1,0865"
-  },
-  {
-   "date": "2026-12-03",
-   "version": 27,
-   "decision": "A annulé : TP1 et TP2 dépassés sans nous, entrée 164 pip plus haut",
-   "resume": "prix 1,0821, plus bas 1,08116 jeudi ; même sens que le rapport (baisse faite)"
-  },
-  {
-   "date": "2026-12-04",
-   "version": 28,
-   "decision": "plan d'AVANCE de la semaine du 07/12 écrit le vendredi 04/12 (rapport USD exceptionnel NFP) : statut en_veille, À CONFIRMER LUNDI",
-   "resume": "Vente du rebond sous le haut du NFP (1,0858), dans le sens du rapport USD ; entrée 1.0858, SL 1.0935, lot 0.32"
-  },
-  {
-   "date": "2026-12-06",
-   "version": 29,
-   "decision": "préparation du dimanche 06/12 pour la semaine du 07/12 : plan A en_veille « À CONFIRMER LUNDI »",
-   "resume": "Vente du rebond sous le milieu de la semaine (1,0855), dans le sens des deux rapports ; LIMIT sell entrée 1.0855, SL 1.0932, TP [1.0795, 1.0725], lot 0.32 (0.25 %) ; POSABLE (priorité 1) : 2e et dernier pari « dollar acheté » avec la vente d'or (règle 2)."
-  },
-  {
-   "date": "2026-12-07",
-   "version": 30,
-   "decision": "A en veille, non confirmé : rapport du 07/12 « à éviter » ; entrée 1,0855 déjà atteinte avant la confirmation",
-   "resume": "structure H4 toujours CONCORDANTE en correction, mais rapport contraire à l'idée de poser"
-  }
- ]
+  "plans": [
+    {
+      "id": "A",
+      "nom": "Vente du rebond sous le milieu de la semaine (1,0855), dans le sens des deux rapports",
+      "side": "sell",
+      "type": "limit",
+      "entry": 1.0855,
+      "sl": 1.0932,
+      "tp": [
+        1.0795,
+        1.0725
+      ],
+      "lot": 0.32,
+      "risque_pct": 0.25,
+      "lot_texte": "SELL LIMIT 0,32 lot = 0,25 % (≈ 246 $) car 2e pari « dollar acheté » avec la vente d'or ouverte (règle 2) ; 0,64 lot = 0,5 % si l'or est fermé avant ; entrée à 0,47 ATR du cours (28 pip au-dessus de 1,0827) ; SL 77 pip = 1,3 ATR, au-dessus du dernier sommet H4 1,09256 (+0,1 ATR) ; TP1 1,0795 = +60 pip = +0,78 R (juste avant le plus bas 1,0790) ; TP2 1,0725 = +130 pip = +1,69 R (cible du rapport USD 1,0720) ; chances de déclenchement avant vendredi soir 71 % (75 % depuis 2019 en baisse D1), 33 % dès lundi, 63 % mercredi soir",
+      "condition_texte": "EN VEILLE (non confirmé le 07/12) : le rapport du 07/12 classe EURUSD « à éviter » (rachats de courts EUR +27 810, saisonnalité haussière 68 %, Fed déjà dans les prix). De plus, le prix (1,0856) est déjà monté à l'entrée 1,0855 ce matin (plus haut 1,0860) : poser maintenant reviendrait à vendre au marché. Sa place de 2e pari dollar est donnée au bitcoin (rapport : biais baissier net). Ne se pose pas sans ta décision. NE PAS vendre au marché. | 11/12 : EXPIRE CE SOIR, jamais posé. Le prix est descendu à 1,07543 jeudi (TP1 théorique 1,0795 touché) puis remonte à 1,0832. Non repris sans nouveau rapport lundi.",
+      "invalidation_texte": "clôture D1 au-dessus de 1,0930 avant déclenchement (au-dessus du dernier sommet H4, la baisse est remise en cause)",
+      "invalidation": {
+        "type": "d1_close_above",
+        "level": 1.093
+      },
+      "statut": "en_veille",
+      "condition": {
+        "type": "none"
+      }
+    }
+  ],
+  "positions_suivies": [],
+  "evenements": [
+    {
+      "quand_serveur": "2026-12-08 01:50",
+      "texte": "Mar. 08/12 00h50 Paris (01h50 serveur) : PIB japonais T3 (moyen)."
+    },
+    {
+      "quand_serveur": "2026-12-08 05:30",
+      "texte": "Mar. 08/12 04h30 Paris (05h30 serveur) : décision RBA (statu quo 99,6 %), conférence de Bullock 05h30 Paris. FORT pour l'AUD (courts AUD extrêmes : rachat brutal possible si la RBA surprend)."
+    },
+    {
+      "quand_serveur": "2026-12-09 03:00",
+      "texte": "Mer. 09/12 02h00 Paris (03h00 serveur) : décision RBNZ (hausse à 3,00 % à 88 %)."
+    },
+    {
+      "quand_serveur": "2026-12-09 16:45",
+      "texte": "Mer. 09/12 15h45 Paris (16h45 serveur) : décision Banque du Canada (hausse à 2,75 % ≈ 92-95 %), conférence 16h30. TRÈS FORT pour le CAD. Si la BoC ne monte pas, le rapport coupe tous les achats de CAD."
+    },
+    {
+      "quand_serveur": "2026-12-09 21:00",
+      "texte": "Mer. 09/12 20h00 Paris (21h00 serveur) : Fed (hausse 25 pb ≈ 95 %), projections 2027, conférence de Warsh 20h30. Aucun nouvel ordre de 15h45 à 21h00 Paris (rapport) ; règle 7 : rien de 19h à 20h."
+    },
+    {
+      "quand_serveur": "2026-12-10 10:30",
+      "texte": "Jeu. 10/12 09h30 Paris (10h30 serveur) : décision BNS (0 %, hausse 17 %). FORT pour le CHF."
+    },
+    {
+      "quand_serveur": "2026-12-10 15:30",
+      "texte": "Jeu. 10/12 14h30 Paris (15h30 serveur) : inflation US (CPI) + inscriptions au chômage. TRÈS FORT pour le dollar et l'or."
+    },
+    {
+      "quand_serveur": "2026-12-11 09:00",
+      "texte": "Ven. 11/12 08h00 Paris (09h00 serveur) : PIB britannique ; 14h30 Paris ventes au détail US ; échéance du financement de l'État fédéral US."
+    },
+    {
+      "quand_serveur": "2026-12-11 21:30",
+      "texte": "Ven. 11/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans. Bitcoin : retrait obligatoire (marché ouvert le week-end)."
+    }
+  ],
+  "regles": "Vendre EURUSD = euro vendu (1er pari EUR, 246 $) + dollar acheté (2e pari USD avec la vente d'or : le maximum).",
+  "journal": [
+    {
+      "date": "2026-11-03",
+      "version": 1,
+      "decision": "plan initial",
+      "resume": "neutre, plans A/B, SELL du robot ouvert à 1,11961"
+    },
+    {
+      "date": "2026-11-04",
+      "version": 2,
+      "decision": "A annulé, B en veille, C et D ajoutés",
+      "resume": "SELL du robot stoppé à 1,12311 (-241 EUR) ; EURUSD +75 pip dans la nuit (dollar faible), prix 1,1260 au sommet du canal"
+    },
+    {
+      "date": "2026-11-04",
+      "version": 3,
+      "decision": "D annulé, C à demi-risque",
+      "resume": "USDCAD acheté déclenché : on évite les paris opposés sur le dollar"
+    },
+    {
+      "date": "2026-11-09",
+      "version": 4,
+      "decision": "tous les plans expirés (bilan de semaine)",
+      "resume": "plan expiré le 06/11 (B jamais armé, C manqué à 2 pip, ordre C retiré vendredi) ; nouveau plan à faire après l'analyse du lundi"
+    },
+    {
+      "date": "2026-11-09",
+      "version": 5,
+      "decision": "nouveau plan de la semaine (analyse du lundi)",
+      "resume": "A Vente du haut du range (en_attente) ; B Vente de la cassure du plancher (en_veille) ; C Achat sur le plancher (contre-tendance) (en_veille)"
+    },
+    {
+      "date": "2026-11-10",
+      "version": 6,
+      "decision": "A en veille (règle 1, achat du robot), B annulé (clôture D1 1,12237 > 1,1200), C en veille",
+      "resume": "robot structure-bot BUY 0,8 lot @ 1,12203 à 00:46 ; prix 1,1235 à 27 pip de l'entrée A ; CPI US 15h30"
+    },
+    "2026-11-10 15:40 v7 : robot EURUSD stoppé après CPI ; C autorisé à 0,25 % ; A en veille (règle 1 euro).",
+    "2026-11-10 19:05 v8 : C annulé (contre-tendance) ; vente EURUSD bloquée par EURNZD (règle 1).",
+    {
+      "date": "2026-11-11",
+      "version": 9,
+      "decision": "A reste en veille (règle 1 : EURNZD B achète l'euro ; règle 2 : ce serait le 3e dollar acheté)",
+      "resume": "D1 10/11 clôture 1,11637 (-56 pip après l'inflation US) ; prix 1,1141, 37 pip au-dessus du plancher 1,1105"
+    },
+    {
+      "date": "2026-11-12",
+      "version": 10,
+      "decision": "A reste en veille (règle 1) ; range cassé par le bas (clôture D1 1,10890 < 1,1105)",
+      "resume": "prix 1,1098 ; entrée A 1,1262 à 164 pip ; aucun nouveau plan sans analyse"
+    },
+    {
+      "date": "2026-11-14",
+      "version": 11,
+      "decision": "nouveau plan de la semaine (analyse D1 du week-end) : anciens plans terminés ; A vente 1,1100 et B vente cassure 1,0975 en veille (règle 1, EURNZD)",
+      "resume": "clôture hebdo 1,10212 ; range cassé par le bas ; RSI W1 29 ; COT au 03/11 (rapport du 10/11 décalé)"
+    },
+    {
+      "date": "2026-11-16",
+      "version": 12,
+      "decision": "compte bloqué (FTMO) : rien à poser ; règle 1 levée (EURNZD fermée) : A redevient posable à 0,25 % sur un nouveau compte",
+      "resume": "prix 1,1024 ; rapport fondamental du 16/11 : vente EURUSD demi-taille, même sens que A"
+    },
+    {
+      "date": "2026-11-16",
+      "version": 13,
+      "decision": "nouveau compte 1515301801 (100 000 USD) : plan A redevient posable à 0,25 % (lot recalculé en USD)",
+      "resume": "prix 1,1021 ; nouveau compte 1515301801 branché"
+    },
+    {
+      "date": "2026-11-16",
+      "version": 14,
+      "decision": "plans A et B recalculés en dollars (0,25 % de 100 000 USD = 250 USD, pip 10 USD par lot)",
+      "resume": "lots arrondis vers le bas comme Magic Panel ; A inchangé à 0,29 lot, B passe de 0,52 à 0,29 lot (le SL de 85 pip est plus serré que sur l'ancien compte en euros, mais le risque en dollars est le même)"
+    },
+    {
+      "date": "2026-11-16",
+      "version": 15,
+      "decision": "A posé chez le courtier sur le compte 1515301801, conforme au plan",
+      "resume": "ordre réel vérifié dans MT5 (compte USD 100 000, trading automatique autorisé)"
+    },
+    {
+      "date": "2026-11-19",
+      "version": 16,
+      "decision": "A poursuit (SELL LIMIT 1,1100 posé) ; B armé par la clôture 18/11 1,09739 mais non posable (volume 0,96, jamais avec A, règle 2)",
+      "resume": "prix 1,0996 ; structure-bot (magic 20260801) a acheté 5,15 lot EURUSD le 18/11 16h49 serveur, stoppé en 2 min (-190,55 $ + 25,76 $ de frais) : règle 1 cassée pendant 2 min"
+    },
+    {
+      "date": "2026-11-20",
+      "version": 17,
+      "decision": "fin de semaine : A à retirer ce soir (expire), B non posable (prix sous l'entrée)",
+      "resume": "prix 1,0969 ; A à 131 pip, jamais atteint ; B armé mais jamais posable"
+    },
+    {
+      "date": "2026-11-23",
+      "version": 18,
+      "decision": "bilan de semaine : A et B expirés le 20/11 (jamais déclenchés) ; aucun plan EURUSD pour la semaine du 23/11",
+      "resume": "prix 1,0995 ; pertes robots du 18/11 : HORIIZON -203,75 $ et structure-bot -190,55 $ (+ ≈17 $ de frais) ; rapport du 23/11 : VENTE EURUSD n°2 (zone 1,1000-1,1030) -> analyse à demander"
+    },
+    {
+      "date": "2026-11-23",
+      "version": 19,
+      "decision": "nouvelle analyse D1 du lundi 23/11 (demandée pour comparer avec la vente d'or) : A et B en veille (règle 2, 3e dollar acheté)",
+      "resume": "Baisse D1 (MM D1 4/4, H4 3/4) et double sommet D1 actif (cou 1,11045 cassé, cible 1,09396). Depuis six jours le prix tourne juste sous 1,1000 (plafond 1,0999-1,1031, plancher 1,0953) : on vend un retour sur 1,1000-1,1030, la zone du rapport, jamais au marché. Plan A EN VEILLE : ce serait le 3e dollar acheté avec USDCAD A et la vente d'or (règle 2) ; il ne se pose qu'À LA PLACE de la vente d'or."
+    },
+    {
+      "date": "2026-11-23",
+      "version": 20,
+      "decision": "A choisi par l'utilisatrice à la place de la vente d'or : en_attente (à poser) ; B reste en veille",
+      "resume": "prix 1,0983, entrée 1,1015 à 32 pip ; règle 2 : 2e dollar acheté avec USDCAD A ; SL éloigné de 1,1090 à 1,1095 avant la pose (1,2 ATR même avec l'ATR 66 pip du robot), lot 0,31 ; SL éloigné de 1,1090 à 1,1095 avant la pose (1,2 ATR même avec l'ATR 66 pip du robot), lot 0,31"
+    },
+    {
+      "date": "2026-11-23",
+      "version": 21,
+      "decision": "A posé (SELL LIMIT 0,31 lot @1,1015, SL 1,1095, TP 1,0865 au lieu de 1,0945 : R/R 1,88)",
+      "resume": "vu dans MT5 (capture de l'utilisatrice)"
+    },
+    {
+      "date": "2026-11-27",
+      "version": 22,
+      "decision": "A poursuit jusqu'à ce soir puis RETIRER avant 20h30 Paris s'il n'est pas déclenché (fin de semaine)",
+      "resume": "jamais atteint (plus proche 22 pip) ; à retirer ce soir (plan expiré)"
+    },
+    {
+      "date": "2026-11-29",
+      "version": 23,
+      "decision": "préparation du dimanche pour la semaine du 30/11 : plan A en_veille « À CONFIRMER LUNDI »",
+      "resume": "Baisse D1 4/4 (prix 1,09319 < MM20 1,10580 < MM50 1,11741 < MM100 < MM200), W1 : cinq semaines de baisse, plus bas de 52 semaines 1,08810 lundi 23/11. Vendredi la clôture repasse sous l'ancien plus bas 1,0953. RSI D1 33. On vend un REBOND vers 1,0985, pas le prix actuel."
+    },
+    {
+      "date": "2026-11-30",
+      "version": 24,
+      "decision": "A CONFIRMÉ (en_attente, à poser) : confirmation du lundi",
+      "resume": "prix 1,0923, entrée 1,0985 à 62 pip ; 2e et dernier pari « dollar acheté » (règle 2) avec USDCAD A"
+    },
+    {
+      "date": "2026-11-30",
+      "version": 25,
+      "decision": "A confirmé, conforme au rapport du 30/11",
+      "resume": "rapport : même sens, entrée dans sa zone 1,0975-1,1000"
+    },
+    {
+      "date": "2026-12-02",
+      "version": 26,
+      "decision": "A en veille : ordre perdu avec l'ancien compte, pas reposé (TP1 1,0890 déjà dépassé, entrée 120 pip plus haut)",
+      "resume": "nouveau compte 1515470133 (100 000 USD, vide) ; prix 1,0865"
+    },
+    {
+      "date": "2026-12-03",
+      "version": 27,
+      "decision": "A annulé : TP1 et TP2 dépassés sans nous, entrée 164 pip plus haut",
+      "resume": "prix 1,0821, plus bas 1,08116 jeudi ; même sens que le rapport (baisse faite)"
+    },
+    {
+      "date": "2026-12-04",
+      "version": 28,
+      "decision": "plan d'AVANCE de la semaine du 07/12 écrit le vendredi 04/12 (rapport USD exceptionnel NFP) : statut en_veille, À CONFIRMER LUNDI",
+      "resume": "Vente du rebond sous le haut du NFP (1,0858), dans le sens du rapport USD ; entrée 1.0858, SL 1.0935, lot 0.32"
+    },
+    {
+      "date": "2026-12-06",
+      "version": 29,
+      "decision": "préparation du dimanche 06/12 pour la semaine du 07/12 : plan A en_veille « À CONFIRMER LUNDI »",
+      "resume": "Vente du rebond sous le milieu de la semaine (1,0855), dans le sens des deux rapports ; LIMIT sell entrée 1.0855, SL 1.0932, TP [1.0795, 1.0725], lot 0.32 (0.25 %) ; POSABLE (priorité 1) : 2e et dernier pari « dollar acheté » avec la vente d'or (règle 2)."
+    },
+    {
+      "date": "2026-12-07",
+      "version": 30,
+      "decision": "A en veille, non confirmé : rapport du 07/12 « à éviter » ; entrée 1,0855 déjà atteinte avant la confirmation",
+      "resume": "structure H4 toujours CONCORDANTE en correction, mais rapport contraire à l'idée de poser"
+    },
+    {
+      "date": "2026-12-11",
+      "version": 31,
+      "decision": "A reste en veille, expire ce soir (jamais posé)",
+      "resume": "suivi du vendredi 11/12 (10h Paris)"
+    }
+  ]
 }

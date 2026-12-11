@@ -1,8 +1,8 @@
 {
-  "created": "2026-12-10 11:05",
-  "created_server_date": "2026-12-10",
+  "created": "2026-12-11 11:15",
+  "created_server_date": "2026-12-11",
   "valid_until": "2026-12-11",
-  "version": 10,
+  "version": 11,
   "pip": 0.0001,
   "timeframe": "D1",
   "pair": "AUDCAD",
@@ -28,7 +28,7 @@
       "lot": 0.71,
       "risque_pct": 0.5,
       "lot_texte": "RÉEL : SELL LIMIT 0,71 lot @0,9405, SL 0,9505, TP 0,9265 (ticket 599580245, Magic Panel) = 0,5 % (≈ 498 $) ; TP recopié 0,9265 (= ancien TP2, +140 pip = +1,4 R) au lieu de 0,9325 ; SL 100 pip = 1,41 ATR",
-      "condition_texte": "DÉCLENCHÉ mercredi 09/12 16h45 serveur (15h45 Paris, à l'heure de la BoC) : VENTE 0,71 lot @0,94047, SL 0,9505, TP 0,9265, risque ≈ 497 $ = 0,5 %. BoC : hausse à 2,75 % mais sans promesse de nouvelle hausse (CAD en baisse ensuite) ; la règle du rapport « couper si la BoC ne monte pas » ne s'applique donc pas. Structure H4 toujours baissière (BOS 04/12), correction de 65 % (plus haut 0,94436) ; dernier sommet H4 0,94984. Ne pas rapprocher le SL.",
+      "condition_texte": "DÉCLENCHÉ mercredi 09/12 16h45 serveur (15h45 Paris, à l'heure de la BoC) : VENTE 0,71 lot @0,94047, SL 0,9505, TP 0,9265, risque ≈ 497 $ = 0,5 %. BoC : hausse à 2,75 % mais sans promesse de nouvelle hausse (CAD en baisse ensuite) ; la règle du rapport « couper si la BoC ne monte pas » ne s'applique donc pas. Structure H4 toujours baissière (BOS 04/12), correction de 65 % (plus haut 0,94436) ; dernier sommet H4 0,94984. Ne pas rapprocher le SL. | 11/12 : position +172 $ (prix 0,9369, plus bas 0,93382 vendredi). H4 baissier (BOS 04/12), en impulsion. TP 0,9265 à 104 pip, SL 0,9505 à 136 pip. Week-end : garder avec le SL (perte max 496 $ = 0,49 %) ou fermer avant 20h30 Paris (21h30 serveur) : décision de l'utilisatrice.",
       "invalidation_texte": "position ouverte : le SL 0,9505 fait le travail ; à signaler si clôture H4 au-dessus de 0,94984 (dernier sommet H4, structure retournée) ou au-dessus de 0,9480 (invalidation du rapport)",
       "invalidation": {
         "type": "h4_close_above",
@@ -150,6 +150,12 @@
       "version": 10,
       "decision": "A DÉCLENCHÉ : vente 0,71 @0,94047 mer. 09/12 16:45 serveur (ticket 599580245)",
       "resume": "statut passé en déclenché ; BoC +25 pb à 2,75 % (sans promesse de suite) ; H4 baissier, correction 65 %"
+    },
+    {
+      "date": "2026-12-11",
+      "version": 11,
+      "decision": "A poursuit (position ouverte +172 $ = +0,35 R) ; décision du week-end à prendre avant 20h30 Paris",
+      "resume": "suivi du vendredi 11/12 (10h Paris)"
     }
   ]
 }
