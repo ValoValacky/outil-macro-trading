@@ -98,6 +98,30 @@ s.append(box(["<b>Variation de A/B ≈ (dollar contre B) − (dollar contre A)</
               "Si c'est la 2e devise de la paire (le yen dans CAD/JPY), la paire monte. Si c'est la 1re (le CAD), la paire baisse."],
              ORANGE, "À retenir"))
 
+s.append(Paragraph("Pourquoi la 2e devise passe en premier dans la soustraction ?", H3))
+s.append(Paragraph("<b>a) D'où vient le prix de CAD/JPY.</b> CAD/JPY = combien de yens pour 1 dollar canadien. "
+                   "Le courtier le calcule avec les deux paires en dollar : <b>CAD/JPY = USD/JPY ÷ USD/CAD</b>.", P))
+s.append(table([["Moment (CPI du 10/12)", "USD/JPY", "USD/CAD", "Division", "CAD/JPY"],
+                ["Avant le chiffre", "161,209", "1,43027", "161,209 ÷ 1,43027", "112,71"],
+                ["Après (3 h plus tard)", "161,711", "1,44013", "161,711 ÷ 1,44013", "112,29 (−0,37 %)"]],
+               [38, 24, 24, 44, 40]))
+s.append(Paragraph("<b>b) Ce que fait une division.</b> Si le chiffre du HAUT (USD/JPY) monte, le résultat monte : il compte avec un <b>+</b>. "
+                   "Si le chiffre du BAS (USD/CAD) monte, le résultat baisse : il compte avec un <b>−</b>. "
+                   "D'où : variation de CAD/JPY ≈ <b>+</b> (dollar contre le yen) <b>−</b> (dollar contre le CAD) = +0,31 − 0,69 = −0,38 % "
+                   "(la division exacte donne −0,37 %).", P))
+s.append(Paragraph("<b>c) En mots simples.</b> « Dollar contre le yen = +0,31 % » mesure la FAIBLESSE du yen ; « dollar contre le CAD = +0,69 % » "
+                   "mesure la faiblesse du CAD. Un yen faible fait MONTER CAD/JPY (il faut plus de yens pour 1 CAD) : il compte avec un +. "
+                   "Un CAD faible fait BAISSER CAD/JPY (1 CAD vaut moins de yens) : il compte avec un −.", P))
+s.append(box(["<b>Pour une paire A/B : on part de la 2e devise (B), et on enlève la 1re (A).</b>",
+              "Variation de A/B ≈ (dollar contre B) − (dollar contre A)",
+              "• CAD/JPY : (dollar contre le yen) − (dollar contre le CAD)",
+              "• AUD/CAD : (dollar contre le CAD) − (dollar contre l'AUD)",
+              "Phrase pour s'en souvenir : <b>« si la 2e devise s'affaiblit, la paire monte. »</b>"],
+             VERT, "La règle"))
+s.append(box("<b>Et si on inverse l'ordre ?</b> On obtient le même chiffre avec le signe inverse : 0,69 − 0,31 = +0,38 %. "
+             "Ce n'est pas faux, mais c'est le mouvement de la paire INVERSÉE, JPY/CAD (combien de CAD pour 1 yen), qui n'existe pas dans MT5. "
+             "Avec ta position sur CAD/JPY, tu croirais qu'elle a monté alors qu'elle a baissé.", ROUGE))
+s.append(PageBreak())
 s.append(Paragraph("2. Lancer l'outil", H2))
 s.append(Paragraph("Étape 1 : ouvre un terminal (PowerShell) et va dans le dossier de l'outil :", P))
 s.append(code(['cd "C:\\Users\\Tina\\Desktop\\VENTE CHAINE YOU TUBE AUTOMATIQUE AVEC CLAUDE CODE\\',
