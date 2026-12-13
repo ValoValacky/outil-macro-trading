@@ -1,0 +1,80 @@
+{
+  "created": "2026-12-13 17:18",
+  "created_server_date": "2026-12-13",
+  "valid_until": "2026-12-18",
+  "version": 1,
+  "pip": 0.0001,
+  "timeframe": "D1",
+  "pair": "CADCHF",
+  "bias": "Hausse D1 (prix 0,59976 > MM20 0,5919 > MM50 0,5881 > MM100 0,5857 > MM200 0,5788, MM D1 4/4 en hausse ; BOS haussier D1 le 01/12 au-dessus de 0,59013) et W1 (au-dessus de MM20 W1 0,5859 et MM50 W1 0,5771). H4 : creux montants 0,58110 → 0,59545, plus haut 0,60130 jeudi, correction de 78 % en cours. Double creux D1 actif (cou 0,59299, cible 0,60552). Rapport du 07/12 : ACHAT n°1 (CAD 8/10 contre CHF 2/10 : BoC en hausse, BNS à 0 %, positions acheteuses de CHF extrêmes), entrée sur repli uniquement. Saison de décembre contraire sur MT5 (hausse 9 fois sur 25, soit 36 %). Le rapport de lundi peut tout changer.",
+  "levels": {
+    "pwh": 0.6013,
+    "milieu_sem": 0.59837,
+    "pwl": 0.59545,
+    "dernier_creux_H4": 0.59545,
+    "atr_d1": 0.00423
+  },
+  "plans": [
+    {
+      "id": "A",
+      "nom": "Achat du repli sur le milieu de la semaine (0,5985), dans la hausse H4/D1 — achat n°1 du rapport du 07/12",
+      "side": "buy",
+      "type": "limit",
+      "entry": 0.5985,
+      "sl": 0.593,
+      "tp": [
+        0.605,
+        0.6085
+      ],
+      "lot": 0.39,
+      "risque_pct": 0.25,
+      "lot_texte": "BUY LIMIT 0,39 lot = 0,25 % (≈ 249 $) car 2e pari « CAD acheté » avec la vente AUDCAD ouverte (règle 2) ; entrée à 0,30 ATR du cours (13 pip sous 0,59976), sur le milieu de la semaine passée 0,59837 ; SL 55 pip = 1,30 ATR, sous le dernier creux H4 0,59545 (−0,1 ATR) et sous le plus bas du 03/12 0,59359 ; TP1 0,6050 = +65 pip = +1,18 R (juste avant la cible du double creux 0,60552) ; TP2 0,6085 = +100 pip = +1,82 R (juste avant le TP2 du rapport 0,6090) ; déclenchement avant vendredi soir 338 fois sur 411 semaines depuis 2019, soit 82 % (47 % dès lundi)",
+      "condition_texte": "À CONFIRMER LUNDI : achat d'un repli dans une hausse H4 + D1, dans le sens du rapport du 07/12 (achat n°1). Structure H4 CONCORDANTE EN CORRECTION (78 %). Priorité 1, posable avec EURCHF A et GBPUSD A (3 ordres = 3 idées Magic Panel). CAD acheté 2 fois (AUDCAD 495 $ + 249 $ = 744 $, sous la limite de 750 $) et CHF vendu 1re fois. NE PAS acheter au marché ; si le prix est déjà sous 0,5985 lundi, ne pas poser.",
+      "invalidation_texte": "clôture H4 sous 0,59545 (dernier creux H4) avant déclenchement : la hausse H4 serait cassée",
+      "invalidation": {
+        "type": "h4_close_below",
+        "level": 0.5954
+      },
+      "statut": "en_veille",
+      "condition": {
+        "type": "none"
+      }
+    }
+  ],
+  "positions_suivies": [],
+  "evenements": [
+    {
+      "quand_serveur": "2026-12-14 01:50",
+      "texte": "Lun. 14/12 00h50 Paris (01h50 serveur) : Tankan T4 (Japon), moyen."
+    },
+    {
+      "quand_serveur": "2026-12-14 11:00",
+      "texte": "Lun. 14/12 10h00 Paris (11h00 serveur) : nouveau rapport fondamental + confirmation du lundi. RIEN n'est posé avant."
+    },
+    {
+      "quand_serveur": "2026-12-17 14:00",
+      "texte": "Jeu. 17/12 13h00* Paris (14h00 serveur) : décision Banque d'Angleterre (hausse ≈ 83 % selon le rapport du 07/12). FORT pour la livre : aucun nouvel ordre GBP de 12h00 à 13h00 Paris."
+    },
+    {
+      "quand_serveur": "2026-12-17 15:15",
+      "texte": "Jeu. 17/12 14h15* Paris (15h15 serveur) : décision BCE (hausse ≈ 93-96 %), conférence 14h45*. FORT pour l'euro : aucun nouvel ordre EUR de 13h15 à 14h15 Paris."
+    },
+    {
+      "quand_serveur": "2026-12-18 05:00",
+      "texte": "Ven. 18/12 ≈ 04h00* Paris (≈ 05h00 serveur, heure non fixée) : décision Banque du Japon (hausse à 1,50 % annoncée par Kyodo). FORT pour le yen."
+    },
+    {
+      "quand_serveur": "2026-12-18 21:30",
+      "texte": "Ven. 18/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans. Bitcoin : retrait obligatoire (marché ouvert le week-end)."
+    }
+  ],
+  "regles": "Acheter CADCHF = CAD acheté (2e pari avec AUDCAD : 0,25 %, total CAD 744 $ ≤ 750 $) + CHF vendu (1er pari).",
+  "journal": [
+    {
+      "date": "2026-12-13",
+      "version": 1,
+      "decision": "préparation du dimanche 13/12 pour la semaine du 14/12 : plan A en_veille « À CONFIRMER LUNDI »",
+      "resume": "Achat du repli sur le milieu de la semaine (0,5985), dans la hausse H4/D1 — achat n°1 du rapport du 07/12 ; limit buy entrée 0.5985, SL 0.593, TP [0.605, 0.6085], lot 0.39 (0.25 %)"
+    }
+  ]
+}

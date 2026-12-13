@@ -1,39 +1,40 @@
 {
-  "created": "2026-12-11 11:15",
-  "created_server_date": "2026-12-11",
-  "valid_until": "2026-12-11",
-  "version": 13,
+  "created": "2026-12-13 17:18",
+  "created_server_date": "2026-12-13",
+  "valid_until": "2026-12-18",
+  "version": 14,
   "pip": 0.0001,
   "timeframe": "D1",
   "pair": "AUDUSD",
-  "bias": "Baisse W1 (sous MM20 W1 0,6973) et D1 (prix 0,6583 < MM20 0,6697 < MM50 0,6868). Vendredi : mèche à 0,65538 sous le plus bas du 25/11 (0,65587) mais clôture 0,6583 au-dessus : cassure non confirmée en clôture D1. H4 : CHoCH baissier le 04/12, correction de 42 %. Rapport du 30/11 : AUDUSD « à éviter » (CPI 4,9 % et courts chargés contre Fed) ; le rapport USD ne parle pas de l'AUD.",
+  "bias": "Baisse W1 (clôture 0,65232 sous MM20 W1 0,6950) et D1 (prix < MM20 0,6625 < MM50 0,6827 < MM200 0,7008, MM D1 4/4 en baisse ; BOS baissier D1 le 10/12 sous 0,65587, volume 1,30 fois la moyenne). Vendredi plus bas 0,64834. H4 : BOS baissier le 10/12. Rapport du 07/12 : « à éviter » (courts AUD extrêmes, saisonnalité favorable à l'AUD). Règle MT5 PRIORITAIRE remplie, mais EN VEILLE : 3e pari dollar (règle 2).",
   "levels": {
-    "pwh": 0.66619,
-    "milieu_sem": 0.66078,
-    "pwl": 0.65538,
-    "dernier_sommet_H4": 0.66619,
-    "atr_d1": 0.00529
+    "pwh": 0.66121,
+    "milieu_sem": 0.65477,
+    "pwl": 0.64834,
+    "dernier_sommet_H4": 0.66121,
+    "atr_d1": 0.00568
   },
   "plans": [
     {
       "id": "A",
-      "nom": "Vente du rebond sous le milieu de semaine (0,6605)",
+      "nom": "Vente d'un retour à 0,6545 sous le milieu de la semaine — MT5 contre le rapport, en veille (règle 2)",
       "side": "sell",
       "type": "limit",
-      "entry": 0.6605,
-      "sl": 0.6669,
+      "entry": 0.6545,
+      "sl": 0.662,
       "tp": [
-        0.656,
-        0.65
+        0.649,
+        0.644
       ],
-      "lot": 0.39,
+      "lot": 0.33,
       "risque_pct": 0.25,
-      "lot_texte": "SELL LIMIT 0,39 lot = 0,25 % (≈ 250 $) ; entrée à 0,41 ATR (22 pip au-dessus de 0,6583) ; SL 64 pip = 1,21 ATR, au-dessus du sommet H4 0,66619 ; TP1 0,6560 = +45 pip = +0,70 R (avant le plus bas 0,65538) ; TP2 0,6500 = +105 pip = +1,64 R ; chances avant vendredi soir 75 % (28 % dès lundi)",
-      "condition_texte": "EN VEILLE (non confirmé le 07/12) : le rapport du 07/12 classe AUDUSD « à éviter » (courts AUD extrêmes, saisonnalité de décembre favorable à l'AUD : 56 %) ; 3e dollar acheté (règle 2) et 2e AUD vendu avec AUDCAD A. Ne se pose pas sans ta décision. NE PAS vendre au marché. | 11/12 : EXPIRE CE SOIR, jamais posé. Clôture D1 jeudi 0,65032 sous 0,65587 (BOS baissier D1), plus bas 0,64834. Non repris sans nouveau rapport lundi.",
-      "invalidation_texte": "clôture D1 au-dessus de 0,6662 avant déclenchement (dernier sommet H4)",
+      "source": "MT5 contre le rapport",
+      "lot_texte": "SELL LIMIT 0,33 lot = 0,25 % (≈ 248 $) ; entrée à 0,38 ATR du cours (22 pip au-dessus de 0,65232), juste sous le milieu de la semaine 0,65477 ; SL 75 pip = 1,32 ATR, au-dessus du dernier sommet H4 0,66121 ; TP1 0,6490 = +55 pip = +0,73 R (juste avant le plus bas 0,64834) ; TP2 0,6440 = +105 pip = +1,40 R ; déclenchement avant vendredi soir 318 fois sur 411 semaines depuis 2019, soit 77 % (32 % dès lundi)",
+      "condition_texte": "À CONFIRMER LUNDI : MT5 contre le rapport (« à éviter »). EN VEILLE : ce serait un 3e pari « dollar acheté » (règle 2) et un 2e pari « AUD vendu » avec AUDCAD. NE PAS vendre au marché.",
+      "invalidation_texte": "clôture H4 au-dessus de 0,66121 (dernier sommet H4) avant déclenchement",
       "invalidation": {
-        "type": "d1_close_above",
-        "level": 0.6662
+        "type": "h4_close_above",
+        "level": 0.6612
       },
       "statut": "en_veille",
       "condition": {
@@ -44,43 +45,31 @@
   "positions_suivies": [],
   "evenements": [
     {
-      "quand_serveur": "2026-12-08 01:50",
-      "texte": "Mar. 08/12 00h50 Paris (01h50 serveur) : PIB japonais T3 (moyen)."
+      "quand_serveur": "2026-12-14 01:50",
+      "texte": "Lun. 14/12 00h50 Paris (01h50 serveur) : Tankan T4 (Japon), moyen."
     },
     {
-      "quand_serveur": "2026-12-08 05:30",
-      "texte": "Mar. 08/12 04h30 Paris (05h30 serveur) : décision RBA (statu quo 99,6 %), conférence de Bullock 05h30 Paris. FORT pour l'AUD (courts AUD extrêmes : rachat brutal possible si la RBA surprend)."
+      "quand_serveur": "2026-12-14 11:00",
+      "texte": "Lun. 14/12 10h00 Paris (11h00 serveur) : nouveau rapport fondamental + confirmation du lundi. RIEN n'est posé avant."
     },
     {
-      "quand_serveur": "2026-12-09 03:00",
-      "texte": "Mer. 09/12 02h00 Paris (03h00 serveur) : décision RBNZ (hausse à 3,00 % à 88 %)."
+      "quand_serveur": "2026-12-17 14:00",
+      "texte": "Jeu. 17/12 13h00* Paris (14h00 serveur) : décision Banque d'Angleterre (hausse ≈ 83 % selon le rapport du 07/12). FORT pour la livre : aucun nouvel ordre GBP de 12h00 à 13h00 Paris."
     },
     {
-      "quand_serveur": "2026-12-09 16:45",
-      "texte": "Mer. 09/12 15h45 Paris (16h45 serveur) : décision Banque du Canada (hausse à 2,75 % ≈ 92-95 %), conférence 16h30. TRÈS FORT pour le CAD. Si la BoC ne monte pas, le rapport coupe tous les achats de CAD."
+      "quand_serveur": "2026-12-17 15:15",
+      "texte": "Jeu. 17/12 14h15* Paris (15h15 serveur) : décision BCE (hausse ≈ 93-96 %), conférence 14h45*. FORT pour l'euro : aucun nouvel ordre EUR de 13h15 à 14h15 Paris."
     },
     {
-      "quand_serveur": "2026-12-09 21:00",
-      "texte": "Mer. 09/12 20h00 Paris (21h00 serveur) : Fed (hausse 25 pb ≈ 95 %), projections 2027, conférence de Warsh 20h30. Aucun nouvel ordre de 15h45 à 21h00 Paris (rapport) ; règle 7 : rien de 19h à 20h."
+      "quand_serveur": "2026-12-18 05:00",
+      "texte": "Ven. 18/12 ≈ 04h00* Paris (≈ 05h00 serveur, heure non fixée) : décision Banque du Japon (hausse à 1,50 % annoncée par Kyodo). FORT pour le yen."
     },
     {
-      "quand_serveur": "2026-12-10 10:30",
-      "texte": "Jeu. 10/12 09h30 Paris (10h30 serveur) : décision BNS (0 %, hausse 17 %). FORT pour le CHF."
-    },
-    {
-      "quand_serveur": "2026-12-10 15:30",
-      "texte": "Jeu. 10/12 14h30 Paris (15h30 serveur) : inflation US (CPI) + inscriptions au chômage. TRÈS FORT pour le dollar et l'or."
-    },
-    {
-      "quand_serveur": "2026-12-11 09:00",
-      "texte": "Ven. 11/12 08h00 Paris (09h00 serveur) : PIB britannique ; 14h30 Paris ventes au détail US ; échéance du financement de l'État fédéral US."
-    },
-    {
-      "quand_serveur": "2026-12-11 21:30",
-      "texte": "Ven. 11/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans. Bitcoin : retrait obligatoire (marché ouvert le week-end)."
+      "quand_serveur": "2026-12-18 21:30",
+      "texte": "Ven. 18/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans. Bitcoin : retrait obligatoire (marché ouvert le week-end)."
     }
   ],
-  "regles": "Vendre AUDUSD = AUD vendu (2e pari avec AUDCAD A) + dollar acheté (3e pari : interdit, règle 2).",
+  "regles": "Vendre AUDUSD = AUD vendu (2e pari avec AUDCAD) + USD acheté (3e pari avec BTCUSD et GBPUSD A : interdit, règle 2).",
   "journal": [
     {
       "date": "2026-11-12",
@@ -159,6 +148,12 @@
       "version": 13,
       "decision": "A reste en veille, expire ce soir (jamais posé)",
       "resume": "suivi du vendredi 11/12 (10h Paris)"
+    },
+    {
+      "date": "2026-12-13",
+      "version": 14,
+      "decision": "préparation du dimanche 13/12 pour la semaine du 14/12 : plan A en_veille « À CONFIRMER LUNDI »",
+      "resume": "Vente d'un retour à 0,6545 sous le milieu de la semaine — MT5 contre le rapport, en veille (règle 2) ; limit sell entrée 0.6545, SL 0.662, TP [0.649, 0.644], lot 0.33 (0.25 %)"
     }
   ]
 }
