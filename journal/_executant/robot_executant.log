@@ -1705,3 +1705,12 @@
 2026-12-14 08:43:14,470 [INFO] CHANGEMENT USDCAD A -> RIEN : plan « en_veille » (décision humaine)
 2026-12-14 08:43:14,474 [INFO] passage terminé : 13 décisions, 5 changement(s)
 2026-12-14 08:47:05,144 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-12-14 09:02:03,603 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-12-14 09:17:07,045 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-12-14 09:32:05,288 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-12-14 09:47:03,590 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-12-14 10:02:04,684 [INFO] CHANGEMENT AUDJPY A -> RIEN : ordre déjà posé, conforme au plan
+2026-12-14 10:02:04,685 [INFO] CHANGEMENT EURCHF A -> RIEN : ordre déjà posé, conforme au plan
+2026-12-14 10:02:04,686 [INFO] CHANGEMENT XAUUSD A -> RIEN : ordre déjà posé, conforme au plan
+2026-12-14 10:02:04,689 [INFO] passage terminé : 13 décisions, 3 changement(s)
+2026-12-14 10:03:04,050 [INFO] passage terminé : 13 décisions, 0 changement(s)

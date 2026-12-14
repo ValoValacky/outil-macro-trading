@@ -2,7 +2,7 @@
   "created": "2026-12-14 09:32",
   "created_server_date": "2026-12-14",
   "valid_until": "2026-12-18",
-  "version": 12,
+  "version": 13,
   "pip": 0.01,
   "timeframe": "D1",
   "pair": "AUDJPY",
@@ -30,7 +30,7 @@
       "lot": 0.32,
       "risque_pct": 0.25,
       "lot_texte": "SELL LIMIT 0,32 lot = 0,24 % (≈ 244 $, bouton 0,25 % de Magic Panel) car 2e pari « AUD vendu » avec la position AUDCAD (règle 2) ; entrée à 0,43 ATR au-dessus du cours (prix 105,195 à 09h45 serveur), juste sous le milieu de semaine 105,640 ; SL 106,85 = 123 pip = 1,25 ATR, au-dessus du dernier sommet H4 106,559 ; TP1 104,80 = +82 pip = +0,67 R (juste avant le plus bas de vendredi 104,721) ; TP2 104,45 = +117 pip = +0,95 R (juste avant le creux D1 104,376) ; déclenchement avant vendredi soir 317 fois sur 411 semaines depuis 2019, soit 77 % (117 fois dès le lundi, soit 28 %)",
-      "condition_texte": "CONFIRMÉ LUNDI 14/12 (nouveau plan) : vente n°2 du rapport du 14/12 (AUD 2/10 contre JPY 5/10, RBA en pause contre BoJ en hausse vendredi). Structure H4 CONCORDANTE EN IMPULSION, D1 baissier : ACCORD rapport + MT5. JPY acheté 1re fois, AUD vendu 2e fois (0,25 %). NE PAS vendre au marché ; si le prix est déjà au-dessus de 105,62 au moment de poser, ne pas poser. Pas de nouvel ordre AUD de 00h30 à 01h30 Paris jeudi (emploi australien) ni yen de 03h30 à 08h00 Paris vendredi (BoJ) ; l'ordre posé aujourd'hui reste actif pendant ces annonces.",
+      "condition_texte": "CONFIRMÉ LUNDI 14/12 (nouveau plan) : vente n°2 du rapport du 14/12 (AUD 2/10 contre JPY 5/10, RBA en pause contre BoJ en hausse vendredi). Structure H4 CONCORDANTE EN IMPULSION, D1 baissier : ACCORD rapport + MT5. JPY acheté 1re fois, AUD vendu 2e fois (0,25 %). NE PAS vendre au marché ; si le prix est déjà au-dessus de 105,62 au moment de poser, ne pas poser. Pas de nouvel ordre AUD de 00h30 à 01h30 Paris jeudi (emploi australien) ni yen de 03h30 à 08h00 Paris vendredi (BoJ) ; l'ordre posé aujourd'hui reste actif pendant ces annonces. | POSÉ par l'utilisatrice le lun. 14/12 à 09h54 Paris (10h54 serveur) : SELL LIMIT 0,32 lot @105,62, SL 106,85, TP 104,80 (ticket 603914053, Magic Panel), 1re idée du jour. Identique au plan (seul le TP1 est dans MT5 ; TP2 reste un repère). Non déclenché.",
       "invalidation_texte": "clôture H4 au-dessus de 106,559 (dernier sommet H4) avant déclenchement",
       "invalidation": {
         "type": "h4_close_above",
@@ -174,6 +174,12 @@
       "version": 12,
       "decision": "nouveau plan A CONFIRMÉ (en_attente) : vente n°2 du rapport du 14/12, ACCORD avec MT5",
       "resume": "SELL LIMIT 105,62 / SL 106,85 / TP 104,80-104,45, 0,32 lot = 0,24 % (bouton 0,25 %)"
+    },
+    {
+      "date": "2026-12-14",
+      "version": 13,
+      "decision": "A posé par l'utilisatrice (SELL LIMIT 0,32 lot @105,62, SL 106,85, TP 104,80, ticket 603914053) : en_attente",
+      "resume": "niveaux et lot identiques au plan ; TP1 seul dans MT5"
     }
   ]
 }

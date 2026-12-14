@@ -2,7 +2,7 @@
   "created": "2026-12-14 09:32",
   "created_server_date": "2026-12-14",
   "valid_until": "2026-12-18",
-  "version": 6,
+  "version": 7,
   "pip": 0.0001,
   "timeframe": "D1",
   "pair": "EURCHF",
@@ -30,7 +30,7 @@
       "lot": 0.31,
       "risque_pct": 0.25,
       "lot_texte": "BUY LIMIT 0,31 lot = 0,25 % (≈ 245 $) ; 1er pari EUR acheté et 1er CHF vendu, mais 0,25 % car la paire n'est pas dans la liste du rapport (seulement cohérente avec son classement) ; entrée à 0,47 ATR sous le cours (prix 0,93133 à 09h45 serveur), au-dessus du QML H1 0,92861 et du dernier creux H4 0,92643 ; SL 0,9220 = 68 pip = 1,26 ATR ; TP1 0,9335 = +47 pip = +0,69 R (avant le plus haut 0,93412) ; TP2 0,9365 = +77 pip = +1,13 R (avant l'ancien sommet D1 0,93683) ; déclenchement avant vendredi soir 278 fois sur 411 semaines depuis 2019, soit 68 % (112 fois dès le lundi, soit 27 %)",
-      "condition_texte": "MODIFIÉ ET CONFIRMÉ LUNDI 14/12, 3e idée AU CHOIX : le rapport du 14/12 ne cite pas EURCHF ; son classement va dans le sens de l'achat (EUR 3e contre CHF 6e) et MT5 est haussier en H4 et D1. Entrée rapprochée de 0,9280 à 0,9288 (0,9280 était à 0,62 ATR du cours). BCE jeudi 14h15 Paris : pas de pose de 13h15 à 14h15 (rapport : rien de nouveau de 12h30 à 15h00) ; l'ordre posé aujourd'hui reste actif pendant la BCE. NE PAS acheter au marché ; si le prix est déjà sous 0,9288, ne pas poser.",
+      "condition_texte": "MODIFIÉ ET CONFIRMÉ LUNDI 14/12, 3e idée AU CHOIX : le rapport du 14/12 ne cite pas EURCHF ; son classement va dans le sens de l'achat (EUR 3e contre CHF 6e) et MT5 est haussier en H4 et D1. Entrée rapprochée de 0,9280 à 0,9288 (0,9280 était à 0,62 ATR du cours). BCE jeudi 14h15 Paris : pas de pose de 13h15 à 14h15 (rapport : rien de nouveau de 12h30 à 15h00) ; l'ordre posé aujourd'hui reste actif pendant la BCE. NE PAS acheter au marché ; si le prix est déjà sous 0,9288, ne pas poser. | POSÉ par l'utilisatrice le lun. 14/12 à 10h01 Paris (11h01 serveur) : BUY LIMIT 0,31 lot @0,9288, SL 0,9220, TP 0,9335 (ticket 603919342, Magic Panel), 3e idée du jour. Identique au plan (seul le TP1 est dans MT5 ; TP2 reste un repère). Non déclenché.",
       "invalidation_texte": "clôture H4 sous 0,92643 (dernier creux H4) avant déclenchement",
       "invalidation": {
         "type": "h4_close_below",
@@ -138,6 +138,12 @@
       "version": 6,
       "decision": "A MODIFIÉ + CONFIRMÉ (en_attente), 3e idée au choix : rapport du 14/12 neutre sur la paire, classement EUR > CHF, MT5 haussier",
       "resume": "BUY LIMIT 0,9288 / SL 0,9220 / TP 0,9335-0,9365, 0,31 lot = 0,25 %"
+    },
+    {
+      "date": "2026-12-14",
+      "version": 7,
+      "decision": "A posé par l'utilisatrice (BUY LIMIT 0,31 lot @0,9288, SL 0,9220, TP 0,9335, ticket 603919342) : en_attente",
+      "resume": "niveaux et lot identiques au plan ; TP1 seul dans MT5"
     }
   ]
 }

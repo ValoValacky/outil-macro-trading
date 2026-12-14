@@ -1,0 +1,143 @@
+{
+  "created": "2026-12-14 09:32",
+  "created_server_date": "2026-12-14",
+  "valid_until": "2026-12-18",
+  "version": 6,
+  "pip": 0.0001,
+  "timeframe": "D1",
+  "pair": "EURCHF",
+  "bias": "Rapport du 14/12 (« Rapport fondamental Forex - semaine du 14 decembre 2026.pdf », lu en entier) : RISK-OFF modéré, USD 1er (8/10), JPY 2e (5), EUR 3e (5), NZD 4e (4), GBP 5e (4), CHF 6e (3), CAD 7e (3, perd 5 points : BoC sans biais de hausse, pétrole −7 %), AUD 8e (2). Top : achat USDCAD, vente AUDJPY, achat EURAUD, vente CADJPY, vente AUDUSD sur rebond, vente d'or sur rebond. EURCHF n'est cité ni à trader ni à éviter ; le classement va dans le sens de l'achat (EUR 5/10, 3e ; CHF 3/10, 6e ; BCE en hausse jeudi, BNS à 0 %). MT5 : H4 haussier (CHoCH 07/12, creux montants 0,91727 → 0,92643), D1 haussier (CHoCH 08/12), MM H4 4/4. Saison de décembre contraire (hausse 10 fois sur 26, soit 38 %).",
+  "levels": {
+    "pwh": 0.93412,
+    "milieu_sem": 0.92708,
+    "pwl": 0.92004,
+    "dernier_creux_H4": 0.92643,
+    "qml_h1": 0.92861,
+    "atr_d1": 0.00541
+  },
+  "plans": [
+    {
+      "id": "A",
+      "nom": "Achat du repli à 0,9288, au-dessus du QML H1 et du dernier creux H4",
+      "side": "buy",
+      "type": "limit",
+      "entry": 0.9288,
+      "sl": 0.922,
+      "tp": [
+        0.9335,
+        0.9365
+      ],
+      "lot": 0.31,
+      "risque_pct": 0.25,
+      "lot_texte": "BUY LIMIT 0,31 lot = 0,25 % (≈ 245 $) ; 1er pari EUR acheté et 1er CHF vendu, mais 0,25 % car la paire n'est pas dans la liste du rapport (seulement cohérente avec son classement) ; entrée à 0,47 ATR sous le cours (prix 0,93133 à 09h45 serveur), au-dessus du QML H1 0,92861 et du dernier creux H4 0,92643 ; SL 0,9220 = 68 pip = 1,26 ATR ; TP1 0,9335 = +47 pip = +0,69 R (avant le plus haut 0,93412) ; TP2 0,9365 = +77 pip = +1,13 R (avant l'ancien sommet D1 0,93683) ; déclenchement avant vendredi soir 278 fois sur 411 semaines depuis 2019, soit 68 % (112 fois dès le lundi, soit 27 %)",
+      "condition_texte": "MODIFIÉ ET CONFIRMÉ LUNDI 14/12, 3e idée AU CHOIX : le rapport du 14/12 ne cite pas EURCHF ; son classement va dans le sens de l'achat (EUR 3e contre CHF 6e) et MT5 est haussier en H4 et D1. Entrée rapprochée de 0,9280 à 0,9288 (0,9280 était à 0,62 ATR du cours). BCE jeudi 14h15 Paris : pas de pose de 13h15 à 14h15 (rapport : rien de nouveau de 12h30 à 15h00) ; l'ordre posé aujourd'hui reste actif pendant la BCE. NE PAS acheter au marché ; si le prix est déjà sous 0,9288, ne pas poser.",
+      "invalidation_texte": "clôture H4 sous 0,92643 (dernier creux H4) avant déclenchement",
+      "invalidation": {
+        "type": "h4_close_below",
+        "level": 0.92643
+      },
+      "statut": "en_attente",
+      "condition": {
+        "type": "none"
+      }
+    }
+  ],
+  "positions_suivies": [],
+  "evenements": [
+    {
+      "quand_serveur": "2026-12-14 15:30",
+      "texte": "Lun. 14/12 14h30 Paris (15h30 serveur) : CPI canadien de novembre (consensus −0,4 % m/m). FORT pour le CAD : aucun nouvel ordre CAD de 13h30 à 14h30 Paris ; si le CPI surprend nettement à la hausse, attendre un nouveau signal H4 (rapport)."
+    },
+    {
+      "quand_serveur": "2026-12-15 04:00",
+      "texte": "Mar. 15/12 03h00 Paris (04h00 serveur) : production industrielle et ventes au détail chinoises. Moyen pour l'AUD."
+    },
+    {
+      "quand_serveur": "2026-12-15 09:00",
+      "texte": "Mar. 15/12 08h00 Paris (09h00 serveur) : chômage britannique. Moyen à fort pour la livre."
+    },
+    {
+      "quand_serveur": "2026-12-15 15:30",
+      "texte": "Mar. 15/12 14h30 Paris (15h30 serveur) : PPI américain. Moyen pour le dollar et l'or : pas de pose de 13h30 à 14h30."
+    },
+    {
+      "quand_serveur": "2026-12-15 18:30",
+      "texte": "Mar. 15/12 17h30 Paris (18h30 serveur) : discours de Macklem (BoC). Moyen pour le CAD."
+    },
+    {
+      "quand_serveur": "2026-12-16 09:00",
+      "texte": "Mer. 16/12 08h00 Paris (09h00 serveur) : CPI britannique. FORT pour la livre."
+    },
+    {
+      "quand_serveur": "2026-12-16 15:30",
+      "texte": "Mer. 16/12 14h30 Paris (15h30 serveur) : ventes au détail américaines. FORT pour le dollar : aucun nouvel ordre en dollar (or compris) de 13h30 à 14h30."
+    },
+    {
+      "quand_serveur": "2026-12-16 23:45",
+      "texte": "Mer. 16/12 22h45 Paris (23h45 serveur) : PIB néo-zélandais T3. Moyen pour le NZD."
+    },
+    {
+      "quand_serveur": "2026-12-17 02:30",
+      "texte": "Jeu. 17/12 01h30 Paris (02h30 serveur) : emploi australien. FORT pour l'AUD : aucun nouvel ordre AUD de 00h30 à 01h30."
+    },
+    {
+      "quand_serveur": "2026-12-17 14:00",
+      "texte": "Jeu. 17/12 13h00 Paris (14h00 serveur) : décision Banque d'Angleterre (marché ≈ 90 % pour une hausse, économistes partagés). TRÈS FORT pour la livre."
+    },
+    {
+      "quand_serveur": "2026-12-17 15:15",
+      "texte": "Jeu. 17/12 14h15 Paris (15h15 serveur) : décision BCE (hausse à 2,75 % attendue), conférence 14h45. FORT pour l'euro. Rapport : aucune nouvelle position de 12h30 à 15h00 Paris jeudi."
+    },
+    {
+      "quand_serveur": "2026-12-18 01:30",
+      "texte": "Ven. 18/12 00h30 Paris (01h30 serveur) : CPI japonais. Moyen."
+    },
+    {
+      "quand_serveur": "2026-12-18 05:00",
+      "texte": "Ven. 18/12 ≈ 04h00-05h00 Paris (≈ 05h00-06h00 serveur, heure non fixée) : décision Banque du Japon (hausse à 1,50 % attendue à 93 %), conférence 07h30. TRÈS FORT pour le yen. Rapport : aucune nouvelle position de 03h30 à 08h00 Paris vendredi."
+    },
+    {
+      "quand_serveur": "2026-12-18 21:30",
+      "texte": "Ven. 18/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans. Bitcoin : retrait obligatoire (marché ouvert le week-end)."
+    }
+  ],
+  "regles": "Acheter EURCHF = EUR acheté (1er pari) + CHF vendu (1er pari ; 2e avec CADCHF A ou USDCHF A). Interdit avec une vente EURUSD (règle 1).",
+  "journal": [
+    {
+      "date": "2026-12-09",
+      "version": 1,
+      "decision": "nouvelle analyse D1 du mercredi 09/12 (demandée par l'utilisatrice après « MT5 rejoint le rapport » dans la surveillance) : plan A en veille, décision à l'utilisatrice",
+      "resume": "BUY LIMIT 0,9272 / SL 0,9167 / TP 0,9330-0,9365, 0,5 % ; accord rapport + MT5 4 sur 5, saison contraire ; avis de l'assistant : plutôt rester en veille"
+    },
+    {
+      "date": "2026-12-09",
+      "version": 2,
+      "decision": "A posé par l'utilisatrice (BUY LIMIT 0,40 @0,9272, SL 0,9167, TP 0,9330, ticket 601150603) : en_attente",
+      "resume": "lot recopié 0,40 (au lieu de 0,41) ; TP recopié : 0,9330 (TP1 choisi) ; 1re idée Magic Panel du jour"
+    },
+    {
+      "date": "2026-12-10",
+      "version": 3,
+      "decision": "A DÉCLENCHÉ : achat 0,40 @0,9272 jeu. 10/12 07:30 serveur (ticket 601150603)",
+      "resume": "statut passé en déclenché ; BNS à 0 % ; TP 0,9330 à 23 pip"
+    },
+    {
+      "date": "2026-12-10",
+      "version": 4,
+      "decision": "A TERMINÉ : TP 0,9330 touché à 12:22 serveur (11h22 Paris), sortie 0,93298",
+      "resume": "+267,48 $ = +0,27 % = +0,54 R (1 R = 491 $) ; plus haut du jour 0,93412 après la sortie ; le CHF n'est plus vendu sur le compte"
+    },
+    {
+      "date": "2026-12-13",
+      "version": 5,
+      "decision": "préparation du dimanche 13/12 pour la semaine du 14/12 : plan A en_veille « À CONFIRMER LUNDI »",
+      "resume": "Achat du repli à 0,9280, au-dessus du dernier creux H4 — achat n°4 du rapport du 07/12 ; limit buy entrée 0.928, SL 0.921, TP [0.9335, 0.9365], lot 0.31 (0.25 %)"
+    },
+    {
+      "date": "2026-12-14",
+      "version": 6,
+      "decision": "A MODIFIÉ + CONFIRMÉ (en_attente), 3e idée au choix : rapport du 14/12 neutre sur la paire, classement EUR > CHF, MT5 haussier",
+      "resume": "BUY LIMIT 0,9288 / SL 0,9220 / TP 0,9335-0,9365, 0,31 lot = 0,25 %"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "created": "2026-12-14 09:32",
   "created_server_date": "2026-12-14",
   "valid_until": "2026-12-18",
-  "version": 36,
+  "version": 37,
   "pip": 0.01,
   "timeframe": "D1",
   "pair": "XAUUSD",
@@ -29,7 +29,7 @@
       "lot": 0.01,
       "risque_pct": 0.14,
       "lot_texte": "SELL LIMIT 0,01 lot (le minimum) ≈ 140 $ = 0,14 % (le bouton 0,25 % donne 0,01 lot) ; 2e pari « dollar acheté » avec BTCUSD (règle 2) ; entrée à 0,42 ATR au-dessus du cours (prix 3 707 à 09h45 serveur), au-dessus du haut de semaine et du milieu 3 747 ; SL 3 895 = 140 $ = 1,23 ATR, au-dessus du sommet H4 3 842,69, du plus haut 3 854 et de la liquidité 3 870 du rapport ; TP1 3 665 = +90 $ = +0,64 R (juste avant le support 3 645-3 660) ; TP2 3 605 = +150 $ = +1,07 R (juste avant 3 600) ; déclenchement avant vendredi soir 311 fois sur 410 semaines depuis 2019, soit 76 % (120 fois dès le lundi, soit 29 %)",
-      "condition_texte": "MODIFIÉ ET CONFIRMÉ LUNDI 14/12 : le rapport du 14/12 passe VENDEUR sur rebond : ACCORD rapport + MT5 (le plan n'est plus « MT5 contre le rapport »). Entrée rapprochée de 3 775 à 3 755 (bande 0,25-0,5 ATR ; la zone du rapport 3 800-3 835 est à 0,8-1,1 ATR). PPI mardi 14h30 Paris et ventes au détail mercredi 14h30 : pas de pose de 13h30 à 14h30 ces jours-là ; l'ordre posé aujourd'hui reste actif. NE PAS vendre au marché ; si le prix est déjà au-dessus de 3 755, ne pas poser.",
+      "condition_texte": "MODIFIÉ ET CONFIRMÉ LUNDI 14/12 : le rapport du 14/12 passe VENDEUR sur rebond : ACCORD rapport + MT5 (le plan n'est plus « MT5 contre le rapport »). Entrée rapprochée de 3 775 à 3 755 (bande 0,25-0,5 ATR ; la zone du rapport 3 800-3 835 est à 0,8-1,1 ATR). PPI mardi 14h30 Paris et ventes au détail mercredi 14h30 : pas de pose de 13h30 à 14h30 ces jours-là ; l'ordre posé aujourd'hui reste actif. NE PAS vendre au marché ; si le prix est déjà au-dessus de 3 755, ne pas poser. | POSÉ par l'utilisatrice le lun. 14/12 à 09h57 Paris (10h57 serveur) : SELL LIMIT 0,01 lot @3 755, SL 3 895, TP 3 665 (ticket 603915293, Magic Panel), 2e idée du jour. Identique au plan (seul le TP1 est dans MT5 ; TP2 reste un repère). Non déclenché.",
       "invalidation_texte": "clôture H4 au-dessus de 3 842,69 (dernier sommet H4) avant déclenchement ; DXY sous 104,40 (rapport)",
       "invalidation": {
         "type": "h4_close_above",
@@ -307,6 +307,12 @@
       "version": 36,
       "decision": "A MODIFIÉ + CONFIRMÉ (en_attente) : rapport du 14/12 vendeur sur rebond = ACCORD avec MT5",
       "resume": "SELL LIMIT 3 755 / SL 3 895 / TP 3 665-3 605, 0,01 lot ≈ 140 $ = 0,14 %"
+    },
+    {
+      "date": "2026-12-14",
+      "version": 37,
+      "decision": "A posé par l'utilisatrice (SELL LIMIT 0,01 lot @3 755, SL 3 895, TP 3 665, ticket 603915293) : en_attente",
+      "resume": "niveaux et lot identiques au plan ; TP1 seul dans MT5"
     }
   ]
 }
