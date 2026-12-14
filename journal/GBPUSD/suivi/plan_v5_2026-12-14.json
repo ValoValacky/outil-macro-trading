@@ -1,0 +1,105 @@
+{
+  "created": "2026-12-13 17:18",
+  "created_server_date": "2026-12-13",
+  "valid_until": "2026-12-18",
+  "version": 5,
+  "pip": 0.0001,
+  "timeframe": "D1",
+  "pair": "GBPUSD",
+  "bias": "Baisse W1 (clôture 1,29146 sous MM20 W1 1,3328 et MM50 W1 1,3387) et D1 (hauts et creux descendants, prix < MM20 1,3054 < MM50 1,3214 < MM200 1,3366, MM D1 4/4 en baisse ; BOS baissier D1 le 19/11). Jeudi 10/12 : clôture 1,29085 sous le plus bas du 04/12 (1,29184), volume 1,35 fois la moyenne ; vendredi plus bas 1,28969 (plus bas de 20 mois). H4 : BOS baissier le 10/12 sous 1,29710. Rapport du 07/12 : « à éviter » (BoE en hausse à ≈ 83 % le 17/12, saisonnalité légèrement haussière). Règle MT5 PRIORITAIRE (11/12) : H4 et D1 cassés vers le bas → SELL LIMIT à 0,25 %, « MT5 contre le rapport ».",
+  "levels": {
+    "pwh": 1.30627,
+    "milieu_sem": 1.29798,
+    "pwl": 1.28969,
+    "dernier_sommet_H4": 1.30535,
+    "atr_d1": 0.00773
+  },
+  "plans": [
+    {
+      "id": "A",
+      "nom": "Vente d'un retour à 1,2945 dans la baisse H4/D1 — MT5 contre le rapport (« à éviter »)",
+      "side": "sell",
+      "type": "limit",
+      "entry": 1.2945,
+      "sl": 1.307,
+      "tp": [
+        1.286,
+        1.28
+      ],
+      "lot": 0.2,
+      "risque_pct": 0.25,
+      "source": "MT5 contre le rapport",
+      "lot_texte": "SELL LIMIT 0,20 lot = 0,25 % (≈ 250 $), risque imposé par la règle MT5 PRIORITAIRE (0,25 % tant que 20 trades de ce type ne sont pas fermés) ; entrée à 0,39 ATR du cours (30 pip au-dessus de 1,29146) ; SL 125 pip = 1,62 ATR, au-dessus du dernier sommet H4 1,30535 et du plus haut de la semaine 1,30627 ; TP1 1,2860 = +85 pip = +0,68 R ; TP2 1,2800 = +145 pip = +1,16 R (chiffre rond sous le plus bas de 20 mois) ; déclenchement avant vendredi soir 317 fois sur 411 semaines depuis 2019, soit 77 % (40 % dès lundi)",
+      "condition_texte": "À CONFIRMER LUNDI : MT5 CONTRE LE RAPPORT. Le rapport du 07/12 classe GBPUSD « à éviter », mais la dernière cassure en clôture est baissière en H4 (10/12) ET en D1 (19/11) : règle MT5 PRIORITAIRE du 11/12, risque 0,25 %. Priorité 3 : seul plan « dollar acheté » posable (2e pari USD avec la vente BTCUSD ouverte, règle 2). Choisi devant XAUUSD A (même 77 % de déclenchement depuis 2019, mais 40 % dès lundi contre 32 %). BoE jeudi 17/12 13h00* : aucun nouvel ordre de 12h00 à 13h00. NE PAS vendre au marché ; si le prix est déjà au-dessus de 1,2945 lundi, ne pas poser.",
+      "invalidation_texte": "clôture H4 au-dessus de 1,30535 (dernier sommet H4) avant déclenchement",
+      "invalidation": {
+        "type": "h4_close_above",
+        "level": 1.3054
+      },
+      "statut": "en_veille",
+      "condition": {
+        "type": "none"
+      }
+    }
+  ],
+  "positions_suivies": [],
+  "evenements": [
+    {
+      "quand_serveur": "2026-12-14 01:50",
+      "texte": "Lun. 14/12 00h50 Paris (01h50 serveur) : Tankan T4 (Japon), moyen."
+    },
+    {
+      "quand_serveur": "2026-12-14 11:00",
+      "texte": "Lun. 14/12 10h00 Paris (11h00 serveur) : nouveau rapport fondamental + confirmation du lundi. RIEN n'est posé avant."
+    },
+    {
+      "quand_serveur": "2026-12-17 14:00",
+      "texte": "Jeu. 17/12 13h00* Paris (14h00 serveur) : décision Banque d'Angleterre (hausse ≈ 83 % selon le rapport du 07/12). FORT pour la livre : aucun nouvel ordre GBP de 12h00 à 13h00 Paris."
+    },
+    {
+      "quand_serveur": "2026-12-17 15:15",
+      "texte": "Jeu. 17/12 14h15* Paris (15h15 serveur) : décision BCE (hausse ≈ 93-96 %), conférence 14h45*. FORT pour l'euro : aucun nouvel ordre EUR de 13h15 à 14h15 Paris."
+    },
+    {
+      "quand_serveur": "2026-12-18 05:00",
+      "texte": "Ven. 18/12 ≈ 04h00* Paris (≈ 05h00 serveur, heure non fixée) : décision Banque du Japon (hausse à 1,50 % annoncée par Kyodo). FORT pour le yen."
+    },
+    {
+      "quand_serveur": "2026-12-18 21:30",
+      "texte": "Ven. 18/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans. Bitcoin : retrait obligatoire (marché ouvert le week-end)."
+    }
+  ],
+  "regles": "Vendre GBPUSD = GBP vendu (1er pari) + USD acheté (2e pari avec la vente BTCUSD : le maximum). Plan « MT5 contre le rapport » : 0,25 % quoi qu'il arrive.",
+  "journal": [
+    {
+      "date": "2026-12-04",
+      "version": 1,
+      "decision": "plan d'AVANCE de la semaine du 07/12 écrit le vendredi 04/12 (rapport USD exceptionnel NFP) : statut en_veille, À CONFIRMER LUNDI",
+      "resume": "Vente du rebond sur le haut du NFP / ancien plancher (1,3018) ; entrée 1.3018, SL 1.3103, lot 0.29"
+    },
+    {
+      "date": "2026-12-06",
+      "version": 2,
+      "decision": "préparation du dimanche 06/12 pour la semaine du 07/12 : plan A en_veille « À CONFIRMER LUNDI »",
+      "resume": "Vente du retour sous 1,3015 (ancien plancher 1,3000-1,3011) ; LIMIT sell entrée 1.3015, SL 1.31, TP [1.2925, 1.2885], lot 0.29 (0.25 %) ; EN VEILLE : règle 2 (3e dollar acheté) + rapport du 30/11 « à éviter »."
+    },
+    {
+      "date": "2026-12-07",
+      "version": 3,
+      "decision": "A en veille, non confirmé : rapport du 07/12 « à éviter » + règle 2",
+      "resume": "prix 1,3008 à 7 pip de l'entrée 1,3015"
+    },
+    {
+      "date": "2026-12-11",
+      "version": 4,
+      "decision": "A reste en veille, expire ce soir (jamais posé)",
+      "resume": "suivi du vendredi 11/12 (10h Paris)"
+    },
+    {
+      "date": "2026-12-13",
+      "version": 5,
+      "decision": "préparation du dimanche 13/12 pour la semaine du 14/12 : plan A en_veille « À CONFIRMER LUNDI »",
+      "resume": "Vente d'un retour à 1,2945 dans la baisse H4/D1 — MT5 contre le rapport (« à éviter ») ; limit sell entrée 1.2945, SL 1.307, TP [1.286, 1.28], lot 0.2 (0.25 %)"
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+ "lundi": "2026-12-14",
+ "cree": "2026-12-14 ~09h45 Paris",
+ "paires": [
+  {
+   "paire": "EURUSD",
+   "rapport": "à éviter",
+   "sens_rapport": "achat",
+   "sens_mt5": "vente",
+   "rapport_trade": false,
+   "raison": "MT5 vendeur (H4 BOS 10/12, D1, MM 4/4) ; rapport : BCE jeudi déjà dans les prix, asset managers acheteurs d'euros, saison haussière dès le 23/12",
+   "prix_lundi": 1.07774,
+   "atr_lundi": 0.0068,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": -1,
+    "MM H4": -1,
+    "MM D1": -1,
+    "Force 20 j": -1
+   },
+   "blocage": "règle 1 (EURCHF A achète l'euro) + règle 2 (3e dollar)"
+  },
+  {
+   "paire": "GBPUSD",
+   "rapport": "à éviter",
+   "sens_rapport": "achat",
+   "sens_mt5": "vente",
+   "rapport_trade": false,
+   "raison": "MT5 vendeur (H4 BOS 10/12, D1, MM 4/4) ; rapport : BoE jeudi à pile ou face",
+   "prix_lundi": 1.29042,
+   "atr_lundi": 0.00732,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": -1,
+    "MM H4": -1,
+    "MM D1": -1,
+    "Force 20 j": -1
+   },
+   "blocage": "règle 2 : 2e dollar donné à XAUUSD (accord rapport)"
+  },
+  {
+   "paire": "USDCHF",
+   "rapport": "à éviter",
+   "sens_rapport": "vente",
+   "sens_mt5": "achat",
+   "rapport_trade": false,
+   "raison": "MT5 acheteur (H4 BOS 10/12, D1 BOS 01/12, MM 4/4) ; rapport : franc refuge, saison 32 %, objectif 0,8640 déjà atteint",
+   "prix_lundi": 0.86405,
+   "atr_lundi": 0.00734,
+   "mesures_lundi": {
+    "H4": 1,
+    "D1": 1,
+    "MM H4": 1,
+    "MM D1": 1,
+    "Force 20 j": 1
+   },
+   "blocage": "règle 2 (3e dollar)"
+  },
+  {
+   "paire": "USDJPY",
+   "rapport": "à éviter",
+   "sens_rapport": "vente",
+   "sens_mt5": "achat",
+   "rapport_trade": false,
+   "raison": "MT5 acheteur (H4 BOS 09/12, D1 BOS 01/12) ; rapport : zone d'intervention 161,5-162, BoJ vendredi",
+   "prix_lundi": 161.57,
+   "atr_lundi": 0.806,
+   "mesures_lundi": {
+    "H4": 1,
+    "D1": 1,
+    "MM H4": 1,
+    "MM D1": 1,
+    "Force 20 j": 1
+   },
+   "blocage": "règle 2 (3e dollar) + risque d'intervention"
+  },
+  {
+   "paire": "CADCHF",
+   "rapport": "à éviter",
+   "sens_rapport": "vente",
+   "sens_mt5": "achat",
+   "rapport_trade": false,
+   "raison": "MT5 acheteur (H4 et D1 haussiers, MM 4/4, double creux D1) ; rapport : CAD 7e à 3/10 comme le CHF, BoC devenue neutre",
+   "prix_lundi": 0.60064,
+   "atr_lundi": 0.00429,
+   "mesures_lundi": {
+    "H4": 1,
+    "D1": 1,
+    "MM H4": 1,
+    "MM D1": 1,
+    "Force 20 j": 1
+   },
+   "blocage": "limite 3 idées + CPI canadien ; en réserve"
+  },
+  {
+   "paire": "AUDCAD",
+   "rapport": "à éviter",
+   "sens_rapport": "achat",
+   "sens_mt5": "vente",
+   "rapport_trade": false,
+   "raison": "MT5 vendeur (H4 et D1 baissiers, MM 4/4) ; rapport : AUD 2/10 et CAD 3/10, plus d'écart ; position de vente ouverte",
+   "prix_lundi": 0.93609,
+   "atr_lundi": 0.00673,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": -1,
+    "MM H4": -1,
+    "MM D1": -1,
+    "Force 20 j": -1
+   },
+   "blocage": "position ouverte depuis le 09/12 (gardée)"
+  },
+  {
+   "paire": "NZDUSD",
+   "rapport": "à éviter",
+   "sens_rapport": "achat",
+   "sens_mt5": "vente",
+   "rapport_trade": false,
+   "raison": "MT5 vendeur (H4 BOS 10/12, D1, QML H4 dans la zone) ; rapport : RBNZ offensive, saison très favorable au NZD (72 %)",
+   "prix_lundi": 0.5377,
+   "atr_lundi": 0.00452,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": -1,
+    "MM H4": -1,
+    "MM D1": -1,
+    "Force 20 j": -1
+   },
+   "blocage": "règle 2 (3e dollar)"
+  },
+  {
+   "paire": "EURAUD",
+   "rapport": "achat n°3",
+   "sens_rapport": "achat",
+   "sens_mt5": "vente",
+   "rapport_trade": true,
+   "raison": "rapport acheteur (BCE contre RBA) ; MT5 : H4 baissier depuis le 27/11 mais D1 haussier = CONTRAIRE",
+   "prix_lundi": 1.65577,
+   "atr_lundi": 0.01203,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": 1,
+    "MM H4": 1,
+    "MM D1": 0,
+    "Force 20 j": 1
+   },
+   "blocage": "structure CONTRAIRE + règle 2 (3e AUD vendu)"
+  },
+  {
+   "paire": "USDCAD",
+   "rapport": "achat n°1",
+   "sens_rapport": "achat",
+   "sens_mt5": "vente",
+   "rapport_trade": true,
+   "raison": "technique MT5 d'accord (H4 et D1 haussiers) ; non pris : règle 1 (AUDCAD ouvert achète le CAD) et règle 2 (3e dollar avec l'or)",
+   "prix_lundi": 1.43826,
+   "atr_lundi": 0.00781,
+   "mesures_lundi": {
+    "H4": 1,
+    "D1": 1,
+    "MM H4": 1,
+    "MM D1": 1,
+    "Force 20 j": 1
+   },
+   "blocage": "règle 1 (AUDCAD) + règle 2"
+  },
+  {
+   "paire": "CADJPY",
+   "rapport": "vente n°4",
+   "sens_rapport": "vente",
+   "sens_mt5": "achat",
+   "rapport_trade": true,
+   "raison": "H4 d'accord (CHoCH baissier 10/12), D1 encore haussier ; non pris : règle 1 (AUDCAD achète le CAD)",
+   "prix_lundi": 112.384,
+   "atr_lundi": 0.692,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": 1,
+    "MM H4": -1,
+    "MM D1": -1,
+    "Force 20 j": 1
+   },
+   "blocage": "règle 1 (AUDCAD)"
+  },
+  {
+   "paire": "AUDUSD",
+   "rapport": "vente n°5 sur rebond",
+   "sens_rapport": "vente",
+   "sens_mt5": "achat",
+   "rapport_trade": true,
+   "raison": "technique MT5 d'accord (H4 et D1 baissiers) ; non pris : règle 2 (3e AUD vendu avec AUDCAD + AUDJPY, 3e dollar)",
+   "prix_lundi": 0.65084,
+   "atr_lundi": 0.00564,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": -1,
+    "MM H4": -1,
+    "MM D1": -1,
+    "Force 20 j": -1
+   },
+   "blocage": "règle 2 (AUDJPY préféré)"
+  }
+ ]
+}

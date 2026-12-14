@@ -1,8 +1,8 @@
 {
-  "created": "2026-12-13 17:18",
-  "created_server_date": "2026-12-13",
+  "created": "2026-12-14 09:32",
+  "created_server_date": "2026-12-14",
   "valid_until": "2026-12-18",
-  "version": 5,
+  "version": 6,
   "pip": 0.0001,
   "timeframe": "D1",
   "pair": "GBPUSD",
@@ -20,17 +20,17 @@
       "nom": "Vente d'un retour à 1,2945 dans la baisse H4/D1 — MT5 contre le rapport (« à éviter »)",
       "side": "sell",
       "type": "limit",
-      "entry": 1.2945,
+      "entry": 1.2935,
       "sl": 1.307,
       "tp": [
         1.286,
         1.28
       ],
-      "lot": 0.2,
+      "lot": 0.18,
       "risque_pct": 0.25,
       "source": "MT5 contre le rapport",
-      "lot_texte": "SELL LIMIT 0,20 lot = 0,25 % (≈ 250 $), risque imposé par la règle MT5 PRIORITAIRE (0,25 % tant que 20 trades de ce type ne sont pas fermés) ; entrée à 0,39 ATR du cours (30 pip au-dessus de 1,29146) ; SL 125 pip = 1,62 ATR, au-dessus du dernier sommet H4 1,30535 et du plus haut de la semaine 1,30627 ; TP1 1,2860 = +85 pip = +0,68 R ; TP2 1,2800 = +145 pip = +1,16 R (chiffre rond sous le plus bas de 20 mois) ; déclenchement avant vendredi soir 317 fois sur 411 semaines depuis 2019, soit 77 % (40 % dès lundi)",
-      "condition_texte": "À CONFIRMER LUNDI : MT5 CONTRE LE RAPPORT. Le rapport du 07/12 classe GBPUSD « à éviter », mais la dernière cassure en clôture est baissière en H4 (10/12) ET en D1 (19/11) : règle MT5 PRIORITAIRE du 11/12, risque 0,25 %. Priorité 3 : seul plan « dollar acheté » posable (2e pari USD avec la vente BTCUSD ouverte, règle 2). Choisi devant XAUUSD A (même 77 % de déclenchement depuis 2019, mais 40 % dès lundi contre 32 %). BoE jeudi 17/12 13h00* : aucun nouvel ordre de 12h00 à 13h00. NE PAS vendre au marché ; si le prix est déjà au-dessus de 1,2945 lundi, ne pas poser.",
+      "lot_texte": "SELL LIMIT 0,18 lot = 0,24 % (≈ 243 $), règle MT5 prioritaire ; entrée à 0,42 ATR au-dessus du cours (prix 1,29042) ; SL 1,3070 = 135 pip = 1,84 ATR, au-dessus du sommet H4 1,30535 et du PWH 1,30627 ; TP1 1,2860 = +75 pip = +0,56 R ; TP2 1,2800 = +135 pip = +1,00 R ; déclenchement 316 fois sur 411 semaines depuis 2019, soit 77 % (162 dès le lundi, soit 39 %)",
+      "condition_texte": "EN VEILLE (réserve) : MT5 PRIORITAIRE (vente) toujours rempli (H4 BOS baissier 10/12, en correction 48 % ; D1 baissier) ; le rapport du 14/12 classe toujours GBPUSD « à éviter » (BoE jeudi à pile ou face). Pas posé : la place du 2e pari « dollar acheté » (règle 2) va à XAUUSD, en ACCORD avec le rapport ; GBPUSD ne peut que le remplacer, jamais s'y ajouter. CPI britannique mer. 08h00, BoE jeu. 13h00 Paris.",
       "invalidation_texte": "clôture H4 au-dessus de 1,30535 (dernier sommet H4) avant déclenchement",
       "invalidation": {
         "type": "h4_close_above",
@@ -45,24 +45,56 @@
   "positions_suivies": [],
   "evenements": [
     {
-      "quand_serveur": "2026-12-14 01:50",
-      "texte": "Lun. 14/12 00h50 Paris (01h50 serveur) : Tankan T4 (Japon), moyen."
+      "quand_serveur": "2026-12-14 15:30",
+      "texte": "Lun. 14/12 14h30 Paris (15h30 serveur) : CPI canadien de novembre (consensus −0,4 % m/m). FORT pour le CAD : aucun nouvel ordre CAD de 13h30 à 14h30 Paris ; si le CPI surprend nettement à la hausse, attendre un nouveau signal H4 (rapport)."
     },
     {
-      "quand_serveur": "2026-12-14 11:00",
-      "texte": "Lun. 14/12 10h00 Paris (11h00 serveur) : nouveau rapport fondamental + confirmation du lundi. RIEN n'est posé avant."
+      "quand_serveur": "2026-12-15 04:00",
+      "texte": "Mar. 15/12 03h00 Paris (04h00 serveur) : production industrielle et ventes au détail chinoises. Moyen pour l'AUD."
+    },
+    {
+      "quand_serveur": "2026-12-15 09:00",
+      "texte": "Mar. 15/12 08h00 Paris (09h00 serveur) : chômage britannique. Moyen à fort pour la livre."
+    },
+    {
+      "quand_serveur": "2026-12-15 15:30",
+      "texte": "Mar. 15/12 14h30 Paris (15h30 serveur) : PPI américain. Moyen pour le dollar et l'or : pas de pose de 13h30 à 14h30."
+    },
+    {
+      "quand_serveur": "2026-12-15 18:30",
+      "texte": "Mar. 15/12 17h30 Paris (18h30 serveur) : discours de Macklem (BoC). Moyen pour le CAD."
+    },
+    {
+      "quand_serveur": "2026-12-16 09:00",
+      "texte": "Mer. 16/12 08h00 Paris (09h00 serveur) : CPI britannique. FORT pour la livre."
+    },
+    {
+      "quand_serveur": "2026-12-16 15:30",
+      "texte": "Mer. 16/12 14h30 Paris (15h30 serveur) : ventes au détail américaines. FORT pour le dollar : aucun nouvel ordre en dollar (or compris) de 13h30 à 14h30."
+    },
+    {
+      "quand_serveur": "2026-12-16 23:45",
+      "texte": "Mer. 16/12 22h45 Paris (23h45 serveur) : PIB néo-zélandais T3. Moyen pour le NZD."
+    },
+    {
+      "quand_serveur": "2026-12-17 02:30",
+      "texte": "Jeu. 17/12 01h30 Paris (02h30 serveur) : emploi australien. FORT pour l'AUD : aucun nouvel ordre AUD de 00h30 à 01h30."
     },
     {
       "quand_serveur": "2026-12-17 14:00",
-      "texte": "Jeu. 17/12 13h00* Paris (14h00 serveur) : décision Banque d'Angleterre (hausse ≈ 83 % selon le rapport du 07/12). FORT pour la livre : aucun nouvel ordre GBP de 12h00 à 13h00 Paris."
+      "texte": "Jeu. 17/12 13h00 Paris (14h00 serveur) : décision Banque d'Angleterre (marché ≈ 90 % pour une hausse, économistes partagés). TRÈS FORT pour la livre."
     },
     {
       "quand_serveur": "2026-12-17 15:15",
-      "texte": "Jeu. 17/12 14h15* Paris (15h15 serveur) : décision BCE (hausse ≈ 93-96 %), conférence 14h45*. FORT pour l'euro : aucun nouvel ordre EUR de 13h15 à 14h15 Paris."
+      "texte": "Jeu. 17/12 14h15 Paris (15h15 serveur) : décision BCE (hausse à 2,75 % attendue), conférence 14h45. FORT pour l'euro. Rapport : aucune nouvelle position de 12h30 à 15h00 Paris jeudi."
+    },
+    {
+      "quand_serveur": "2026-12-18 01:30",
+      "texte": "Ven. 18/12 00h30 Paris (01h30 serveur) : CPI japonais. Moyen."
     },
     {
       "quand_serveur": "2026-12-18 05:00",
-      "texte": "Ven. 18/12 ≈ 04h00* Paris (≈ 05h00 serveur, heure non fixée) : décision Banque du Japon (hausse à 1,50 % annoncée par Kyodo). FORT pour le yen."
+      "texte": "Ven. 18/12 ≈ 04h00-05h00 Paris (≈ 05h00-06h00 serveur, heure non fixée) : décision Banque du Japon (hausse à 1,50 % attendue à 93 %), conférence 07h30. TRÈS FORT pour le yen. Rapport : aucune nouvelle position de 03h30 à 08h00 Paris vendredi."
     },
     {
       "quand_serveur": "2026-12-18 21:30",
@@ -100,6 +132,12 @@
       "version": 5,
       "decision": "préparation du dimanche 13/12 pour la semaine du 14/12 : plan A en_veille « À CONFIRMER LUNDI »",
       "resume": "Vente d'un retour à 1,2945 dans la baisse H4/D1 — MT5 contre le rapport (« à éviter ») ; limit sell entrée 1.2945, SL 1.307, TP [1.286, 1.28], lot 0.2 (0.25 %)"
+    },
+    {
+      "date": "2026-12-14",
+      "version": 6,
+      "decision": "A reste en veille : 2e pari dollar donné à XAUUSD (accord rapport) ; entrée rapprochée à 1,2935",
+      "resume": "SELL LIMIT 1,2935 / SL 1,3070 / TP 1,2860-1,2800, 0,18 lot (si choisi à la place de l'or)"
     }
   ]
 }

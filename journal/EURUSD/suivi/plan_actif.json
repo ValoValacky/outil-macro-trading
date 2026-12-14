@@ -1,8 +1,8 @@
 {
-  "created": "2026-12-13 17:18",
-  "created_server_date": "2026-12-13",
+  "created": "2026-12-14 09:32",
+  "created_server_date": "2026-12-14",
   "valid_until": "2026-12-18",
-  "version": 32,
+  "version": 33,
   "pip": 0.0001,
   "timeframe": "D1",
   "pair": "EURUSD",
@@ -20,17 +20,17 @@
       "nom": "Vente d'un retour à 1,0810 — MT5 contre le rapport (« à éviter »), en veille (règles 1 et 2)",
       "side": "sell",
       "type": "limit",
-      "entry": 1.081,
+      "entry": 1.0805,
       "sl": 1.0905,
       "tp": [
         1.076,
         1.07
       ],
-      "lot": 0.26,
+      "lot": 0.25,
       "risque_pct": 0.25,
       "source": "MT5 contre le rapport",
-      "lot_texte": "SELL LIMIT 0,26 lot = 0,25 % (≈ 247 $) ; entrée à 0,39 ATR du cours (27 pip au-dessus de 1,07826) ; SL 95 pip = 1,35 ATR, au-dessus du plus haut de la semaine 1,08975 ; TP1 1,0760 = +50 pip = +0,53 R (juste avant le plus bas 1,07543) ; TP2 1,0700 = +110 pip = +1,16 R ; déclenchement avant vendredi soir 307 fois sur 411 semaines depuis 2019, soit 75 % (41 % dès lundi)",
-      "condition_texte": "À CONFIRMER LUNDI : MT5 contre le rapport (« à éviter »). EN VEILLE : avec EURCHF A, l'euro serait acheté ET vendu (règle 1) ; et ce serait un 3e pari « dollar acheté » avec BTCUSD et GBPUSD A (règle 2). Ne redevient posable que si EURCHF A et GBPUSD A sont abandonnés lundi. NE PAS vendre au marché.",
+      "lot_texte": "SELL LIMIT 0,25 lot = 0,25 % (≈ 250 $), règle MT5 prioritaire ; entrée à 0,41 ATR au-dessus du cours (1,07774) ; SL 1,0905 = 100 pip = 1,47 ATR, au-dessus du sommet H4 1,08499 ; TP1 1,0760 (+0,45 R, avant le PWL 1,07543) ; TP2 1,0700 (+1,05 R) ; déclenchement 307 fois sur 411, soit 75 %",
+      "condition_texte": "EN VEILLE : rapport du 14/12 « à éviter » (BCE jeudi, saison haussière dès le 23/12), MT5 PRIORITAIRE (vente) rempli. INTERDIT si EURCHF A est posé (euro acheté et vendu, règle 1) et 3e dollar acheté avec BTCUSD + XAUUSD (règle 2).",
       "invalidation_texte": "clôture H4 au-dessus de 1,08499 (dernier sommet H4) avant déclenchement",
       "invalidation": {
         "type": "h4_close_above",
@@ -45,24 +45,56 @@
   "positions_suivies": [],
   "evenements": [
     {
-      "quand_serveur": "2026-12-14 01:50",
-      "texte": "Lun. 14/12 00h50 Paris (01h50 serveur) : Tankan T4 (Japon), moyen."
+      "quand_serveur": "2026-12-14 15:30",
+      "texte": "Lun. 14/12 14h30 Paris (15h30 serveur) : CPI canadien de novembre (consensus −0,4 % m/m). FORT pour le CAD : aucun nouvel ordre CAD de 13h30 à 14h30 Paris ; si le CPI surprend nettement à la hausse, attendre un nouveau signal H4 (rapport)."
     },
     {
-      "quand_serveur": "2026-12-14 11:00",
-      "texte": "Lun. 14/12 10h00 Paris (11h00 serveur) : nouveau rapport fondamental + confirmation du lundi. RIEN n'est posé avant."
+      "quand_serveur": "2026-12-15 04:00",
+      "texte": "Mar. 15/12 03h00 Paris (04h00 serveur) : production industrielle et ventes au détail chinoises. Moyen pour l'AUD."
+    },
+    {
+      "quand_serveur": "2026-12-15 09:00",
+      "texte": "Mar. 15/12 08h00 Paris (09h00 serveur) : chômage britannique. Moyen à fort pour la livre."
+    },
+    {
+      "quand_serveur": "2026-12-15 15:30",
+      "texte": "Mar. 15/12 14h30 Paris (15h30 serveur) : PPI américain. Moyen pour le dollar et l'or : pas de pose de 13h30 à 14h30."
+    },
+    {
+      "quand_serveur": "2026-12-15 18:30",
+      "texte": "Mar. 15/12 17h30 Paris (18h30 serveur) : discours de Macklem (BoC). Moyen pour le CAD."
+    },
+    {
+      "quand_serveur": "2026-12-16 09:00",
+      "texte": "Mer. 16/12 08h00 Paris (09h00 serveur) : CPI britannique. FORT pour la livre."
+    },
+    {
+      "quand_serveur": "2026-12-16 15:30",
+      "texte": "Mer. 16/12 14h30 Paris (15h30 serveur) : ventes au détail américaines. FORT pour le dollar : aucun nouvel ordre en dollar (or compris) de 13h30 à 14h30."
+    },
+    {
+      "quand_serveur": "2026-12-16 23:45",
+      "texte": "Mer. 16/12 22h45 Paris (23h45 serveur) : PIB néo-zélandais T3. Moyen pour le NZD."
+    },
+    {
+      "quand_serveur": "2026-12-17 02:30",
+      "texte": "Jeu. 17/12 01h30 Paris (02h30 serveur) : emploi australien. FORT pour l'AUD : aucun nouvel ordre AUD de 00h30 à 01h30."
     },
     {
       "quand_serveur": "2026-12-17 14:00",
-      "texte": "Jeu. 17/12 13h00* Paris (14h00 serveur) : décision Banque d'Angleterre (hausse ≈ 83 % selon le rapport du 07/12). FORT pour la livre : aucun nouvel ordre GBP de 12h00 à 13h00 Paris."
+      "texte": "Jeu. 17/12 13h00 Paris (14h00 serveur) : décision Banque d'Angleterre (marché ≈ 90 % pour une hausse, économistes partagés). TRÈS FORT pour la livre."
     },
     {
       "quand_serveur": "2026-12-17 15:15",
-      "texte": "Jeu. 17/12 14h15* Paris (15h15 serveur) : décision BCE (hausse ≈ 93-96 %), conférence 14h45*. FORT pour l'euro : aucun nouvel ordre EUR de 13h15 à 14h15 Paris."
+      "texte": "Jeu. 17/12 14h15 Paris (15h15 serveur) : décision BCE (hausse à 2,75 % attendue), conférence 14h45. FORT pour l'euro. Rapport : aucune nouvelle position de 12h30 à 15h00 Paris jeudi."
+    },
+    {
+      "quand_serveur": "2026-12-18 01:30",
+      "texte": "Ven. 18/12 00h30 Paris (01h30 serveur) : CPI japonais. Moyen."
     },
     {
       "quand_serveur": "2026-12-18 05:00",
-      "texte": "Ven. 18/12 ≈ 04h00* Paris (≈ 05h00 serveur, heure non fixée) : décision Banque du Japon (hausse à 1,50 % annoncée par Kyodo). FORT pour le yen."
+      "texte": "Ven. 18/12 ≈ 04h00-05h00 Paris (≈ 05h00-06h00 serveur, heure non fixée) : décision Banque du Japon (hausse à 1,50 % attendue à 93 %), conférence 07h30. TRÈS FORT pour le yen. Rapport : aucune nouvelle position de 03h30 à 08h00 Paris vendredi."
     },
     {
       "quand_serveur": "2026-12-18 21:30",
@@ -252,6 +284,12 @@
       "version": 32,
       "decision": "préparation du dimanche 13/12 pour la semaine du 14/12 : plan A en_veille « À CONFIRMER LUNDI »",
       "resume": "Vente d'un retour à 1,0810 — MT5 contre le rapport (« à éviter »), en veille (règles 1 et 2) ; limit sell entrée 1.081, SL 1.0905, TP [1.076, 1.07], lot 0.26 (0.25 %)"
+    },
+    {
+      "date": "2026-12-14",
+      "version": 33,
+      "decision": "A reste en veille : règles 1 et 2",
+      "resume": "SELL LIMIT 1,0805 / SL 1,0905 / TP 1,0760-1,0700 (indicatif)"
     }
   ]
 }

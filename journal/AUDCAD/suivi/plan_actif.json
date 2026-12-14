@@ -1,8 +1,8 @@
 {
-  "created": "2026-12-13 17:18",
-  "created_server_date": "2026-12-13",
+  "created": "2026-12-14 09:32",
+  "created_server_date": "2026-12-14",
   "valid_until": "2026-12-18",
-  "version": 12,
+  "version": 13,
   "pip": 0.0001,
   "timeframe": "D1",
   "pair": "AUDCAD",
@@ -28,7 +28,7 @@
       "lot": 0.71,
       "risque_pct": 0.5,
       "lot_texte": "RÉEL : SELL LIMIT 0,71 lot @0,9405, SL 0,9505, TP 0,9265 (ticket 599580245, Magic Panel) = 0,5 % (≈ 498 $) ; TP recopié 0,9265 (= ancien TP2, +140 pip = +1,4 R) au lieu de 0,9325 ; SL 100 pip = 1,41 ATR",
-      "condition_texte": "DÉCLENCHÉ mercredi 09/12 16h45 serveur (15h45 Paris, à l'heure de la BoC) : VENTE 0,71 lot @0,94047, SL 0,9505, TP 0,9265, risque ≈ 497 $ = 0,5 %. BoC : hausse à 2,75 % mais sans promesse de nouvelle hausse (CAD en baisse ensuite) ; la règle du rapport « couper si la BoC ne monte pas » ne s'applique donc pas. Structure H4 toujours baissière (BOS 04/12), correction de 65 % (plus haut 0,94436) ; dernier sommet H4 0,94984. Ne pas rapprocher le SL. | 11/12 : position +172 $ (prix 0,9369, plus bas 0,93382 vendredi). H4 baissier (BOS 04/12), en impulsion. TP 0,9265 à 104 pip, SL 0,9505 à 136 pip. Week-end : garder avec le SL (perte max 496 $ = 0,49 %) ou fermer avant 20h30 Paris (21h30 serveur) : décision de l'utilisatrice. | 13/12 (dimanche) : position ouverte depuis le 09/12, +101 $ (≈ +0,20 R) au prix de vendredi 0,93809. H4 toujours baissier (BOS 04/12), D1 baissier ; rapport du 07/12 : vente n°2 (ACCORD rapport + MT5). Gardée pendant le week-end avec le SL 0,9505 (choix de vendredi). Pas de nouveau plan : 1er pari AUD vendu et 1er CAD acheté déjà pris. Le rapport de lundi dira s'il reste vendeur. Ne pas rapprocher le SL.",
+      "condition_texte": "DÉCLENCHÉ mercredi 09/12 16h45 serveur (15h45 Paris, à l'heure de la BoC) : VENTE 0,71 lot @0,94047, SL 0,9505, TP 0,9265, risque ≈ 497 $ = 0,5 %. BoC : hausse à 2,75 % mais sans promesse de nouvelle hausse (CAD en baisse ensuite) ; la règle du rapport « couper si la BoC ne monte pas » ne s'applique donc pas. Structure H4 toujours baissière (BOS 04/12), correction de 65 % (plus haut 0,94436) ; dernier sommet H4 0,94984. Ne pas rapprocher le SL. | 11/12 : position +172 $ (prix 0,9369, plus bas 0,93382 vendredi). H4 baissier (BOS 04/12), en impulsion. TP 0,9265 à 104 pip, SL 0,9505 à 136 pip. Week-end : garder avec le SL (perte max 496 $ = 0,49 %) ou fermer avant 20h30 Paris (21h30 serveur) : décision de l'utilisatrice. | 13/12 (dimanche) : position ouverte depuis le 09/12, +101 $ (≈ +0,20 R) au prix de vendredi 0,93809. H4 toujours baissier (BOS 04/12), D1 baissier ; rapport du 07/12 : vente n°2 (ACCORD rapport + MT5). Gardée pendant le week-end avec le SL 0,9505 (choix de vendredi). Pas de nouveau plan : 1er pari AUD vendu et 1er CAD acheté déjà pris. Le rapport de lundi dira s'il reste vendeur. Ne pas rapprocher le SL. | 14/12 : rapport du 14/12 : AUDCAD « à éviter » (AUD 2/10 et CAD 3/10, plus d'écart exploitable) ; le CAD est passé de 1er à 7e. MT5 : H4 et D1 toujours baissiers (règle MT5 prioritaire = la position va dans le sens de MT5). Position +210 $ (≈ +0,42 R) à 0,9361. Elle bloque USDCAD (achat n°1) et CADJPY (vente n°4) par la règle 1. CPI canadien 14h30 Paris (15h30 serveur) : la position reste protégée par son SL 0,9505. Décision de l'utilisatrice : garder (par défaut) ou fermer avant 13h30 Paris pour libérer le CAD. Ne pas rapprocher le SL.",
       "invalidation_texte": "position ouverte : le SL 0,9505 fait le travail ; à signaler si clôture H4 au-dessus de 0,94984 (dernier sommet H4, structure retournée) ou au-dessus de 0,9480 (invalidation du rapport)",
       "invalidation": {
         "type": "h4_close_above",
@@ -53,24 +53,56 @@
   ],
   "evenements": [
     {
-      "quand_serveur": "2026-12-14 01:50",
-      "texte": "Lun. 14/12 00h50 Paris (01h50 serveur) : Tankan T4 (Japon), moyen."
+      "quand_serveur": "2026-12-14 15:30",
+      "texte": "Lun. 14/12 14h30 Paris (15h30 serveur) : CPI canadien de novembre (consensus −0,4 % m/m). FORT pour le CAD : aucun nouvel ordre CAD de 13h30 à 14h30 Paris ; si le CPI surprend nettement à la hausse, attendre un nouveau signal H4 (rapport)."
     },
     {
-      "quand_serveur": "2026-12-14 11:00",
-      "texte": "Lun. 14/12 10h00 Paris (11h00 serveur) : nouveau rapport fondamental + confirmation du lundi. RIEN n'est posé avant."
+      "quand_serveur": "2026-12-15 04:00",
+      "texte": "Mar. 15/12 03h00 Paris (04h00 serveur) : production industrielle et ventes au détail chinoises. Moyen pour l'AUD."
+    },
+    {
+      "quand_serveur": "2026-12-15 09:00",
+      "texte": "Mar. 15/12 08h00 Paris (09h00 serveur) : chômage britannique. Moyen à fort pour la livre."
+    },
+    {
+      "quand_serveur": "2026-12-15 15:30",
+      "texte": "Mar. 15/12 14h30 Paris (15h30 serveur) : PPI américain. Moyen pour le dollar et l'or : pas de pose de 13h30 à 14h30."
+    },
+    {
+      "quand_serveur": "2026-12-15 18:30",
+      "texte": "Mar. 15/12 17h30 Paris (18h30 serveur) : discours de Macklem (BoC). Moyen pour le CAD."
+    },
+    {
+      "quand_serveur": "2026-12-16 09:00",
+      "texte": "Mer. 16/12 08h00 Paris (09h00 serveur) : CPI britannique. FORT pour la livre."
+    },
+    {
+      "quand_serveur": "2026-12-16 15:30",
+      "texte": "Mer. 16/12 14h30 Paris (15h30 serveur) : ventes au détail américaines. FORT pour le dollar : aucun nouvel ordre en dollar (or compris) de 13h30 à 14h30."
+    },
+    {
+      "quand_serveur": "2026-12-16 23:45",
+      "texte": "Mer. 16/12 22h45 Paris (23h45 serveur) : PIB néo-zélandais T3. Moyen pour le NZD."
+    },
+    {
+      "quand_serveur": "2026-12-17 02:30",
+      "texte": "Jeu. 17/12 01h30 Paris (02h30 serveur) : emploi australien. FORT pour l'AUD : aucun nouvel ordre AUD de 00h30 à 01h30."
     },
     {
       "quand_serveur": "2026-12-17 14:00",
-      "texte": "Jeu. 17/12 13h00* Paris (14h00 serveur) : décision Banque d'Angleterre (hausse ≈ 83 % selon le rapport du 07/12). FORT pour la livre : aucun nouvel ordre GBP de 12h00 à 13h00 Paris."
+      "texte": "Jeu. 17/12 13h00 Paris (14h00 serveur) : décision Banque d'Angleterre (marché ≈ 90 % pour une hausse, économistes partagés). TRÈS FORT pour la livre."
     },
     {
       "quand_serveur": "2026-12-17 15:15",
-      "texte": "Jeu. 17/12 14h15* Paris (15h15 serveur) : décision BCE (hausse ≈ 93-96 %), conférence 14h45*. FORT pour l'euro : aucun nouvel ordre EUR de 13h15 à 14h15 Paris."
+      "texte": "Jeu. 17/12 14h15 Paris (15h15 serveur) : décision BCE (hausse à 2,75 % attendue), conférence 14h45. FORT pour l'euro. Rapport : aucune nouvelle position de 12h30 à 15h00 Paris jeudi."
+    },
+    {
+      "quand_serveur": "2026-12-18 01:30",
+      "texte": "Ven. 18/12 00h30 Paris (01h30 serveur) : CPI japonais. Moyen."
     },
     {
       "quand_serveur": "2026-12-18 05:00",
-      "texte": "Ven. 18/12 ≈ 04h00* Paris (≈ 05h00 serveur, heure non fixée) : décision Banque du Japon (hausse à 1,50 % annoncée par Kyodo). FORT pour le yen."
+      "texte": "Ven. 18/12 ≈ 04h00-05h00 Paris (≈ 05h00-06h00 serveur, heure non fixée) : décision Banque du Japon (hausse à 1,50 % attendue à 93 %), conférence 07h30. TRÈS FORT pour le yen. Rapport : aucune nouvelle position de 03h30 à 08h00 Paris vendredi."
     },
     {
       "quand_serveur": "2026-12-18 21:30",
@@ -150,6 +182,12 @@
       "version": 12,
       "decision": "préparation du dimanche 13/12 : position ouverte gardée, aucun nouveau plan",
       "resume": "13/12 (dimanche) : position ouverte depuis le 09/12, +101 $ (≈ +0,20 R) au prix de vendredi 0,93809. H4 toujours baissier (BOS 04/12), D1 baissier ; rapport du 07/12 : vente n°2 (ACCORD rapport + MT5). Gardée pendant le "
+    },
+    {
+      "date": "2026-12-14",
+      "version": 13,
+      "decision": "A poursuit (position ouverte +210 $) ; rapport du 14/12 « à éviter » = DIVERGENCE, MT5 vendeur",
+      "resume": "position gardée par défaut ; bloque USDCAD et CADJPY (règle 1)"
     }
   ]
 }

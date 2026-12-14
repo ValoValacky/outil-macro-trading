@@ -1,0 +1,114 @@
+{
+  "pair": "EURAUD",
+  "pip": 0.0001,
+  "timeframe": "D1",
+  "bias": "Rapport du 14/12 (« Rapport fondamental Forex - semaine du 14 decembre 2026.pdf », lu en entier) : RISK-OFF modéré, USD 1er (8/10), JPY 2e (5), EUR 3e (5), NZD 4e (4), GBP 5e (4), CHF 6e (3), CAD 7e (3, perd 5 points : BoC sans biais de hausse, pétrole −7 %), AUD 8e (2). Top : achat USDCAD, vente AUDJPY, achat EURAUD, vente CADJPY, vente AUDUSD sur rebond, vente d'or sur rebond. EURAUD = ACHAT n°3 (BCE en hausse contre RBA neutre, hors dollar). MT5 : H4 BAISSIER (CHoCH 27/11 sous 1,64244, hauts/creux mixtes, rebond de 86 % depuis 1,63086), D1 haussier (CHoCH 13/11) : verdict CONTRAIRE (la dernière cassure H4 va contre le rapport, D1 pas aligné).",
+  "levels": {
+    "pwh": 1.66233,
+    "milieu_sem": 1.65162,
+    "pwl": 1.64091,
+    "dernier_creux_H4": 1.63086,
+    "sommet_H4_a_casser": 1.66744,
+    "atr_d1": 0.01203
+  },
+  "plans": [
+    {
+      "id": "A",
+      "nom": "Achat d'un repli à 1,6500 — seulement après une cassure H4 haussière (achat n°3 du rapport du 14/12)",
+      "side": "buy",
+      "type": "limit",
+      "entry": 1.65,
+      "sl": 1.629,
+      "tp": [
+        1.662,
+        1.67
+      ],
+      "lot": 0.18,
+      "risque_pct": 0.25,
+      "lot_texte": "indicatif : BUY LIMIT ≈ 0,18 lot = 0,25 % ; entrée 1,6500 (zone du rapport 1,6460-1,6500, 0,48 ATR sous 1,65577) ; SL 1,6290 = 210 pip = 1,75 ATR sous le creux H4 1,63086 ; TP1 1,6620 (+0,57 R) ; TP2 1,6700 (+0,95 R)",
+      "condition_texte": "EN VEILLE : structure CONTRAIRE (H4 baissier, D1 haussier) = aucun trade tant qu'aucune clôture H4 au-dessus de 1,66744. De toute façon INTERDIT avec AUDCAD + AUDJPY (3e AUD vendu, règle 2). Emploi australien jeu. 01h30, BCE jeu. 14h15 Paris.",
+      "invalidation_texte": "clôture H4 sous 1,63086",
+      "invalidation": {
+        "type": "h4_close_below",
+        "level": 1.63086
+      },
+      "statut": "en_veille",
+      "condition": {
+        "type": "h4_close_above",
+        "level": 1.66744
+      }
+    }
+  ],
+  "positions_suivies": [],
+  "regles": "Acheter EURAUD = EUR acheté + AUD vendu (3e AUD vendu avec AUDCAD et AUDJPY : interdit, règle 2).",
+  "version": 1,
+  "created": "2026-12-14 09:32",
+  "created_server_date": "2026-12-14",
+  "valid_until": "2026-12-18",
+  "evenements": [
+    {
+      "quand_serveur": "2026-12-14 15:30",
+      "texte": "Lun. 14/12 14h30 Paris (15h30 serveur) : CPI canadien de novembre (consensus −0,4 % m/m). FORT pour le CAD : aucun nouvel ordre CAD de 13h30 à 14h30 Paris ; si le CPI surprend nettement à la hausse, attendre un nouveau signal H4 (rapport)."
+    },
+    {
+      "quand_serveur": "2026-12-15 04:00",
+      "texte": "Mar. 15/12 03h00 Paris (04h00 serveur) : production industrielle et ventes au détail chinoises. Moyen pour l'AUD."
+    },
+    {
+      "quand_serveur": "2026-12-15 09:00",
+      "texte": "Mar. 15/12 08h00 Paris (09h00 serveur) : chômage britannique. Moyen à fort pour la livre."
+    },
+    {
+      "quand_serveur": "2026-12-15 15:30",
+      "texte": "Mar. 15/12 14h30 Paris (15h30 serveur) : PPI américain. Moyen pour le dollar et l'or : pas de pose de 13h30 à 14h30."
+    },
+    {
+      "quand_serveur": "2026-12-15 18:30",
+      "texte": "Mar. 15/12 17h30 Paris (18h30 serveur) : discours de Macklem (BoC). Moyen pour le CAD."
+    },
+    {
+      "quand_serveur": "2026-12-16 09:00",
+      "texte": "Mer. 16/12 08h00 Paris (09h00 serveur) : CPI britannique. FORT pour la livre."
+    },
+    {
+      "quand_serveur": "2026-12-16 15:30",
+      "texte": "Mer. 16/12 14h30 Paris (15h30 serveur) : ventes au détail américaines. FORT pour le dollar : aucun nouvel ordre en dollar (or compris) de 13h30 à 14h30."
+    },
+    {
+      "quand_serveur": "2026-12-16 23:45",
+      "texte": "Mer. 16/12 22h45 Paris (23h45 serveur) : PIB néo-zélandais T3. Moyen pour le NZD."
+    },
+    {
+      "quand_serveur": "2026-12-17 02:30",
+      "texte": "Jeu. 17/12 01h30 Paris (02h30 serveur) : emploi australien. FORT pour l'AUD : aucun nouvel ordre AUD de 00h30 à 01h30."
+    },
+    {
+      "quand_serveur": "2026-12-17 14:00",
+      "texte": "Jeu. 17/12 13h00 Paris (14h00 serveur) : décision Banque d'Angleterre (marché ≈ 90 % pour une hausse, économistes partagés). TRÈS FORT pour la livre."
+    },
+    {
+      "quand_serveur": "2026-12-17 15:15",
+      "texte": "Jeu. 17/12 14h15 Paris (15h15 serveur) : décision BCE (hausse à 2,75 % attendue), conférence 14h45. FORT pour l'euro. Rapport : aucune nouvelle position de 12h30 à 15h00 Paris jeudi."
+    },
+    {
+      "quand_serveur": "2026-12-18 01:30",
+      "texte": "Ven. 18/12 00h30 Paris (01h30 serveur) : CPI japonais. Moyen."
+    },
+    {
+      "quand_serveur": "2026-12-18 05:00",
+      "texte": "Ven. 18/12 ≈ 04h00-05h00 Paris (≈ 05h00-06h00 serveur, heure non fixée) : décision Banque du Japon (hausse à 1,50 % attendue à 93 %), conférence 07h30. TRÈS FORT pour le yen. Rapport : aucune nouvelle position de 03h30 à 08h00 Paris vendredi."
+    },
+    {
+      "quand_serveur": "2026-12-18 21:30",
+      "texte": "Ven. 18/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans. Bitcoin : retrait obligatoire (marché ouvert le week-end)."
+    }
+  ],
+  "journal": [
+    {
+      "date": "2026-12-14",
+      "version": 1,
+      "decision": "nouvelle paire (rapport du 14/12, achat n°3) : plan A en veille, structure CONTRAIRE",
+      "resume": "attendre une clôture H4 au-dessus de 1,66744"
+    }
+  ]
+}

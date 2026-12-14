@@ -1,0 +1,146 @@
+{
+  "created": "2026-12-13 17:18",
+  "created_server_date": "2026-12-13",
+  "valid_until": "2026-12-18",
+  "version": 12,
+  "pip": 0.01,
+  "timeframe": "D1",
+  "pair": "CADJPY",
+  "bias": "D1 haussier (CHoCH haussier le 02/11 au-dessus de 112,928, creux 110,433 le 23/11) mais prix 112,218 sous MM100 112,60 et MM200 113,92, juste au-dessus de MM20 111,98 et MM50 111,99 (MM D1 3/4 en baisse) ; W1 sous MM20 W1 112,39. H4 : CHoCH baissier le 10/12 sous 112,337. H4 et D1 en désaccord : verdict CONTRAIRE = aucun trade (règle du 11/12, cas CADJPY). Notre achat (112,649) a été fermé vendredi 11/12 à 18h38 Paris à 112,242 : −0,46 R. Rapport du 07/12 : ACHAT n°5, taille réduite (BoJ en hausse le 18/12, risque d'intervention).",
+  "levels": {
+    "pwh": 113.44,
+    "milieu_sem": 112.709,
+    "pwl": 111.979,
+    "dernier_sommet_H4": 113.44,
+    "atr_d1": 0.711
+  },
+  "plans": [
+    {
+      "id": "A",
+      "nom": "Achat seulement après une clôture H4 au-dessus de 113,44 (H4 et D1 de nouveau d'accord) — niveaux indicatifs",
+      "side": "buy",
+      "type": "limit",
+      "entry": 113.1,
+      "sl": 112.25,
+      "tp": [
+        113.95
+      ],
+      "lot": 0.47,
+      "risque_pct": 0.25,
+      "lot_texte": "INDICATIF, à recalculer après la cassure : BUY LIMIT 0,47 lot = 0,25 % (≈ 248 $) ; SL 85 pip = 1,20 ATR ; TP 113,95 = +85 pip = +1,0 R. Pas de chance de déclenchement calculée : le plan dépend d'abord d'une cassure.",
+      "condition_texte": "À CONFIRMER LUNDI : EN VEILLE, structure CONTRAIRE (H4 baissier depuis le CHoCH du 10/12, D1 haussier) : aucun trade ni avec ni contre le rapport (règle du 11/12). Ne redevient un plan qu'après une clôture H4 au-dessus de 113,44 (le H4 rejoindrait le D1 et le rapport). BoJ vendredi 18/12. NE PAS acheter au marché.",
+      "invalidation_texte": "clôture D1 sous 110,433 (dernier creux D1) : la hausse D1 serait cassée",
+      "invalidation": {
+        "type": "d1_close_below",
+        "level": 110.43
+      },
+      "statut": "en_veille",
+      "condition": {
+        "type": "h4_close_above",
+        "level": 113.44
+      }
+    }
+  ],
+  "positions_suivies": [],
+  "evenements": [
+    {
+      "quand_serveur": "2026-12-14 01:50",
+      "texte": "Lun. 14/12 00h50 Paris (01h50 serveur) : Tankan T4 (Japon), moyen."
+    },
+    {
+      "quand_serveur": "2026-12-14 11:00",
+      "texte": "Lun. 14/12 10h00 Paris (11h00 serveur) : nouveau rapport fondamental + confirmation du lundi. RIEN n'est posé avant."
+    },
+    {
+      "quand_serveur": "2026-12-17 14:00",
+      "texte": "Jeu. 17/12 13h00* Paris (14h00 serveur) : décision Banque d'Angleterre (hausse ≈ 83 % selon le rapport du 07/12). FORT pour la livre : aucun nouvel ordre GBP de 12h00 à 13h00 Paris."
+    },
+    {
+      "quand_serveur": "2026-12-17 15:15",
+      "texte": "Jeu. 17/12 14h15* Paris (15h15 serveur) : décision BCE (hausse ≈ 93-96 %), conférence 14h45*. FORT pour l'euro : aucun nouvel ordre EUR de 13h15 à 14h15 Paris."
+    },
+    {
+      "quand_serveur": "2026-12-18 05:00",
+      "texte": "Ven. 18/12 ≈ 04h00* Paris (≈ 05h00 serveur, heure non fixée) : décision Banque du Japon (hausse à 1,50 % annoncée par Kyodo). FORT pour le yen."
+    },
+    {
+      "quand_serveur": "2026-12-18 21:30",
+      "texte": "Ven. 18/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans. Bitcoin : retrait obligatoire (marché ouvert le week-end)."
+    }
+  ],
+  "regles": "Acheter CADJPY = CAD acheté (3e pari avec AUDCAD et CADCHF : interdit, règle 2 ; et CAD au-delà de 750 $).",
+  "journal": [
+    {
+      "date": "2026-12-01",
+      "version": 1,
+      "decision": "nouvelle analyse D1 du mardi 01/12 (demandée par l'utilisatrice après l'alerte QML achat CADJPY) : plan A en veille, décision à l'utilisatrice (en plus ou à la place d'AUDCAD)",
+      "resume": "BUY LIMIT 111,40 / SL 110,30 / TP 112,60 ; 0,25 % ≈ 0,36 lot ; ≈ 35 % de chances avant vendredi ; USDJPY 159,8 près du seuil d'intervention"
+    },
+    {
+      "date": "2026-12-01",
+      "version": 2,
+      "decision": "A en_attente : l'utilisatrice choisit de le poser en plus d'AUDCAD",
+      "resume": "prix 112.148 ; 0,25 % ≈ 0,36 lot ; CAD acheté 2 fois (495 $), total 898 $ = 0,90 %"
+    },
+    {
+      "date": "2026-12-01",
+      "version": 3,
+      "decision": "A posé par l'utilisatrice (BUY LIMIT 0,26 @111,40, TP 113,50, ticket 595877085)",
+      "resume": "risque ≈ 179 $ = 0,18 % ; TP2 au lieu du TP1 ; ordre manuel hors Magic Panel"
+    },
+    {
+      "date": "2026-12-02",
+      "version": 4,
+      "decision": "A à reposer sur le nouveau compte (ordre perdu avec l'ancien, jamais déclenché)",
+      "resume": "prix 112,86 ; entrée 146 pip plus bas"
+    },
+    {
+      "date": "2026-12-02",
+      "version": 5,
+      "decision": "A reposé par l'utilisatrice sur le nouveau compte (BUY LIMIT 0,36 @111,40, ticket 596728127)",
+      "resume": "risque ≈ 245 $ = 0,25 % ; conforme au plan"
+    },
+    {
+      "date": "2026-12-03",
+      "version": 6,
+      "decision": "A poursuit (ordre posé conforme) + alerte bitcoin sous 58 525 $ en séance",
+      "resume": "prix 112,67, entrée 111,40 à 127 pip ; retrait prévu si clôture D1 BTC < 58 525 $ ce soir"
+    },
+    {
+      "date": "2026-12-03",
+      "version": 7,
+      "decision": "risque_pct 0,25 fixé (plan d'avant la règle 0,5 % du 03/12 : niveaux et lot gardés jusqu'à la fin de validité)",
+      "resume": "règle entrées proches + 0,5 % validée par l'utilisatrice le 03/12"
+    },
+    {
+      "date": "2026-12-04",
+      "version": 8,
+      "decision": "A annulé : bitcoin clôturé sous 58 525 $ (53 554 $ jeudi), BUY LIMIT 111,40 à retirer",
+      "resume": "invalidation du plan atteinte ; ordre réel encore posé : à retirer par l'utilisatrice"
+    },
+    {
+      "date": "2026-12-07",
+      "version": 9,
+      "decision": "nouveau plan de la semaine du 07/12 : A BUY LIMIT 112,65 / SL 111,75 / TP 113,60-113,95, 0,25 % (choisi par l'utilisatrice)",
+      "resume": "analyse complète règle du 07/12 (paire du rapport analysée directement)"
+    },
+    {
+      "date": "2026-12-08",
+      "version": 10,
+      "decision": "A DÉCLENCHÉ : achat 0,44 @112,649 lun. 07/12 17:54 serveur ; TP recopié : 113,95",
+      "resume": "statut passé en déclenché (règle 3 bis b)"
+    },
+    {
+      "date": "2026-12-11",
+      "version": 11,
+      "decision": "A poursuit (position ouverte -114 $) MAIS structure H4 RETOURNÉE à la baisse (CHoCH 10/12 16h sous 112,337) : signalé, décision de l'utilisatrice",
+      "resume": "suivi du vendredi 11/12 (10h Paris)"
+    },
+    {
+      "date": "2026-12-13",
+      "version": 12,
+      "decision": "préparation du dimanche 13/12 pour la semaine du 14/12 : plan A en_veille « À CONFIRMER LUNDI »",
+      "resume": "Achat seulement après une clôture H4 au-dessus de 113,44 (H4 et D1 de nouveau d'accord) — niveaux indicatifs ; limit buy entrée 113.1, SL 112.25, TP [113.95], lot 0.47 (0.25 %)"
+    }
+  ]
+}

@@ -1,74 +1,106 @@
 {
-  "created": "2026-12-13 17:18",
-  "created_server_date": "2026-12-13",
+  "created": "2026-12-14 09:32",
+  "created_server_date": "2026-12-14",
   "valid_until": "2026-12-18",
-  "version": 12,
+  "version": 13,
   "pip": 0.01,
   "timeframe": "D1",
   "pair": "CADJPY",
-  "bias": "D1 haussier (CHoCH haussier le 02/11 au-dessus de 112,928, creux 110,433 le 23/11) mais prix 112,218 sous MM100 112,60 et MM200 113,92, juste au-dessus de MM20 111,98 et MM50 111,99 (MM D1 3/4 en baisse) ; W1 sous MM20 W1 112,39. H4 : CHoCH baissier le 10/12 sous 112,337. H4 et D1 en désaccord : verdict CONTRAIRE = aucun trade (règle du 11/12, cas CADJPY). Notre achat (112,649) a été fermé vendredi 11/12 à 18h38 Paris à 112,242 : −0,46 R. Rapport du 07/12 : ACHAT n°5, taille réduite (BoJ en hausse le 18/12, risque d'intervention).",
+  "bias": "Rapport du 14/12 (« Rapport fondamental Forex - semaine du 14 decembre 2026.pdf », lu en entier) : RISK-OFF modéré, USD 1er (8/10), JPY 2e (5), EUR 3e (5), NZD 4e (4), GBP 5e (4), CHF 6e (3), CAD 7e (3, perd 5 points : BoC sans biais de hausse, pétrole −7 %), AUD 8e (2). Top : achat USDCAD, vente AUDJPY, achat EURAUD, vente CADJPY, vente AUDUSD sur rebond, vente d'or sur rebond. CADJPY = VENTE n°4 (conviction moyenne à faible ; taille réduite si AUDJPY ouvert). MT5 : H4 baissier (CHoCH 10/12 sous 112,337), D1 encore haussier (CHoCH 02/11) : la cassure H4 va dans le sens du rapport → CONCORDANT EN IMPULSION.",
   "levels": {
     "pwh": 113.44,
     "milieu_sem": 112.709,
     "pwl": 111.979,
     "dernier_sommet_H4": 113.44,
-    "atr_d1": 0.711
+    "atr_d1": 0.692
   },
   "plans": [
     {
       "id": "A",
-      "nom": "Achat seulement après une clôture H4 au-dessus de 113,44 (H4 et D1 de nouveau d'accord) — niveaux indicatifs",
-      "side": "buy",
+      "nom": "Vente du rebond à 112,65, sous le milieu de la semaine passée — vente n°4 du rapport du 14/12",
+      "side": "sell",
       "type": "limit",
-      "entry": 113.1,
-      "sl": 112.25,
+      "entry": 112.65,
+      "sl": 113.55,
       "tp": [
-        113.95
+        111.95,
+        111.35
       ],
-      "lot": 0.47,
+      "lot": 0.45,
       "risque_pct": 0.25,
-      "lot_texte": "INDICATIF, à recalculer après la cassure : BUY LIMIT 0,47 lot = 0,25 % (≈ 248 $) ; SL 85 pip = 1,20 ATR ; TP 113,95 = +85 pip = +1,0 R. Pas de chance de déclenchement calculée : le plan dépend d'abord d'une cassure.",
-      "condition_texte": "À CONFIRMER LUNDI : EN VEILLE, structure CONTRAIRE (H4 baissier depuis le CHoCH du 10/12, D1 haussier) : aucun trade ni avec ni contre le rapport (règle du 11/12). Ne redevient un plan qu'après une clôture H4 au-dessus de 113,44 (le H4 rejoindrait le D1 et le rapport). BoJ vendredi 18/12. NE PAS acheter au marché.",
-      "invalidation_texte": "clôture D1 sous 110,433 (dernier creux D1) : la hausse D1 serait cassée",
+      "lot_texte": "SELL LIMIT 0,45 lot = 0,25 % (≈ 251 $) (2e pari « JPY acheté » avec AUDJPY) ; entrée à 0,38 ATR au-dessus du cours (112,384), sous le milieu 112,709 ; SL 113,55 = 90 pip = 1,30 ATR, au-dessus du sommet H4 113,44 ; TP1 111,95 = +70 pip = +0,78 R (avant le PWL 111,979) ; TP2 111,35 = +130 pip = +1,44 R ; déclenchement 325 fois sur 411, soit 79 %",
+      "condition_texte": "EN VEILLE : ACCORD rapport du 14/12 (vente n°4) + structure H4 (CONCORDANT). INTERDIT règle 1 tant que la vente AUDCAD est ouverte (elle achète le CAD ; vendre CADJPY vendrait le CAD). Pas avant le CPI canadien (14h30 Paris). Ne devient posable que si AUDCAD est fermé.",
+      "invalidation_texte": "clôture H4 au-dessus de 113,44 (dernier sommet H4)",
       "invalidation": {
-        "type": "d1_close_below",
-        "level": 110.43
+        "type": "h4_close_above",
+        "level": 113.44
       },
       "statut": "en_veille",
       "condition": {
-        "type": "h4_close_above",
-        "level": 113.44
+        "type": "none"
       }
     }
   ],
   "positions_suivies": [],
   "evenements": [
     {
-      "quand_serveur": "2026-12-14 01:50",
-      "texte": "Lun. 14/12 00h50 Paris (01h50 serveur) : Tankan T4 (Japon), moyen."
+      "quand_serveur": "2026-12-14 15:30",
+      "texte": "Lun. 14/12 14h30 Paris (15h30 serveur) : CPI canadien de novembre (consensus −0,4 % m/m). FORT pour le CAD : aucun nouvel ordre CAD de 13h30 à 14h30 Paris ; si le CPI surprend nettement à la hausse, attendre un nouveau signal H4 (rapport)."
     },
     {
-      "quand_serveur": "2026-12-14 11:00",
-      "texte": "Lun. 14/12 10h00 Paris (11h00 serveur) : nouveau rapport fondamental + confirmation du lundi. RIEN n'est posé avant."
+      "quand_serveur": "2026-12-15 04:00",
+      "texte": "Mar. 15/12 03h00 Paris (04h00 serveur) : production industrielle et ventes au détail chinoises. Moyen pour l'AUD."
+    },
+    {
+      "quand_serveur": "2026-12-15 09:00",
+      "texte": "Mar. 15/12 08h00 Paris (09h00 serveur) : chômage britannique. Moyen à fort pour la livre."
+    },
+    {
+      "quand_serveur": "2026-12-15 15:30",
+      "texte": "Mar. 15/12 14h30 Paris (15h30 serveur) : PPI américain. Moyen pour le dollar et l'or : pas de pose de 13h30 à 14h30."
+    },
+    {
+      "quand_serveur": "2026-12-15 18:30",
+      "texte": "Mar. 15/12 17h30 Paris (18h30 serveur) : discours de Macklem (BoC). Moyen pour le CAD."
+    },
+    {
+      "quand_serveur": "2026-12-16 09:00",
+      "texte": "Mer. 16/12 08h00 Paris (09h00 serveur) : CPI britannique. FORT pour la livre."
+    },
+    {
+      "quand_serveur": "2026-12-16 15:30",
+      "texte": "Mer. 16/12 14h30 Paris (15h30 serveur) : ventes au détail américaines. FORT pour le dollar : aucun nouvel ordre en dollar (or compris) de 13h30 à 14h30."
+    },
+    {
+      "quand_serveur": "2026-12-16 23:45",
+      "texte": "Mer. 16/12 22h45 Paris (23h45 serveur) : PIB néo-zélandais T3. Moyen pour le NZD."
+    },
+    {
+      "quand_serveur": "2026-12-17 02:30",
+      "texte": "Jeu. 17/12 01h30 Paris (02h30 serveur) : emploi australien. FORT pour l'AUD : aucun nouvel ordre AUD de 00h30 à 01h30."
     },
     {
       "quand_serveur": "2026-12-17 14:00",
-      "texte": "Jeu. 17/12 13h00* Paris (14h00 serveur) : décision Banque d'Angleterre (hausse ≈ 83 % selon le rapport du 07/12). FORT pour la livre : aucun nouvel ordre GBP de 12h00 à 13h00 Paris."
+      "texte": "Jeu. 17/12 13h00 Paris (14h00 serveur) : décision Banque d'Angleterre (marché ≈ 90 % pour une hausse, économistes partagés). TRÈS FORT pour la livre."
     },
     {
       "quand_serveur": "2026-12-17 15:15",
-      "texte": "Jeu. 17/12 14h15* Paris (15h15 serveur) : décision BCE (hausse ≈ 93-96 %), conférence 14h45*. FORT pour l'euro : aucun nouvel ordre EUR de 13h15 à 14h15 Paris."
+      "texte": "Jeu. 17/12 14h15 Paris (15h15 serveur) : décision BCE (hausse à 2,75 % attendue), conférence 14h45. FORT pour l'euro. Rapport : aucune nouvelle position de 12h30 à 15h00 Paris jeudi."
+    },
+    {
+      "quand_serveur": "2026-12-18 01:30",
+      "texte": "Ven. 18/12 00h30 Paris (01h30 serveur) : CPI japonais. Moyen."
     },
     {
       "quand_serveur": "2026-12-18 05:00",
-      "texte": "Ven. 18/12 ≈ 04h00* Paris (≈ 05h00 serveur, heure non fixée) : décision Banque du Japon (hausse à 1,50 % annoncée par Kyodo). FORT pour le yen."
+      "texte": "Ven. 18/12 ≈ 04h00-05h00 Paris (≈ 05h00-06h00 serveur, heure non fixée) : décision Banque du Japon (hausse à 1,50 % attendue à 93 %), conférence 07h30. TRÈS FORT pour le yen. Rapport : aucune nouvelle position de 03h30 à 08h00 Paris vendredi."
     },
     {
       "quand_serveur": "2026-12-18 21:30",
       "texte": "Ven. 18/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans. Bitcoin : retrait obligatoire (marché ouvert le week-end)."
     }
   ],
-  "regles": "Acheter CADJPY = CAD acheté (3e pari avec AUDCAD et CADCHF : interdit, règle 2 ; et CAD au-delà de 750 $).",
+  "regles": "Vendre CADJPY = CAD vendu + JPY acheté. Interdit avec la position AUDCAD (CAD acheté, règle 1).",
   "journal": [
     {
       "date": "2026-12-01",
@@ -141,6 +173,12 @@
       "version": 12,
       "decision": "préparation du dimanche 13/12 pour la semaine du 14/12 : plan A en_veille « À CONFIRMER LUNDI »",
       "resume": "Achat seulement après une clôture H4 au-dessus de 113,44 (H4 et D1 de nouveau d'accord) — niveaux indicatifs ; limit buy entrée 113.1, SL 112.25, TP [113.95], lot 0.47 (0.25 %)"
+    },
+    {
+      "date": "2026-12-14",
+      "version": 13,
+      "decision": "ancien plan d'achat remplacé : nouveau plan A de VENTE (rapport du 14/12 n°4, H4 concordant), en veille règle 1",
+      "resume": "SELL LIMIT 112,65 / SL 113,55 / TP 111,95-111,35, 0,25 % (si AUDCAD fermé)"
     }
   ]
 }

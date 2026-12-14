@@ -1,0 +1,5 @@
+{"serveur": "2026-12-11 23:54", "paire": "CADCHF", "plan": "A", "statut_plan": "en_veille", "type": "BUY LIMIT", "entree": 0.5985, "sl": 0.593, "tp": 0.605, "action": "RIEN", "raison": "plan « en_veille » (décision humaine)"}
+{"serveur": "2026-12-11 23:54", "paire": "CADJPY", "plan": "A", "statut_plan": "en_veille", "type": "BUY LIMIT", "entree": 113.1, "sl": 112.25, "tp": 113.95, "action": "RIEN", "raison": "plan « en_veille » (décision humaine)"}
+{"serveur": "2026-12-11 23:54", "paire": "EURCHF", "plan": "A", "statut_plan": "en_veille", "type": "BUY LIMIT", "entree": 0.928, "sl": 0.921, "tp": 0.9335, "action": "RIEN", "raison": "plan « en_veille » (décision humaine)"}
+{"serveur": "2026-12-11 23:54", "paire": "USDCHF", "plan": "A", "statut_plan": "en_veille", "type": "BUY LIMIT", "entree": 0.8605, "sl": 0.8505, "tp": 0.8655, "action": "RIEN", "raison": "plan « en_veille » (décision humaine)"}
+{"serveur": "2026-12-11 23:54", "paire": "XAUUSD", "plan": "A", "statut_plan": "en_veille", "type": "SELL LIMIT", "entree": 3775.0, "sl": 3920.0, "tp": 3650.0, "action": "RIEN", "raison": "plan « en_veille » (décision humaine)"}
