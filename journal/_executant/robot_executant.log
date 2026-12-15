@@ -1805,3 +1805,7 @@
 2026-12-15 09:26:10,168 [INFO] passage terminé : 13 décisions, 0 changement(s)
 2026-12-15 09:35:06,850 [INFO] passage terminé : 13 décisions, 0 changement(s)
 2026-12-15 09:38:31,367 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-12-15 09:47:04,907 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-12-15 10:02:03,528 [INFO] passage terminé : 13 décisions, 0 changement(s)
+2026-12-15 10:12:18,695 [INFO] CHANGEMENT CADCHF A -> POSER : BUY LIMIT 0.599 SL 0.5935 TP 0.605 | 0.39 lot = 0.25 % (≈ 248 $) | prix à 14 pip de l'entrée
+2026-12-15 10:12:18,697 [INFO] passage terminé : 13 décisions, 1 changement(s)
