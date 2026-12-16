@@ -1,11 +1,10 @@
 {
- "AUDCAD|POSITION|599580245": "RIEN|VENTE . lot @ . SL . TP ., résultat +. USD (Magic Panel)",
+ "EURAUD|A|": "SIGNALER|plan « en_veille » mais sa condition est remplie (clôture H au-dessus de . le / : (.)), le prix et les règles le permettent : à valider au suivi",
  "AUDJPY|A|603914053": "RIEN|ordre déjà posé, conforme au plan",
  "AUDUSD|A|": "RIEN|plan « en_veille » (décision humaine)",
  "BTCUSD|POSITION|599589525": "RIEN|VENTE . lot @ . SL . TP ., résultat +. USD (Magic Panel)",
- "CADCHF|A|": "RIEN|plan « en_veille » (décision humaine)",
+ "CADCHF|A|604789628": "RIEN|ordre déjà posé, conforme au plan",
  "CADJPY|A|": "RIEN|plan « en_veille » (décision humaine)",
- "EURAUD|A|": "RIEN|plan « en_veille » (décision humaine)",
  "EURCHF|A|603919342": "RIEN|ordre déjà posé, conforme au plan",
  "EURUSD|A|": "RIEN|plan « en_veille » (décision humaine)",
  "GBPUSD|A|": "RIEN|plan « en_veille » (décision humaine)",

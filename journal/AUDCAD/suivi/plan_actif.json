@@ -1,8 +1,8 @@
 {
- "created": "2026-12-15 10:40",
- "created_server_date": "2026-12-15",
+ "created": "2026-12-16 11:10",
+ "created_server_date": "2026-12-16",
  "valid_until": "2026-12-18",
- "version": 14,
+ "version": 15,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "AUDCAD",
@@ -21,20 +21,20 @@
    "side": "sell",
    "type": "limit",
    "entry": 0.9405,
-   "sl": 0.93515,
+   "sl": 0.92874,
    "tp": [
     0.9265
    ],
    "lot": 0.71,
    "risque_pct": 0.5,
-   "lot_texte": "RÉEL : SELL LIMIT 0,71 lot @0,9405, SL 0,9505, TP 0,9265 (ticket 599580245, Magic Panel) = 0,5 % (≈ 498 $) ; TP recopié 0,9265 (= ancien TP2, +140 pip = +1,4 R) au lieu de 0,9325 ; SL 100 pip = 1,41 ATR | 15/12 : SL recopié 0,93515 (valeur MT5, déplacé par l'utilisatrice en gain : ≈ +262 $ garantis ≈ +0,53 R).",
-   "condition_texte": "DÉCLENCHÉ mercredi 09/12 16h45 serveur (15h45 Paris, à l'heure de la BoC) : VENTE 0,71 lot @0,94047, SL 0,9505, TP 0,9265, risque ≈ 497 $ = 0,5 %. BoC : hausse à 2,75 % mais sans promesse de nouvelle hausse (CAD en baisse ensuite) ; la règle du rapport « couper si la BoC ne monte pas » ne s'applique donc pas. Structure H4 toujours baissière (BOS 04/12), correction de 65 % (plus haut 0,94436) ; dernier sommet H4 0,94984. Ne pas rapprocher le SL. | 11/12 : position +172 $ (prix 0,9369, plus bas 0,93382 vendredi). H4 baissier (BOS 04/12), en impulsion. TP 0,9265 à 104 pip, SL 0,9505 à 136 pip. Week-end : garder avec le SL (perte max 496 $ = 0,49 %) ou fermer avant 20h30 Paris (21h30 serveur) : décision de l'utilisatrice. | 13/12 (dimanche) : position ouverte depuis le 09/12, +101 $ (≈ +0,20 R) au prix de vendredi 0,93809. H4 toujours baissier (BOS 04/12), D1 baissier ; rapport du 07/12 : vente n°2 (ACCORD rapport + MT5). Gardée pendant le week-end avec le SL 0,9505 (choix de vendredi). Pas de nouveau plan : 1er pari AUD vendu et 1er CAD acheté déjà pris. Le rapport de lundi dira s'il reste vendeur. Ne pas rapprocher le SL. | 14/12 : rapport du 14/12 : AUDCAD « à éviter » (AUD 2/10 et CAD 3/10, plus d'écart exploitable) ; le CAD est passé de 1er à 7e. MT5 : H4 et D1 toujours baissiers (règle MT5 prioritaire = la position va dans le sens de MT5). Position +210 $ (≈ +0,42 R) à 0,9361. Elle bloque USDCAD (achat n°1) et CADJPY (vente n°4) par la règle 1. CPI canadien 14h30 Paris (15h30 serveur) : la position reste protégée par son SL 0,9505. Décision de l'utilisatrice : garder (par défaut) ou fermer avant 13h30 Paris pour libérer le CAD. Ne pas rapprocher le SL. | 14/12 (réponse de l'utilisatrice) : AUDCAD GARDÉ. USDCAD A et CADJPY A restent en veille (règle 1). Vérification MT5 : depuis la veille de la BoC (08/12), le CAD n'a presque pas bougé contre l'AUD (−0,07 %) ; sa baisse est surtout contre le dollar US (−0,91 %) et le yen (−0,51 %). | 15/12 : position +466 $ (≈ +0,94 R) à 0,9309 ; SL déplacé par l'utilisatrice à 0,93515 (gain garanti ≈ 262 $), TP 0,9265 à 44 pip. H4 et D1 toujours baissiers (BOS H4 14/12 16h sous 0,93408, BOS D1 14/12 sous 0,93543). CPI canadien du 14/12 : AUDCAD −0,20 % sur 2 h (dans le sens de la position).",
+   "lot_texte": "RÉEL : SELL LIMIT 0,71 lot @0,9405, SL 0,9505, TP 0,9265 (ticket 599580245, Magic Panel) = 0,5 % (≈ 498 $) ; TP recopié 0,9265 (= ancien TP2, +140 pip = +1,4 R) au lieu de 0,9325 ; SL 100 pip = 1,41 ATR | 15/12 : SL recopié 0,93515 (valeur MT5, déplacé par l'utilisatrice en gain : ≈ +262 $ garantis ≈ +0,53 R). | 16/12 : SL recopié 0,92874 (valeur MT5 au moment de la fermeture, déplacé une 2e fois par l'utilisatrice le 15/12 au soir).",
+   "condition_texte": "DÉCLENCHÉ mercredi 09/12 16h45 serveur (15h45 Paris, à l'heure de la BoC) : VENTE 0,71 lot @0,94047, SL 0,9505, TP 0,9265, risque ≈ 497 $ = 0,5 %. BoC : hausse à 2,75 % mais sans promesse de nouvelle hausse (CAD en baisse ensuite) ; la règle du rapport « couper si la BoC ne monte pas » ne s'applique donc pas. Structure H4 toujours baissière (BOS 04/12), correction de 65 % (plus haut 0,94436) ; dernier sommet H4 0,94984. Ne pas rapprocher le SL. | 11/12 : position +172 $ (prix 0,9369, plus bas 0,93382 vendredi). H4 baissier (BOS 04/12), en impulsion. TP 0,9265 à 104 pip, SL 0,9505 à 136 pip. Week-end : garder avec le SL (perte max 496 $ = 0,49 %) ou fermer avant 20h30 Paris (21h30 serveur) : décision de l'utilisatrice. | 13/12 (dimanche) : position ouverte depuis le 09/12, +101 $ (≈ +0,20 R) au prix de vendredi 0,93809. H4 toujours baissier (BOS 04/12), D1 baissier ; rapport du 07/12 : vente n°2 (ACCORD rapport + MT5). Gardée pendant le week-end avec le SL 0,9505 (choix de vendredi). Pas de nouveau plan : 1er pari AUD vendu et 1er CAD acheté déjà pris. Le rapport de lundi dira s'il reste vendeur. Ne pas rapprocher le SL. | 14/12 : rapport du 14/12 : AUDCAD « à éviter » (AUD 2/10 et CAD 3/10, plus d'écart exploitable) ; le CAD est passé de 1er à 7e. MT5 : H4 et D1 toujours baissiers (règle MT5 prioritaire = la position va dans le sens de MT5). Position +210 $ (≈ +0,42 R) à 0,9361. Elle bloque USDCAD (achat n°1) et CADJPY (vente n°4) par la règle 1. CPI canadien 14h30 Paris (15h30 serveur) : la position reste protégée par son SL 0,9505. Décision de l'utilisatrice : garder (par défaut) ou fermer avant 13h30 Paris pour libérer le CAD. Ne pas rapprocher le SL. | 14/12 (réponse de l'utilisatrice) : AUDCAD GARDÉ. USDCAD A et CADJPY A restent en veille (règle 1). Vérification MT5 : depuis la veille de la BoC (08/12), le CAD n'a presque pas bougé contre l'AUD (−0,07 %) ; sa baisse est surtout contre le dollar US (−0,91 %) et le yen (−0,51 %). | 15/12 : position +466 $ (≈ +0,94 R) à 0,9309 ; SL déplacé par l'utilisatrice à 0,93515 (gain garanti ≈ 262 $), TP 0,9265 à 44 pip. H4 et D1 toujours baissiers (BOS H4 14/12 16h sous 0,93408, BOS D1 14/12 sous 0,93543). CPI canadien du 14/12 : AUDCAD −0,20 % sur 2 h (dans le sens de la position). | 16/12 : FERMÉE mer. 16/12 00h20 serveur (mar. 15/12 23h20 Paris) par le SL 0,92874 à 0,92868 : +576,57 $ brut, swap −32,01 $, commission −1,78 $ = +542,78 $ net = +0,54 % du compte = +1,09 R (risque initial ≈ 497 $). Cause : écart de minuit (spread 15,5 pips à 00h20 serveur, ask 0,92941 alors que le bid était à 0,92786) ; le SL n'était qu'à ≈ 9 pips au-dessus du bid. Le TP 0,9265 a été atteint 1h47 plus tard (ask ≤ 0,9265 à 02h07 serveur) : ≈ 105-110 $ (≈ 0,2 R) de moins qu'au TP. Leçon : un SL très serré doit être à plus que l'écart de minuit (règle du 12/11 : +0,1 ATR + écart de minuit).",
    "invalidation_texte": "position ouverte : le SL 0,93515 (en gain) fait le travail ; à signaler si clôture H4 au-dessus de 0,94436 (dernier sommet H4)",
    "invalidation": {
     "type": "h4_close_above",
     "level": 0.94436
    },
-   "statut": "déclenché",
+   "statut": "fermé",
    "condition": {
     "type": "none"
    }
@@ -46,9 +46,10 @@
    "side": "sell",
    "lot": 0.71,
    "entry": 0.94047,
-   "sl": 0.93515,
+   "sl": 0.92874,
    "tp": 0.9265,
-   "ouverte": "2026-12-09 16:45"
+   "ouverte": "2026-12-09 16:45",
+   "fermee": "2026-12-16 00:20 @0,92868, +542,78 $ net (+1,09 R)"
   }
  ],
  "evenements": [
@@ -200,6 +201,12 @@
    "version": 14,
    "decision": "A poursuit (position +466 $ ≈ +0,94 R) ; SL recopié : 0,93515 (déplacé en gain par l'utilisatrice)",
    "resume": "H4+D1 baissiers ; rapport « à éviter » = MT5 prioritaire (vente) ; bloque toujours USDCAD/CADJPY (règle 1)"
+  },
+  {
+   "date": "2026-12-16",
+   "version": 15,
+   "decision": "position FERMÉE par le SL 0,92874 (écart de minuit) : +542,78 $ = +0,54 % = +1,09 R",
+   "resume": "TP 0,9265 touché 1h47 après ; la règle 1 ne vient plus d'AUDCAD (USDCAD/CADJPY restent bloqués par l'ordre CADCHF, règle 1)"
   }
  ]
 }

@@ -1,0 +1,1 @@
+{"serveur": "2026-12-16 00:31", "paire": "EURAUD", "plan": "A", "statut_plan": "en_veille", "type": "BUY LIMIT", "entree": 1.65, "sl": 1.629, "tp": 1.662, "action": "SIGNALER", "raison": "plan « en_veille » mais sa condition est remplie (clôture H4 au-dessus de 1.66744 le 15/12 16:00 (1.67271)), le prix et les règles le permettent : à valider au suivi"}
