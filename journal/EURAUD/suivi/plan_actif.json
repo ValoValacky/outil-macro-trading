@@ -16,25 +16,24 @@
  "plans": [
   {
    "id": "A",
-   "nom": "Achat d'un repli à 1,6710 dans la hausse H4+D1 — achat n°3 du rapport du 14/12 (PROPOSITION du 16/12, à décider)",
+   "nom": "Achat d'un repli à 1,6710 dans la hausse H4+D1 — achat n°3 du rapport du 14/12 (POSÉ le 16/12)",
    "side": "buy",
    "type": "limit",
    "entry": 1.671,
    "sl": 1.645,
    "tp": [
-    1.69,
     1.6965
    ],
    "lot": 0.15,
    "risque_pct": 0.25,
-   "lot_texte": "proposition : BUY LIMIT ≈ 0,15 lot = 0,25 % (≈ 252 $) ; entrée 1,6710 = 0,34 ATR sous le cours (1,6749 à 11h05 serveur) ; SL 1,6450 = 260 pip = 2,28 ATR, sous le dernier creux H4 1,64640 (−0,1 ATR) ; TP1 1,6900 (+190 pip = +0,73 R) ; TP2 1,6965 (+255 pip ≈ +1,0 R). Aucun repère au-dessus du plus haut de la semaine 1,67631.",
-   "condition_texte": "EN VEILLE — À PROPOSER (16/12) : la condition du plan est remplie (clôture H4 1,67271 le 15/12 16h serveur au-dessus de 1,66744 ; BOS D1 haussier le 15/12) : H4 et D1 haussiers = ACCORD avec le rapport (achat n°3). Règles devises : OK à 0,25 % (2e EUR acheté, 2e AUD vendu). Mon avis chiffré : pas recommandé aujourd'hui — le prix (1,6749) est déjà à 11 pips de l'objectif de l'alternative du rapport (1,6760) et au-dessus de ses TP1 1,6620 / TP2 1,6700 ; le stop structurel est loin (2,28 ATR). Décision de l'utilisatrice. Si elle le veut : BUY LIMIT, jamais au marché ; pas de pose de 00h30 à 01h30 Paris (emploi australien jeu. 01h30) ni de 13h15 à 14h15 (BCE jeu. 14h15) ; l'ordre posé avant reste actif pendant ces annonces.",
+   "lot_texte": "RÉEL : BUY LIMIT 0,15 lot @1,6710, SL 1,6450, TP 1,6965 (ticket 605667134, Magic Panel, posé le 16/12 vers 11h00 Paris) = 0,25 % (≈ 252 $) ; TP recopié 1,6965 (≈ +1,0 R, l'ancien TP2 ; TP1 1,6900 non utilisé) ; SL 260 pip = 2,28 ATR, sous le creux H4 1,64640.",
+   "condition_texte": "POSÉ le 16/12 par l'utilisatrice (choix fait malgré mon avis « pas recommandé » : objectif du rapport 1,6760 presque atteint, stop à 2,28 ATR). H4 et D1 haussiers = ACCORD avec le rapport (achat n°3). Règles devises OK à 0,25 % (2e EUR acheté, 2e AUD vendu). L'ordre reste actif pendant l'emploi australien (jeu. 01h30 Paris) et la BCE (jeu. 14h15). À retirer si une clôture H4 passe sous 1,64640 avant le déclenchement ; à retirer vendredi avant 20h30 Paris s'il n'est pas déclenché (décision de l'utilisatrice).",
    "invalidation_texte": "clôture H4 sous 1,64640 (dernier creux H4) ; rapport : clôture H4 sous 1,6390",
    "invalidation": {
     "type": "h4_close_below",
     "level": 1.6464
    },
-   "statut": "en_veille",
+   "statut": "en_attente",
    "condition": {
     "type": "none"
    }
@@ -42,8 +41,8 @@
  ],
  "positions_suivies": [],
  "regles": "Acheter EURAUD = EUR acheté + AUD vendu. 16/12 : 2e EUR acheté (avec EURCHF) et 2e AUD vendu (avec AUDJPY) = 0,25 % seulement (règle 2) ; le rapport limite aussi le risque cumulé des ventes d'AUD à 2 fois le risque unitaire.",
- "version": 2,
- "created": "2026-12-16 11:10",
+ "version": 3,
+ "created": "2026-12-16 11:55",
  "created_server_date": "2026-12-16",
  "valid_until": "2026-12-18",
  "evenements": [
@@ -116,6 +115,12 @@
    "version": 2,
    "decision": "condition remplie (clôture H4 > 1,66744 le 15/12) : MT5 rejoint le rapport ; plan revu en proposition (BUY LIMIT 1,6710 / SL 1,6450 / TP 1,6900-1,6965, 0,25 %), reste EN VEILLE jusqu'à la décision de l'utilisatrice",
    "resume": "objectif de l'alternative du rapport (1,6760) presque atteint : pas recommandé aujourd'hui"
+  },
+  {
+   "date": "2026-12-16",
+   "version": 3,
+   "decision": "POSÉ par l'utilisatrice : BUY LIMIT 0,15 lot @1,6710 / SL 1,6450 / TP 1,6965 (ticket 605667134) ; plan passé en_attente",
+   "resume": "TP recopié 1,6965 (valeur de l'ordre réel)"
   }
  ]
 }
