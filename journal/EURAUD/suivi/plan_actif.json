@@ -33,15 +33,25 @@
     "type": "h4_close_below",
     "level": 1.6464
    },
-   "statut": "en_attente",
+   "statut": "déclenché",
    "condition": {
     "type": "none"
    }
   }
  ],
- "positions_suivies": [],
+ "positions_suivies": [
+  {
+   "ticket": 606527415,
+   "side": "buy",
+   "lot": 0.2,
+   "entry": 1.66399,
+   "sl": 1.645,
+   "tp": 1.6965,
+   "ouverte": "2026-12-17 15:08 serveur"
+  }
+ ],
  "regles": "Acheter EURAUD = EUR acheté + AUD vendu. 16/12 : 2e EUR acheté (avec EURCHF) et 2e AUD vendu (avec AUDJPY) = 0,25 % seulement (règle 2) ; le rapport limite aussi le risque cumulé des ventes d'AUD à 2 fois le risque unitaire.",
- "version": 5,
+ "version": 6,
  "created": "2026-12-17 13:00",
  "created_server_date": "2026-12-17",
  "valid_until": "2026-12-18",
@@ -123,6 +133,7 @@
    "resume": "TP recopié 1,6965 (valeur de l'ordre réel)"
   },
   "2026-12-17 v4 ancien BUY LIMIT 1,6710 : déclenchement théorique mer. 16/12 20h45 serveur (prix descendu à 1,66334) sur l'ancien compte, qui a fini sans position : résultat réel à confirmer par l'utilisatrice (historique de l'ancien compte non lisible ici). A MODIFIÉ : BUY LIMIT 0,20 @1,6640 / SL 1,6450 / TP 1,6965 (0,24 %), 1 des 3 idées recommandées. Ancien compte 1515470133 désactivé cette nuit (fin de l'essai de 14 jours) ; nouveau compte 1515615157 (100 000 $, vide) : les ordres en attente ne se transfèrent pas.",
-  "2026-12-17 v5 A posé par l'utilisatrice, identique au plan (vérifié mt5.orders_get) : BUY LIMIT 0,20 lot @1,6640, SL 1,6450, TP 1,6965 (ticket 606527415, Magic Panel, posé jeu. 17/12 11h31 Paris) = 0,24 % (≈ 244 $)."
+  "2026-12-17 v5 A posé par l'utilisatrice, identique au plan (vérifié mt5.orders_get) : BUY LIMIT 0,20 lot @1,6640, SL 1,6450, TP 1,6965 (ticket 606527415, Magic Panel, posé jeu. 17/12 11h31 Paris) = 0,24 % (≈ 244 $).",
+  "2026-12-17 v6 A DÉCLENCHÉ : achat 0,20 @1,66399 jeu. 17/12 14h08 Paris (15h08 serveur, 7 min avant la BCE), SL 1,6450, TP 1,6965, risque ≈ 244 $ = 0,24 % (1 R)."
  ]
 }
