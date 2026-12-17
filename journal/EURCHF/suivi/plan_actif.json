@@ -1,8 +1,8 @@
 {
- "created": "2026-12-17 10:04",
+ "created": "2026-12-17 13:00",
  "created_server_date": "2026-12-17",
  "valid_until": "2026-12-18",
- "version": 8,
+ "version": 9,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "EURCHF",
@@ -27,10 +27,10 @@
     0.9335,
     0.9365
    ],
-   "lot": 0.32,
-   "risque_pct": 0.25,
-   "lot_texte": "À REPOSER sur le nouveau compte 1515615157 : BUY LIMIT 0,32 lot @0,9288, SL 0,9220, TP 0,9335 = 0,25 % (≈ 249 $), niveaux identiques à l'ordre de l'ancien compte.",
-   "condition_texte": "À reposer à l'identique (nouveau compte). H4 haussier (BOS 16/12), en correction de 78 % (plus bas 0,92889 ce matin, à 1 pip de l'entrée) ; entrée au-dessus du dernier creux H4 0,92705. Chances d'être touché d'ici ven. 21h30 serveur : 122 fois sur 361 jeudis depuis 2020, soit 34 %. L'ordre reste actif pendant la BCE (jeu. 14h15 Paris). À retirer vendredi avant 20h30 Paris s'il n'est pas déclenché.",
+   "lot": 0.31,
+   "risque_pct": 0.24,
+   "lot_texte": "RÉEL (nouveau compte 1515615157) : BUY LIMIT 0,31 lot @0,9288, SL 0,9220, TP 0,9335 (ticket 606546918, Magic Panel, posé jeu. 17/12 12h09 Paris) = 0,24 % (≈ 242 $) ; lot recopié 0,31 (le plan disait 0,32).",
+   "condition_texte": "POSÉ le 17/12 sur le nouveau compte. H4 haussier (BOS 16/12), en correction de 78 % (plus bas 0,92889 ce matin, à 1 pip de l'entrée) ; entrée au-dessus du dernier creux H4 0,92705. Chances d'être touché d'ici ven. 21h30 serveur : 122 fois sur 361 jeudis depuis 2020, soit 34 %. L'ordre reste actif pendant la BCE (jeu. 14h15 Paris). À retirer vendredi avant 20h30 Paris s'il n'est pas déclenché.",
    "invalidation_texte": "clôture H4 sous 0,92643 (dernier creux H4) avant déclenchement",
    "invalidation": {
     "type": "h4_close_below",
@@ -145,6 +145,7 @@
    "decision": "A posé par l'utilisatrice (BUY LIMIT 0,31 lot @0,9288, SL 0,9220, TP 0,9335, ticket 603919342) : en_attente",
    "resume": "niveaux et lot identiques au plan ; TP1 seul dans MT5"
   },
-  "2026-12-17 v8 ancien compte fini, ordre perdu ; A à reposer à l'identique (BUY LIMIT 0,32 @0,9288/0,9220/0,9335, 0,25 %) : 1 des 3 idées recommandées du jour. Ancien compte 1515470133 désactivé cette nuit (fin de l'essai de 14 jours) ; nouveau compte 1515615157 (100 000 $, vide) : les ordres en attente ne se transfèrent pas."
+  "2026-12-17 v8 ancien compte fini, ordre perdu ; A à reposer à l'identique (BUY LIMIT 0,32 @0,9288/0,9220/0,9335, 0,25 %) : 1 des 3 idées recommandées du jour. Ancien compte 1515470133 désactivé cette nuit (fin de l'essai de 14 jours) ; nouveau compte 1515615157 (100 000 $, vide) : les ordres en attente ne se transfèrent pas.",
+  "2026-12-17 v9 A posé par l'utilisatrice, identique au plan (vérifié mt5.orders_get) : BUY LIMIT 0,31 lot @0,9288, SL 0,9220, TP 0,9335 (ticket 606546918, Magic Panel, posé jeu. 17/12 12h09 Paris) = 0,24 % (≈ 242 $) ; lot recopié 0,31 (le plan disait 0,32)."
  ]
 }
