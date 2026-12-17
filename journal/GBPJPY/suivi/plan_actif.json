@@ -1,8 +1,8 @@
 {
- "created": "2026-12-16 12:35",
- "created_server_date": "2026-12-16",
+ "created": "2026-12-17 10:04",
+ "created_server_date": "2026-12-17",
  "valid_until": "2026-12-18",
- "version": 2,
+ "version": 3,
  "pip": 0.01,
  "timeframe": "D1",
  "pair": "GBPJPY",
@@ -35,8 +35,8 @@
    "lot": 0.26,
    "risque_pct": 0.25,
    "source": "MT5 contre le rapport",
-   "lot_texte": "RÉEL : SELL LIMIT 0,26 lot @207,70, SL 209,25, TP 206,15 (ticket 605692952, Magic Panel, posé le 16/12 vers 11h40 Paris) = 0,25 % (≈ 250 $). SELL LIMIT 0,26 lot = 0,25 % (≈ 250 $ sur 100 803 $ ; 1 pip = ≈ 6,17 $ par lot) — règle MT5 prioritaire ; 2e pari « yen acheté » avec AUDJPY (règle 2) et 1er « livre vendue ». Entrée 207,70 = 0,47 ATR au-dessus du cours (207,15 à 12h05 serveur), juste sous l'ancien creux cassé 207,837 ; SL 209,25 = 155 pip = 1,32 ATR, au-dessus du haut de la semaine 208,841 (+0,1 ATR) ; TP1 206,15 = +155 pip = +1,0 R (sous le triple support 206,86-206,96) ; TP2 205,40 = +230 pip = +1,48 R. Le dernier sommet H4 (210,578) est à 2,58 ATR : stop placé derrière le haut de la semaine (règle de l'extrême au-delà de 2,5 ATR).",
-   "condition_texte": "POSÉ le 16/12 par l'utilisatrice (« MT5 contre le rapport », 0,25 %). Règle MT5 PRIORITAIRE : rapport « à éviter », H4 (CHoCH 14/12) et D1 (BOS 15/12) baissiers. Posable maintenant comme SELL LIMIT, jamais au marché ; si le prix est déjà au-dessus de 207,70, ne pas le poser. Pas de pose de 12h00 à 15h00 Paris jeudi (BoE 13h00, rapport : rien de 12h30 à 15h00) ni vendredi de 03h30 à 08h00 (BoJ) ; un ordre posé avant reste actif pendant ces annonces. Retirer vendredi avant 20h30 Paris s'il n'est pas déclenché. Prudence : triple support juste sous le prix (206,86-206,96) et cassure à volume faible.",
+   "lot_texte": "À REPOSER sur le nouveau compte 1515615157 : SELL LIMIT 0,26 lot @207,70, SL 209,25, TP 206,15 = 0,25 % (≈ 249 $), niveaux identiques à l'ordre de l'ancien compte ; MT5 contre le rapport.",
+   "condition_texte": "À reposer à l'identique (nouveau compte). H4 et D1 baissiers (CHoCH 14/12, BOS 15/12) contre le rapport « à éviter » = MT5 PRIORITAIRE, 0,25 %. Prix 206,90, entrée 80 pip plus haut (0,62 ATR) ; touché d'ici ven. 21h30 serveur 137 fois sur 361 jeudis depuis 2020, soit 38 %. L'ordre reste actif pendant la BoE (jeu. 13h00 Paris) et la BoJ (ven. matin). À retirer si clôture H4 au-dessus de 208,841 ; à retirer vendredi avant 20h30 Paris s'il n'est pas déclenché.",
    "invalidation_texte": "clôture H4 au-dessus de 208,841 (haut de la semaine, origine de la cassure) avant déclenchement : retirer l'ordre",
    "invalidation": {
     "type": "h4_close_above",
@@ -84,6 +84,7 @@
    "version": 2,
    "decision": "POSÉ par l'utilisatrice : SELL LIMIT 0,26 lot @207,70 / SL 209,25 / TP 206,15 (ticket 605692952) ; plan passé en_attente",
    "resume": "identique à l'ordre réel (vérifié dans MT5) ; prix 206,93 au moment de la vérification"
-  }
+  },
+  "2026-12-17 v3 ancien compte fini, ordre perdu ; A à reposer à l'identique (SELL LIMIT 0,26 @207,70/209,25/206,15, 0,25 %, MT5 contre le rapport) : 1 des 3 idées recommandées. Ancien compte 1515470133 désactivé cette nuit (fin de l'essai de 14 jours) ; nouveau compte 1515615157 (100 000 $, vide) : les ordres en attente ne se transfèrent pas."
  ]
 }

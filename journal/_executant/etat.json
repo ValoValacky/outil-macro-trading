@@ -1,14 +1,15 @@
 {
- "EURAUD|A|": "SIGNALER|plan « en_veille » mais sa condition est remplie (clôture H au-dessus de . le / : (.)), le prix et les règles le permettent : à valider au suivi",
- "AUDJPY|A|603914053": "RIEN|ordre déjà posé, conforme au plan",
+ "EURAUD|A|": "POSER|BUY LIMIT . SL . TP . | . lot = . % (≈  $)",
+ "EURCHF|A|": "POSER|BUY LIMIT . SL . TP . | . lot = . % (≈  $)",
+ "GBPJPY|A|": "POSER|SELL LIMIT . SL . TP . | . lot = . % (≈  $)",
+ "AUDCAD|A|": "RIEN|plan « fermé » (décision humaine)",
  "AUDUSD|A|": "RIEN|plan « en_veille » (décision humaine)",
- "BTCUSD|POSITION|599589525": "RIEN|VENTE . lot @ . SL . TP ., résultat +. USD (Magic Panel)",
- "CADCHF|A|604789628": "RIEN|ordre déjà posé, conforme au plan",
+ "BTCUSD|A|": "RIEN|plan « fermé » (décision humaine)",
+ "CADCHF|A|": "RIEN|plan « en_veille » (décision humaine)",
  "CADJPY|A|": "RIEN|plan « en_veille » (décision humaine)",
- "EURCHF|A|603919342": "RIEN|ordre déjà posé, conforme au plan",
  "EURUSD|A|": "RIEN|plan « en_veille » (décision humaine)",
  "GBPUSD|A|": "RIEN|plan « en_veille » (décision humaine)",
  "USDCAD|A|": "RIEN|plan « en_veille » (décision humaine)",
  "USDCHF|A|": "RIEN|plan « en_veille » (décision humaine)",
- "XAUUSD|A|603915293": "RIEN|ordre déjà posé, conforme au plan"
+ "XAUUSD|A|": "RIEN|plan « en_veille » (décision humaine)"
 }

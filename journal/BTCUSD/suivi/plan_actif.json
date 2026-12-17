@@ -1,8 +1,8 @@
 {
- "created": "2026-12-15 10:40",
- "created_server_date": "2026-12-15",
+ "created": "2026-12-17 10:04",
+ "created_server_date": "2026-12-17",
  "valid_until": "2026-12-18",
- "version": 16,
+ "version": 17,
  "pip": 1.0,
  "timeframe": "D1",
  "pair": "BTCUSD",
@@ -30,13 +30,13 @@
    "lot": 0.04,
    "risque_pct": 0.25,
    "lot_texte": "RÉEL : SELL LIMIT 0,04 lot @49 500, SL 54 500, TP 41 100 (ticket 599589525, Magic Panel) = 0,20 % (≈ 200 $) ; SL recopié 54 500 (5 000 $ = 1,32 ATR) au lieu de 55 400, TP recopié 41 100 (+8 400 $ = +1,68 R) ; attention : SL 529 $ SOUS le dernier sommet H4 55 029 (invalidation structurelle) ; 2e pari « dollar acheté » avec la vente d'or (règle 2) | 15/12 : SL recopié 46 408,29 (valeur MT5, déplacé par l'utilisatrice en gain : ≈ +124 $ garantis ≈ +0,62 R).",
-   "condition_texte": "DÉCLENCHÉ mercredi 09/12 14h42 serveur (13h42 Paris) : VENTE 0,04 lot @49 517,06, SL 54 500, TP 41 100, risque ≈ 199 $ = 0,2 %. Clôture D1 du 09/12 : 49 924 (sous 52 000, prix réalisé : biais du rapport intact). Structure H4 baissière (BOS 04/12), correction de 72 % (plus haut 51 056). Marché ouvert le week-end : décider vendredi avant 20h30 Paris si la position reste ouverte (swap ≈ 2 $/nuit, triple le vendredi). Ne pas rapprocher le SL (il est 529 $ sous le dernier sommet H4 55 029). | 11/12 : position +116 $ (prix 46 600, clôture D1 jeudi 47 311). H4 et D1 baissiers, sous 52 000 et sous 62 000 (baromètre : risk-off renforcé). SL 54 500 actif tout le week-end (le bitcoin cote le samedi et le dimanche), swap ≈ 2 $/nuit, triple ce soir. Garder avec le SL (perte max 199 $ = 0,2 %) ou fermer avant 20h30 Paris : décision de l'utilisatrice. | 13/12 (dimanche) : position ouverte depuis le 09/12 (vente 0,04 @49 517), +59 $ (≈ +0,30 R) au cours de dimanche ≈ 48 000. Clôtures D1 : 46 750 vendredi, 48 025 samedi (bougie de dimanche ignorée). H4 et D1 baissiers (BOS 04/12), sous le prix réalisé 52 000 du rapport ; dernier sommet H4 51 056. Gardée pendant le week-end avec le SL 54 500 (choix de vendredi). Pas de 2e plan bitcoin : ce serait un 3e pari dollar avec GBPUSD A (règle 2). Bitcoin toujours suivi chaque jour. | 14/12 : rapport du 14/12 : biais BAISSIER tant que sous le prix réalisé 52 900-53 000 $ (ACCORD rapport + MT5). Nouveaux repères du rapport : sous 45 000 $ avec VIX > 28 = risk-off généralisé ; au-dessus de 53 000 $ avec entrées ETF = reprise ; entre les deux, pas de signal (les anciens seuils 62 000 / 68 000 $ sont loin au-dessus). Flux ETF +571 M$ la semaine passée, 1re semaine positive depuis six. Clôtures D1 : 48 025 samedi, 47 871 dimanche. Position +88 $ (≈ +0,44 R) à 47 328. TP recopié : 41 164,77 (valeur réelle dans MT5). Pas de 2e vente (2e pari BTC et 3e dollar). | 15/12 : position +206 $ (≈ +1,03 R) à 44 330, plus bas 43 657 ce matin ; SL déplacé par l'utilisatrice à 46 408,29 (gain garanti ≈ 124 $), TP 41 164,77 à ≈ 3 160 $. Sous 45 000 $ en séance (repère du rapport : sous 45 000 $ avec VIX > 28 = risk-off généralisé ; VIX non disponible dans MT5, clôture D1 à attendre).",
+   "condition_texte": "FERMÉ sur l'ancien compte 1515470133 avant sa fin (nuit du 16 au 17/12) : position vente 0,04 lot @49 500 (SL déplacé en gain 46 408,29). Résultat réel à confirmer par l'utilisatrice (historique de l'ancien compte non lisible ici). Pas de nouvel ordre bitcoin avant le plan du lundi (marché ouvert le week-end, ordres retirés le vendredi).",
    "invalidation_texte": "position ouverte : le SL 46 408,29 (en gain) fait le travail ; à signaler si clôture D1 au-dessus de 53 000 (rapport du 14/12)",
    "invalidation": {
     "type": "d1_close_above",
     "level": 53000.0
    },
-   "statut": "déclenché",
+   "statut": "fermé",
    "condition": {
     "type": "none"
    }
@@ -208,6 +208,7 @@
    "version": 16,
    "decision": "A poursuit (position +206 $ ≈ +1,03 R) ; SL recopié : 46 408,29 (déplacé en gain par l'utilisatrice)",
    "resume": "H4+D1 baissiers ; ACCORD rapport ; sous 45 000 en séance"
-  }
+  },
+  "2026-12-17 v17 position vente fermée avec la fin de l'ancien compte ; résultat à confirmer. Aucun ordre BTC sur le nouveau compte. Ancien compte 1515470133 désactivé cette nuit (fin de l'essai de 14 jours) ; nouveau compte 1515615157 (100 000 $, vide) : les ordres en attente ne se transfèrent pas."
  ]
 }

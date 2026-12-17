@@ -1,8 +1,8 @@
 {
- "created": "2026-12-15 11:05",
- "created_server_date": "2026-12-15",
+ "created": "2026-12-17 10:04",
+ "created_server_date": "2026-12-17",
  "valid_until": "2026-12-18",
- "version": 3,
+ "version": 4,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "CADCHF",
@@ -29,13 +29,13 @@
    "lot": 0.39,
    "risque_pct": 0.25,
    "lot_texte": "RÉEL : BUY LIMIT 0,39 lot @0,5990, SL 0,5935, TP 0,6050 (ticket 604789628, Magic Panel, posé le 15/12 11h19 serveur = 10h19 Paris) = 0,25 % (≈ 250 $). BUY LIMIT ≈ 0,39 lot = bouton 0,25 % (≈ 250 $ sur 100 679 $ ; Magic Panel calcule le lot exact), règle MT5 prioritaire (« MT5 contre le rapport ») ; prix 0,60033 au moment de l'activation, entrée 0,5990 à 13 pip (0,31 ATR) ; SL 0,5935 = 55 pip = 1,3 ATR, sous le dernier creux H4 0,59676 ; TP1 0,6050 = +60 pip = +1,09 R (avant la cible du double creux 0,60552) ; TP2 0,6085 = +95 pip = +1,73 R",
-   "condition_texte": "ACTIVÉ le 15/12 à la demande de l'utilisatrice (réserve de lundi) : rapport du 14/12 « à éviter », mais H4 (BOS haussier 15/12 04h au-dessus de 0,60130) et D1 (BOS 01/12) haussiers = règle MT5 PRIORITAIRE, risque 0,25 %. Règles devises : 2e CAD acheté (avec AUDCAD) et 2e CHF vendu (avec EURCHF) = OK à 0,25 % (règle 2). À poser comme BUY LIMIT, jamais au marché ; si le prix est déjà sous 0,5990, ne pas le poser. Pas de pose de 19h20 à 20h20 Paris (Macklem 20h20 Paris, 21h20 serveur, moyen).",
+   "condition_texte": "EN VEILLE le 17/12 (nouveau compte, ordre perdu) : 4e candidat du jour (limite Magic Panel 3 idées) ; prix 0,6036, entrée 0,5990 à 46 pip (1,2 ATR) : touché d'ici ven. 21h30 serveur 64 fois sur 361 jeudis depuis 2020, soit 18 %. Niveaux inchangés : à reposer seulement si l'utilisatrice le préfère à un des 3 autres (ou après 23h Paris). Structure toujours d'accord (H4 BOS 15/12, D1 BOS 01/12, MT5 contre le rapport, 0,25 %).",
    "invalidation_texte": "clôture H4 sous 0,59676 (dernier creux H4 depuis le BOS du 15/12) avant le déclenchement : retirer l'ordre",
    "invalidation": {
     "type": "h4_close_below",
     "level": 0.59676
    },
-   "statut": "en_attente",
+   "statut": "en_veille",
    "condition": {
     "type": "none"
    },
@@ -126,6 +126,7 @@
    "version": 3,
    "decision": "A posé par l'utilisatrice : BUY LIMIT 0,39 @0,5990 / SL 0,5935 / TP 0,6050 (ticket 604789628), identique au plan",
    "resume": "1re idée Magic Panel du jour"
-  }
+  },
+  "2026-12-17 v4 ancien compte fini, BUY LIMIT 0,5990 perdu ; A EN VEILLE (4e candidat, 18 % de chances d'ici vendredi, limite 3 idées). Ancien compte 1515470133 désactivé cette nuit (fin de l'essai de 14 jours) ; nouveau compte 1515615157 (100 000 $, vide) : les ordres en attente ne se transfèrent pas."
  ]
 }

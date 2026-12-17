@@ -115,8 +115,17 @@ def reference_du_jour():
     try:
         from midnight_reference import midnight_reference
         info = midnight_reference(jour)
-        if info is not None:
+        if info is not None and info["reference"] > 0:
             return {"reference": info["reference"], "jour": jour.isoformat(), "source": "minuit Prague recalculé"}
+        if info is not None:
+            # 17/12/2026 : compte créé APRÈS minuit (nouvel essai FTMO) -> solde à minuit = 0 ; la référence du jour
+            # est alors le dépôt initial du compte (deal « Initial account balance »), pas 0 (sinon la perte du jour n'est plus surveillée).
+            import MetaTrader5 as _mt5
+            debut = dt.datetime.combine(jour, dt.time(0, 0)) - dt.timedelta(hours=2)
+            deals = _mt5.history_deals_get(debut, dt.datetime.now() + dt.timedelta(days=1)) or []
+            depot = sum(d.profit for d in deals if d.type == 2 and "nitial" in (d.comment or ""))
+            if depot > 0:
+                return {"reference": depot, "jour": jour.isoformat(), "source": "dépôt initial du compte (créé après minuit)"}
     except Exception:
         pass
     try:
