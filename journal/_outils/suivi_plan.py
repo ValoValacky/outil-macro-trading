@@ -67,7 +67,9 @@ for t, r in closed.iterrows():
 tr = d1.iloc[-1]
 print(f"Bougie D1 du jour (en cours) : O {tr.open:.5f}  H {tr.high:.5f}  L {tr.low:.5f}  dernier {bid:.5f} | mouvement {(bid - tr.open) / PIP:+.0f} pip, etendue {(tr.high - tr.low) / PIP:.0f} pip ({(tr.high - tr.low) / PIP / atr * 100:.0f} % de l'ATR)")
 print("Distance aux niveaux du plan (pip, + = niveau au-dessus du prix) :")
-for k, v in plan["levels"].items(): print(f"   {k:16s} {v:.5f}  {(v - bid) / PIP:+.0f}")
+for k, v in plan["levels"].items():
+    if isinstance(v, (int, float)): print(f"   {k:16s} {v:.5f}  {(v - bid) / PIP:+.0f}")
+    else: print(f"   {k:16s} {v}")
 
 # ---------------- 2. conditions et plans -----------------
 def cond_met(c):
