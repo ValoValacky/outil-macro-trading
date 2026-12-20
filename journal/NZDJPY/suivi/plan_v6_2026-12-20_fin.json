@@ -1,0 +1,98 @@
+{
+  "created": "2026-12-18 10:45",
+  "created_server_date": "2026-12-18",
+  "valid_until": "2026-12-18",
+  "version": 6,
+  "pip": 0.01,
+  "timeframe": "D1",
+  "pair": "NZDJPY",
+  "source": "MT5 contre le rapport",
+  "bias": "Baisse D1 4/4 (prix 86,39 < MM20 86,84 < MM50 87,99 < MM100 89,78 < MM200 91,46) et H4 4/4 ; BOS D1 baissier 17/11, BOS H4 baissier 16/12 16h (sous 86,275) ; RSI D1 41,7 ; plus bas de 52 semaines 85,806 (17/12), à 0,57 du prix. Volumes faibles aux cassures (0,78 le 16/12, 0,84 le 17/12 contre la moyenne 20 j). Rapport du 14/12 : NZD 4e (4 pts), JPY 2e (5 pts), paire « à éviter » (écart d'un point) ; H4 et D1 d'accord pour la baisse = MT5 PRIORITAIRE. Alerte Screener MM du 18/12 : D1 et H4 4/4 en baisse ; bilan devises D1 : JPY +5, NZD −3.",
+  "levels": {
+    "plus_bas_52s": 85.806,
+    "haut_h4": 87.075,
+    "zone_resistance_d1": "87,50-87,75",
+    "pwh": 87.021,
+    "pwl": 85.806,
+    "atr_d1": 0.716
+  },
+  "plans": [
+    {
+      "id": "A",
+      "nom": "Vente d'un rebond à 86,60 (ancien creux D1 cassé 86,51-86,53) — MT5 contre le rapport",
+      "side": "sell",
+      "type": "limit",
+      "entry": 86.6,
+      "sl": 87.8,
+      "tp": [
+        85.4
+      ],
+      "lot": 0.33,
+      "risque_pct": 0.25,
+      "source": "MT5 contre le rapport",
+      "lot_texte": "RÉEL (posé le 18/12 par l'utilisatrice, Magic Panel) : SELL LIMIT 0,33 lot @86,60, SL 87,80, TP 85,40 seul (ticket 607270052) = 0,25 % (≈ 245-250 $). Un seul TP posé (l'objectif lointain) ; l'ancien TP1 du plan n'est pas dans l'ordre.",
+      "condition_texte": "18/12 : prix 86,39, entrée 86,60 à 0,30 ATR : touchée 41 % des vendredis jusqu'à 20h30 Paris (70 % à 86,50, 19 % à 86,75). 2e pari yen (avec GBPJPY) : règle 2 OK, yen 515 $ ≤ 750 $. À retirer vendredi 20h30 Paris si non déclenché.",
+      "invalidation_texte": "clôture H4 au-dessus de 87,08 (dernier sommet H4) avant déclenchement : retirer l'ordre",
+      "invalidation": {
+        "type": "h4_close_above",
+        "level": 87.075
+      },
+      "statut": "en_attente",
+      "condition": {
+        "type": "none"
+      }
+    }
+  ],
+  "positions_suivies": [],
+  "regles": "Vendre NZDJPY = kiwi vendu (1er pari) + yen acheté (2e pari avec GBPJPY, 0,25 %). Interdit si CADJPY/AUDJPY/EURJPY... ajoutent un 3e yen.",
+  "evenements": [
+    {
+      "quand_serveur": "2026-12-18 21:30",
+      "texte": "Ven. 18/12 20h30 Paris : retrait des ordres non déclenchés ; position ouverte = garder ou fermer pour le week-end."
+    }
+  ],
+  "journal": [
+    {
+      "date": "2026-11-18",
+      "version": 1,
+      "decision": "plan initial D1 en veille (tri des alertes MT5 du 18/11)",
+      "resume": "NZDJPY seule vente compatible avec les règles devises ; attendre un repli vers 88,00 sans clôture D1 > 88,40"
+    },
+    {
+      "date": "2026-11-23",
+      "version": 2,
+      "decision": "A reste en veille (raison mise à jour avec le rapport du 23/11 : alternative à AUDJPY A)",
+      "resume": "prix 87,22, entrée 88,00 à 78 pip au-dessus ; SL 88,90 au-delà de l'invalidation du rapport 88,30"
+    },
+    {
+      "date": "2026-11-29",
+      "version": 3,
+      "decision": "préparation du dimanche pour la semaine du 30/11 : plan A en_veille « À CONFIRMER LUNDI » + raison de veille",
+      "resume": "Baisse D1 4/4 (prix 87,198 < MM20 87,915 < MM50 88,637 < MM100 < MM200), W1 : plus bas de 52 semaines 86,423 lundi 23/11, puis petite semaine verte (86,631 → 87,198). RSI D1 39. Paire n°4 du rapport (alternative à AUDJPY, pas un ajout à pleine taille)."
+    },
+    {
+      "date": "2026-11-30",
+      "version": 4,
+      "decision": "A reste en veille (thème AUDJPY)",
+      "resume": "prix 86,97, entrée 87,95"
+    },
+    {
+      "date": "2026-11-30",
+      "version": 5,
+      "decision": "A annulé : le rapport du 30/11 est en sens contraire",
+      "resume": "yen dernier, NZDJPY à éviter"
+    },
+    {
+      "date": "2026-12-18",
+      "version": 6,
+      "decision": "nouvelle analyse complète demandée après le contrôle des alertes : plan A SELL LIMIT 86,60 / SL 87,80 / TP 85,90-85,40, 0,25 %, EN ATTENTE (à poser)",
+      "resume": "D1+H4 4/4 baisse, JPY +5 / NZD −3, plus bas 52 semaines proche, volumes faibles aux cassures"
+    },
+    {
+      "date": "2026-12-18",
+      "version": 6,
+      "decision": "POSÉ par l'utilisatrice : SELL LIMIT 0,33 lot @86,60, SL 87,80, TP 85,40 seul (ticket 607270052)",
+      "resume": "vérifié dans MT5 (mt5.orders_get) ; plan identique sauf TP unique"
+    }
+  ]
+}

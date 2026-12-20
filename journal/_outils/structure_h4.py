@@ -35,7 +35,21 @@ def bars(sym, tf, n):
         return None
     df = pd.DataFrame(r)
     df["t"] = pd.to_datetime(df.time, unit="s")
-    return df.set_index("t").iloc[:-1]  # bougie en cours ignorée
+    df = df.set_index("t")
+    # 20/12/2026 : le week-end (forex fermé), la dernière bougie de vendredi est TERMINÉE :
+    # on la garde (avant, elle était jetée comme « en cours »). Crypto : toujours ignorée.
+    if marche_ferme(sym):
+        return df
+    return df.iloc[:-1]  # bougie en cours ignorée
+
+
+def marche_ferme(sym):
+    """Vrai du vendredi 23h au dimanche 23h (heure de Paris) pour tout sauf la crypto."""
+    import datetime as _dt
+    if sym.upper().startswith(("BTC", "ETH")):
+        return False
+    n = _dt.datetime.now()
+    return n.weekday() == 5 or (n.weekday() == 6 and n.hour < 23) or (n.weekday() == 4 and n.hour >= 23)
 
 
 def atr_d1(sym):

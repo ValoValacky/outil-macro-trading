@@ -1,117 +1,76 @@
 {
- "created": "2026-12-17 10:04",
- "created_server_date": "2026-12-17",
- "valid_until": "2026-12-18",
- "version": 17,
+ "created": "2026-12-20 15:27",
+ "created_server_date": "2026-12-20",
+ "valid_until": "2026-12-24",
+ "version": 18,
  "pip": 1.0,
  "timeframe": "D1",
  "pair": "BTCUSD",
- "bias": "Effondrement : −25,8 % sur 5 jours. Jeudi 03/12 clôture 53 554 (sous 58 525, seuil du rapport), vendredi 47 998, samedi plus bas 40 822 et clôture 43 668, dimanche rebond à ≈ 46 650 (bougie en cours ignorée). Sous MM20 D1 58 887, MM50 69 922, MM20 W1 71 281. Prix réalisé 53 205 (« jamais cassé en clôture dans ce cycle » selon le rapport) cassé jeudi. H4 : BOS baissier le 04/12, correction de 45 % (40 822 → 47 286). Rapport du 30/11 : biais défensif sous 64 600, sous 58 525 Galaxy cite 48 500 puis 28 200. | 07/12 : rapport du 07/12 = capitulation, biais BAISSIER sous 52 000 $ (prix réalisé cassé pour la 1re fois depuis 2023), rebond de survente.",
+ "bias": "Rapport du 14/12 (semaine qui se termine, lu en entier ; nouveau rapport lundi 21/12). Bitcoin : biais BAISSIER sous le prix réalisé ≈ 52 900-53 000 $ ; 1re semaine d'entrées ETF (+571 M$) depuis six semaines ; peur extrême (7). Usage Forex : sous 45 000 $ avec VIX > 28 = risk-off généralisé ; au-dessus de 53 000 $ avec entrées ETF = le levier revient ; entre les deux : pas de signal. USD 8/10, 1er. MT5 (clôtures du 18/12) : H4 : CHoCH haussier du 19/12 au-dessus de 46 467 (plus haut 47 452) ; creux 43 802 du 18/12. Concordance : rapport baissier ; H4 haussier, D1 baissier (BOS 04/12) → CONTRAIRE (H4 et D1 pas d'accord).",
  "levels": {
-  "pwh": 61474.31,
-  "milieu_sem": 54469.63,
-  "pwl": 47464.95,
-  "dernier_sommet_H4": 55029.16,
-  "plus_bas_samedi": 40822.48,
-  "prix_realise": 53205.0,
-  "atr_d1": 3717.66
+  "dernier_cours": 47248.82,
+  "atr_d1": 2641.95143,
+  "mm20_d1": 49007.082,
+  "mm50_d1": 60390.5964,
+  "plus_haut_20j": 61474.31,
+  "plus_bas_20j": 40822.48
  },
  "plans": [
   {
    "id": "A",
-   "nom": "Vente du rebond dans la résistance 48 000-50 000 $ (49 500), sous le prix réalisé 52 000 $ — rapport du 07/12",
+   "nom": "Aucun ordre : H4 haussier (CHoCH 19/12) contre D1 baissier — vente du retest 45 250 seulement après une clôture H4 sous 43 802",
    "side": "sell",
    "type": "limit",
-   "entry": 49500.0,
-   "sl": 46408.29,
+   "entry": 45250.0,
+   "sl": 48650.0,
    "tp": [
-    41164.77
+    40900.0
    ],
-   "lot": 0.04,
-   "risque_pct": 0.25,
-   "lot_texte": "RÉEL : SELL LIMIT 0,04 lot @49 500, SL 54 500, TP 41 100 (ticket 599589525, Magic Panel) = 0,20 % (≈ 200 $) ; SL recopié 54 500 (5 000 $ = 1,32 ATR) au lieu de 55 400, TP recopié 41 100 (+8 400 $ = +1,68 R) ; attention : SL 529 $ SOUS le dernier sommet H4 55 029 (invalidation structurelle) ; 2e pari « dollar acheté » avec la vente d'or (règle 2) | 15/12 : SL recopié 46 408,29 (valeur MT5, déplacé par l'utilisatrice en gain : ≈ +124 $ garantis ≈ +0,62 R).",
-   "condition_texte": "FERMÉ sur l'ancien compte 1515470133 avant sa fin (nuit du 16 au 17/12) : position vente 0,04 lot @49 500 (SL déplacé en gain 46 408,29). Résultat réel à confirmer par l'utilisatrice (historique de l'ancien compte non lisible ici). Pas de nouvel ordre bitcoin avant le plan du lundi (marché ouvert le week-end, ordres retirés le vendredi).",
-   "invalidation_texte": "position ouverte : le SL 46 408,29 (en gain) fait le travail ; à signaler si clôture D1 au-dessus de 53 000 (rapport du 14/12)",
+   "lot": 0.07,
+   "risque_pct": 0.24,
+   "lot_texte": "SELL LIMIT 0,07 lot = 0,24 % (≈ 238 $, bouton 0,25 % de Magic Panel) ; entrée à 0,76 ATR du cours (47 249) ; SL 48 650 = 3 400 $ = 1,29 ATR ; TP1 40 900 = +4 350 $ = +1,28 R ; ordre conditionnel : chances de déclenchement non calculées",
+   "condition_texte": "À CONFIRMER LUNDI : AUCUN ORDRE. Le H4 a cassé vers le haut samedi (CHoCH du 19/12 au-dessus de 46 467), le D1 reste baissier (BOS du 04/12) : H4 et D1 pas d'accord = aucun trade (règle du 11/12). Le rapport : baissier sous 52 900-53 000 $, « pas de signal » entre 45 000 et 53 000 $. Vente du retest 45 250 seulement si une clôture H4 repasse sous 43 802 (dernier creux H4). Marché ouvert le week-end : jamais d'ordre bitcoin laissé du vendredi au lundi.",
+   "invalidation_texte": "clôture D1 au-dessus de 51 056 (dernier sommet D1) : le D1 rejoindrait le H4 → plan à revoir dans l'autre sens",
    "invalidation": {
-    "type": "d1_close_above",
-    "level": 53000.0
+    "type": "h4_close_above",
+    "level": 51056.2
    },
-   "statut": "fermé",
+   "statut": "en_veille",
    "condition": {
-    "type": "none"
-   }
+    "type": "h4_close_below",
+    "level": 43802.25
+   },
+   "source": "CONTRAIRE (H4 ≠ D1)"
   }
  ],
- "positions_suivies": [
-  {
-   "ticket": 599589525,
-   "side": "sell",
-   "lot": 0.04,
-   "entry": 49517.06,
-   "sl": 46408.29,
-   "tp": 41164.77,
-   "ouverte": "2026-12-09 14:42"
-  }
- ],
+ "positions_suivies": [],
  "evenements": [
   {
-   "quand_serveur": "2026-12-14 15:30",
-   "texte": "Lun. 14/12 14h30 Paris (15h30 serveur) : CPI canadien de novembre (consensus −0,4 % m/m). FORT pour le CAD : aucun nouvel ordre CAD de 13h30 à 14h30 Paris ; si le CPI surprend nettement à la hausse, attendre un nouveau signal H4 (rapport)."
+   "quand_serveur": "2026-12-21 11:00",
+   "texte": "Lun. 21/12 10h00 Paris (11h00 serveur) : nouveau rapport fondamental + confirmation du lundi. RIEN n'est posé avant."
   },
   {
-   "quand_serveur": "2026-12-15 04:00",
-   "texte": "Mar. 15/12 03h00 Paris (04h00 serveur) : production industrielle et ventes au détail chinoises. Moyen pour l'AUD."
+   "quand_serveur": "2026-12-22 17:00",
+   "texte": "Mar. 22/12 16h00 Paris (17h00 serveur) : confiance des consommateurs (Conference Board). Moyen pour le dollar."
   },
   {
-   "quand_serveur": "2026-12-15 09:00",
-   "texte": "Mar. 15/12 08h00 Paris (09h00 serveur) : chômage britannique. Moyen à fort pour la livre."
+   "quand_serveur": "2026-12-23 15:30",
+   "texte": "Mer. 23/12 14h30 Paris (15h30 serveur) : PCE core et PIB T3 final américains + PIB canadien d'octobre. FORT pour le dollar et le CAD : aucun nouvel ordre en dollar, CAD ou or de 13h30 à 14h30 Paris (règle 7)."
   },
   {
-   "quand_serveur": "2026-12-15 15:30",
-   "texte": "Mar. 15/12 14h30 Paris (15h30 serveur) : PPI américain. Moyen pour le dollar et l'or : pas de pose de 13h30 à 14h30."
+   "quand_serveur": "2026-12-24 03:05",
+   "texte": "Jeu. 24/12 02h05 Paris (03h05 serveur) : discours d'Ueda (Banque du Japon). Fort pour le yen."
   },
   {
-   "quand_serveur": "2026-12-15 18:30",
-   "texte": "Mar. 15/12 17h30 Paris (18h30 serveur) : discours de Macklem (BoC). Moyen pour le CAD."
+   "quand_serveur": "2026-12-24 18:00",
+   "texte": "Jeu. 24/12 : veille de Noël, séance raccourcie (Allemagne fermée). Retirer tout ordre non déclenché avant 17h00 Paris (18h00 serveur ; heure exacte de fermeture à vérifier dans MT5) ; décider des positions avant les fêtes."
   },
   {
-   "quand_serveur": "2026-12-16 09:00",
-   "texte": "Mer. 16/12 08h00 Paris (09h00 serveur) : CPI britannique. FORT pour la livre."
-  },
-  {
-   "quand_serveur": "2026-12-16 15:30",
-   "texte": "Mer. 16/12 14h30 Paris (15h30 serveur) : ventes au détail américaines. FORT pour le dollar : aucun nouvel ordre en dollar (or compris) de 13h30 à 14h30."
-  },
-  {
-   "quand_serveur": "2026-12-16 23:45",
-   "texte": "Mer. 16/12 22h45 Paris (23h45 serveur) : PIB néo-zélandais T3. Moyen pour le NZD."
-  },
-  {
-   "quand_serveur": "2026-12-17 02:30",
-   "texte": "Jeu. 17/12 01h30 Paris (02h30 serveur) : emploi australien. FORT pour l'AUD : aucun nouvel ordre AUD de 00h30 à 01h30."
-  },
-  {
-   "quand_serveur": "2026-12-17 14:00",
-   "texte": "Jeu. 17/12 13h00 Paris (14h00 serveur) : décision Banque d'Angleterre (marché ≈ 90 % pour une hausse, économistes partagés). TRÈS FORT pour la livre."
-  },
-  {
-   "quand_serveur": "2026-12-17 15:15",
-   "texte": "Jeu. 17/12 14h15 Paris (15h15 serveur) : décision BCE (hausse à 2,75 % attendue), conférence 14h45. FORT pour l'euro. Rapport : aucune nouvelle position de 12h30 à 15h00 Paris jeudi."
-  },
-  {
-   "quand_serveur": "2026-12-18 01:30",
-   "texte": "Ven. 18/12 00h30 Paris (01h30 serveur) : CPI japonais. Moyen."
-  },
-  {
-   "quand_serveur": "2026-12-18 05:00",
-   "texte": "Ven. 18/12 ≈ 04h00-05h00 Paris (≈ 05h00-06h00 serveur, heure non fixée) : décision Banque du Japon (hausse à 1,50 % attendue à 93 %), conférence 07h30. TRÈS FORT pour le yen. Rapport : aucune nouvelle position de 03h30 à 08h00 Paris vendredi."
-  },
-  {
-   "quand_serveur": "2026-12-18 21:30",
-   "texte": "Ven. 18/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans. Bitcoin : retrait obligatoire (marché ouvert le week-end)."
+   "quand_serveur": "2026-12-25 09:00",
+   "texte": "Ven. 25/12 : Noël, marchés fermés (USD, CAD, GBP, EUR, CHF). Aucun suivi."
   }
  ],
- "regles": "Vendre le bitcoin = dollar acheté (2e pari USD avec la vente d'or : 0,25 %, le maximum de la règle 2).",
+ "regles": "Vendre le bitcoin = dollar acheté : ce serait un 3e dollar avec USDCAD A et AUDUSD A (règle 2) ; aucun ordre de toute façon.",
  "journal": [
   {
    "date": "2026-11-23",
@@ -209,6 +168,12 @@
    "decision": "A poursuit (position +206 $ ≈ +1,03 R) ; SL recopié : 46 408,29 (déplacé en gain par l'utilisatrice)",
    "resume": "H4+D1 baissiers ; ACCORD rapport ; sous 45 000 en séance"
   },
-  "2026-12-17 v17 position vente fermée avec la fin de l'ancien compte ; résultat à confirmer. Aucun ordre BTC sur le nouveau compte. Ancien compte 1515470133 désactivé cette nuit (fin de l'essai de 14 jours) ; nouveau compte 1515615157 (100 000 $, vide) : les ordres en attente ne se transfèrent pas."
+  "2026-12-17 v17 position vente fermée avec la fin de l'ancien compte ; résultat à confirmer. Aucun ordre BTC sur le nouveau compte. Ancien compte 1515470133 désactivé cette nuit (fin de l'essai de 14 jours) ; nouveau compte 1515615157 (100 000 $, vide) : les ordres en attente ne se transfèrent pas.",
+  {
+   "date": "2026-12-20",
+   "version": 18,
+   "decision": "préparation du dimanche 20/12 pour la semaine du 21 au 24/12 : plan A en_veille « À CONFIRMER LUNDI » (CONTRAIRE (H4 ≠ D1), priorité veille (aucun ordre))",
+   "resume": "SELL LIMIT 45250.0 / SL 48650.0 / TP [40900.0], 0.07 lot (0.24 %) ; ancien plan archivé en plan_v17_2026-12-20_fin.json"
+  }
  ]
 }

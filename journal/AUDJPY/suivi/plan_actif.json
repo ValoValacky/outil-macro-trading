@@ -1,107 +1,76 @@
 {
- "created": "2026-12-16 19:58",
- "created_server_date": "2026-12-16",
- "valid_until": "2026-12-18",
- "version": 14,
+ "created": "2026-12-20 15:27",
+ "created_server_date": "2026-12-20",
+ "valid_until": "2026-12-24",
+ "version": 15,
  "pip": 0.01,
  "timeframe": "D1",
  "pair": "AUDJPY",
- "bias": "Rapport du 14/12 (« Rapport fondamental Forex - semaine du 14 decembre 2026.pdf », lu en entier) : RISK-OFF modéré, USD 1er (8/10), JPY 2e (5), EUR 3e (5), NZD 4e (4), GBP 5e (4), CHF 6e (3), CAD 7e (3, perd 5 points : BoC sans biais de hausse, pétrole −7 %), AUD 8e (2). Top : achat USDCAD, vente AUDJPY, achat EURAUD, vente CADJPY, vente AUDUSD sur rebond, vente d'or sur rebond. AUDJPY = VENTE n°2. MT5 : H4 baissier (BOS 11/12 sous 105,041, hauts/creux descendants), D1 baissier (CHoCH 06/11), MM D1 4/4 et H4 3/4 en baisse ; AUD 8e et JPY 3e sur 20 jours (force_devises). Corrélation 60 j avec US500 +0,70 (pari « la bourse baisse »).",
+ "bias": "Rapport du 14/12 (semaine qui se termine, lu en entier ; nouveau rapport lundi 21/12). AUD 2/10, 8e. JPY 5/10, 2e : BoJ à 1,50 % (fait le 18/12 selon le complément), Tankan record. Paire : VENTE n°2 (conviction moyenne), zone 105,80-106,20, stop 106,80 ; invalidation : retour du risk-on (VIX < 20 et S&P 500 > 7 300). MT5 (clôtures du 18/12) : H4 : sommets et creux descendants ; dernière cassure = BOS baissier du 11/12 sous 105,041 ; correction de 41 %. Concordance : rapport VENTE n°2 ; H4 et D1 baissiers → CONCORDANT EN CORRECTION.",
  "levels": {
-  "pwh": 106.559,
-  "milieu_sem": 105.64,
-  "pwl": 104.721,
-  "dernier_sommet_H4": 106.559,
-  "creux_D1": 104.376,
-  "atr_d1": 0.985
+  "dernier_cours": 104.544,
+  "atr_d1": 0.899,
+  "mm20_d1": 105.42245,
+  "mm50_d1": 107.87608,
+  "plus_haut_20j": 107.163,
+  "plus_bas_20j": 103.409
  },
  "plans": [
   {
    "id": "A",
-   "nom": "Vente du rebond à 105,62, sous le milieu de la semaine passée — vente n°2 du rapport du 14/12",
+   "nom": "Vente du rebond à 104,90 — vente n°2 du rapport du 14/12, bloquée par la règle 2",
    "side": "sell",
    "type": "limit",
-   "entry": 105.62,
-   "sl": 106.85,
+   "entry": 104.9,
+   "sl": 106.05,
    "tp": [
-    104.8,
-    104.45
+    104.0,
+    103.5
    ],
-   "lot": 0.32,
+   "lot": 0.35,
    "risque_pct": 0.25,
-   "lot_texte": "SELL LIMIT 0,32 lot = 0,24 % (≈ 244 $, bouton 0,25 % de Magic Panel) car 2e pari « AUD vendu » avec la position AUDCAD (règle 2) ; entrée à 0,43 ATR au-dessus du cours (prix 105,195 à 09h45 serveur), juste sous le milieu de semaine 105,640 ; SL 106,85 = 123 pip = 1,25 ATR, au-dessus du dernier sommet H4 106,559 ; TP1 104,80 = +82 pip = +0,67 R (juste avant le plus bas de vendredi 104,721) ; TP2 104,45 = +117 pip = +0,95 R (juste avant le creux D1 104,376) ; déclenchement avant vendredi soir 317 fois sur 411 semaines depuis 2019, soit 77 % (117 fois dès le lundi, soit 28 %)",
-   "condition_texte": "CONFIRMÉ LUNDI 14/12 (nouveau plan) : vente n°2 du rapport du 14/12 (AUD 2/10 contre JPY 5/10, RBA en pause contre BoJ en hausse vendredi). Structure H4 CONCORDANTE EN IMPULSION, D1 baissier : ACCORD rapport + MT5. JPY acheté 1re fois, AUD vendu 2e fois (0,25 %). NE PAS vendre au marché ; si le prix est déjà au-dessus de 105,62 au moment de poser, ne pas poser. Pas de nouvel ordre AUD de 00h30 à 01h30 Paris jeudi (emploi australien) ni yen de 03h30 à 08h00 Paris vendredi (BoJ) ; l'ordre posé aujourd'hui reste actif pendant ces annonces. | POSÉ par l'utilisatrice le lun. 14/12 à 09h54 Paris (10h54 serveur) : SELL LIMIT 0,32 lot @105,62, SL 106,85, TP 104,80 (ticket 603914053, Magic Panel), 1re idée du jour. Identique au plan (seul le TP1 est dans MT5 ; TP2 reste un repère). Non déclenché. | 16/12 19h10 Paris : ANNULÉ par décision de l'utilisatrice (objectif atteint sans moi) : prix 103,45, entrée 105,62 à ≈ 2,2 ATR ; TP1 104,80, TP2 104,45 et TP2 du rapport 104,00 déjà dépassés ; déclenchement d'ici vendredi soir mesuré à 10 fois sur 333 depuis juillet 2020, soit 3 %. SELL LIMIT ticket 603914053 à RETIRER dans MT5 par l'utilisatrice. Ni déplacé ni rapproché (pas de course après le prix).",
-   "invalidation_texte": "clôture H4 au-dessus de 106,559 (dernier sommet H4) avant déclenchement",
+   "lot_texte": "SELL LIMIT 0,35 lot = 0,25 % (≈ 249 $, bouton 0,25 % de Magic Panel) ; entrée à 0,40 ATR du cours (104,54) ; SL 106,05 = 115 pip = 1,28 ATR ; TP1 104,00 = +90 pip = +0,78 R ; TP2 103,50 = +140 pip = +1,22 R ; déclenchement avant jeudi soir 316 fois sur 412 semaines depuis 2019, soit 77 % (33 % dès lundi)",
+   "condition_texte": "À CONFIRMER LUNDI : ACCORD rapport (vente n°2) + MT5 (H4 BOS baissier 11/12, D1 BOS baissier 15/12, correction de 41 %). EN VEILLE : règle 2 — le yen est déjà acheté 2 fois (positions GBPJPY et NZDJPY) et l'AUD serait vendu une 3e fois (EURAUD + AUDUSD A). Rapport : « couper les ventes d'AUDJPY si VIX < 20 et S&P 500 > 7 300 » (US500 7 305 vendredi). NE PAS vendre au marché.",
+   "invalidation_texte": "clôture H4 au-dessus de 106,559 (dernier sommet H4)",
    "invalidation": {
     "type": "h4_close_above",
     "level": 106.559
    },
-   "statut": "annulé",
+   "statut": "en_veille",
    "condition": {
     "type": "none"
-   }
+   },
+   "source": "ACCORD rapport + MT5"
   }
  ],
  "positions_suivies": [],
  "evenements": [
   {
-   "quand_serveur": "2026-12-14 15:30",
-   "texte": "Lun. 14/12 14h30 Paris (15h30 serveur) : CPI canadien de novembre (consensus −0,4 % m/m). FORT pour le CAD : aucun nouvel ordre CAD de 13h30 à 14h30 Paris ; si le CPI surprend nettement à la hausse, attendre un nouveau signal H4 (rapport)."
+   "quand_serveur": "2026-12-21 11:00",
+   "texte": "Lun. 21/12 10h00 Paris (11h00 serveur) : nouveau rapport fondamental + confirmation du lundi. RIEN n'est posé avant."
   },
   {
-   "quand_serveur": "2026-12-15 04:00",
-   "texte": "Mar. 15/12 03h00 Paris (04h00 serveur) : production industrielle et ventes au détail chinoises. Moyen pour l'AUD."
+   "quand_serveur": "2026-12-22 17:00",
+   "texte": "Mar. 22/12 16h00 Paris (17h00 serveur) : confiance des consommateurs (Conference Board). Moyen pour le dollar."
   },
   {
-   "quand_serveur": "2026-12-15 09:00",
-   "texte": "Mar. 15/12 08h00 Paris (09h00 serveur) : chômage britannique. Moyen à fort pour la livre."
+   "quand_serveur": "2026-12-23 15:30",
+   "texte": "Mer. 23/12 14h30 Paris (15h30 serveur) : PCE core et PIB T3 final américains + PIB canadien d'octobre. FORT pour le dollar et le CAD : aucun nouvel ordre en dollar, CAD ou or de 13h30 à 14h30 Paris (règle 7)."
   },
   {
-   "quand_serveur": "2026-12-15 15:30",
-   "texte": "Mar. 15/12 14h30 Paris (15h30 serveur) : PPI américain. Moyen pour le dollar et l'or : pas de pose de 13h30 à 14h30."
+   "quand_serveur": "2026-12-24 03:05",
+   "texte": "Jeu. 24/12 02h05 Paris (03h05 serveur) : discours d'Ueda (Banque du Japon). Fort pour le yen."
   },
   {
-   "quand_serveur": "2026-12-15 18:30",
-   "texte": "Mar. 15/12 17h30 Paris (18h30 serveur) : discours de Macklem (BoC). Moyen pour le CAD."
+   "quand_serveur": "2026-12-24 18:00",
+   "texte": "Jeu. 24/12 : veille de Noël, séance raccourcie (Allemagne fermée). Retirer tout ordre non déclenché avant 17h00 Paris (18h00 serveur ; heure exacte de fermeture à vérifier dans MT5) ; décider des positions avant les fêtes."
   },
   {
-   "quand_serveur": "2026-12-16 09:00",
-   "texte": "Mer. 16/12 08h00 Paris (09h00 serveur) : CPI britannique. FORT pour la livre."
-  },
-  {
-   "quand_serveur": "2026-12-16 15:30",
-   "texte": "Mer. 16/12 14h30 Paris (15h30 serveur) : ventes au détail américaines. FORT pour le dollar : aucun nouvel ordre en dollar (or compris) de 13h30 à 14h30."
-  },
-  {
-   "quand_serveur": "2026-12-16 23:45",
-   "texte": "Mer. 16/12 22h45 Paris (23h45 serveur) : PIB néo-zélandais T3. Moyen pour le NZD."
-  },
-  {
-   "quand_serveur": "2026-12-17 02:30",
-   "texte": "Jeu. 17/12 01h30 Paris (02h30 serveur) : emploi australien. FORT pour l'AUD : aucun nouvel ordre AUD de 00h30 à 01h30."
-  },
-  {
-   "quand_serveur": "2026-12-17 14:00",
-   "texte": "Jeu. 17/12 13h00 Paris (14h00 serveur) : décision Banque d'Angleterre (marché ≈ 90 % pour une hausse, économistes partagés). TRÈS FORT pour la livre."
-  },
-  {
-   "quand_serveur": "2026-12-17 15:15",
-   "texte": "Jeu. 17/12 14h15 Paris (15h15 serveur) : décision BCE (hausse à 2,75 % attendue), conférence 14h45. FORT pour l'euro. Rapport : aucune nouvelle position de 12h30 à 15h00 Paris jeudi."
-  },
-  {
-   "quand_serveur": "2026-12-18 01:30",
-   "texte": "Ven. 18/12 00h30 Paris (01h30 serveur) : CPI japonais. Moyen."
-  },
-  {
-   "quand_serveur": "2026-12-18 05:00",
-   "texte": "Ven. 18/12 ≈ 04h00-05h00 Paris (≈ 05h00-06h00 serveur, heure non fixée) : décision Banque du Japon (hausse à 1,50 % attendue à 93 %), conférence 07h30. TRÈS FORT pour le yen. Rapport : aucune nouvelle position de 03h30 à 08h00 Paris vendredi."
-  },
-  {
-   "quand_serveur": "2026-12-18 21:30",
-   "texte": "Ven. 18/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans. Bitcoin : retrait obligatoire (marché ouvert le week-end)."
+   "quand_serveur": "2026-12-25 09:00",
+   "texte": "Ven. 25/12 : Noël, marchés fermés (USD, CAD, GBP, EUR, CHF). Aucun suivi."
   }
  ],
- "regles": "Vendre AUDJPY = AUD vendu (2e pari avec AUDCAD : 0,25 %, total AUD 745 $ ≤ 750 $) + JPY acheté (1er pari). Interdit avec AUDUSD A en même temps (3e AUD vendu, règle 2). CADJPY A ferait un 2e JPY acheté (0,25 %).",
+ "regles": "Vendre AUDJPY = AUD vendu (3e avec EURAUD + AUDUSD A) + JPY acheté (3e avec GBPJPY + NZDJPY) : règle 2, interdit.",
  "journal": [
   {
    "date": "2026-11-17",
@@ -186,6 +155,12 @@
    "version": 14,
    "decision": "A ANNULÉ (décision de l'utilisatrice) : objectif atteint sans moi ; SELL LIMIT 105,62 (ticket 603914053) à retirer dans MT5",
    "resume": "libère 243 $ de risque, 1 AUD vendu et 1 yen acheté"
+  },
+  {
+   "date": "2026-12-20",
+   "version": 15,
+   "decision": "préparation du dimanche 20/12 pour la semaine du 21 au 24/12 : plan A en_veille « À CONFIRMER LUNDI » (ACCORD rapport + MT5, priorité veille)",
+   "resume": "SELL LIMIT 104.9 / SL 106.05 / TP [104.0, 103.5], 0.35 lot (0.25 %) ; ancien plan archivé en plan_v14_2026-12-20_fin.json"
   }
  ]
 }

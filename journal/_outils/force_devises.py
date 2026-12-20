@@ -12,10 +12,13 @@ N = 130  # bougies D1 chargees
 
 mt5.initialize(path=r"C:\Program Files\FTMO Global Markets MT5 Terminal\terminal64.exe")
 closes = {}
+# 20/12/2026 : le week-end (vendredi 23h - dimanche 23h Paris), la bougie de vendredi est terminée : on la garde.
+_n = dt.datetime.now()
+DEBUT = 0 if (_n.weekday() == 5 or (_n.weekday() == 6 and _n.hour < 23) or (_n.weekday() == 4 and _n.hour >= 23)) else 1
 for i, a in enumerate(ORDRE):
     for b in ORDRE[i + 1:]:
         s = a + b
-        r = mt5.copy_rates_from_pos(s, mt5.TIMEFRAME_D1, 1, N)  # 1 = on ignore la bougie du jour non fermee
+        r = mt5.copy_rates_from_pos(s, mt5.TIMEFRAME_D1, DEBUT, N)  # 1 = on ignore la bougie du jour non fermee (0 le week-end)
         if r is None or len(r) < N:
             print(f"  (paire {s} indisponible)"); continue
         closes[(a, b)] = {int(x["time"]): x["close"] for x in r}

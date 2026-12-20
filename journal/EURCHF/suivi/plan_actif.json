@@ -1,8 +1,8 @@
 {
- "created": "2026-12-18 11:00",
- "created_server_date": "2026-12-18",
- "valid_until": "2026-12-18",
- "version": 10,
+ "created": "2026-12-20 15:29",
+ "created_server_date": "2026-12-20",
+ "valid_until": "2026-12-24",
+ "version": 11,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "EURCHF",
@@ -30,11 +30,11 @@
    "lot": 0.31,
    "risque_pct": 0.24,
    "lot_texte": "RÉEL (nouveau compte 1515615157) : BUY LIMIT 0,31 lot @0,9288, SL 0,9220, TP 0,9335 (ticket 606546918, Magic Panel, posé jeu. 17/12 12h09 Paris) = 0,24 % (≈ 242 $) ; lot recopié 0,31 (le plan disait 0,32).",
-   "condition_texte": "DÉCLENCHÉ ven. 18/12 08h31 Paris (09h31 serveur) : achat 0,31 lot @0,92877 (ticket 606546918), SL 0,9220, TP 0,9335 ; risque ≈ 242 $ = 0,24 % (1 R). À 10h05 Paris : prix 0,9300, ≈ +45 $ = +0,19 R. Structure H4 toujours haussière (BOS 16/12), D1 haussière (CHoCH 08/12). Position ouverte le week-end : à décider avant 21h30 serveur (le SL 0,9220 protège).",
-   "invalidation_texte": "position ouverte : le SL 0,9220 fait le travail ; à signaler si clôture H4 sous 0,92643 (dernier creux H4 du plan ; structure_h4 du 18/12 donne 0,92705)",
+   "condition_texte": "POSITION (depuis ven. 18/12 08h31 Paris) : achat 0,31 lot @0,92877, SL 0,9220, TP 0,9335 ; 1 R ≈ 242 $. Dimanche 20/12 (clôture ven. 0,9271) : −60 $ ≈ −0,25 R. H4 haussier (BOS 16/12) mais le prix est SUR le dernier creux H4 0,92705 (0,01 ATR) : une clôture H4 en dessous retournerait la structure (à signaler lundi, jamais fermer seul). D1 haussier (CHoCH 08/12). Gardée le week-end avec son SL.",
+   "invalidation_texte": "à SIGNALER (jamais fermer seul) si clôture H4 sous 0,92705 (dernier creux H4, au niveau du prix dimanche) ; le SL 0,9220 fait le travail",
    "invalidation": {
     "type": "h4_close_below",
-    "level": 0.92643
+    "level": 0.92705
    },
    "statut": "déclenché",
    "condition": {
@@ -152,6 +152,12 @@
    "version": 10,
    "decision": "A DÉCLENCHÉ : achat 0,31 @0,92877 ven. 18/12 08h31 Paris (09h31 serveur), SL 0,9220, TP 0,9335, ≈ 242 $ = 0,24 % (1 R)",
    "resume": "vérifié mt5.positions_get ; niveaux identiques à l'ordre"
+  },
+  {
+   "date": "2026-12-20",
+   "version": 11,
+   "decision": "position gardée le week-end ; validité prolongée au 24/12 ; −0,25 R dimanche ; prix sur le dernier creux H4",
+   "resume": "préparation du dimanche 20/12 : position suivie, rien à faire ; SL en place ; Noël : décision jeudi 24/12"
   }
  ]
 }

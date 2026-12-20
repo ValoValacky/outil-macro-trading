@@ -1,0 +1,143 @@
+{
+  "created": "2026-12-17 10:04",
+  "created_server_date": "2026-12-17",
+  "valid_until": "2026-12-18",
+  "version": 5,
+  "pip": 0.0001,
+  "timeframe": "D1",
+  "pair": "CADCHF",
+  "bias": "Rapport du 14/12 (« Rapport fondamental Forex - semaine du 14 decembre 2026.pdf », lu en entier) : RISK-OFF modéré, USD 1er (8/10), JPY 2e (5), EUR 3e (5), NZD 4e (4), GBP 5e (4), CHF 6e (3), CAD 7e (3, perd 5 points : BoC sans biais de hausse, pétrole −7 %), AUD 8e (2). Top : achat USDCAD, vente AUDJPY, achat EURAUD, vente CADJPY, vente AUDUSD sur rebond, vente d'or sur rebond. CADCHF « à éviter » (deux devises faibles, 3 contre 3). MT5 : H4 haussier (CHoCH 01/12, correction 78 %), D1 haussier (BOS 01/12), MM 4/4, double creux D1 actif (cou 0,59299, cible 0,60552) : règle MT5 PRIORITAIRE (achat) remplie.",
+  "levels": {
+    "pwh": 0.6013,
+    "milieu_sem": 0.59837,
+    "pwl": 0.59545,
+    "dernier_creux_H4": 0.59545,
+    "atr_d1": 0.00423
+  },
+  "plans": [
+    {
+      "id": "A",
+      "nom": "Achat du repli à 0,5990, au-dessus du dernier creux H4 — MT5 contre le rapport",
+      "side": "buy",
+      "type": "limit",
+      "entry": 0.599,
+      "sl": 0.5935,
+      "tp": [
+        0.6085
+      ],
+      "lot": 0.39,
+      "risque_pct": 0.25,
+      "lot_texte": "RÉEL (posé le 18/12 par l'utilisatrice, Magic Panel) : BUY LIMIT 0,39 lot @0,5990, SL 0,5935, TP 0,6085 seul (ticket 607259195) = 0,25 % (≈ 245-250 $). Un seul TP posé (l'objectif lointain) ; l'ancien TP1 du plan n'est pas dans l'ordre.",
+      "condition_texte": "18/12 : prix 0,60089, entrée 0,5990 à 0,49 ATR (ATR D1 0,0039) : touchée 37 % des vendredis jusqu'à 20h30 Paris. D1 4/4 en hausse (alerte Screener du 18/12), CHF devise la plus faible (−4), structure H4 BOS 15/12 et D1 BOS 01/12 : confluence. À POSER : BUY LIMIT 0,39 lot @0,5990, SL 0,5935, TP 0,6050 / 0,6085 (0,25 % ≈ 250 $). À retirer vendredi 20h30 Paris si non déclenché.",
+      "invalidation_texte": "clôture H4 sous 0,59676 (dernier creux H4 depuis le BOS du 15/12) avant le déclenchement : retirer l'ordre",
+      "invalidation": {
+        "type": "h4_close_below",
+        "level": 0.59676
+      },
+      "statut": "en_attente",
+      "condition": {
+        "type": "none"
+      },
+      "source": "MT5 contre le rapport"
+    }
+  ],
+  "positions_suivies": [],
+  "evenements": [
+    {
+      "quand_serveur": "2026-12-14 15:30",
+      "texte": "Lun. 14/12 14h30 Paris (15h30 serveur) : CPI canadien de novembre (consensus −0,4 % m/m). FORT pour le CAD : aucun nouvel ordre CAD de 13h30 à 14h30 Paris ; si le CPI surprend nettement à la hausse, attendre un nouveau signal H4 (rapport)."
+    },
+    {
+      "quand_serveur": "2026-12-15 04:00",
+      "texte": "Mar. 15/12 03h00 Paris (04h00 serveur) : production industrielle et ventes au détail chinoises. Moyen pour l'AUD."
+    },
+    {
+      "quand_serveur": "2026-12-15 09:00",
+      "texte": "Mar. 15/12 08h00 Paris (09h00 serveur) : chômage britannique. Moyen à fort pour la livre."
+    },
+    {
+      "quand_serveur": "2026-12-15 15:30",
+      "texte": "Mar. 15/12 14h30 Paris (15h30 serveur) : PPI américain. Moyen pour le dollar et l'or : pas de pose de 13h30 à 14h30."
+    },
+    {
+      "quand_serveur": "2026-12-15 18:30",
+      "texte": "Mar. 15/12 17h30 Paris (18h30 serveur) : discours de Macklem (BoC). Moyen pour le CAD."
+    },
+    {
+      "quand_serveur": "2026-12-16 09:00",
+      "texte": "Mer. 16/12 08h00 Paris (09h00 serveur) : CPI britannique. FORT pour la livre."
+    },
+    {
+      "quand_serveur": "2026-12-16 15:30",
+      "texte": "Mer. 16/12 14h30 Paris (15h30 serveur) : ventes au détail américaines. FORT pour le dollar : aucun nouvel ordre en dollar (or compris) de 13h30 à 14h30."
+    },
+    {
+      "quand_serveur": "2026-12-16 23:45",
+      "texte": "Mer. 16/12 22h45 Paris (23h45 serveur) : PIB néo-zélandais T3. Moyen pour le NZD."
+    },
+    {
+      "quand_serveur": "2026-12-17 02:30",
+      "texte": "Jeu. 17/12 01h30 Paris (02h30 serveur) : emploi australien. FORT pour l'AUD : aucun nouvel ordre AUD de 00h30 à 01h30."
+    },
+    {
+      "quand_serveur": "2026-12-17 14:00",
+      "texte": "Jeu. 17/12 13h00 Paris (14h00 serveur) : décision Banque d'Angleterre (marché ≈ 90 % pour une hausse, économistes partagés). TRÈS FORT pour la livre."
+    },
+    {
+      "quand_serveur": "2026-12-17 15:15",
+      "texte": "Jeu. 17/12 14h15 Paris (15h15 serveur) : décision BCE (hausse à 2,75 % attendue), conférence 14h45. FORT pour l'euro. Rapport : aucune nouvelle position de 12h30 à 15h00 Paris jeudi."
+    },
+    {
+      "quand_serveur": "2026-12-18 01:30",
+      "texte": "Ven. 18/12 00h30 Paris (01h30 serveur) : CPI japonais. Moyen."
+    },
+    {
+      "quand_serveur": "2026-12-18 05:00",
+      "texte": "Ven. 18/12 ≈ 04h00-05h00 Paris (≈ 05h00-06h00 serveur, heure non fixée) : décision Banque du Japon (hausse à 1,50 % attendue à 93 %), conférence 07h30. TRÈS FORT pour le yen. Rapport : aucune nouvelle position de 03h30 à 08h00 Paris vendredi."
+    },
+    {
+      "quand_serveur": "2026-12-18 21:30",
+      "texte": "Ven. 18/12 : retirer tout ordre non déclenché avant 20h30 Paris (21h30 serveur), fin de validité des plans. Bitcoin : retrait obligatoire (marché ouvert le week-end)."
+    }
+  ],
+  "regles": "Acheter CADCHF = CAD acheté (2e pari avec AUDCAD : 0,25 %, total CAD 744 $ ≤ 750 $) + CHF vendu (1er pari).",
+  "journal": [
+    {
+      "date": "2026-12-13",
+      "version": 1,
+      "decision": "préparation du dimanche 13/12 pour la semaine du 14/12 : plan A en_veille « À CONFIRMER LUNDI »",
+      "resume": "Achat du repli sur le milieu de la semaine (0,5985), dans la hausse H4/D1 — achat n°1 du rapport du 07/12 ; limit buy entrée 0.5985, SL 0.593, TP [0.605, 0.6085], lot 0.39 (0.25 %)"
+    },
+    {
+      "date": "2026-12-14",
+      "version": 2,
+      "decision": "A reste en veille (réserve) : rapport du 14/12 « à éviter », MT5 prioritaire (achat) mais limite 3 idées + CPI canadien",
+      "resume": "BUY LIMIT 0,5990 / SL 0,5935 / TP 0,6050-0,6085, 0,25 % (si choisi)"
+    },
+    {
+      "date": "2026-12-15",
+      "version": 3,
+      "decision": "A ACTIVÉ par l'utilisatrice (en_attente) : BUY LIMIT 0,5990 / SL 0,5935 / TP 0,6050-0,6085, bouton 0,25 %, « MT5 contre le rapport »",
+      "resume": "invalidation remontée au creux H4 0,59676 ; contrôle devises : 2e CAD acheté, 2e CHF vendu"
+    },
+    {
+      "date": "2026-12-15",
+      "version": 3,
+      "decision": "A posé par l'utilisatrice : BUY LIMIT 0,39 @0,5990 / SL 0,5935 / TP 0,6050 (ticket 604789628), identique au plan",
+      "resume": "1re idée Magic Panel du jour"
+    },
+    "2026-12-17 v4 ancien compte fini, BUY LIMIT 0,5990 perdu ; A EN VEILLE (4e candidat, 18 % de chances d'ici vendredi, limite 3 idées). Ancien compte 1515470133 désactivé cette nuit (fin de l'essai de 14 jours) ; nouveau compte 1515615157 (100 000 $, vide) : les ordres en attente ne se transfèrent pas.",
+    {
+      "date": "2026-12-18",
+      "version": 5,
+      "decision": "plan A passé d'en veille à à poser (en_attente) : le prix est redescendu à 0,49 ATR de l'entrée",
+      "resume": "niveaux inchangés 0,5990 / 0,5935 / 0,6050-0,6085"
+    },
+    {
+      "date": "2026-12-18",
+      "version": 5,
+      "decision": "POSÉ par l'utilisatrice : BUY LIMIT 0,39 lot @0,5990, SL 0,5935, TP 0,6085 seul (ticket 607259195)",
+      "resume": "vérifié dans MT5 (mt5.orders_get) ; plan identique sauf TP unique"
+    }
+  ]
+}
