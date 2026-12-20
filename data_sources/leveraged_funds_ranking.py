@@ -18,6 +18,7 @@ from itertools import combinations
 
 import pandas as pd
 import requests
+from data_sources.cot_weekly import one_row_per_week
 
 CFTC_API_URL = "https://publicreporting.cftc.gov/resource/gpe5-46if.json"
 
@@ -74,14 +75,14 @@ def _fetch_history(cftc_code: str, history_weeks: int, session: requests.Session
         "cftc_contract_market_code": cftc_code,
         "$select": "report_date_as_yyyy_mm_dd,lev_money_positions_long,lev_money_positions_short",
         "$order": "report_date_as_yyyy_mm_dd DESC",
-        "$limit": str(history_weeks),
+        "$limit": str(2 * history_weeks + 4),
     }
     resp = session.get(CFTC_API_URL, params=params, timeout=20)
     resp.raise_for_status()
     weeks = [
         (date.fromisoformat(row["report_date_as_yyyy_mm_dd"][:10]),
          float(row["lev_money_positions_long"]), float(row["lev_money_positions_short"]))
-        for row in resp.json()
+        for row in one_row_per_week(resp.json(), history_weeks)
     ]
     weeks.sort(key=lambda w: w[0], reverse=True)
     return weeks

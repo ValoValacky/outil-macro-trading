@@ -22,6 +22,7 @@ from datetime import date
 
 import pandas as pd
 import requests
+from data_sources.cot_weekly import one_row_per_week
 
 from .market_structure import Bias, analyze_structure
 from .technical import fetch_price_history
@@ -67,12 +68,12 @@ def _fetch_currency_flow(cftc_code: str, history_weeks: int, session: requests.S
         "cftc_contract_market_code": cftc_code,
         "$select": "report_date_as_yyyy_mm_dd,lev_money_positions_long,lev_money_positions_short,open_interest_all",
         "$order": "report_date_as_yyyy_mm_dd DESC",
-        "$limit": str(history_weeks),
+        "$limit": str(2 * history_weeks + 4),
     }
     resp = session.get(CFTC_API_URL, params=params, timeout=20)
     resp.raise_for_status()
     weeks = []
-    for row in resp.json():
+    for row in one_row_per_week(resp.json(), history_weeks):
         oi = row.get("open_interest_all")
         weeks.append(
             CotFlowWeek(

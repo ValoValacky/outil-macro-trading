@@ -13,6 +13,7 @@ confirmation nette (voir Prompt_Analyse_Dimanche_Soir, regle ajoutee le meme jou
 """
 
 import requests
+from data_sources.cot_weekly import one_row_per_week
 import pandas as pd
 
 from data_sources.cot_report import CURRENCY_CODES
@@ -29,11 +30,11 @@ def fetch_tff_positioning(currency: str, weeks_back: int = 8) -> pd.DataFrame:
         "$select": "report_date_as_yyyy_mm_dd,lev_money_positions_long,lev_money_positions_short,"
                    "asset_mgr_positions_long,asset_mgr_positions_short",
         "$order": "report_date_as_yyyy_mm_dd DESC",
-        "$limit": str(weeks_back),
+        "$limit": str(2 * weeks_back + 4),
     }
     resp = requests.get(TFF_API_URL, params=params, timeout=15)
     resp.raise_for_status()
-    rows = resp.json()
+    rows = one_row_per_week(resp.json(), weeks_back)
     if not rows:
         return pd.DataFrame()
 

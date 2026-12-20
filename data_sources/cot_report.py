@@ -17,6 +17,7 @@ la logique de fetch sont donc dupliques ici plutot que partages.
 """
 
 import requests
+from data_sources.cot_weekly import one_row_per_week
 import pandas as pd
 
 LEGACY_API_URL = "https://publicreporting.cftc.gov/resource/6dca-aqww.json"
@@ -42,11 +43,11 @@ def fetch_cot_history(currency: str, weeks_back: int = 26) -> pd.DataFrame:
         "$select": "report_date_as_yyyy_mm_dd,noncomm_positions_long_all,"
                    "noncomm_positions_short_all,open_interest_all",
         "$order": "report_date_as_yyyy_mm_dd DESC",
-        "$limit": str(weeks_back + 10),
+        "$limit": str(2 * weeks_back + 10),
     }
     resp = requests.get(LEGACY_API_URL, params=params, timeout=15)
     resp.raise_for_status()
-    rows = resp.json()
+    rows = one_row_per_week(resp.json(), weeks_back + 10)
     if not rows:
         return pd.DataFrame()
 
