@@ -180,7 +180,7 @@ except Exception as exc:
 for c in sorted(ccy):
     f = COT_DIR / f"{c}.csv"
     if f.exists(): print(f"   COT {c} : dernier rapport au {f.read_text().splitlines()[0].split(';')[0]}")
-print("   (plan écrit avec le COT du 27/10 ; un nouveau rapport arrive en général le vendredi soir ou samedi)")
+print("   (plan écrit avec le COT du 27/10 ; COT CFTC 2 fois par semaine depuis le 16/12/2026 : mercredi = positions du lundi, vendredi = positions du mercredi, 21h30 Paris)")
 print("\nÉvénements prévus dans le plan :", " | ".join(f"{e['quand_serveur']} {e['texte']}" for e in plan.get("evenements", [])))
 print("Règles du plan :", plan.get("regles", ""))
 print("Journal du plan :", " ; ".join((f"{j.get('date', '')} v{j.get('version', '')} {j.get('decision', '')}" if isinstance(j, dict) else str(j)) for j in plan.get("journal", [])))
