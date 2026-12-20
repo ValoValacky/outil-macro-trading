@@ -1,8 +1,8 @@
 {
- "created": "2026-12-20 15:27",
+ "created": "2026-12-20 23:10",
  "created_server_date": "2026-12-20",
  "valid_until": "2026-12-24",
- "version": 20,
+ "version": 21,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "USDCAD",
@@ -27,10 +27,10 @@
     1.4485,
     1.453
    ],
-   "lot": 0.71,
-   "risque_pct": 0.5,
-   "lot_texte": "BUY LIMIT 0,71 lot = 0,50 % (≈ 497 $, bouton 0,5 % de Magic Panel) ; entrée à 0,31 ATR du cours (1,44188) ; SL 1,4295 = 100 pip = 1,32 ATR ; TP1 1,4485 = +90 pip = +0,90 R ; TP2 1,4530 = +135 pip = +1,35 R ; déclenchement avant jeudi soir 322 fois sur 412 semaines depuis 2019, soit 78 % (45 % dès lundi)",
-   "condition_texte": "À CONFIRMER LUNDI : ACCORD rapport du 14/12 (achat n°1, Fed qui monte contre BoC devenue neutre) + MT5 (H4 BOS haussier 14/12, D1 BOS haussier 10/12, H4 en correction de 51 %). 1er pari USD et 1er pari CAD → 0,5 %. Points contre, écrits : le rapport voulait sortir des trades en dollar avant le 22/12 (saison), le pétrole a repris +5,6 % en 5 jours (USOIL 81,40) et le CAD monte sur 5 jours (2e sur 20 j). NE PAS acheter au marché ; si le prix est déjà sous 1,4395 lundi, ne pas poser.",
+   "lot": 0.35,
+   "risque_pct": 0.25,
+   "lot_texte": "BUY LIMIT ≈ 0,35 lot = 0,25 % (≈ 250 $, bouton 0,25 % de Magic Panel ; règle fin d'année du 20/12) ; entrée à 0,31 ATR du cours (1,44188) ; SL 1,4295 = 100 pip = 1,32 ATR ; TP1 1,4485 = +90 pip = +0,90 R ; TP2 1,4530 = +135 pip = +1,35 R ; déclenchement avant jeudi soir 322 fois sur 412 semaines depuis 2019, soit 78 % (45 % dès lundi)",
+   "condition_texte": "À CONFIRMER LUNDI : ACCORD rapport du 14/12 (achat n°1, Fed qui monte contre BoC devenue neutre) + MT5 (H4 BOS haussier 14/12, D1 BOS haussier 10/12, H4 en correction de 51 %). 1er pari USD et 1er pari CAD, mais règle fin d'année (20/12) : 0,25 % maximum et aucune pose avant le PCE/PIB US du mer. 23/12. Points contre, écrits : le rapport voulait sortir des trades en dollar avant le 22/12 (saison), le pétrole a repris +5,6 % en 5 jours (USOIL 81,40) et le CAD monte sur 5 jours (2e sur 20 j). NE PAS acheter au marché ; si le prix est déjà sous 1,4395 lundi, ne pas poser.",
    "invalidation_texte": "clôture H4 sous 1,43295 (dernier creux H4) avant déclenchement ; rapport : rebond durable du pétrole, Brent au-dessus de 90 $",
    "invalidation": {
     "type": "h4_close_below",
@@ -40,7 +40,8 @@
    "condition": {
     "type": "none"
    },
-   "source": "ACCORD rapport + MT5"
+   "source": "ACCORD rapport + MT5",
+   "contre_argument": "Un PCE/PIB US faible mercredi 23/12 qui fait reculer le taux US à 2 ans ; ou le pétrole qui continue de monter (USOIL déjà +5,6 % en 5 jours) et porte le CAD."
   }
  ],
  "positions_suivies": [],
@@ -187,6 +188,12 @@
    "version": 20,
    "decision": "préparation du dimanche 20/12 pour la semaine du 21 au 24/12 : plan A en_veille « À CONFIRMER LUNDI » (ACCORD rapport + MT5, priorité 1 (posable))",
    "resume": "BUY LIMIT 1.4395 / SL 1.4295 / TP [1.4485, 1.453], 0.71 lot (0.5 %) ; ancien plan archivé en plan_v19_2026-12-20_fin.json"
+  },
+  {
+   "date": "2026-12-20",
+   "version": 21,
+   "decision": "risque ramené de 0,5 % à 0,25 % (≈ 0,35 lot) : règle fin d'année du 20/12 ; pas de pose avant le PCE du mer. 23/12",
+   "resume": "niveaux inchangés 1,4395 / 1,4295 / 1,4485-1,4530"
   }
  ]
 }
