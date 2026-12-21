@@ -1,0 +1,313 @@
+{
+ "lundi": "2026-12-21",
+ "cree": "2026-12-21 ~10h30 Paris",
+ "rapport": "Rapport fondamental Forex - semaine du 21 decembre 2026.pdf",
+ "paires": [
+  {
+   "paire": "EURGBP",
+   "rapport": "achat n°1",
+   "sens_rapport": "achat",
+   "sens_mt5": "vente",
+   "rapport_trade": true,
+   "raison": "Rapport : BCE 2,75 % contre BoE 5-4 ; MT5 : H4 CHoCH baissier 18/12, D1 CHoCH baissier 12/10",
+   "prix_lundi": 0.83698,
+   "atr_lundi": 0.00345,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": -1,
+    "MM H4": 1,
+    "MM D1": -1,
+    "Force 20 j": -1
+   },
+   "blocage": "vente interdite règle 1 (euro acheté 2 fois) ; achat contre MT5"
+  },
+  {
+   "paire": "EURNZD",
+   "rapport": "achat n°3",
+   "sens_rapport": "achat",
+   "sens_mt5": "vente",
+   "rapport_trade": true,
+   "raison": "Rapport : BCE contre RBNZ après PIB 0,3 % ; MT5 : H4 CHoCH baissier 18/12, D1 CHoCH baissier 21/10, double sommet D1",
+   "prix_lundi": 1.99588,
+   "atr_lundi": 0.01132,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": -1,
+    "MM H4": -1,
+    "MM D1": 1,
+    "Force 20 j": -1
+   },
+   "blocage": "vente interdite règle 1 (euro, kiwi)"
+  },
+  {
+   "paire": "GBPCAD",
+   "rapport": "vente n°4",
+   "sens_rapport": "vente",
+   "sens_mt5": "mixte",
+   "rapport_trade": true,
+   "raison": "MT5 : H4 CHoCH haussier 18/12, D1 BOS baissier 18/12 = pas d'accord",
+   "prix_lundi": 1.84159,
+   "atr_lundi": 0.00862,
+   "mesures_lundi": {
+    "H4": 1,
+    "D1": -1,
+    "MM H4": -1,
+    "MM D1": -1,
+    "Force 20 j": -1
+   },
+   "blocage": "CONTRAIRE (H4/D1 pas d'accord) : aucun trade"
+  },
+  {
+   "paire": "EURCHF",
+   "rapport": "achat n°2",
+   "sens_rapport": "achat",
+   "sens_mt5": "mixte",
+   "rapport_trade": true,
+   "raison": "MT5 : H4 CHoCH baissier 21/12 00h, D1 CHoCH haussier 08/12 ; position ouverte (achat 18/12)",
+   "prix_lundi": 0.92814,
+   "atr_lundi": 0.00505,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": 1,
+    "MM H4": 0,
+    "MM D1": 1,
+    "Force 20 j": 1
+   },
+   "blocage": "position déjà ouverte ; pas de nouvel ordre"
+  },
+  {
+   "paire": "GBPUSD",
+   "rapport": "vente n°5 (lun.-mar.)",
+   "sens_rapport": "vente",
+   "sens_mt5": "vente",
+   "rapport_trade": true,
+   "raison": "ACCORD (H4 et D1 baissiers)",
+   "prix_lundi": 1.27682,
+   "atr_lundi": 0.00767,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": -1,
+    "MM H4": -1,
+    "MM D1": -1,
+    "Force 20 j": -1
+   },
+   "blocage": "accord non retenu : fenêtre du rapport lun.-mar. incompatible avec la règle fin d'année (rien avant le PCE)"
+  },
+  {
+   "paire": "XAUUSD",
+   "rapport": "neutre (achat sur balayage 3 615 $)",
+   "sens_rapport": "achat",
+   "sens_mt5": "vente",
+   "rapport_trade": true,
+   "raison": "MT5 : H4 BOS baissier 16/12, D1 BOS baissier 16/11",
+   "prix_lundi": 3646.775,
+   "atr_lundi": 102.25,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": -1,
+    "MM H4": -1,
+    "MM D1": -1,
+    "Force 20 j": 0
+   },
+   "blocage": "vente d'or = achat de dollar, refusé par le rapport dès mercredi ; en veille"
+  },
+  {
+   "paire": "USDJPY",
+   "rapport": "à éviter",
+   "sens_rapport": "vente",
+   "sens_mt5": "achat",
+   "rapport_trade": false,
+   "raison": "MT5 : H4 BOS haussier 14/12, D1 BOS haussier 01/12 ; rapport : zone d'intervention 161,5-162,3",
+   "prix_lundi": 161.6255,
+   "atr_lundi": 0.88436,
+   "mesures_lundi": {
+    "H4": 1,
+    "D1": 1,
+    "MM H4": 1,
+    "MM D1": 1,
+    "Force 20 j": 1
+   },
+   "blocage": "règle 1 (yen acheté 2 fois)"
+  },
+  {
+   "paire": "AUDJPY",
+   "rapport": "à éviter",
+   "sens_rapport": "achat",
+   "sens_mt5": "vente",
+   "rapport_trade": false,
+   "raison": "MT5 : H4 et D1 baissiers ; rapport : retour du risk-on",
+   "prix_lundi": 104.711,
+   "atr_lundi": 0.899,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": -1,
+    "MM H4": -1,
+    "MM D1": -1,
+    "Force 20 j": -1
+   },
+   "blocage": "règle 2 (yen acheté 2 fois)"
+  },
+  {
+   "paire": "NZDJPY",
+   "rapport": "à éviter",
+   "sens_rapport": "achat",
+   "sens_mt5": "vente",
+   "rapport_trade": false,
+   "raison": "MT5 : H4 et D1 BOS baissiers 16/12 ; position vente ouverte (MT5 contre le rapport)",
+   "prix_lundi": 86.541,
+   "atr_lundi": 0.69229,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": -1,
+    "MM H4": -1,
+    "MM D1": -1,
+    "Force 20 j": -1
+   },
+   "blocage": "position déjà ouverte"
+  },
+  {
+   "paire": "EURUSD",
+   "rapport": "à éviter",
+   "sens_rapport": "achat",
+   "sens_mt5": "vente",
+   "rapport_trade": false,
+   "raison": "MT5 : H4 BOS baissier 14/12, D1 BOS baissier 11/11 ; rapport : saison haussière fin décembre",
+   "prix_lundi": 1.06866,
+   "atr_lundi": 0.00716,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": -1,
+    "MM H4": -1,
+    "MM D1": -1,
+    "Force 20 j": -1
+   },
+   "blocage": "règle 1 (euro acheté 2 fois)"
+  },
+  {
+   "paire": "USDCAD",
+   "rapport": "à éviter",
+   "sens_rapport": "vente",
+   "sens_mt5": "achat",
+   "rapport_trade": false,
+   "raison": "MT5 : H4 BOS haussier 14/12, D1 BOS haussier 10/12 ; rapport : pétrole, vente de CAD encombrée, saison",
+   "prix_lundi": 1.4424,
+   "atr_lundi": 0.00757,
+   "mesures_lundi": {
+    "H4": 1,
+    "D1": 1,
+    "MM H4": 1,
+    "MM D1": 1,
+    "Force 20 j": 1
+   },
+   "blocage": "règle 1 avec CADCHF A ; pas de nouvel achat de dollar dès mercredi"
+  },
+  {
+   "paire": "AUDUSD",
+   "rapport": "à éviter",
+   "sens_rapport": "achat",
+   "sens_mt5": "vente",
+   "rapport_trade": false,
+   "raison": "MT5 : H4 et D1 BOS baissiers 10/12 ; rapport : saison 56 % (StoneX), plus bas déjà testés",
+   "prix_lundi": 0.64785,
+   "atr_lundi": 0.00569,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": -1,
+    "MM H4": -1,
+    "MM D1": -1,
+    "Force 20 j": -1
+   },
+   "blocage": "pas de fenêtre dollar cette semaine"
+  },
+  {
+   "paire": "NZDUSD",
+   "rapport": "à éviter",
+   "sens_rapport": "achat",
+   "sens_mt5": "vente",
+   "rapport_trade": false,
+   "raison": "MT5 : H4 BOS baissier 15/12, D1 BOS baissier 14/12 ; rapport : saison 72 %",
+   "prix_lundi": 0.53544,
+   "atr_lundi": 0.00439,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": -1,
+    "MM H4": -1,
+    "MM D1": -1,
+    "Force 20 j": -1
+   },
+   "blocage": "pas de fenêtre dollar cette semaine"
+  },
+  {
+   "paire": "USDCHF",
+   "rapport": "à éviter",
+   "sens_rapport": "vente",
+   "sens_mt5": "achat",
+   "rapport_trade": false,
+   "raison": "MT5 : H4 et D1 BOS haussiers 14/12 ; rapport : saison 32 %",
+   "prix_lundi": 0.86851,
+   "atr_lundi": 0.00726,
+   "mesures_lundi": {
+    "H4": 1,
+    "D1": 1,
+    "MM H4": 1,
+    "MM D1": 1,
+    "Force 20 j": 1
+   },
+   "blocage": "pas de fenêtre dollar ; règle 2 (franc)"
+  },
+  {
+   "paire": "AUDNZD",
+   "rapport": "à éviter",
+   "sens_rapport": "neutre",
+   "sens_mt5": "vente",
+   "rapport_trade": false,
+   "raison": "MT5 : H4 CHoCH baissier 11/12, D1 BOS baissier 15/12 ; rapport : scores proches",
+   "prix_lundi": 1.20996,
+   "atr_lundi": 0.00691,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": -1,
+    "MM H4": -1,
+    "MM D1": 0,
+    "Force 20 j": -1
+   },
+   "blocage": "règle 1 (NZD vendu par NZDJPY)"
+  },
+  {
+   "paire": "AUDCAD",
+   "rapport": "à éviter",
+   "sens_rapport": "neutre",
+   "sens_mt5": "vente",
+   "rapport_trade": false,
+   "raison": "MT5 : H4 et D1 BOS baissiers 14/12 ; rapport : scores proches",
+   "prix_lundi": 0.93443,
+   "atr_lundi": 0.00614,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": -1,
+    "MM H4": -1,
+    "MM D1": -1,
+    "Force 20 j": -1
+   },
+   "blocage": "en veille : option hors dollar, gain possible faible"
+  },
+  {
+   "paire": "EURJPY",
+   "rapport": "à éviter",
+   "sens_rapport": "neutre",
+   "sens_mt5": "vente",
+   "rapport_trade": false,
+   "raison": "MT5 : H4 CHoCH baissier 16/12, D1 BOS baissier 16/12 ; rapport : scores égaux, intervention",
+   "prix_lundi": 172.723,
+   "atr_lundi": 0.97707,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": -1,
+    "MM H4": -1,
+    "MM D1": -1,
+    "Force 20 j": -1
+   },
+   "blocage": "règle 1 (euro et yen)"
+  }
+ ]
+}

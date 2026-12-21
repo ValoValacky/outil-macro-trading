@@ -1,12 +1,12 @@
 {
- "created": "2026-12-20 15:27",
- "created_server_date": "2026-12-20",
+ "created": "2026-12-21 11:00",
+ "created_server_date": "2026-12-21",
  "valid_until": "2026-12-24",
- "version": 14,
+ "version": 15,
  "pip": 0.01,
  "timeframe": "D1",
  "pair": "CADJPY",
- "bias": "Rapport du 14/12 (semaine qui se termine, lu en entier ; nouveau rapport lundi 21/12). CAD 3/10, 7e. JPY 5/10, 2e. Paire : VENTE n°4 (moyenne à faible), taille réduite si AUDJPY ouvert. MT5 (clôtures du 18/12) : H4 : CHoCH baissier du 10/12 sous 112,337 ; correction de 37 %. Concordance : rapport VENTE n°4 ; H4 baissier, D1 haussier → CONTRAIRE (pas d'accord H4/D1).",
+ "bias": "Rapport du 21/12 (« Rapport fondamental Forex - semaine du 21 decembre 2026.pdf », lu en entier) : actions RISK-ON (S&P 500 7 301, VIX < 17,5) mais dollar fort (DXY 8e hausse). Classement : USD 8 > EUR 5 > JPY 5 > CAD 4 > AUD 3 > NZD 3 > CHF 2 > GBP 2. Top : achat EURGBP, achat EURCHF, achat EURNZD, vente GBPCAD, vente GBPUSD (lun.-mar. seulement, sortie mar. 22/12 au soir), achat CADCHF (demi-taille) ; or neutre (achat sur balayage de 3 615 $). À éviter : USDJPY, AUDJPY, CADJPY, NZDJPY, EURUSD, USDCAD, AUDUSD, NZDUSD, USDCHF, AUDNZD, AUDCAD, GBPCHF, EURJPY. Pas de nouvel achat de dollar à partir de mercredi ; pas de nouvelle position après jeu. 24/12 12h00 Paris. Règle fin d'année (20/12) : 0,25 % maximum, rien de posé avant le PCE/PIB US du mer. 23/12 14h30 Paris.",
  "levels": {
   "dernier_cours": 112.205,
   "atr_d1": 0.67164,
@@ -30,7 +30,7 @@
    "lot": 0.36,
    "risque_pct": 0.25,
    "lot_texte": "SELL LIMIT 0,36 lot = 0,25 % (≈ 245 $, bouton 0,25 % de Magic Panel) ; entrée à 0,36 ATR du cours (112,20) ; SL 113,55 = 110 pip = 1,64 ATR ; TP1 111,60 = +85 pip = +0,77 R ; TP2 111,00 = +145 pip = +1,32 R ; déclenchement avant jeudi soir 316 fois sur 412 semaines depuis 2019, soit 77 % (39 % dès lundi)",
-   "condition_texte": "À CONFIRMER LUNDI : rapport VENTE n°4 ; H4 baissier (CHoCH 10/12) mais D1 encore haussier (CHoCH 02/11) : H4 et D1 pas d'accord = aucun trade (règle du 11/12). En plus : 3e yen acheté (règle 2) et CAD vendu en double avec USDCAD A (CAD sold 2 fois, autorisé mais pas avec ce verdict). NE PAS vendre au marché.",
+   "condition_texte": "AUCUN ORDRE (21/12) : rapport « à éviter » ; H4 baissier et D1 haussier = pas d'accord → aucun trade, ni avec ni contre le rapport. NE PAS vendre au marché.",
    "invalidation_texte": "clôture H4 au-dessus de 113,44 (dernier sommet H4)",
    "invalidation": {
     "type": "h4_close_above",
@@ -40,34 +40,43 @@
    "condition": {
     "type": "none"
    },
-   "source": "CONTRAIRE (H4 ≠ D1)"
+   "source": "CONTRAIRE (H4 ≠ D1)",
+   "contre_argument": "Pétrole en hausse (Ormuz) + risk-on : CADJPY repart vers 113,44."
   }
  ],
  "positions_suivies": [],
  "evenements": [
   {
-   "quand_serveur": "2026-12-21 11:00",
-   "texte": "Lun. 21/12 10h00 Paris (11h00 serveur) : nouveau rapport fondamental + confirmation du lundi. RIEN n'est posé avant."
+   "quand_serveur": "2026-12-22 02:30",
+   "texte": "Mar. 22/12 01h30 Paris (02h30 serveur) : compte rendu de la RBA. Moyen pour l'AUD."
+  },
+  {
+   "quand_serveur": "2026-12-22 09:00",
+   "texte": "Mar. 22/12 08h00 Paris (09h00 serveur) : PIB T3 final britannique. Moyen pour la livre."
   },
   {
    "quand_serveur": "2026-12-22 17:00",
-   "texte": "Mar. 22/12 16h00 Paris (17h00 serveur) : confiance des consommateurs (Conference Board). Moyen pour le dollar."
+   "texte": "Mar. 22/12 16h00 Paris (17h00 serveur) : confiance des consommateurs (Conference Board, cité par une seule source). Moyen pour le dollar."
   },
   {
    "quand_serveur": "2026-12-23 15:30",
-   "texte": "Mer. 23/12 14h30 Paris (15h30 serveur) : PCE core et PIB T3 final américains + PIB canadien d'octobre. FORT pour le dollar et le CAD : aucun nouvel ordre en dollar, CAD ou or de 13h30 à 14h30 Paris (règle 7)."
+   "texte": "Mer. 23/12 14h30 Paris (15h30 serveur) : PCE core, revenus/dépenses, biens durables, PIB T3 final américains + PIB canadien d'octobre. FORT pour le dollar, l'or et le CAD : rien de nouveau avant (règle fin d'année) ; rapport : aucune nouvelle position de 14h00 à 15h30 Paris."
+  },
+  {
+   "quand_serveur": "2026-12-23 20:30",
+   "texte": "Mer. 23/12 19h30 Paris (20h30 serveur) : résumé des délibérations de la BoC. Moyen pour le CAD."
   },
   {
    "quand_serveur": "2026-12-24 03:05",
-   "texte": "Jeu. 24/12 02h05 Paris (03h05 serveur) : discours d'Ueda (Banque du Japon). Fort pour le yen."
+   "texte": "Jeu. 24/12 (heure à vérifier ; calendrier du dimanche : 02h05 Paris, 03h05 serveur) : discours d'Ueda (BoJ). Moyen à fort pour le yen."
   },
   {
-   "quand_serveur": "2026-12-24 18:00",
-   "texte": "Jeu. 24/12 : veille de Noël, séance raccourcie (Allemagne fermée). Retirer tout ordre non déclenché avant 17h00 Paris (18h00 serveur ; heure exacte de fermeture à vérifier dans MT5) ; décider des positions avant les fêtes."
+   "quand_serveur": "2026-12-24 13:00",
+   "texte": "Jeu. 24/12 12h00 Paris (13h00 serveur) : plus aucune nouvelle position (rapport) ; Londres ferme à 13h30 Paris, New York à 19h00 ; Allemagne et Suisse fermées. Retirer tout ordre non déclenché avant la fermeture ; décider des positions avant Noël."
   },
   {
-   "quand_serveur": "2026-12-25 09:00",
-   "texte": "Ven. 25/12 : Noël, marchés fermés (USD, CAD, GBP, EUR, CHF). Aucun suivi."
+   "quand_serveur": "2026-12-25 01:30",
+   "texte": "Ven. 25/12 : Noël, marchés fermés (00h30 Paris : CPI de Tokyo). Écarts de prix (spreads) très larges autour de minuit serveur."
   }
  ],
  "regles": "Vendre CADJPY = CAD vendu + JPY acheté (3e, règle 2).",
@@ -155,6 +164,12 @@
    "version": 14,
    "decision": "préparation du dimanche 20/12 pour la semaine du 21 au 24/12 : plan A en_veille « À CONFIRMER LUNDI » (CONTRAIRE (H4 ≠ D1), priorité veille (aucun trade))",
    "resume": "SELL LIMIT 112.45 / SL 113.55 / TP [111.6, 111.0], 0.36 lot (0.25 %) ; ancien plan archivé en plan_v13_2026-12-20_fin.json"
+  },
+  {
+   "date": "2026-12-21",
+   "version": 15,
+   "decision": "AUCUN TRADE (H4 baissier, D1 haussier : pas d'accord ; rapport « à éviter »)",
+   "resume": "H4 CHoCH baissier 10/12, D1 CHoCH haussier 02/11 → aucun trade (règle du 11/12)."
   }
  ]
 }

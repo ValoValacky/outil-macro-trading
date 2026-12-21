@@ -1,12 +1,12 @@
 {
- "created": "2026-12-20 23:10",
- "created_server_date": "2026-12-20",
+ "created": "2026-12-21 11:00",
+ "created_server_date": "2026-12-21",
  "valid_until": "2026-12-24",
- "version": 21,
+ "version": 22,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "USDCAD",
- "bias": "Rapport du 14/12 (semaine qui se termine, lu en entier ; nouveau rapport lundi 21/12). USD 8/10, 1er : Fed à 4,00-4,25 %, deux hausses projetées en 2027, hausse de janvier ≈ 70 % ; DXY plus haut de 21 mois. CAD 3/10, 7e (−5 points) : BoC a monté à 2,75 % mais retiré son biais de hausse (janvier ≈ 10 %), pétrole −7 % la semaine du 07/12, asset managers vendeurs (−78 500). Paire : ACHAT n°1 (conviction moyenne à élevée), zone 1,4280-1,4300, stop 1,4225, TP 1,4423 / 1,4480 ; sortie au plus tard le 22/12 ; invalidation : clôture H4 sous 1,4225, rebond durable du pétrole. MT5 (clôtures du 18/12) : H4 : creux et sommets montants (HL 1,43295 le 11/12 → HH 1,44923 le 16/12) ; dernière cassure = BOS haussier du 14/12 au-dessus de 1,44147 ; correction de 51 % (plus bas 1,44086). Concordance : rapport ACHAT n°1 ; H4 et D1 haussiers → CONCORDANT EN CORRECTION.",
+ "bias": "Rapport du 21/12 (« Rapport fondamental Forex - semaine du 21 decembre 2026.pdf », lu en entier) : actions RISK-ON (S&P 500 7 301, VIX < 17,5) mais dollar fort (DXY 8e hausse). Classement : USD 8 > EUR 5 > JPY 5 > CAD 4 > AUD 3 > NZD 3 > CHF 2 > GBP 2. Top : achat EURGBP, achat EURCHF, achat EURNZD, vente GBPCAD, vente GBPUSD (lun.-mar. seulement, sortie mar. 22/12 au soir), achat CADCHF (demi-taille) ; or neutre (achat sur balayage de 3 615 $). À éviter : USDJPY, AUDJPY, CADJPY, NZDJPY, EURUSD, USDCAD, AUDUSD, NZDUSD, USDCHF, AUDNZD, AUDCAD, GBPCHF, EURJPY. Pas de nouvel achat de dollar à partir de mercredi ; pas de nouvelle position après jeu. 24/12 12h00 Paris. Règle fin d'année (20/12) : 0,25 % maximum, rien de posé avant le PCE/PIB US du mer. 23/12 14h30 Paris.",
  "levels": {
   "dernier_cours": 1.44188,
   "atr_d1": 0.00757,
@@ -30,7 +30,7 @@
    "lot": 0.35,
    "risque_pct": 0.25,
    "lot_texte": "BUY LIMIT ≈ 0,35 lot = 0,25 % (≈ 250 $, bouton 0,25 % de Magic Panel ; règle fin d'année du 20/12) ; entrée à 0,31 ATR du cours (1,44188) ; SL 1,4295 = 100 pip = 1,32 ATR ; TP1 1,4485 = +90 pip = +0,90 R ; TP2 1,4530 = +135 pip = +1,35 R ; déclenchement avant jeudi soir 322 fois sur 412 semaines depuis 2019, soit 78 % (45 % dès lundi)",
-   "condition_texte": "À CONFIRMER LUNDI : ACCORD rapport du 14/12 (achat n°1, Fed qui monte contre BoC devenue neutre) + MT5 (H4 BOS haussier 14/12, D1 BOS haussier 10/12, H4 en correction de 51 %). 1er pari USD et 1er pari CAD, mais règle fin d'année (20/12) : 0,25 % maximum et aucune pose avant le PCE/PIB US du mer. 23/12. Points contre, écrits : le rapport voulait sortir des trades en dollar avant le 22/12 (saison), le pétrole a repris +5,6 % en 5 jours (USOIL 81,40) et le CAD monte sur 5 jours (2e sur 20 j). NE PAS acheter au marché ; si le prix est déjà sous 1,4395 lundi, ne pas poser.",
+   "condition_texte": "EN VEILLE (21/12) : rapport du 21/12 « à éviter » ; MT5 PRIORITAIRE (achat) mais bloqué : règle 1 (CADCHF A, retenu car ACCORD, achète le CAD) et pas de fenêtre pour un trade en dollar cette semaine : le rapport ne veut plus de nouvel achat de dollar à partir de mercredi, et la règle fin d'année interdit toute pose avant le PCE de mercredi 14h30. NE PAS acheter au marché.",
    "invalidation_texte": "clôture H4 sous 1,43295 (dernier creux H4) avant déclenchement ; rapport : rebond durable du pétrole, Brent au-dessus de 90 $",
    "invalidation": {
     "type": "h4_close_below",
@@ -40,35 +40,43 @@
    "condition": {
     "type": "none"
    },
-   "source": "ACCORD rapport + MT5",
-   "contre_argument": "Un PCE/PIB US faible mercredi 23/12 qui fait reculer le taux US à 2 ans ; ou le pétrole qui continue de monter (USOIL déjà +5,6 % en 5 jours) et porte le CAD."
+   "source": "MT5 contre le rapport",
+   "contre_argument": "Pétrole au-dessus de 85 $ (Ormuz) qui pousse le CAD, ou PCE core à 0,2 % ou moins mercredi qui ouvre la baisse saisonnière du dollar (DXY sous 105,81)."
   }
  ],
  "positions_suivies": [],
  "evenements": [
   {
-   "quand_serveur": "2026-12-21 11:00",
-   "texte": "Lun. 21/12 10h00 Paris (11h00 serveur) : nouveau rapport fondamental + confirmation du lundi. RIEN n'est posé avant."
+   "quand_serveur": "2026-12-22 02:30",
+   "texte": "Mar. 22/12 01h30 Paris (02h30 serveur) : compte rendu de la RBA. Moyen pour l'AUD."
+  },
+  {
+   "quand_serveur": "2026-12-22 09:00",
+   "texte": "Mar. 22/12 08h00 Paris (09h00 serveur) : PIB T3 final britannique. Moyen pour la livre."
   },
   {
    "quand_serveur": "2026-12-22 17:00",
-   "texte": "Mar. 22/12 16h00 Paris (17h00 serveur) : confiance des consommateurs (Conference Board). Moyen pour le dollar."
+   "texte": "Mar. 22/12 16h00 Paris (17h00 serveur) : confiance des consommateurs (Conference Board, cité par une seule source). Moyen pour le dollar."
   },
   {
    "quand_serveur": "2026-12-23 15:30",
-   "texte": "Mer. 23/12 14h30 Paris (15h30 serveur) : PCE core et PIB T3 final américains + PIB canadien d'octobre. FORT pour le dollar et le CAD : aucun nouvel ordre en dollar, CAD ou or de 13h30 à 14h30 Paris (règle 7)."
+   "texte": "Mer. 23/12 14h30 Paris (15h30 serveur) : PCE core, revenus/dépenses, biens durables, PIB T3 final américains + PIB canadien d'octobre. FORT pour le dollar, l'or et le CAD : rien de nouveau avant (règle fin d'année) ; rapport : aucune nouvelle position de 14h00 à 15h30 Paris."
+  },
+  {
+   "quand_serveur": "2026-12-23 20:30",
+   "texte": "Mer. 23/12 19h30 Paris (20h30 serveur) : résumé des délibérations de la BoC. Moyen pour le CAD."
   },
   {
    "quand_serveur": "2026-12-24 03:05",
-   "texte": "Jeu. 24/12 02h05 Paris (03h05 serveur) : discours d'Ueda (Banque du Japon). Fort pour le yen."
+   "texte": "Jeu. 24/12 (heure à vérifier ; calendrier du dimanche : 02h05 Paris, 03h05 serveur) : discours d'Ueda (BoJ). Moyen à fort pour le yen."
   },
   {
-   "quand_serveur": "2026-12-24 18:00",
-   "texte": "Jeu. 24/12 : veille de Noël, séance raccourcie (Allemagne fermée). Retirer tout ordre non déclenché avant 17h00 Paris (18h00 serveur ; heure exacte de fermeture à vérifier dans MT5) ; décider des positions avant les fêtes."
+   "quand_serveur": "2026-12-24 13:00",
+   "texte": "Jeu. 24/12 12h00 Paris (13h00 serveur) : plus aucune nouvelle position (rapport) ; Londres ferme à 13h30 Paris, New York à 19h00 ; Allemagne et Suisse fermées. Retirer tout ordre non déclenché avant la fermeture ; décider des positions avant Noël."
   },
   {
-   "quand_serveur": "2026-12-25 09:00",
-   "texte": "Ven. 25/12 : Noël, marchés fermés (USD, CAD, GBP, EUR, CHF). Aucun suivi."
+   "quand_serveur": "2026-12-25 01:30",
+   "texte": "Ven. 25/12 : Noël, marchés fermés (00h30 Paris : CPI de Tokyo). Écarts de prix (spreads) très larges autour de minuit serveur."
   }
  ],
  "regles": "Acheter USDCAD = USD acheté (1er pari) + CAD vendu (1er pari) : 0,5 %. Interdit avec CADCHF A et AUDCAD A (règle 1 : CAD dans les deux sens).",
@@ -194,6 +202,12 @@
    "version": 21,
    "decision": "risque ramené de 0,5 % à 0,25 % (≈ 0,35 lot) : règle fin d'année du 20/12 ; pas de pose avant le PCE du mer. 23/12",
    "resume": "niveaux inchangés 1,4395 / 1,4295 / 1,4485-1,4530"
+  },
+  {
+   "date": "2026-12-21",
+   "version": 22,
+   "decision": "MODIFIÉ → « MT5 contre le rapport » (le rapport du 21/12 le classe « à éviter ») ; reste EN VEILLE",
+   "resume": "Rapport : à éviter (pétrole, vente de CAD encombrée, saison du dollar). MT5 : H4 BOS haussier 14/12, D1 BOS haussier 10/12 = MT5 PRIORITAIRE (achat). Bloqué : règle 1 avec CADCHF A (ACCORD, prioritaire) + pas de fenêtre pour un trade en dollar cette semaine : le rapport ne veut plus de nouvel achat de dollar à partir de mercredi, et la règle fin d'année interdit toute pose avant le PCE de mercredi 14h30"
   }
  ]
 }

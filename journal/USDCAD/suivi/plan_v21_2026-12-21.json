@@ -1,0 +1,199 @@
+{
+ "created": "2026-12-20 23:10",
+ "created_server_date": "2026-12-20",
+ "valid_until": "2026-12-24",
+ "version": 21,
+ "pip": 0.0001,
+ "timeframe": "D1",
+ "pair": "USDCAD",
+ "bias": "Rapport du 14/12 (semaine qui se termine, lu en entier ; nouveau rapport lundi 21/12). USD 8/10, 1er : Fed à 4,00-4,25 %, deux hausses projetées en 2027, hausse de janvier ≈ 70 % ; DXY plus haut de 21 mois. CAD 3/10, 7e (−5 points) : BoC a monté à 2,75 % mais retiré son biais de hausse (janvier ≈ 10 %), pétrole −7 % la semaine du 07/12, asset managers vendeurs (−78 500). Paire : ACHAT n°1 (conviction moyenne à élevée), zone 1,4280-1,4300, stop 1,4225, TP 1,4423 / 1,4480 ; sortie au plus tard le 22/12 ; invalidation : clôture H4 sous 1,4225, rebond durable du pétrole. MT5 (clôtures du 18/12) : H4 : creux et sommets montants (HL 1,43295 le 11/12 → HH 1,44923 le 16/12) ; dernière cassure = BOS haussier du 14/12 au-dessus de 1,44147 ; correction de 51 % (plus bas 1,44086). Concordance : rapport ACHAT n°1 ; H4 et D1 haussiers → CONCORDANT EN CORRECTION.",
+ "levels": {
+  "dernier_cours": 1.44188,
+  "atr_d1": 0.00757,
+  "mm20_d1": 1.43197,
+  "mm50_d1": 1.42105,
+  "plus_haut_20j": 1.44923,
+  "plus_bas_20j": 1.41759
+ },
+ "plans": [
+  {
+   "id": "A",
+   "nom": "Achat du repli à 1,4395, au-dessus du dernier creux H4 1,43295 — achat n°1 du rapport du 14/12",
+   "side": "buy",
+   "type": "limit",
+   "entry": 1.4395,
+   "sl": 1.4295,
+   "tp": [
+    1.4485,
+    1.453
+   ],
+   "lot": 0.35,
+   "risque_pct": 0.25,
+   "lot_texte": "BUY LIMIT ≈ 0,35 lot = 0,25 % (≈ 250 $, bouton 0,25 % de Magic Panel ; règle fin d'année du 20/12) ; entrée à 0,31 ATR du cours (1,44188) ; SL 1,4295 = 100 pip = 1,32 ATR ; TP1 1,4485 = +90 pip = +0,90 R ; TP2 1,4530 = +135 pip = +1,35 R ; déclenchement avant jeudi soir 322 fois sur 412 semaines depuis 2019, soit 78 % (45 % dès lundi)",
+   "condition_texte": "À CONFIRMER LUNDI : ACCORD rapport du 14/12 (achat n°1, Fed qui monte contre BoC devenue neutre) + MT5 (H4 BOS haussier 14/12, D1 BOS haussier 10/12, H4 en correction de 51 %). 1er pari USD et 1er pari CAD, mais règle fin d'année (20/12) : 0,25 % maximum et aucune pose avant le PCE/PIB US du mer. 23/12. Points contre, écrits : le rapport voulait sortir des trades en dollar avant le 22/12 (saison), le pétrole a repris +5,6 % en 5 jours (USOIL 81,40) et le CAD monte sur 5 jours (2e sur 20 j). NE PAS acheter au marché ; si le prix est déjà sous 1,4395 lundi, ne pas poser.",
+   "invalidation_texte": "clôture H4 sous 1,43295 (dernier creux H4) avant déclenchement ; rapport : rebond durable du pétrole, Brent au-dessus de 90 $",
+   "invalidation": {
+    "type": "h4_close_below",
+    "level": 1.43295
+   },
+   "statut": "en_veille",
+   "condition": {
+    "type": "none"
+   },
+   "source": "ACCORD rapport + MT5",
+   "contre_argument": "Un PCE/PIB US faible mercredi 23/12 qui fait reculer le taux US à 2 ans ; ou le pétrole qui continue de monter (USOIL déjà +5,6 % en 5 jours) et porte le CAD."
+  }
+ ],
+ "positions_suivies": [],
+ "evenements": [
+  {
+   "quand_serveur": "2026-12-21 11:00",
+   "texte": "Lun. 21/12 10h00 Paris (11h00 serveur) : nouveau rapport fondamental + confirmation du lundi. RIEN n'est posé avant."
+  },
+  {
+   "quand_serveur": "2026-12-22 17:00",
+   "texte": "Mar. 22/12 16h00 Paris (17h00 serveur) : confiance des consommateurs (Conference Board). Moyen pour le dollar."
+  },
+  {
+   "quand_serveur": "2026-12-23 15:30",
+   "texte": "Mer. 23/12 14h30 Paris (15h30 serveur) : PCE core et PIB T3 final américains + PIB canadien d'octobre. FORT pour le dollar et le CAD : aucun nouvel ordre en dollar, CAD ou or de 13h30 à 14h30 Paris (règle 7)."
+  },
+  {
+   "quand_serveur": "2026-12-24 03:05",
+   "texte": "Jeu. 24/12 02h05 Paris (03h05 serveur) : discours d'Ueda (Banque du Japon). Fort pour le yen."
+  },
+  {
+   "quand_serveur": "2026-12-24 18:00",
+   "texte": "Jeu. 24/12 : veille de Noël, séance raccourcie (Allemagne fermée). Retirer tout ordre non déclenché avant 17h00 Paris (18h00 serveur ; heure exacte de fermeture à vérifier dans MT5) ; décider des positions avant les fêtes."
+  },
+  {
+   "quand_serveur": "2026-12-25 09:00",
+   "texte": "Ven. 25/12 : Noël, marchés fermés (USD, CAD, GBP, EUR, CHF). Aucun suivi."
+  }
+ ],
+ "regles": "Acheter USDCAD = USD acheté (1er pari) + CAD vendu (1er pari) : 0,5 %. Interdit avec CADCHF A et AUDCAD A (règle 1 : CAD dans les deux sens).",
+ "journal": [
+  {
+   "date": "2026-11-03",
+   "version": 1,
+   "decision": "plan initial",
+   "resume": "A achat 1,3950 préféré, B vente après clôture D1 sous 1,3930"
+  },
+  {
+   "date": "2026-11-04",
+   "version": 1,
+   "decision": "plan A déclenché",
+   "resume": "BUY 4,97 lot @ 1,39499 ouvert à 11h35 par l'utilisatrice (Magic Panel)"
+  },
+  {
+   "date": "2026-11-06",
+   "version": 2,
+   "decision": "A terminé au TP1 (+1 416,67 EUR), B annulé (clôture D1 1,40185 > 1,4016) ; plan expire ce soir",
+   "resume": "nouvel achat MagicPanel 1,31 lot @ 1,4065 à 14h01, hors plan, 1h30 avant NFP + emploi canadien"
+  },
+  {
+   "date": "2026-11-09",
+   "version": 3,
+   "decision": "nouveau plan de la semaine (analyse du lundi)",
+   "resume": "A Achat du repli sur l'ancienne résistance (en_attente) ; B Achat de la cassure du haut de vendredi (en_veille)"
+  },
+  {
+   "date": "2026-11-10",
+   "version": 4,
+   "decision": "A en veille (règle 1 : USD vendu par le robot EURUSD), B toujours en veille",
+   "resume": "D1 09/11 clôture 1,41180 (-1 pip) ; prix 1,4126 ; A à 66 pip, jamais touché"
+  },
+  "2026-11-10 15:40 v5 : après CPI : A en veille (règle 1, côté dollar vendu choisi), B à revoir sur la clôture D1.",
+  "2026-11-10 19:05 v6 : A réautorisé (côté dollar acheté choisi).",
+  {
+   "date": "2026-11-11",
+   "version": 7,
+   "decision": "A poursuit (BUY LIMIT posé, raison de veille périmée retirée) ; B annulé (prix déjà au-dessus de l'entrée, TP1 théorique touché sans nous)",
+   "resume": "D1 10/11 clôture 1,41864 ; prix 1,4215 ; B aurait été acheté à 1,4150 puis TP1 1,4210 à 08h30 serveur (en veille, jamais posé) ; ordre réel A 0,92 lot @1,40600"
+  },
+  {
+   "date": "2026-11-13",
+   "version": 8,
+   "decision": "A annulé : BUY LIMIT 1,40600 retiré par l'utilisatrice (expiration du plan ce soir)",
+   "resume": "plus aucun ordre en attente sur la paire ; nouvelles analyses lundi"
+  },
+  {
+   "date": "2026-11-21",
+   "version": 9,
+   "decision": "nouvelle analyse W1/D1 sur les clôtures du vendredi 20/11 (plans de la semaine du 23/11)",
+   "resume": "Tendance haussière la plus propre de la liste (MM D1 et H4 4/4, 9 clôtures hausse de suite, volume en hausse sur la cassure de 1,43). Mais RSI D1 73 : on achète le RETOUR sur 1,4300, pas la poursuite. Plan A posable (en_attente), plan B de cassure en veille."
+  },
+  {
+   "date": "2026-11-23",
+   "version": 10,
+   "decision": "A posé (BUY LIMIT 0,42 lot @1,4300, SL 1,42148, TP 1,44505)",
+   "resume": "vu dans MT5 (capture de l'utilisatrice)"
+  },
+  {
+   "date": "2026-11-25",
+   "version": 11,
+   "decision": "A déclenché (BUY 0,42 lot @1,42998 le 24/11 16h45 serveur) ; B annulé (clôture D1 24/11 1,42695 < 1,4290)",
+   "resume": "Clôture D1 24/11 -91 pip (volume 1,15) : retour sous l'ancien sommet 1,4300 ; position -63 $ (≈ -0,25 R), SL à 63 pip ; dollar en baisse malgré la confiance Conference Board 103,3 (attendu 92,4) ; CAD acheté pendant Macklem."
+  },
+  {
+   "date": "2026-11-26",
+   "version": 12,
+   "decision": "A terminé au SL (-254,57 $ ≈ -0,26 %, -1 R) ; plus aucun plan USDCAD actif",
+   "resume": "SL 1,42150 touché le 25/11 à 18h56 serveur, environ 3h30 après le PCE ; clôture D1 25/11 1,42132 (volume 1,40). L'invalidation H4 du rapport (sous 1,4195) n'a pas été touchée en clôture (plus bas H4 1,42007). Pas de nouveau plan : rapport = aucune nouvelle entrée jeudi-vendredi (Thanksgiving)."
+  },
+  {
+   "date": "2026-11-29",
+   "version": 13,
+   "decision": "préparation du dimanche pour la semaine du 30/11 : plan A en_veille « À CONFIRMER LUNDI »",
+   "resume": "Hausse D1 4/4 (prix 1,42483 > MM20 1,42075 > MM50 1,41647 > MM100 1,40554 > MM200 1,39456), W1 au-dessus des MM20/50. Mais la semaine a rejeté le plus haut de 19 mois : 1,43843 lundi puis retour à 1,41897 mercredi (volume 1,40), clôture vendredi 1,42483 (volume 1,45). RSI D1 55. On achète un REPLI v"
+  },
+  {
+   "date": "2026-11-30",
+   "version": 14,
+   "decision": "A CONFIRMÉ (en_attente, à poser) : confirmation du lundi",
+   "resume": "prix 1,4265, entrée 1,4205 à 60 pip ; aucun rapport fondamental neuf à 10h ; PIB Canada 14h30 Paris"
+  },
+  {
+   "date": "2026-11-30",
+   "version": 15,
+   "decision": "A remis en veille : le rapport du 30/11 classe USDCAD « à éviter »",
+   "resume": "rapport lu après la confirmation de 10h ; rien n'était posé"
+  },
+  {
+   "date": "2026-11-30",
+   "version": 16,
+   "decision": "A en veille, interdit règle 1 si AUDCAD/EURCAD posé",
+   "resume": "CAD acheté par la vente AUDCAD"
+  },
+  {
+   "date": "2026-12-03",
+   "version": 17,
+   "decision": "risque_pct 0,25 fixé (plan d'avant la règle 0,5 % du 03/12 : niveaux et lot gardés jusqu'à la fin de validité)",
+   "resume": "règle entrées proches + 0,5 % validée par l'utilisatrice le 03/12"
+  },
+  {
+   "date": "2026-12-07",
+   "version": 18,
+   "decision": "A annulé : fin de validité le 04/12 (jamais posé)",
+   "resume": "plan terminé, rien chez le courtier"
+  },
+  {
+   "date": "2026-12-14",
+   "version": 19,
+   "decision": "nouveau plan A (rapport du 14/12, achat n°1) en veille : règle 1 (AUDCAD ouvert)",
+   "resume": "BUY LIMIT 1,4355 / SL 1,4260 / TP 1,4415-1,4475, 0,25 %"
+  },
+  {
+   "date": "2026-12-20",
+   "version": 20,
+   "decision": "préparation du dimanche 20/12 pour la semaine du 21 au 24/12 : plan A en_veille « À CONFIRMER LUNDI » (ACCORD rapport + MT5, priorité 1 (posable))",
+   "resume": "BUY LIMIT 1.4395 / SL 1.4295 / TP [1.4485, 1.453], 0.71 lot (0.5 %) ; ancien plan archivé en plan_v19_2026-12-20_fin.json"
+  },
+  {
+   "date": "2026-12-20",
+   "version": 21,
+   "decision": "risque ramené de 0,5 % à 0,25 % (≈ 0,35 lot) : règle fin d'année du 20/12 ; pas de pose avant le PCE du mer. 23/12",
+   "resume": "niveaux inchangés 1,4395 / 1,4295 / 1,4485-1,4530"
+  }
+ ]
+}

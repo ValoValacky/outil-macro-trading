@@ -1,12 +1,12 @@
 {
- "created": "2026-12-20 15:27",
- "created_server_date": "2026-12-20",
+ "created": "2026-12-21 11:00",
+ "created_server_date": "2026-12-21",
  "valid_until": "2026-12-24",
- "version": 16,
+ "version": 17,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "AUDCAD",
- "bias": "Rapport du 14/12 (semaine qui se termine, lu en entier ; nouveau rapport lundi 21/12). AUD 2/10, 8e. CAD 3/10, 7e. Paire : « à éviter » (deux devises faibles, 2 contre 3). MT5 (clôtures du 18/12) : H4 : sommets et creux descendants ; dernière cassure = BOS baissier du 14/12 sous 0,93408 ; correction de 53 %. Concordance : rapport « à éviter » ; H4 et D1 baissiers → MT5 PRIORITAIRE (VENTE).",
+ "bias": "Rapport du 21/12 (« Rapport fondamental Forex - semaine du 21 decembre 2026.pdf », lu en entier) : actions RISK-ON (S&P 500 7 301, VIX < 17,5) mais dollar fort (DXY 8e hausse). Classement : USD 8 > EUR 5 > JPY 5 > CAD 4 > AUD 3 > NZD 3 > CHF 2 > GBP 2. Top : achat EURGBP, achat EURCHF, achat EURNZD, vente GBPCAD, vente GBPUSD (lun.-mar. seulement, sortie mar. 22/12 au soir), achat CADCHF (demi-taille) ; or neutre (achat sur balayage de 3 615 $). À éviter : USDJPY, AUDJPY, CADJPY, NZDJPY, EURUSD, USDCAD, AUDUSD, NZDUSD, USDCHF, AUDNZD, AUDCAD, GBPCHF, EURJPY. Pas de nouvel achat de dollar à partir de mercredi ; pas de nouvelle position après jeu. 24/12 12h00 Paris. Règle fin d'année (20/12) : 0,25 % maximum, rien de posé avant le PCE/PIB US du mer. 23/12 14h30 Paris.",
  "levels": {
   "dernier_cours": 0.93159,
   "atr_d1": 0.00614,
@@ -18,19 +18,19 @@
  "plans": [
   {
    "id": "A",
-   "nom": "Vente du retour à 0,9340, sur l'ancien appui cassé 0,93408 — MT5 contre le rapport (« à éviter »)",
+   "nom": "Vente du rebond à 0,9362, sous le dernier sommet H4 0,94436 — MT5 contre le rapport (« à éviter »)",
    "side": "sell",
    "type": "limit",
-   "entry": 0.934,
-   "sl": 0.9415,
+   "entry": 0.9362,
+   "sl": 0.945,
    "tp": [
-    0.928,
-    0.924
+    0.9315,
+    0.93
    ],
-   "lot": 0.47,
+   "lot": 0.41,
    "risque_pct": 0.25,
-   "lot_texte": "SELL LIMIT 0,47 lot = 0,25 % (≈ 244 $, bouton 0,25 % de Magic Panel) ; entrée à 0,39 ATR du cours (0,93159) ; SL 0,9415 = 75 pip = 1,22 ATR ; TP1 0,9280 = +60 pip = +0,80 R ; TP2 0,9240 = +100 pip = +1,33 R ; déclenchement avant jeudi soir 314 fois sur 412 semaines depuis 2019, soit 76 % (35 % dès lundi)",
-   "condition_texte": "À CONFIRMER LUNDI : MT5 contre le rapport (« à éviter ») ; H4 et D1 BOS baissiers du 14/12 → MT5 PRIORITAIRE (vente), 0,25 %. EN VEILLE : règle 1 (USDCAD A vend le CAD, AUDCAD l'achète) et règle 2 (3e pari « AUD vendu » avec EURAUD et AUDUSD A). NE PAS vendre au marché.",
+   "lot_texte": "SELL LIMIT 0,41 lot = 0,25 % (≈ 250 $, bouton 0,25 % de Magic Panel) ; entrée à 0,26 ATR au-dessus du cours (0,9346) ; SL 0,9450 = 88 pip = 1,43 ATR (dernier sommet H4 0,94436 + 0,1 ATR) ; TP1 0,9315 = +47 pip = +0,53 R (avant le milieu de semaine 0,93114) ; TP2 0,9300 = +62 pip = +0,70 R",
+   "condition_texte": "EN VEILLE (21/12) : rapport « à éviter » ; MT5 PRIORITAIRE (vente, H4 et D1 baissiers). Seul plan hors dollar compatible avec CADCHF A (CAD acheté 2 fois, AUD vendu 2 fois avec EURAUD → 0,25 %). Rien avant le PCE du mer. 23/12 ; candidat seulement si l'utilisatrice veut un 2e ordre mercredi (gain possible faible : +0,53 R au TP1). NE PAS vendre au marché.",
    "invalidation_texte": "clôture H4 au-dessus de 0,94436 (dernier sommet H4) avant déclenchement",
    "invalidation": {
     "type": "h4_close_above",
@@ -40,34 +40,43 @@
    "condition": {
     "type": "none"
    },
-   "source": "MT5 contre le rapport"
+   "source": "MT5 contre le rapport",
+   "contre_argument": "Corrélation 60 j avec l'US500 de +0,63 : si le rallye des actions continue (risk-on), l'AUD monte ; et le rapport classe maintenant l'AUD 5e (remonté de 3 places)."
   }
  ],
  "positions_suivies": [],
  "evenements": [
   {
-   "quand_serveur": "2026-12-21 11:00",
-   "texte": "Lun. 21/12 10h00 Paris (11h00 serveur) : nouveau rapport fondamental + confirmation du lundi. RIEN n'est posé avant."
+   "quand_serveur": "2026-12-22 02:30",
+   "texte": "Mar. 22/12 01h30 Paris (02h30 serveur) : compte rendu de la RBA. Moyen pour l'AUD."
+  },
+  {
+   "quand_serveur": "2026-12-22 09:00",
+   "texte": "Mar. 22/12 08h00 Paris (09h00 serveur) : PIB T3 final britannique. Moyen pour la livre."
   },
   {
    "quand_serveur": "2026-12-22 17:00",
-   "texte": "Mar. 22/12 16h00 Paris (17h00 serveur) : confiance des consommateurs (Conference Board). Moyen pour le dollar."
+   "texte": "Mar. 22/12 16h00 Paris (17h00 serveur) : confiance des consommateurs (Conference Board, cité par une seule source). Moyen pour le dollar."
   },
   {
    "quand_serveur": "2026-12-23 15:30",
-   "texte": "Mer. 23/12 14h30 Paris (15h30 serveur) : PCE core et PIB T3 final américains + PIB canadien d'octobre. FORT pour le dollar et le CAD : aucun nouvel ordre en dollar, CAD ou or de 13h30 à 14h30 Paris (règle 7)."
+   "texte": "Mer. 23/12 14h30 Paris (15h30 serveur) : PCE core, revenus/dépenses, biens durables, PIB T3 final américains + PIB canadien d'octobre. FORT pour le dollar, l'or et le CAD : rien de nouveau avant (règle fin d'année) ; rapport : aucune nouvelle position de 14h00 à 15h30 Paris."
+  },
+  {
+   "quand_serveur": "2026-12-23 20:30",
+   "texte": "Mer. 23/12 19h30 Paris (20h30 serveur) : résumé des délibérations de la BoC. Moyen pour le CAD."
   },
   {
    "quand_serveur": "2026-12-24 03:05",
-   "texte": "Jeu. 24/12 02h05 Paris (03h05 serveur) : discours d'Ueda (Banque du Japon). Fort pour le yen."
+   "texte": "Jeu. 24/12 (heure à vérifier ; calendrier du dimanche : 02h05 Paris, 03h05 serveur) : discours d'Ueda (BoJ). Moyen à fort pour le yen."
   },
   {
-   "quand_serveur": "2026-12-24 18:00",
-   "texte": "Jeu. 24/12 : veille de Noël, séance raccourcie (Allemagne fermée). Retirer tout ordre non déclenché avant 17h00 Paris (18h00 serveur ; heure exacte de fermeture à vérifier dans MT5) ; décider des positions avant les fêtes."
+   "quand_serveur": "2026-12-24 13:00",
+   "texte": "Jeu. 24/12 12h00 Paris (13h00 serveur) : plus aucune nouvelle position (rapport) ; Londres ferme à 13h30 Paris, New York à 19h00 ; Allemagne et Suisse fermées. Retirer tout ordre non déclenché avant la fermeture ; décider des positions avant Noël."
   },
   {
-   "quand_serveur": "2026-12-25 09:00",
-   "texte": "Ven. 25/12 : Noël, marchés fermés (USD, CAD, GBP, EUR, CHF). Aucun suivi."
+   "quand_serveur": "2026-12-25 01:30",
+   "texte": "Ven. 25/12 : Noël, marchés fermés (00h30 Paris : CPI de Tokyo). Écarts de prix (spreads) très larges autour de minuit serveur."
   }
  ],
  "regles": "Vendre AUDCAD = AUD vendu + CAD acheté : interdit avec USDCAD A (règle 1) ; 3e AUD avec AUDUSD A (règle 2).",
@@ -173,6 +182,12 @@
    "version": 16,
    "decision": "préparation du dimanche 20/12 pour la semaine du 21 au 24/12 : plan A en_veille « À CONFIRMER LUNDI » (MT5 contre le rapport, priorité veille)",
    "resume": "SELL LIMIT 0.934 / SL 0.9415 / TP [0.928, 0.924], 0.47 lot (0.25 %) ; ancien plan archivé en plan_v15_2026-12-20_fin.json"
+  },
+  {
+   "date": "2026-12-21",
+   "version": 17,
+   "decision": "MODIFIÉ (prix 0,9346 déjà au-dessus de l'entrée 0,9340) : SELL LIMIT recalculé 0,9362 / SL 0,9450 / TP 0,9315-0,9300 ; EN VEILLE (option hors dollar, MT5 contre le rapport)",
+   "resume": "Rapport : à éviter (scores proches). MT5 : H4 et D1 BOS baissiers du 14/12 = MT5 PRIORITAIRE (vente) ; hors dollar, compatible avec CADCHF A (CAD acheté 2 fois) et EURAUD (AUD vendu 2 fois). Gain possible faible (+0,53 R au TP1). Candidat seulement si l'utilisatrice veut un 2e ordre mercredi."
   }
  ]
 }

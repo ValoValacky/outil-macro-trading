@@ -1,23 +1,27 @@
-# Robot exécutant — dernier passage 18/12 11:07 serveur (10:07 Paris)
+# Robot exécutant — dernier passage 21/12 11:10 serveur (10:10 Paris)
 
 **MODE OBSERVATION. Aucun ordre n'a été envoyé.** Ce tableau dit ce que le robot ferait.
 
-Compte 1515615157 | équité 99 957.70 USD | calendrier OK | garde-fou : ok (perte du jour 42 $ (1 % du seuil 3000 $))
+Compte 1515615157 | équité 99 854.79 USD | calendrier OK | garde-fou : ok (perte du jour 142 $ (5 % du seuil 3000 $))
 
 | Action | Paire | Plan | Détail |
 |---|---|---|---|
-| **RIEN** | AUDCAD | A | plan « fermé » (décision humaine) |
+| **RIEN** | AUDCAD | A | plan « en_veille » (décision humaine) |
+| **RIEN** | AUDJPY | A | plan « en_veille » (décision humaine) |
 | **RIEN** | AUDUSD | A | plan « en_veille » (décision humaine) |
-| **RIEN** | BTCUSD | A | plan « fermé » (décision humaine) |
-| **RIEN** | CADCHF | A | ordre déjà posé, conforme au plan |
+| **RIEN** | BTCUSD | A | plan « en_veille » (décision humaine) |
+| **RIEN** | CADCHF | A | plan « en_veille » (décision humaine) |
 | **RIEN** | CADJPY | A | plan « en_veille » (décision humaine) |
-| **RIEN** | EURAUD | POSITION | ACHAT 0.2 lot @ 1.66399 SL 1.645 TP 1.6965, résultat -80.46 USD (Magic Panel) |
-| **RIEN** | EURCHF | A | plan déjà déclenché : position #606546918 ouverte @ 0.92877 (à passer en « déclenché » au prochain suivi) |
-| **RIEN** | EURCHF | POSITION | ACHAT 0.31 lot @ 0.92877 SL 0.922 TP 0.9335, résultat +41.46 USD (Magic Panel) |
+| **RIEN** | EURAUD | POSITION | ACHAT 0.2 lot @ 1.66399 SL 1.645 TP 1.6965, résultat -185.94 USD (Magic Panel) |
+| **RIEN** | EURCHF | POSITION | ACHAT 0.31 lot @ 0.92877 SL 0.922 TP 0.9335, résultat -23.92 USD (Magic Panel) |
+| **RIEN** | EURGBP | A | plan « en_veille » (décision humaine) |
+| **RIEN** | EURNZD | A | plan « en_veille » (décision humaine) |
 | **RIEN** | EURUSD | A | plan « en_veille » (décision humaine) |
-| **RIEN** | GBPJPY | A | ordre déjà posé, conforme au plan |
+| **RIEN** | GBPCAD | A | plan « en_veille » (décision humaine) |
+| **RIEN** | GBPJPY | POSITION | VENTE 0.25 lot @ 206.851 SL 208.45 TP 205.0, résultat +66.51 USD (Magic Panel) |
 | **RIEN** | GBPUSD | A | plan « en_veille » (décision humaine) |
-| **RIEN** | NZDJPY | A | ordre déjà posé, conforme au plan |
+| **RIEN** | NZDJPY | POSITION | VENTE 0.33 lot @ 86.598 SL 87.8 TP 85.4, résultat +8.78 USD (Magic Panel) |
+| **RIEN** | NZDUSD | A | plan « en_veille » (décision humaine) |
 | **RIEN** | USDCAD | A | plan « en_veille » (décision humaine) |
 | **RIEN** | USDCHF | A | plan « en_veille » (décision humaine) |
 | **RIEN** | XAUUSD | A | plan « en_veille » (décision humaine) |

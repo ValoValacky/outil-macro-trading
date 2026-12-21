@@ -1,64 +1,47 @@
 {
- "created": "2026-11-30 11:05",
- "created_server_date": "2026-11-30",
- "valid_until": "2026-11-27",
- "version": 12,
+ "pair": "EURNZD",
  "pip": 0.0001,
  "timeframe": "D1",
- "pair": "EURNZD",
- "bias": "Range de 3 mois 1,950-2,017 : le prix revient sur le plafond (clôture 2,00531, haut de la semaine 2,00680, 4 sommets à 2,0111-2,0172 depuis septembre). H4 4/4 haussier, D1 2/4, au-dessus du nuage D1 et W1. Valoalgo H4 ACHAT il y a 1 bougie. Rapport : EUR 5 vs NZD 2 (écart 3, favorable à l'achat), mais RSI H4 62 et plafond tout proche.",
+ "bias": "Rapport du 21/12 (« Rapport fondamental Forex - semaine du 21 decembre 2026.pdf », lu en entier) : actions RISK-ON (S&P 500 7 301, VIX < 17,5) mais dollar fort (DXY 8e hausse). Classement : USD 8 > EUR 5 > JPY 5 > CAD 4 > AUD 3 > NZD 3 > CHF 2 > GBP 2. Top : achat EURGBP, achat EURCHF, achat EURNZD, vente GBPCAD, vente GBPUSD (lun.-mar. seulement, sortie mar. 22/12 au soir), achat CADCHF (demi-taille) ; or neutre (achat sur balayage de 3 615 $). À éviter : USDJPY, AUDJPY, CADJPY, NZDJPY, EURUSD, USDCAD, AUDUSD, NZDUSD, USDCHF, AUDNZD, AUDCAD, GBPCHF, EURJPY. Pas de nouvel achat de dollar à partir de mercredi ; pas de nouvelle position après jeu. 24/12 12h00 Paris. Règle fin d'année (20/12) : 0,25 % maximum, rien de posé avant le PCE/PIB US du mer. 23/12 14h30 Paris.",
  "levels": {
-  "plafond": 2.01716,
-  "pwh": 2.0068,
-  "milieu_sem": 1.99691,
-  "tenkan_d1": 1.99453,
-  "ema50_h4": 1.99698,
-  "kijun_d1": 1.98558,
-  "pwl": 1.98702,
-  "creux_12_11": 1.98225,
-  "atr_d1": 0.01292
+  "dernier_cours": 1.99516,
+  "atr_d1": 0.01132,
+  "dernier_sommet_H4": 2.01398,
+  "double_sommet_d1_cou": 1.99381,
+  "cible_double_sommet": 1.97653
  },
  "plans": [
   {
    "id": "A",
-   "nom": "Achat du repli sur le milieu de la semaine / EMA50 H4 (1,9965)",
-   "side": "buy",
+   "nom": "Aucun ordre — achat n°3 du rapport, mais H4 ET D1 baissiers (MT5 PRIORITAIRE vente) et vente interdite (règle 1)",
+   "side": "sell",
    "type": "limit",
-   "entry": 1.9965,
-   "sl": 1.981,
+   "entry": 1.998,
+   "sl": 2.0151,
    "tp": [
-    2.015
+    1.98,
+    1.9765
    ],
-   "lot": 0.3,
-   "lot_texte": "BUY LIMIT 0.30 lot = 0.25 % (≈ 254 USD, SL à 155 pip ; pip ≈ 5.47 USD par lot) ; R/R 1.19",
-   "condition_texte": "EXPIRÉ le 27/11 (fin de validité), jamais posé ; non repris dans les plans de la semaine du 30/11. EN VEILLE : INTERDIT règle 1 depuis le 23/11 (le SELL LIMIT EURUSD posé vend l'euro ; acheter EURNZD achèterait l'euro). Aussi : R/R 1,2 seulement, incompatible avec EURJPY A, 2e vente NZD en semaine d'élection néo-zélandaise. Posable seulement si le SELL LIMIT EURUSD est retiré ou fermé, que le pri",
+   "lot": 0.0,
+   "risque_pct": 0.0,
+   "lot_texte": "AUCUN ORDRE. Repère seulement (sens MT5) : SELL LIMIT 1,9980 / SL 2,0151 (dernier sommet H4 2,01398 + 0,1 ATR = 1,51 ATR) / TP 1,9800-1,9765 (cible du double sommet D1) ; interdit par la règle 1.",
+   "condition_texte": "AUCUN ORDRE (21/12) : rapport ACHAT n°3 (BCE qui monte contre RBNZ après un PIB à 0,3 %) ; MT5 : H4 CHoCH baissier 18/12 (sous 1,99957), D1 CHoCH baissier 21/10, double sommet D1 actif (cou 1,99381, cible 1,97653) → MT5 PRIORITAIRE (VENTE). Acheter = contre MT5 (refusé) ; vendre = vendre l'euro (acheté 2 fois) et acheter le kiwi (vendu par NZDJPY) → INTERDIT règle 1. NE PAS acheter ni vendre au marché.",
+   "invalidation_texte": "le plan se rouvre (achat, sens du rapport) seulement après une clôture H4 au-dessus de 2,01398 (dernier sommet H4)",
+   "invalidation": {
+    "type": "h4_close_above",
+    "level": 2.01398
+   },
+   "statut": "en_veille",
    "condition": {
     "type": "none"
    },
-   "invalidation_texte": "clôture D1 sous 1,9870 (PWL) avant déclenchement",
-   "invalidation": {
-    "type": "d1_close_below",
-    "level": 1.987
-   },
-   "statut": "annulé"
+   "source": "MT5 contre le rapport",
+   "contre_argument": "NZDUSD qui reprend 0,5400 (rapport) ou rebond du risk-on en Asie : le kiwi remonte."
   }
  ],
  "positions_suivies": [],
- "evenements": [
-  {
-   "quand_serveur": "2026-11-23 00:00",
-   "texte": "Calendrier de la semaine du 23/11 NON PUBLIÉ au 21/11 (le flux économique ne bascule que le week-end) : le suivi de 10h le lit lundi. Aucun nouvel ordre dans l'heure avant une annonce forte."
-  },
-  {
-   "quand_serveur": "2026-11-26 00:00",
-   "texte": "Jeudi 26/11 : Thanksgiving aux États-Unis, marchés US fermés, volumes faibles : cassures peu fiables, pas de nouvel ordre sur ce jour."
-  },
-  {
-   "quand_serveur": "2026-11-27 00:00",
-   "texte": "NZD : résultats électoraux néo-zélandais définitifs attendus le 27/11 (rapport du 16/11) : risque binaire sur toutes les paires NZD."
-  }
- ],
- "regles": "Acheter EURNZD = euro acheté + NZD vendu (2e vente NZD avec GBPNZD ouvert : maximum, 250 $). VENDRE EURNZD INTERDIT (règle 1 : NZD acheté contre GBPNZD). Incompatible avec EURJPY A (euro vendu). Depuis le 23/11 : INTERDIT tant que EURUSD A (euro vendu) est posé (règle 1).",
+ "regles": "Vendre EURNZD = EUR vendu (acheté 2 fois) + NZD acheté (vendu par NZDJPY) : règle 1 deux fois. Acheter EURNZD = 3e euro (règle 2) et contre MT5.",
+ "version": 13,
  "journal": [
   {
    "date": "2026-11-03",
@@ -131,6 +114,49 @@
    "version": 12,
    "decision": "plan expiré, annulé",
    "resume": "fin de validité dépassée, pas de plan pour la semaine du 30/11"
+  },
+  {
+   "date": "2026-12-21",
+   "version": 13,
+   "decision": "paire reprise (rapport du 21/12, achat n°3) : AUCUN ORDRE (MT5 vendeur H4+D1, double sommet D1 ; vente interdite règle 1)",
+   "resume": "Prix 1,9952 (rapport ≈ 2,00). H4 CHoCH baissier 18/12, D1 CHoCH baissier 21/10, double sommet D1 actif → MT5 PRIORITAIRE (vente), interdite par la règle 1."
+  }
+ ],
+ "created": "2026-12-21 11:00",
+ "created_server_date": "2026-12-21",
+ "valid_until": "2026-12-24",
+ "evenements": [
+  {
+   "quand_serveur": "2026-12-22 02:30",
+   "texte": "Mar. 22/12 01h30 Paris (02h30 serveur) : compte rendu de la RBA. Moyen pour l'AUD."
+  },
+  {
+   "quand_serveur": "2026-12-22 09:00",
+   "texte": "Mar. 22/12 08h00 Paris (09h00 serveur) : PIB T3 final britannique. Moyen pour la livre."
+  },
+  {
+   "quand_serveur": "2026-12-22 17:00",
+   "texte": "Mar. 22/12 16h00 Paris (17h00 serveur) : confiance des consommateurs (Conference Board, cité par une seule source). Moyen pour le dollar."
+  },
+  {
+   "quand_serveur": "2026-12-23 15:30",
+   "texte": "Mer. 23/12 14h30 Paris (15h30 serveur) : PCE core, revenus/dépenses, biens durables, PIB T3 final américains + PIB canadien d'octobre. FORT pour le dollar, l'or et le CAD : rien de nouveau avant (règle fin d'année) ; rapport : aucune nouvelle position de 14h00 à 15h30 Paris."
+  },
+  {
+   "quand_serveur": "2026-12-23 20:30",
+   "texte": "Mer. 23/12 19h30 Paris (20h30 serveur) : résumé des délibérations de la BoC. Moyen pour le CAD."
+  },
+  {
+   "quand_serveur": "2026-12-24 03:05",
+   "texte": "Jeu. 24/12 (heure à vérifier ; calendrier du dimanche : 02h05 Paris, 03h05 serveur) : discours d'Ueda (BoJ). Moyen à fort pour le yen."
+  },
+  {
+   "quand_serveur": "2026-12-24 13:00",
+   "texte": "Jeu. 24/12 12h00 Paris (13h00 serveur) : plus aucune nouvelle position (rapport) ; Londres ferme à 13h30 Paris, New York à 19h00 ; Allemagne et Suisse fermées. Retirer tout ordre non déclenché avant la fermeture ; décider des positions avant Noël."
+  },
+  {
+   "quand_serveur": "2026-12-25 01:30",
+   "texte": "Ven. 25/12 : Noël, marchés fermés (00h30 Paris : CPI de Tokyo). Écarts de prix (spreads) très larges autour de minuit serveur."
   }
  ]
 }

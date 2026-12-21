@@ -1,13 +1,13 @@
 {
- "created": "2026-12-20 15:29",
- "created_server_date": "2026-12-20",
+ "created": "2026-12-21 11:00",
+ "created_server_date": "2026-12-21",
  "valid_until": "2026-12-24",
- "version": 7,
+ "version": 8,
  "pip": 0.01,
  "timeframe": "D1",
  "pair": "NZDJPY",
  "source": "MT5 contre le rapport",
- "bias": "Baisse D1 4/4 (prix 86,39 < MM20 86,84 < MM50 87,99 < MM100 89,78 < MM200 91,46) et H4 4/4 ; BOS D1 baissier 17/11, BOS H4 baissier 16/12 16h (sous 86,275) ; RSI D1 41,7 ; plus bas de 52 semaines 85,806 (17/12), à 0,57 du prix. Volumes faibles aux cassures (0,78 le 16/12, 0,84 le 17/12 contre la moyenne 20 j). Rapport du 14/12 : NZD 4e (4 pts), JPY 2e (5 pts), paire « à éviter » (écart d'un point) ; H4 et D1 d'accord pour la baisse = MT5 PRIORITAIRE. Alerte Screener MM du 18/12 : D1 et H4 4/4 en baisse ; bilan devises D1 : JPY +5, NZD −3.",
+ "bias": "Rapport du 21/12 (« Rapport fondamental Forex - semaine du 21 decembre 2026.pdf », lu en entier) : actions RISK-ON (S&P 500 7 301, VIX < 17,5) mais dollar fort (DXY 8e hausse). Classement : USD 8 > EUR 5 > JPY 5 > CAD 4 > AUD 3 > NZD 3 > CHF 2 > GBP 2. Top : achat EURGBP, achat EURCHF, achat EURNZD, vente GBPCAD, vente GBPUSD (lun.-mar. seulement, sortie mar. 22/12 au soir), achat CADCHF (demi-taille) ; or neutre (achat sur balayage de 3 615 $). À éviter : USDJPY, AUDJPY, CADJPY, NZDJPY, EURUSD, USDCAD, AUDUSD, NZDUSD, USDCHF, AUDNZD, AUDCAD, GBPCHF, EURJPY. Pas de nouvel achat de dollar à partir de mercredi ; pas de nouvelle position après jeu. 24/12 12h00 Paris. Règle fin d'année (20/12) : 0,25 % maximum, rien de posé avant le PCE/PIB US du mer. 23/12 14h30 Paris.",
  "levels": {
   "plus_bas_52s": 85.806,
   "haut_h4": 87.075,
@@ -31,7 +31,7 @@
    "risque_pct": 0.25,
    "source": "MT5 contre le rapport",
    "lot_texte": "RÉEL (posé le 18/12 par l'utilisatrice, Magic Panel) : SELL LIMIT 0,33 lot @86,60, SL 87,80, TP 85,40 seul (ticket 607270052) = 0,25 % (≈ 245-250 $). Un seul TP posé (l'objectif lointain) ; l'ancien TP1 du plan n'est pas dans l'ordre.",
-   "condition_texte": "DÉCLENCHÉ ven. 18/12 14h44 Paris (15h44 serveur) : vente 0,33 lot @86,598 (ticket 607270052), SL 87,80, TP 85,40 ; 1 R ≈ 245 $ (0,25 %). Dimanche 20/12 (clôture ven. 86,617) : −11 $ ≈ −0,04 R. MT5 contre le rapport (« à éviter ») : H4 baissier (BOS 16/12), D1 baissier (BOS 16/12) ; dernier sommet H4 87,075. Gardée le week-end avec son SL. Semaine de Noël : décider jeudi 24/12 (décision de l'utilisatrice).",
+   "condition_texte": "POSITION (depuis ven. 18/12 14h44 Paris) : vente 0,33 lot @86,598, SL 87,80, TP 85,40 ; 1 R ≈ 245 $. Lun. 21/12 10h : prix 86,55 = +0,03 R (+7 $). Rapport du 21/12 : « à éviter » (le retour du risk-on joue contre les ventes de croisés yen) ; MT5 : H4 et D1 baissiers = MT5 PRIORITAIRE (vente) toujours remplie. Dernier sommet H4 87,075. Décision avant Noël jeudi 24/12 ; noter le résultat dans Qui_avait_raison.xlsx à la fermeture.",
    "invalidation_texte": "à SIGNALER (jamais fermer seul) si clôture H4 au-dessus de 87,075 (dernier sommet H4) ; le SL 87,80 fait le travail",
    "invalidation": {
     "type": "h4_close_above",
@@ -40,15 +40,44 @@
    "statut": "déclenché",
    "condition": {
     "type": "none"
-   }
+   },
+   "contre_argument": "Corrélation 60 j avec l'US500 de +0,46 : si la bourse continue de monter, NZDJPY remonte vers 87,075."
   }
  ],
  "positions_suivies": [],
  "regles": "Vendre NZDJPY = kiwi vendu (1er pari) + yen acheté (2e pari avec GBPJPY, 0,25 %). Interdit si CADJPY/AUDJPY/EURJPY... ajoutent un 3e yen.",
  "evenements": [
   {
-   "quand_serveur": "2026-12-18 21:30",
-   "texte": "Ven. 18/12 20h30 Paris : retrait des ordres non déclenchés ; position ouverte = garder ou fermer pour le week-end."
+   "quand_serveur": "2026-12-22 02:30",
+   "texte": "Mar. 22/12 01h30 Paris (02h30 serveur) : compte rendu de la RBA. Moyen pour l'AUD."
+  },
+  {
+   "quand_serveur": "2026-12-22 09:00",
+   "texte": "Mar. 22/12 08h00 Paris (09h00 serveur) : PIB T3 final britannique. Moyen pour la livre."
+  },
+  {
+   "quand_serveur": "2026-12-22 17:00",
+   "texte": "Mar. 22/12 16h00 Paris (17h00 serveur) : confiance des consommateurs (Conference Board, cité par une seule source). Moyen pour le dollar."
+  },
+  {
+   "quand_serveur": "2026-12-23 15:30",
+   "texte": "Mer. 23/12 14h30 Paris (15h30 serveur) : PCE core, revenus/dépenses, biens durables, PIB T3 final américains + PIB canadien d'octobre. FORT pour le dollar, l'or et le CAD : rien de nouveau avant (règle fin d'année) ; rapport : aucune nouvelle position de 14h00 à 15h30 Paris."
+  },
+  {
+   "quand_serveur": "2026-12-23 20:30",
+   "texte": "Mer. 23/12 19h30 Paris (20h30 serveur) : résumé des délibérations de la BoC. Moyen pour le CAD."
+  },
+  {
+   "quand_serveur": "2026-12-24 03:05",
+   "texte": "Jeu. 24/12 (heure à vérifier ; calendrier du dimanche : 02h05 Paris, 03h05 serveur) : discours d'Ueda (BoJ). Moyen à fort pour le yen."
+  },
+  {
+   "quand_serveur": "2026-12-24 13:00",
+   "texte": "Jeu. 24/12 12h00 Paris (13h00 serveur) : plus aucune nouvelle position (rapport) ; Londres ferme à 13h30 Paris, New York à 19h00 ; Allemagne et Suisse fermées. Retirer tout ordre non déclenché avant la fermeture ; décider des positions avant Noël."
+  },
+  {
+   "quand_serveur": "2026-12-25 01:30",
+   "texte": "Ven. 25/12 : Noël, marchés fermés (00h30 Paris : CPI de Tokyo). Écarts de prix (spreads) très larges autour de minuit serveur."
   }
  ],
  "journal": [
@@ -99,6 +128,12 @@
    "version": 7,
    "decision": "A DÉCLENCHÉ : vente 0,33 @86,598 ven. 18/12 14h44 Paris (vérifié mt5.positions_get) ; valable jusqu'au 24/12",
    "resume": "préparation du dimanche 20/12 : position suivie, rien à faire ; SL en place ; Noël : décision jeudi 24/12"
+  },
+  {
+   "date": "2026-12-21",
+   "version": 8,
+   "decision": "position gardée ; +0,03 R ; rapport du 21/12 : « à éviter » (risk-on contre les ventes de croisés yen) — trade « MT5 contre le rapport »",
+   "resume": "MT5 : H4 BOS baissier 16/12 (correction 77 %), D1 BOS baissier 16/12 = MT5 PRIORITAIRE (vente) toujours valable. Prix 86,55."
   }
  ]
 }
