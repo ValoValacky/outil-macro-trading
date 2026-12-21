@@ -2256,3 +2256,8 @@
 2026-12-21 10:10:05,660 [INFO] CHANGEMENT EURNZD A -> RIEN : plan « en_veille » (décision humaine)
 2026-12-21 10:10:05,661 [INFO] CHANGEMENT GBPCAD A -> RIEN : plan « en_veille » (décision humaine)
 2026-12-21 10:10:05,661 [INFO] passage terminé : 19 décisions, 3 changement(s)
+2026-12-21 10:33:57,835 [INFO] passage terminé : 19 décisions, 0 changement(s)
+2026-12-21 10:47:04,640 [INFO] passage terminé : 19 décisions, 0 changement(s)
+2026-12-21 11:02:06,495 [INFO] passage terminé : 19 décisions, 0 changement(s)
+2026-12-21 11:17:04,189 [INFO] CHANGEMENT NZDJPY POSITION -> RIEN : VENTE 0.33 lot @ 86.598 SL 87.8 TP 85.4, résultat -9.39 USD (Magic Panel)
+2026-12-21 11:17:04,189 [INFO] passage terminé : 19 décisions, 1 changement(s)

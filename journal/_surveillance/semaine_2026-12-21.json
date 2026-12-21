@@ -91,7 +91,7 @@
     "MM D1": -1,
     "Force 20 j": -1
    },
-   "blocage": "accord non retenu : fenêtre du rapport lun.-mar. incompatible avec la règle fin d'année (rien avant le PCE)"
+   "blocage": "retenu : à poser mer. 23/12 après le PCE (fenêtre dollar rouverte par l'utilisatrice)"
   },
   {
    "paire": "XAUUSD",
@@ -109,7 +109,7 @@
     "MM D1": -1,
     "Force 20 j": 0
    },
-   "blocage": "vente d'or = achat de dollar, refusé par le rapport dès mercredi ; en veille"
+   "blocage": "règle 2 : remplaçant de NZDUSD (2 dollars maximum)"
   },
   {
    "paire": "USDJPY",
@@ -199,7 +199,7 @@
     "MM D1": 1,
     "Force 20 j": 1
    },
-   "blocage": "règle 1 avec CADCHF A ; pas de nouvel achat de dollar dès mercredi"
+   "blocage": "règle 1 (CADCHF) + règle 2"
   },
   {
    "paire": "AUDUSD",
@@ -217,7 +217,7 @@
     "MM D1": -1,
     "Force 20 j": -1
    },
-   "blocage": "pas de fenêtre dollar cette semaine"
+   "blocage": "règle 2 : remplaçant de NZDUSD (2 dollars maximum)"
   },
   {
    "paire": "NZDUSD",
@@ -235,7 +235,7 @@
     "MM D1": -1,
     "Force 20 j": -1
    },
-   "blocage": "pas de fenêtre dollar cette semaine"
+   "blocage": "retenu (MT5 contre le rapport) : à poser mer. 23/12 après le PCE"
   },
   {
    "paire": "USDCHF",
@@ -253,7 +253,7 @@
     "MM D1": 1,
     "Force 20 j": 1
    },
-   "blocage": "pas de fenêtre dollar ; règle 2 (franc)"
+   "blocage": "règle 2 (dollar et franc)"
   },
   {
    "paire": "AUDNZD",

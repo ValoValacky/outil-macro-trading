@@ -1,8 +1,8 @@
 {
- "created": "2026-12-21 11:00",
+ "created": "2026-12-21 12:00",
  "created_server_date": "2026-12-21",
  "valid_until": "2026-12-24",
- "version": 4,
+ "version": 5,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "USDCHF",
@@ -30,7 +30,7 @@
    "lot": 0.24,
    "risque_pct": 0.24,
    "lot_texte": "BUY LIMIT 0,24 lot = 0,24 % (≈ 243 $, bouton 0,25 % de Magic Panel) ; entrée à 0,39 ATR du cours (0,86934) ; SL 0,8578 = 87 pip = 1,20 ATR ; TP1 0,8735 = +70 pip = +0,80 R ; TP2 0,8780 = +115 pip = +1,32 R ; déclenchement avant jeudi soir 293 fois sur 412 semaines depuis 2019, soit 71 % (35 % dès lundi)",
-   "condition_texte": "EN VEILLE (21/12) : rapport « à éviter » (hausse dans 32 % des décembres) ; MT5 PRIORITAIRE (achat) mais pas de fenêtre pour un trade en dollar cette semaine : le rapport ne veut plus de nouvel achat de dollar à partir de mercredi, et la règle fin d'année interdit toute pose avant le PCE de mercredi 14h30 ; règle 2 : le franc serait vendu une 3e fois avec EURCHF et CADCHF A. NE PAS acheter au marché.",
+   "condition_texte": "EN VEILLE : MT5 PRIORITAIRE (achat) ; fenêtre dollar rouverte après le PCE, mais règle 2 : dollar acheté 2 fois (GBPUSD + NZDUSD) et franc vendu 2 fois (EURCHF + CADCHF). NE PAS acheter au marché.",
    "invalidation_texte": "clôture H4 sous 0,85946 (PWL) avant déclenchement ; creux structurel 0,85521",
    "invalidation": {
     "type": "h4_close_below",
@@ -104,6 +104,12 @@
    "version": 4,
    "decision": "reste EN VEILLE (MT5 contre le rapport ; règle 2 avec CADCHF)",
    "resume": "MT5 : H4 et D1 BOS haussiers du 14/12 = MT5 PRIORITAIRE (achat). pas de fenêtre pour un trade en dollar cette semaine : le rapport ne veut plus de nouvel achat de dollar à partir de mercredi, et la règle fin d'année interdit toute pose avant le PCE de mercredi 14h30 ; et 3e franc vendu si CADCHF se pose (règle 2)."
+  },
+  {
+   "date": "2026-12-21",
+   "version": 5,
+   "decision": "en veille : règle 2 (dollar et franc)",
+   "resume": "Fenêtre dollar rouverte après le PCE (décision de l'utilisatrice du 21/12)."
   }
  ]
 }

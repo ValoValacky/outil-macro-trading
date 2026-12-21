@@ -4,3 +4,4 @@
 {"serveur": "2026-12-21 11:10", "paire": "EURGBP", "plan": "A", "statut_plan": "en_veille", "type": "SELL LIMIT", "entree": 0.8375, "sl": 0.8418, "tp": 0.8345, "action": "RIEN", "raison": "plan « en_veille » (décision humaine)"}
 {"serveur": "2026-12-21 11:10", "paire": "EURNZD", "plan": "A", "statut_plan": "en_veille", "type": "SELL LIMIT", "entree": 1.998, "sl": 2.0151, "tp": 1.98, "action": "RIEN", "raison": "plan « en_veille » (décision humaine)"}
 {"serveur": "2026-12-21 11:10", "paire": "GBPCAD", "plan": "A", "statut_plan": "en_veille", "type": "SELL LIMIT", "entree": 1.8445, "sl": 1.855, "tp": 1.838, "action": "RIEN", "raison": "plan « en_veille » (décision humaine)"}
+{"serveur": "2026-12-21 12:16", "paire": "NZDJPY", "plan": "POSITION", "action": "RIEN", "ticket": 607270052, "raison": "VENTE 0.33 lot @ 86.598 SL 87.8 TP 85.4, résultat -9.39 USD (Magic Panel)"}

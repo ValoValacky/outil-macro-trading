@@ -1,8 +1,8 @@
 {
- "created": "2026-12-21 11:00",
+ "created": "2026-12-21 12:00",
  "created_server_date": "2026-12-21",
  "valid_until": "2026-12-24",
- "version": 40,
+ "version": 41,
  "pip": 1.0,
  "timeframe": "D1",
  "pair": "XAUUSD",
@@ -30,7 +30,7 @@
    "lot": 0.01,
    "risque_pct": 0.14,
    "lot_texte": "SELL LIMIT 0,01 lot = 0,14 % (≈ 142 $, bouton 0,25 % de Magic Panel) ; entrée à 0,40 ATR du cours (3 657,05) ; SL 3 840 = 142 $ = 1,39 ATR ; TP1 3 620 = +78 $ = +0,55 R ; TP2 3 560 = +138 $ = +0,97 R ; déclenchement avant jeudi soir 299 fois sur 411 semaines depuis 2019, soit 73 % (32 % dès lundi)",
-   "condition_texte": "EN VEILLE (21/12) : rapport NEUTRE (range 3 615-3 712 $, achat seulement après une mèche sous 3 615 $ et un retournement H4) ; MT5 PRIORITAIRE (vente, H4 et D1 baissiers). Vendre l'or = acheter le dollar : le rapport n'en veut plus à partir de mercredi, et rien n'est posé avant le PCE (règle fin d'année). À revoir mercredi après le PCE seulement si l'utilisatrice le demande. NE PAS vendre au marché.",
+   "condition_texte": "EN VEILLE (remplaçant) : MT5 PRIORITAIRE (vente) ; fenêtre dollar rouverte après le PCE, mais règle 2 (dollar acheté 2 fois avec GBPUSD + NZDUSD) ; gain possible faible (TP1 +0,55 R) et le rapport est neutre/acheteur sur 3 615. NE PAS vendre au marché.",
    "invalidation_texte": "clôture H4 au-dessus de 3 747,47 (dernier sommet H4 = PWH) avant déclenchement",
    "invalidation": {
     "type": "h4_close_above",
@@ -305,6 +305,12 @@
    "version": 40,
    "decision": "MODIFIÉ → « MT5 contre le rapport » (rapport : or NEUTRE, achat seulement sur balayage de 3 615 $) ; reste EN VEILLE",
    "resume": "MT5 : H4 BOS baissier 16/12 (correction 79 %), D1 BOS baissier 16/11 = MT5 PRIORITAIRE (vente). Une vente d'or = un achat de dollar : le rapport n'en veut plus à partir de mercredi. Divergence laissée à l'utilisatrice."
+  },
+  {
+   "date": "2026-12-21",
+   "version": 41,
+   "decision": "en veille : remplaçant (règle 2) ; rapport neutre",
+   "resume": "Fenêtre dollar rouverte après le PCE (décision de l'utilisatrice du 21/12)."
   }
  ]
 }
