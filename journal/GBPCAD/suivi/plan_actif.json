@@ -4,46 +4,48 @@
  "timeframe": "D1",
  "bias": "Rapport du 21/12 (« Rapport fondamental Forex - semaine du 21 decembre 2026.pdf », lu en entier) : actions RISK-ON (S&P 500 7 301, VIX < 17,5) mais dollar fort (DXY 8e hausse). Classement : USD 8 > EUR 5 > JPY 5 > CAD 4 > AUD 3 > NZD 3 > CHF 2 > GBP 2. Top : achat EURGBP, achat EURCHF, achat EURNZD, vente GBPCAD, vente GBPUSD (lun.-mar. seulement, sortie mar. 22/12 au soir), achat CADCHF (demi-taille) ; or neutre (achat sur balayage de 3 615 $). À éviter : USDJPY, AUDJPY, CADJPY, NZDJPY, EURUSD, USDCAD, AUDUSD, NZDUSD, USDCHF, AUDNZD, AUDCAD, GBPCHF, EURJPY. Pas de nouvel achat de dollar à partir de mercredi ; pas de nouvelle position après jeu. 24/12 12h00 Paris. Règle fin d'année (20/12) : 0,25 % maximum, rien de posé avant le PCE/PIB US du mer. 23/12 14h30 Paris.",
  "levels": {
-  "dernier_cours": 1.84145,
-  "atr_d1": 0.00862,
+  "dernier_cours": 1.83462,
+  "atr_d1": 0.00848,
   "dernier_creux_H4": 1.83887,
   "dernier_sommet_H4": 1.84917,
   "pwl": 1.83768,
-  "milieu_sem_prec": 1.84847
+  "milieu_sem_prec": 1.84847,
+  "bas_semaine": 1.83124,
+  "creux_mai": 1.83019,
+  "creux_mars": 1.82315
  },
  "plans": [
   {
    "id": "A",
-   "nom": "Vente — n°4 du rapport, mais H4 haussier et D1 baissier : aucun trade tant que le H4 ne recasse pas sous 1,83887",
+   "nom": "Vente du retour à 1,8375, sous le plus bas cassé de la semaine passée (1,83768) — vente n°4 du rapport, MT5 d'accord depuis le 21/12 16h serveur",
    "side": "sell",
    "type": "limit",
-   "entry": 1.8445,
-   "sl": 1.855,
+   "entry": 1.8375,
+   "sl": 1.85,
    "tp": [
-    1.838,
-    1.834
+    1.8305,
+    1.824
    ],
-   "lot": 0.0,
-   "risque_pct": 0.0,
-   "lot_texte": "AUCUN ORDRE pour l'instant. Repère si le H4 recasse sous 1,83887 : SELL LIMIT ≈ 1,8445 / SL 1,8550 (1,22 ATR, au-dessus du sommet H4 1,84917) / TP 1,8380-1,8340 ; 0,25 % (lot à calculer ce jour-là).",
-   "condition_texte": "AUCUN ORDRE (21/12) : rapport VENTE n°4 (BoE prudente contre pétrole en hausse) ; MT5 : H4 CHoCH haussier 18/12 (au-dessus de 1,84814), D1 BOS baissier 18/12 → H4 et D1 pas d'accord = CONTRAIRE, aucun trade. Se rouvre seulement après une clôture H4 sous 1,83887 (dernier creux H4) et après le PCE du mer. 23/12 (règle fin d'année). Règles devises : vendre la livre = 2e livre vendue (avec GBPJPY), acheter le CAD = 2e CAD acheté si CADCHF A est posé → 0,25 %. NE PAS vendre au marché.",
-   "invalidation_texte": "clôture H4 au-dessus de 1,85000 (rapport : 1,8500)",
+   "lot": 0.28,
+   "risque_pct": 0.24,
+   "lot_texte": "PROPOSITION : SELL LIMIT 0,28 lot = 0,24 % (≈ 244 $, bouton 0,25 % de Magic Panel) ; entrée à 0,34 ATR du cours (1,8346) ; SL 1,8500 = 125 pip = 1,47 ATR (au-dessus du sommet H4 1,84917 + 0,1 ATR) ; TP1 1,8305 = +70 pip = +0,56 R (juste avant le creux de mai 1,8302) ; TP2 1,8240 = +135 pip = +1,08 R (avant les creux de mars 1,8232)",
+   "condition_texte": "EN VEILLE, PROPOSÉ (22/12) : la condition est remplie (clôture H4 1,83721 sous 1,83887 le 21/12 16h serveur, volume 1,28 fois la moyenne 20) → H4 et D1 baissiers = ACCORD avec le rapport (vente n°4). Mais règle 2 : la livre serait vendue 3 fois avec GBPJPY (ouvert) et GBPUSD (prévu) → possible SEULEMENT à la place de GBPUSD, décision de l'utilisatrice. Rien avant le PCE et le PIB canadien du mer. 23/12 14h30 Paris ; niveaux à revérifier mercredi 15h30. NE PAS vendre au marché.",
+   "invalidation_texte": "clôture H4 au-dessus de 1,84917 (dernier sommet H4) avant déclenchement ; rapport : 1,8500",
    "invalidation": {
     "type": "h4_close_above",
-    "level": 1.85
+    "level": 1.84917
    },
    "statut": "en_veille",
    "condition": {
-    "type": "h4_close_below",
-    "level": 1.83887
+    "type": "none"
    },
-   "source": "rapport (CONTRAIRE sur MT5)",
+   "source": "rapport + MT5 (ACCORD)",
    "contre_argument": "Chute du pétrole (Brent sous 85 $) ou PIB canadien d'octobre très faible mercredi : le CAD perd son soutien (rapport)."
   }
  ],
  "positions_suivies": [],
  "regles": "Vendre GBPCAD = GBP vendu (2e avec GBPJPY) + CAD acheté (2e avec CADCHF A) → 0,25 %.",
- "version": 10,
+ "version": 11,
  "journal": [
   {
    "date": "2026-11-04",
@@ -104,10 +106,16 @@
    "version": 10,
    "decision": "paire reprise (rapport du 21/12, vente n°4) : AUCUN TRADE (H4 haussier, D1 baissier : CONTRAIRE)",
    "resume": "Prix 1,8415 (rapport ≈ 1,8387). H4 CHoCH haussier 18/12, D1 BOS baissier 18/12 → pas d'accord. À rouvrir après une clôture H4 sous 1,83887."
+  },
+  {
+   "date": "2026-12-22",
+   "version": 11,
+   "decision": "MT5 rejoint le rapport : plan PROPOSÉ (en veille) à la place de GBPUSD, au choix de l'utilisatrice",
+   "resume": "H4 CHoCH baissier 21/12 16h serveur, D1 BOS baissier 18/12 ; SELL LIMIT 1,8375 / SL 1,8500 / TP 1,8305-1,8240, 0,28 lot = 0,24 % ; règle 2 : pas avec GBPUSD"
   }
  ],
- "created": "2026-12-21 11:00",
- "created_server_date": "2026-12-21",
+ "created": "2026-12-22 10:50",
+ "created_server_date": "2026-12-22",
  "valid_until": "2026-12-24",
  "evenements": [
   {
