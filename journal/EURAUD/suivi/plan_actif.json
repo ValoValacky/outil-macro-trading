@@ -27,34 +27,24 @@
    "lot": 0.2,
    "risque_pct": 0.24,
    "lot_texte": "RÉEL (nouveau compte 1515615157) : BUY LIMIT 0,20 lot @1,6640, SL 1,6450, TP 1,6965 (ticket 606527415, Magic Panel, posé jeu. 17/12 11h31 Paris) = 0,24 % (≈ 244 $).",
-   "condition_texte": "POSITION (depuis jeu. 17/12 14h08 Paris) : achat 0,20 lot @1,66399, SL 1,6450, TP 1,6965 ; 1 R ≈ 245 $. Lun. 21/12 10h : prix 1,6488 = −0,81 R (−199 $), le SL est à 38 pip (0,33 ATR). Rapport du 21/12 : EURAUD non cité (EUR 2e, AUD 5e remonté de 3 places, remontée NON confirmée par MT5). H4 haussier (dernier creux 1,64640, 24 pip sous le prix), D1 haussier (BOS 15/12). Rapport : réduire les positions ouvertes avant le week-end de Noël → décision jeudi 24/12 avant 12h00 Paris.",
+   "condition_texte": "TERMINÉ : SL 1,6450 touché mar. 22/12 à 12h30 Paris (13h30 serveur), sortie 1,64499 : −248,77 $ de prix, −5,71 $ de frais de nuit, −0,50 $ de commission = −254,98 $ = −0,25 % ≈ −1,04 R. NE PAS racheter au marché.",
    "invalidation_texte": "à SIGNALER (jamais fermer seul) si clôture H4 sous 1,64640 (dernier creux H4) ; le SL 1,6450 est juste dessous",
    "invalidation": {
     "type": "h4_close_below",
     "level": 1.6464
    },
-   "statut": "déclenché",
+   "statut": "terminé",
    "condition": {
     "type": "none"
    },
    "contre_argument": "Rebond du risk-on (corrélation 60 j avec l'US500 : −0,60) : l'AUD remonte quand la bourse monte ; une clôture H4 sous 1,64640 retournerait la structure."
   }
  ],
- "positions_suivies": [
-  {
-   "ticket": 606527415,
-   "side": "buy",
-   "lot": 0.2,
-   "entry": 1.66399,
-   "sl": 1.645,
-   "tp": 1.6965,
-   "ouverte": "2026-12-17 15:08 serveur"
-  }
- ],
+ "positions_suivies": [],
  "regles": "Acheter EURAUD = EUR acheté + AUD vendu. 16/12 : 2e EUR acheté (avec EURCHF) et 2e AUD vendu (avec AUDJPY) = 0,25 % seulement (règle 2) ; le rapport limite aussi le risque cumulé des ventes d'AUD à 2 fois le risque unitaire.",
- "version": 8,
- "created": "2026-12-21 11:00",
- "created_server_date": "2026-12-21",
+ "version": 9,
+ "created": "2026-12-22 15:45",
+ "created_server_date": "2026-12-22",
  "valid_until": "2026-12-24",
  "evenements": [
   {
@@ -123,6 +113,12 @@
    "version": 8,
    "decision": "position gardée ; SL proche (38 pip = 0,33 ATR) ; rapport du 21/12 ne cite pas EURAUD (EUR 2e, AUD 5e : sens cohérent)",
    "resume": "Lun. 21/12 10h : prix 1,6488, −0,81 R (−199 $) ; H4 haussier (dernier creux 1,64640, 24 pip sous le prix), D1 haussier ; SL 1,6450 juste derrière. Rien à faire (jamais fermer seul)."
+  },
+  {
+   "date": "2026-12-22",
+   "version": 9,
+   "decision": "A TERMINÉ : SL 1,6450 touché à 12h30 Paris (13h30 serveur)",
+   "resume": "−254,98 $ = −0,25 % ≈ −1,04 R ; vérifié mt5.history_deals_get"
   }
  ]
 }
