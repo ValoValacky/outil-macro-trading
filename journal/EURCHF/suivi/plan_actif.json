@@ -46,6 +46,10 @@
  "positions_suivies": [],
  "evenements": [
   {
+   "quand_serveur": "2026-12-23 11:00",
+   "texte": "POINT DEMANDÉ PAR L'UTILISATRICE (22/12 au soir), à traiter EN PREMIER au suivi du mer. 23/12 à 10h00 Paris : juger EURCHF sur la clôture D1 du mar. 22/12 (23h00 Paris). Au-dessus de 0,9253 : le scénario tient encore ; en dessous : nettement affaibli, lui présenter le choix garder ou couper avant Noël (c'est elle qui décide). SL 0,9220 inchangé ; rien dans l'heure après le PCE de 14h30 Paris, sauf SL touché. Ajouter aussi la sortie EURAUD (−0,25 %, ≈ −1,04 R) à la page Raficomi."
+  },
+  {
    "quand_serveur": "2026-12-22 02:30",
    "texte": "Mar. 22/12 01h30 Paris (02h30 serveur) : compte rendu de la RBA. Moyen pour l'AUD."
   },
@@ -141,6 +145,12 @@
    "version": 12,
    "decision": "position gardée ; STRUCTURE H4 RETOURNÉE (CHoCH baissier 21/12 00h serveur, clôture 0,92675 sous 0,92705) — signalé, décision de l'utilisatrice",
    "resume": "Rapport du 21/12 : achat n°2 (BCE 2,75 % contre BNS 0 %). MT5 : H4 CHoCH baissier 21/12 00h serveur, D1 encore haussier = CONTRAIRE. Prix 0,9278 (revenu au-dessus de 0,92705), −0,12 R. SL 0,9220 en place."
+  },
+  {
+   "date": "2026-12-22",
+   "version": 12,
+   "decision": "rappel : point EURCHF demandé pour mer. 23/12 matin, après la clôture D1 du 22/12",
+   "resume": "seuil 0,9253 ; niveaux du plan inchangés"
   }
  ]
 }
