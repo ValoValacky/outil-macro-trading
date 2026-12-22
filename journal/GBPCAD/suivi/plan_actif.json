@@ -29,7 +29,7 @@
    "lot": 0.28,
    "risque_pct": 0.24,
    "lot_texte": "PROPOSITION : SELL LIMIT 0,28 lot = 0,24 % (≈ 244 $, bouton 0,25 % de Magic Panel) ; entrée à 0,34 ATR du cours (1,8346) ; SL 1,8500 = 125 pip = 1,47 ATR (au-dessus du sommet H4 1,84917 + 0,1 ATR) ; TP1 1,8305 = +70 pip = +0,56 R (juste avant le creux de mai 1,8302) ; TP2 1,8240 = +135 pip = +1,08 R (avant les creux de mars 1,8232)",
-   "condition_texte": "EN VEILLE, PROPOSÉ (22/12) : la condition est remplie (clôture H4 1,83721 sous 1,83887 le 21/12 16h serveur, volume 1,28 fois la moyenne 20) → H4 et D1 baissiers = ACCORD avec le rapport (vente n°4). Mais règle 2 : la livre serait vendue 3 fois avec GBPJPY (ouvert) et GBPUSD (prévu) → possible SEULEMENT à la place de GBPUSD, décision de l'utilisatrice. Rien avant le PCE et le PIB canadien du mer. 23/12 14h30 Paris ; niveaux à revérifier mercredi 15h30. NE PAS vendre au marché.",
+   "condition_texte": "EN VEILLE, NON RETENU (choix de l'utilisatrice du 22/12 : GBPUSD gardé). ACCORD rapport + MT5, mais règle 2 : la livre est déjà vendue avec GBPJPY et le sera avec GBPUSD. NE PAS vendre au marché.",
    "invalidation_texte": "clôture H4 au-dessus de 1,84917 (dernier sommet H4) avant déclenchement ; rapport : 1,8500",
    "invalidation": {
     "type": "h4_close_above",
@@ -45,7 +45,7 @@
  ],
  "positions_suivies": [],
  "regles": "Vendre GBPCAD = GBP vendu (2e avec GBPJPY) + CAD acheté (2e avec CADCHF A) → 0,25 %.",
- "version": 11,
+ "version": 12,
  "journal": [
   {
    "date": "2026-11-04",
@@ -112,6 +112,12 @@
    "version": 11,
    "decision": "MT5 rejoint le rapport : plan PROPOSÉ (en veille) à la place de GBPUSD, au choix de l'utilisatrice",
    "resume": "H4 CHoCH baissier 21/12 16h serveur, D1 BOS baissier 18/12 ; SELL LIMIT 1,8375 / SL 1,8500 / TP 1,8305-1,8240, 0,28 lot = 0,24 % ; règle 2 : pas avec GBPUSD"
+  },
+  {
+   "date": "2026-12-22",
+   "version": 12,
+   "decision": "NON RETENU (choix de l'utilisatrice du 22/12 : GBPUSD gardé) ; reste en veille, règle 2",
+   "resume": "NON RETENU (choix de l'utilisatrice du 22/12 : GBPUSD gardé) ; reste en veille, règle 2"
   }
  ],
  "created": "2026-12-22 10:50",
