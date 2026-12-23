@@ -141,6 +141,12 @@
    "version": 9,
    "decision": "CONFIRMÉ, à poser (en_attente) : BUY LIMIT 0,6010 / 0,5960 / 0,6038, 0,25 %.",
    "resume": "Prix 0,6025, entrée à 0,40 ATR."
+  },
+  {
+   "date": "2026-12-23",
+   "version": 9,
+   "decision": "POSÉ par l'utilisatrice (ticket 609824378, posé 15h36 Paris)",
+   "resume": "identique au plan (0,43 lot, 0,6010 / 0,5960 / 0,6038)"
   }
  ]
 }

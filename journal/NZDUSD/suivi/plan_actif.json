@@ -116,6 +116,12 @@
    "version": 6,
    "decision": "CONFIRMÉ au choix (en_attente) : SELL LIMIT 0,5385 / 0,5440 / 0,5345, 0,25 %.",
    "resume": "Prix 0,5364, entrée à 0,48 ATR ; le plus fragile des trois."
+  },
+  {
+   "date": "2026-12-23",
+   "version": 6,
+   "decision": "POSÉ par l'utilisatrice (ticket 609830051, posé 15h40 Paris)",
+   "resume": "ÉCART : TP réel 0,53764 au lieu de 0,5345 (gain +0,16 R au lieu de +0,73 R) ; correction demandée, non recopié"
   }
  ]
 }

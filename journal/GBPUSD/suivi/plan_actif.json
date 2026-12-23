@@ -152,6 +152,12 @@
    "version": 12,
    "decision": "MODIFIÉ, à poser (en_attente) : SELL LIMIT 1,2770 / 1,2865 / 1,2720, 0,25 %.",
    "resume": "Prix 1,2744 : ancienne entrée 1,2798 trop loin (0,70 ATR) ; nouvelle entrée à 0,34 ATR."
+  },
+  {
+   "date": "2026-12-23",
+   "version": 12,
+   "decision": "POSÉ par l'utilisatrice (ticket 609826673, posé 15h38 Paris)",
+   "resume": "identique au plan (0,26 lot, 1,2770 / 1,2865 / 1,2720)"
   }
  ]
 }
