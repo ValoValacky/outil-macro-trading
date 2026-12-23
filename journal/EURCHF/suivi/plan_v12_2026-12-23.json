@@ -1,0 +1,156 @@
+{
+ "created": "2026-12-21 11:00",
+ "created_server_date": "2026-12-21",
+ "valid_until": "2026-12-24",
+ "version": 12,
+ "pip": 0.0001,
+ "timeframe": "D1",
+ "pair": "EURCHF",
+ "bias": "Rapport du 21/12 (« Rapport fondamental Forex - semaine du 21 decembre 2026.pdf », lu en entier) : actions RISK-ON (S&P 500 7 301, VIX < 17,5) mais dollar fort (DXY 8e hausse). Classement : USD 8 > EUR 5 > JPY 5 > CAD 4 > AUD 3 > NZD 3 > CHF 2 > GBP 2. Top : achat EURGBP, achat EURCHF, achat EURNZD, vente GBPCAD, vente GBPUSD (lun.-mar. seulement, sortie mar. 22/12 au soir), achat CADCHF (demi-taille) ; or neutre (achat sur balayage de 3 615 $). À éviter : USDJPY, AUDJPY, CADJPY, NZDJPY, EURUSD, USDCAD, AUDUSD, NZDUSD, USDCHF, AUDNZD, AUDCAD, GBPCHF, EURJPY. Pas de nouvel achat de dollar à partir de mercredi ; pas de nouvelle position après jeu. 24/12 12h00 Paris. Règle fin d'année (20/12) : 0,25 % maximum, rien de posé avant le PCE/PIB US du mer. 23/12 14h30 Paris.",
+ "levels": {
+  "pwh": 0.93412,
+  "milieu_sem": 0.92708,
+  "pwl": 0.92004,
+  "dernier_creux_H4": 0.92643,
+  "qml_h1": 0.92861,
+  "atr_d1": 0.00541
+ },
+ "plans": [
+  {
+   "id": "A",
+   "nom": "Achat du repli à 0,9288, au-dessus du QML H1 et du dernier creux H4",
+   "side": "buy",
+   "type": "limit",
+   "entry": 0.9288,
+   "sl": 0.922,
+   "tp": [
+    0.9335,
+    0.9365
+   ],
+   "lot": 0.31,
+   "risque_pct": 0.24,
+   "lot_texte": "RÉEL (nouveau compte 1515615157) : BUY LIMIT 0,31 lot @0,9288, SL 0,9220, TP 0,9335 (ticket 606546918, Magic Panel, posé jeu. 17/12 12h09 Paris) = 0,24 % (≈ 242 $) ; lot recopié 0,31 (le plan disait 0,32).",
+   "condition_texte": "POSITION (depuis ven. 18/12 08h31 Paris) : achat 0,31 lot @0,92877, SL 0,9220, TP 0,9335 ; 1 R ≈ 242 $. Lun. 21/12 10h : prix 0,9278 = −0,12 R (−30 $). Rapport du 21/12 : achat n°2 (fondamentaux en accord). MAIS le H4 a cassé vers le bas à l'ouverture (CHoCH baissier 21/12 00h serveur, clôture 0,92675 sous le dernier creux 0,92705) ; D1 encore haussier (CHoCH 08/12) → structure CONTRAIRE : signalé, ne jamais fermer seul ; le SL 0,9220 fait le travail. Décision avant Noël jeudi 24/12 avant 12h00 Paris (Bourse suisse fermée jeudi).",
+   "invalidation_texte": "à SIGNALER (jamais fermer seul) si clôture H4 sous 0,92705 (dernier creux H4, au niveau du prix dimanche) ; le SL 0,9220 fait le travail",
+   "invalidation": {
+    "type": "h4_close_below",
+    "level": 0.92705
+   },
+   "statut": "déclenché",
+   "condition": {
+    "type": "none"
+   },
+   "contre_argument": "Fin du rallye des actions (S&P 500 sous 7 130, VIX > 22) : le franc redevient refuge (rapport : « couper les achats contre le CHF »)."
+  }
+ ],
+ "positions_suivies": [],
+ "evenements": [
+  {
+   "quand_serveur": "2026-12-23 11:00",
+   "texte": "POINT DEMANDÉ PAR L'UTILISATRICE (22/12 au soir), à traiter EN PREMIER au suivi du mer. 23/12 à 10h00 Paris : juger EURCHF sur la clôture D1 du mar. 22/12 (23h00 Paris). Au-dessus de 0,9253 : le scénario tient encore ; en dessous : nettement affaibli, lui présenter le choix garder ou couper avant Noël (c'est elle qui décide). SL 0,9220 inchangé ; rien dans l'heure après le PCE de 14h30 Paris, sauf SL touché. Ajouter aussi la sortie EURAUD (−0,25 %, ≈ −1,04 R) à la page Raficomi."
+  },
+  {
+   "quand_serveur": "2026-12-22 02:30",
+   "texte": "Mar. 22/12 01h30 Paris (02h30 serveur) : compte rendu de la RBA. Moyen pour l'AUD."
+  },
+  {
+   "quand_serveur": "2026-12-22 09:00",
+   "texte": "Mar. 22/12 08h00 Paris (09h00 serveur) : PIB T3 final britannique. Moyen pour la livre."
+  },
+  {
+   "quand_serveur": "2026-12-22 17:00",
+   "texte": "Mar. 22/12 16h00 Paris (17h00 serveur) : confiance des consommateurs (Conference Board, cité par une seule source). Moyen pour le dollar."
+  },
+  {
+   "quand_serveur": "2026-12-23 15:30",
+   "texte": "Mer. 23/12 14h30 Paris (15h30 serveur) : PCE core, revenus/dépenses, biens durables, PIB T3 final américains + PIB canadien d'octobre. FORT pour le dollar, l'or et le CAD : rien de nouveau avant (règle fin d'année) ; rapport : aucune nouvelle position de 14h00 à 15h30 Paris."
+  },
+  {
+   "quand_serveur": "2026-12-23 20:30",
+   "texte": "Mer. 23/12 19h30 Paris (20h30 serveur) : résumé des délibérations de la BoC. Moyen pour le CAD."
+  },
+  {
+   "quand_serveur": "2026-12-24 03:05",
+   "texte": "Jeu. 24/12 (heure à vérifier ; calendrier du dimanche : 02h05 Paris, 03h05 serveur) : discours d'Ueda (BoJ). Moyen à fort pour le yen."
+  },
+  {
+   "quand_serveur": "2026-12-24 13:00",
+   "texte": "Jeu. 24/12 12h00 Paris (13h00 serveur) : plus aucune nouvelle position (rapport) ; Londres ferme à 13h30 Paris, New York à 19h00 ; Allemagne et Suisse fermées. Retirer tout ordre non déclenché avant la fermeture ; décider des positions avant Noël."
+  },
+  {
+   "quand_serveur": "2026-12-25 01:30",
+   "texte": "Ven. 25/12 : Noël, marchés fermés (00h30 Paris : CPI de Tokyo). Écarts de prix (spreads) très larges autour de minuit serveur."
+  }
+ ],
+ "regles": "Acheter EURCHF = EUR acheté (1er pari) + CHF vendu (1er pari ; 2e avec CADCHF A ou USDCHF A). Interdit avec une vente EURUSD (règle 1).",
+ "journal": [
+  {
+   "date": "2026-12-09",
+   "version": 1,
+   "decision": "nouvelle analyse D1 du mercredi 09/12 (demandée par l'utilisatrice après « MT5 rejoint le rapport » dans la surveillance) : plan A en veille, décision à l'utilisatrice",
+   "resume": "BUY LIMIT 0,9272 / SL 0,9167 / TP 0,9330-0,9365, 0,5 % ; accord rapport + MT5 4 sur 5, saison contraire ; avis de l'assistant : plutôt rester en veille"
+  },
+  {
+   "date": "2026-12-09",
+   "version": 2,
+   "decision": "A posé par l'utilisatrice (BUY LIMIT 0,40 @0,9272, SL 0,9167, TP 0,9330, ticket 601150603) : en_attente",
+   "resume": "lot recopié 0,40 (au lieu de 0,41) ; TP recopié : 0,9330 (TP1 choisi) ; 1re idée Magic Panel du jour"
+  },
+  {
+   "date": "2026-12-10",
+   "version": 3,
+   "decision": "A DÉCLENCHÉ : achat 0,40 @0,9272 jeu. 10/12 07:30 serveur (ticket 601150603)",
+   "resume": "statut passé en déclenché ; BNS à 0 % ; TP 0,9330 à 23 pip"
+  },
+  {
+   "date": "2026-12-10",
+   "version": 4,
+   "decision": "A TERMINÉ : TP 0,9330 touché à 12:22 serveur (11h22 Paris), sortie 0,93298",
+   "resume": "+267,48 $ = +0,27 % = +0,54 R (1 R = 491 $) ; plus haut du jour 0,93412 après la sortie ; le CHF n'est plus vendu sur le compte"
+  },
+  {
+   "date": "2026-12-13",
+   "version": 5,
+   "decision": "préparation du dimanche 13/12 pour la semaine du 14/12 : plan A en_veille « À CONFIRMER LUNDI »",
+   "resume": "Achat du repli à 0,9280, au-dessus du dernier creux H4 — achat n°4 du rapport du 07/12 ; limit buy entrée 0.928, SL 0.921, TP [0.9335, 0.9365], lot 0.31 (0.25 %)"
+  },
+  {
+   "date": "2026-12-14",
+   "version": 6,
+   "decision": "A MODIFIÉ + CONFIRMÉ (en_attente), 3e idée au choix : rapport du 14/12 neutre sur la paire, classement EUR > CHF, MT5 haussier",
+   "resume": "BUY LIMIT 0,9288 / SL 0,9220 / TP 0,9335-0,9365, 0,31 lot = 0,25 %"
+  },
+  {
+   "date": "2026-12-14",
+   "version": 7,
+   "decision": "A posé par l'utilisatrice (BUY LIMIT 0,31 lot @0,9288, SL 0,9220, TP 0,9335, ticket 603919342) : en_attente",
+   "resume": "niveaux et lot identiques au plan ; TP1 seul dans MT5"
+  },
+  "2026-12-17 v8 ancien compte fini, ordre perdu ; A à reposer à l'identique (BUY LIMIT 0,32 @0,9288/0,9220/0,9335, 0,25 %) : 1 des 3 idées recommandées du jour. Ancien compte 1515470133 désactivé cette nuit (fin de l'essai de 14 jours) ; nouveau compte 1515615157 (100 000 $, vide) : les ordres en attente ne se transfèrent pas.",
+  "2026-12-17 v9 A posé par l'utilisatrice, identique au plan (vérifié mt5.orders_get) : BUY LIMIT 0,31 lot @0,9288, SL 0,9220, TP 0,9335 (ticket 606546918, Magic Panel, posé jeu. 17/12 12h09 Paris) = 0,24 % (≈ 242 $) ; lot recopié 0,31 (le plan disait 0,32).",
+  {
+   "date": "2026-12-18",
+   "version": 10,
+   "decision": "A DÉCLENCHÉ : achat 0,31 @0,92877 ven. 18/12 08h31 Paris (09h31 serveur), SL 0,9220, TP 0,9335, ≈ 242 $ = 0,24 % (1 R)",
+   "resume": "vérifié mt5.positions_get ; niveaux identiques à l'ordre"
+  },
+  {
+   "date": "2026-12-20",
+   "version": 11,
+   "decision": "position gardée le week-end ; validité prolongée au 24/12 ; −0,25 R dimanche ; prix sur le dernier creux H4",
+   "resume": "préparation du dimanche 20/12 : position suivie, rien à faire ; SL en place ; Noël : décision jeudi 24/12"
+  },
+  {
+   "date": "2026-12-21",
+   "version": 12,
+   "decision": "position gardée ; STRUCTURE H4 RETOURNÉE (CHoCH baissier 21/12 00h serveur, clôture 0,92675 sous 0,92705) — signalé, décision de l'utilisatrice",
+   "resume": "Rapport du 21/12 : achat n°2 (BCE 2,75 % contre BNS 0 %). MT5 : H4 CHoCH baissier 21/12 00h serveur, D1 encore haussier = CONTRAIRE. Prix 0,9278 (revenu au-dessus de 0,92705), −0,12 R. SL 0,9220 en place."
+  },
+  {
+   "date": "2026-12-22",
+   "version": 12,
+   "decision": "rappel : point EURCHF demandé pour mer. 23/12 matin, après la clôture D1 du 22/12",
+   "resume": "seuil 0,9253 ; niveaux du plan inchangés"
+  }
+ ]
+}

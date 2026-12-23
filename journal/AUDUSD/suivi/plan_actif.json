@@ -1,8 +1,8 @@
 {
- "created": "2026-12-21 12:00",
- "created_server_date": "2026-12-21",
+ "created": "2026-12-23 11:00",
+ "created_server_date": "2026-12-23",
  "valid_until": "2026-12-24",
- "version": 18,
+ "version": 19,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "AUDUSD",
@@ -30,7 +30,7 @@
    "lot": 0.35,
    "risque_pct": 0.25,
    "lot_texte": "SELL LIMIT 0,35 lot = 0,25 % (≈ 245 $, bouton 0,25 % de Magic Panel) ; entrée à 0,42 ATR du cours (0,64613) ; SL 0,6555 = 70 pip = 1,23 ATR ; TP1 0,6425 = +60 pip = +0,86 R ; TP2 0,6390 = +95 pip = +1,36 R ; déclenchement avant jeudi soir 300 fois sur 412 semaines depuis 2019, soit 73 % (29 % dès lundi)",
-   "condition_texte": "EN VEILLE (remplaçant) : MT5 PRIORITAIRE (vente) ; fenêtre dollar rouverte après le PCE par l'utilisatrice, mais règle 2 : le dollar sera déjà acheté 2 fois (GBPUSD + NZDUSD). Remplace NZDUSD seulement si elle le préfère (TP1 +0,86 R au lieu de +1,05 R). NE PAS vendre au marché.",
+   "condition_texte": "23/12 10h10 : ANCIENS NIVEAUX PÉRIMÉS, à recalculer si l'utilisatrice choisit ce plan. Prix 0,6498 au-dessus de l'entrée 0,6485 | EN VEILLE (remplaçant) : MT5 PRIORITAIRE (vente) ; fenêtre dollar rouverte après le PCE par l'utilisatrice, mais règle 2 : le dollar sera déjà acheté 2 fois (GBPUSD + NZDUSD). Remplace NZDUSD seulement si elle le préfère (TP1 +0,86 R au lieu de +1,05 R). NE PAS vendre au marché.",
    "invalidation_texte": "clôture H4 au-dessus de 0,65317 (PWH, haut du lundi 14/12) avant déclenchement ; structure : dernier sommet H4 0,66121",
    "invalidation": {
     "type": "h4_close_above",
@@ -188,6 +188,12 @@
    "version": 18,
    "decision": "en veille : remplaçant de NZDUSD (règle 2 : 2 dollars maximum)",
    "resume": "Fenêtre dollar rouverte après le PCE (décision de l'utilisatrice du 21/12)."
+  },
+  {
+   "date": "2026-12-23",
+   "version": 19,
+   "decision": "en veille ; entrée dépassée, niveaux périmés",
+   "resume": "prix 0,6498 au-dessus de l'entrée 0,6485"
   }
  ]
 }

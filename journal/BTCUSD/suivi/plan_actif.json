@@ -1,8 +1,8 @@
 {
- "created": "2026-12-21 11:00",
- "created_server_date": "2026-12-21",
+ "created": "2026-12-23 11:00",
+ "created_server_date": "2026-12-23",
  "valid_until": "2026-12-24",
- "version": 19,
+ "version": 20,
  "pip": 1.0,
  "timeframe": "D1",
  "pair": "BTCUSD",
@@ -18,7 +18,7 @@
  "plans": [
   {
    "id": "A",
-   "nom": "Aucun ordre : H4 haussier (CHoCH 19/12) contre D1 baissier — vente du retest 45 250 seulement après une clôture H4 sous 43 802",
+   "nom": "Aucun ordre : H4 haussier (BOS 22/12) contre D1 baissier — vente à réétudier seulement après une clôture H4 sous 44 441",
    "side": "sell",
    "type": "limit",
    "entry": 45250.0,
@@ -26,19 +26,19 @@
    "tp": [
     40900.0
    ],
-   "lot": 0.07,
-   "risque_pct": 0.24,
-   "lot_texte": "SELL LIMIT 0,07 lot = 0,24 % (≈ 238 $, bouton 0,25 % de Magic Panel) ; entrée à 0,76 ATR du cours (47 249) ; SL 48 650 = 3 400 $ = 1,29 ATR ; TP1 40 900 = +4 350 $ = +1,28 R ; ordre conditionnel : chances de déclenchement non calculées",
-   "condition_texte": "AUCUN ORDRE (21/12) : H4 haussier (BOS du 19/12, dernier creux 43 802) et D1 baissier (BOS du 05/12) = pas d'accord → aucun trade. Rapport du 21/12 : biais BAISSIER sous 49 100 $ ; baromètre du levier : sous 42 600 $ avec DXY > 106,65 = stress (risk-off renforcé) ; au-dessus de 49 100 $ avec entrées d'ETF = reprise. Vente du retest 45 250 seulement après une clôture H4 sous 43 802. Vendredi 25/12 : marché ouvert sans suivi.",
+   "lot": 0.0,
+   "risque_pct": 0.0,
+   "lot_texte": "AUCUN ORDRE. Les anciens niveaux (45 250 / 48 650 / 40 900) sont périmés et seront recalculés si la condition est remplie.",
+   "condition_texte": "AUCUN ORDRE (23/12) : H4 haussier (BOS du 22/12, dernier creux 44 441) et D1 baissier (BOS du 05/12) = pas d'accord → aucun trade. Clôture D1 du 22/12 : 48 069 $ ; plus haut 49 578 $ cette nuit. Rapport : biais baissier sous 49 100 $ ; reprise au-dessus de 49 100 $ avec entrées d'ETF. NE PAS acheter ni vendre au marché. Vendredi 25/12 : marché ouvert sans suivi.",
    "invalidation_texte": "clôture D1 au-dessus de 51 056 (dernier sommet D1) : le D1 rejoindrait le H4 → plan à revoir dans l'autre sens",
    "invalidation": {
-    "type": "h4_close_above",
+    "type": "d1_close_above",
     "level": 51056.2
    },
    "statut": "en_veille",
    "condition": {
     "type": "h4_close_below",
-    "level": 43802.25
+    "level": 44441.35
    },
    "source": "CONTRAIRE (H4 ≠ D1)",
    "contre_argument": "Retour au-dessus de 49 100 $ avec des entrées d'ETF (rapport) : le D1 rejoindrait le H4 à la hausse."
@@ -189,6 +189,12 @@
    "version": 19,
    "decision": "AUCUN ORDRE (H4 haussier, D1 baissier : pas d'accord ; rapport baissier sous 49 100 $)",
    "resume": "Prix 45 362 $ (MT5), clôture de dimanche 46 356 $. Rapport : biais baissier sous 49 100 $, stress sous 42 600 $, reprise au-dessus de 49 100 $ avec entrées d'ETF ; sorties d'ETF ≈ −915 M$. H4 BOS haussier 19/12 (dernier creux 43 802), D1 BOS baissier 05/12 → aucun trade."
+  },
+  {
+   "date": "2026-12-23",
+   "version": 20,
+   "decision": "AUCUN ORDRE (H4 haussier, D1 baissier) ; condition de vente relevée au dernier creux H4 44 441",
+   "resume": "clôture D1 du 22/12 48 069 $ (+7,11 %) ; plus haut 49 578 $ cette nuit, sans clôture D1 au-dessus de 49 100 $"
   }
  ]
 }

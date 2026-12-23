@@ -1,8 +1,8 @@
 {
- "created": "2026-12-21 11:00",
- "created_server_date": "2026-12-21",
+ "created": "2026-12-23 11:00",
+ "created_server_date": "2026-12-23",
  "valid_until": "2026-12-24",
- "version": 12,
+ "version": 13,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "EURCHF",
@@ -30,7 +30,7 @@
    "lot": 0.31,
    "risque_pct": 0.24,
    "lot_texte": "RÉEL (nouveau compte 1515615157) : BUY LIMIT 0,31 lot @0,9288, SL 0,9220, TP 0,9335 (ticket 606546918, Magic Panel, posé jeu. 17/12 12h09 Paris) = 0,24 % (≈ 242 $) ; lot recopié 0,31 (le plan disait 0,32).",
-   "condition_texte": "POSITION (depuis ven. 18/12 08h31 Paris) : achat 0,31 lot @0,92877, SL 0,9220, TP 0,9335 ; 1 R ≈ 242 $. Lun. 21/12 10h : prix 0,9278 = −0,12 R (−30 $). Rapport du 21/12 : achat n°2 (fondamentaux en accord). MAIS le H4 a cassé vers le bas à l'ouverture (CHoCH baissier 21/12 00h serveur, clôture 0,92675 sous le dernier creux 0,92705) ; D1 encore haussier (CHoCH 08/12) → structure CONTRAIRE : signalé, ne jamais fermer seul ; le SL 0,9220 fait le travail. Décision avant Noël jeudi 24/12 avant 12h00 Paris (Bourse suisse fermée jeudi).",
+   "condition_texte": "POSITION (depuis ven. 18/12 08h31 Paris) : achat 0,31 lot @0,92877, SL 0,9220, TP 0,9335 ; 1 R ≈ 242 $. Mer. 23/12 10h10 : prix 0,9256 = −0,45 R (−110 $). Clôture D1 du 22/12 = 0,92599, au-dessus du seuil 0,9253 : le scénario tient encore. H4 toujours baissier (CHoCH 21/12), D1 haussier (CHoCH 08/12) = CONTRAIRE, signalé, ne jamais fermer seul. Nouveau seuil : clôture D1 du 23/12 sous 0,9253 = nettement affaibli. Décision de l'utilisatrice jeu. 24/12 avant 12h00 Paris (Bourse suisse fermée).",
    "invalidation_texte": "à SIGNALER (jamais fermer seul) si clôture H4 sous 0,92705 (dernier creux H4, au niveau du prix dimanche) ; le SL 0,9220 fait le travail",
    "invalidation": {
     "type": "h4_close_below",
@@ -151,6 +151,12 @@
    "version": 12,
    "decision": "rappel : point EURCHF demandé pour mer. 23/12 matin, après la clôture D1 du 22/12",
    "resume": "seuil 0,9253 ; niveaux du plan inchangés"
+  },
+  {
+   "date": "2026-12-23",
+   "version": 13,
+   "decision": "position gardée : clôture D1 du 22/12 0,92599 au-dessus du seuil 0,9253",
+   "resume": "−0,45 R (−110 $) ; H4 toujours baissier, D1 haussier ; choix garder/couper à faire par l'utilisatrice jeu. 24/12 avant 12h00 Paris"
   }
  ]
 }

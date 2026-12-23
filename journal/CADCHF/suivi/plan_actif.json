@@ -1,8 +1,8 @@
 {
- "created": "2026-12-21 11:00",
- "created_server_date": "2026-12-21",
+ "created": "2026-12-23 11:00",
+ "created_server_date": "2026-12-23",
  "valid_until": "2026-12-24",
- "version": 7,
+ "version": 8,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "CADCHF",
@@ -30,7 +30,7 @@
    "lot": 0.43,
    "risque_pct": 0.25,
    "lot_texte": "BUY LIMIT 0,43 lot = 0,25 % (≈ 248 $, bouton 0,25 % de Magic Panel ; règle fin d'année) ; entrée à 0,27 ATR du cours (0,6021) ; SL 0,5960 = 50 pip = 1,21 ATR (sous le dernier creux H4 0,59676 − 0,1 ATR) ; TP1 0,6038 = +28 pip = +0,56 R (juste sous le PWH 0,60404) ; TP2 0,6052 = +42 pip = +0,84 R",
-   "condition_texte": "CONFIRMÉ, À POSER APRÈS LE PCE/PIB DU MER. 23/12 : ACCORD rapport (achat n°6, « demi-taille ») + MT5 (H4 et D1 haussiers, H4 en correction de 59 %). Fenêtre de pose : mer. 23/12 à partir de 15h30 Paris (16h30 serveur, après le PCE et le PIB canadien) jusqu'à jeu. 24/12 12h00 Paris ; le suivi de mercredi revérifie le prix (si le prix est déjà sous 0,6010, ne pas poser). 2e pari « franc vendu » (avec EURCHF) → 0,25 %. NE PAS acheter au marché.",
+   "condition_texte": "CONFIRMÉ, À POSER APRÈS LE PCE/PIB DU MER. 23/12 14h30 : ACCORD rapport (achat n°6) + MT5 (H4 et D1 haussiers). Revérifié mer. 23/12 10h10 : prix 0,6028, entrée 0,6010 à 0,48 ATR. À poser tel quel si le prix est entre 0,6019 et 0,6028 à 15h30 ; plus haut ou plus bas : recalculer ; sous 0,6010 : ne pas poser. Fenêtre : mer. 23/12 à partir de 15h30 Paris (16h30 serveur) jusqu'à jeu. 24/12 12h00 Paris (13h00 serveur) ; ordre non déclenché retiré jeudi avant la fermeture. 2e franc vendu (avec EURCHF) → 0,25 %. NE PAS acheter au marché.",
    "invalidation_texte": "clôture H4 sous 0,59676 (dernier creux H4) avant déclenchement ; rapport : WTI sous 77 $, retour du risk-off (VIX > 22)",
    "invalidation": {
     "type": "h4_close_below",
@@ -129,6 +129,12 @@
    "version": 7,
    "decision": "CONFIRMÉ (ACCORD rapport achat n°6 + MT5) ; entrée 0,6012 → 0,6010 ; à poser après le PCE du mer. 23/12",
    "resume": "Rapport : achat n°6 (demi-taille) ; H4 BOS haussier 15/12 (correction 59 %), D1 BOS haussier 01/12 → CONCORDANT en correction ; BUY LIMIT 0,6010 / SL 0,5960 / TP 0,6038-0,6052, 0,43 lot = 0,25 %"
+  },
+  {
+   "date": "2026-12-23",
+   "version": 8,
+   "decision": "revérifié mer. 23/12 10h : niveaux inchangés, à poser après le PCE (priorité 1)",
+   "resume": "prix 0,6028, entrée à 0,48 ATR ; SL 1,37 ATR ; H4 et D1 haussiers"
   }
  ]
 }

@@ -1,0 +1,194 @@
+{
+ "created": "2026-12-21 11:00",
+ "created_server_date": "2026-12-21",
+ "valid_until": "2026-12-24",
+ "version": 19,
+ "pip": 1.0,
+ "timeframe": "D1",
+ "pair": "BTCUSD",
+ "bias": "Rapport du 21/12 (« Rapport fondamental Forex - semaine du 21 decembre 2026.pdf », lu en entier) : actions RISK-ON (S&P 500 7 301, VIX < 17,5) mais dollar fort (DXY 8e hausse). Classement : USD 8 > EUR 5 > JPY 5 > CAD 4 > AUD 3 > NZD 3 > CHF 2 > GBP 2. Top : achat EURGBP, achat EURCHF, achat EURNZD, vente GBPCAD, vente GBPUSD (lun.-mar. seulement, sortie mar. 22/12 au soir), achat CADCHF (demi-taille) ; or neutre (achat sur balayage de 3 615 $). À éviter : USDJPY, AUDJPY, CADJPY, NZDJPY, EURUSD, USDCAD, AUDUSD, NZDUSD, USDCHF, AUDNZD, AUDCAD, GBPCHF, EURJPY. Pas de nouvel achat de dollar à partir de mercredi ; pas de nouvelle position après jeu. 24/12 12h00 Paris. Règle fin d'année (20/12) : 0,25 % maximum, rien de posé avant le PCE/PIB US du mer. 23/12 14h30 Paris.",
+ "levels": {
+  "dernier_cours": 47248.82,
+  "atr_d1": 2641.95143,
+  "mm20_d1": 49007.082,
+  "mm50_d1": 60390.5964,
+  "plus_haut_20j": 61474.31,
+  "plus_bas_20j": 40822.48
+ },
+ "plans": [
+  {
+   "id": "A",
+   "nom": "Aucun ordre : H4 haussier (CHoCH 19/12) contre D1 baissier — vente du retest 45 250 seulement après une clôture H4 sous 43 802",
+   "side": "sell",
+   "type": "limit",
+   "entry": 45250.0,
+   "sl": 48650.0,
+   "tp": [
+    40900.0
+   ],
+   "lot": 0.07,
+   "risque_pct": 0.24,
+   "lot_texte": "SELL LIMIT 0,07 lot = 0,24 % (≈ 238 $, bouton 0,25 % de Magic Panel) ; entrée à 0,76 ATR du cours (47 249) ; SL 48 650 = 3 400 $ = 1,29 ATR ; TP1 40 900 = +4 350 $ = +1,28 R ; ordre conditionnel : chances de déclenchement non calculées",
+   "condition_texte": "AUCUN ORDRE (21/12) : H4 haussier (BOS du 19/12, dernier creux 43 802) et D1 baissier (BOS du 05/12) = pas d'accord → aucun trade. Rapport du 21/12 : biais BAISSIER sous 49 100 $ ; baromètre du levier : sous 42 600 $ avec DXY > 106,65 = stress (risk-off renforcé) ; au-dessus de 49 100 $ avec entrées d'ETF = reprise. Vente du retest 45 250 seulement après une clôture H4 sous 43 802. Vendredi 25/12 : marché ouvert sans suivi.",
+   "invalidation_texte": "clôture D1 au-dessus de 51 056 (dernier sommet D1) : le D1 rejoindrait le H4 → plan à revoir dans l'autre sens",
+   "invalidation": {
+    "type": "h4_close_above",
+    "level": 51056.2
+   },
+   "statut": "en_veille",
+   "condition": {
+    "type": "h4_close_below",
+    "level": 43802.25
+   },
+   "source": "CONTRAIRE (H4 ≠ D1)",
+   "contre_argument": "Retour au-dessus de 49 100 $ avec des entrées d'ETF (rapport) : le D1 rejoindrait le H4 à la hausse."
+  }
+ ],
+ "positions_suivies": [],
+ "evenements": [
+  {
+   "quand_serveur": "2026-12-22 02:30",
+   "texte": "Mar. 22/12 01h30 Paris (02h30 serveur) : compte rendu de la RBA. Moyen pour l'AUD."
+  },
+  {
+   "quand_serveur": "2026-12-22 09:00",
+   "texte": "Mar. 22/12 08h00 Paris (09h00 serveur) : PIB T3 final britannique. Moyen pour la livre."
+  },
+  {
+   "quand_serveur": "2026-12-22 17:00",
+   "texte": "Mar. 22/12 16h00 Paris (17h00 serveur) : confiance des consommateurs (Conference Board, cité par une seule source). Moyen pour le dollar."
+  },
+  {
+   "quand_serveur": "2026-12-23 15:30",
+   "texte": "Mer. 23/12 14h30 Paris (15h30 serveur) : PCE core, revenus/dépenses, biens durables, PIB T3 final américains + PIB canadien d'octobre. FORT pour le dollar, l'or et le CAD : rien de nouveau avant (règle fin d'année) ; rapport : aucune nouvelle position de 14h00 à 15h30 Paris."
+  },
+  {
+   "quand_serveur": "2026-12-23 20:30",
+   "texte": "Mer. 23/12 19h30 Paris (20h30 serveur) : résumé des délibérations de la BoC. Moyen pour le CAD."
+  },
+  {
+   "quand_serveur": "2026-12-24 03:05",
+   "texte": "Jeu. 24/12 (heure à vérifier ; calendrier du dimanche : 02h05 Paris, 03h05 serveur) : discours d'Ueda (BoJ). Moyen à fort pour le yen."
+  },
+  {
+   "quand_serveur": "2026-12-24 13:00",
+   "texte": "Jeu. 24/12 12h00 Paris (13h00 serveur) : plus aucune nouvelle position (rapport) ; Londres ferme à 13h30 Paris, New York à 19h00 ; Allemagne et Suisse fermées. Retirer tout ordre non déclenché avant la fermeture ; décider des positions avant Noël."
+  },
+  {
+   "quand_serveur": "2026-12-25 01:30",
+   "texte": "Ven. 25/12 : Noël, marchés fermés (00h30 Paris : CPI de Tokyo). Écarts de prix (spreads) très larges autour de minuit serveur."
+  }
+ ],
+ "regles": "Vendre le bitcoin = dollar acheté : ce serait un 3e dollar avec USDCAD A et AUDUSD A (règle 2) ; aucun ordre de toute façon.",
+ "journal": [
+  {
+   "date": "2026-11-23",
+   "version": 1,
+   "decision": "première analyse D1 du bitcoin (demandée le 23/11) : A et B en veille (règle 2, 3e dollar acheté)",
+   "resume": "Chute de 21 % en 20 jours (81 187 → 57 735 $), sous toutes les moyennes D1 et sous la MM200 hebdomadaire (68 012 $), RSI D1 26 : tendance baissière mais très étirée. Le rapport du 23/11 est défensif sous 68 000 $ (résistance 66 000-68 000 $). On vend un REBOND vers 64 500 $ (POC de la semaine passée), jamais au marché. Plans A et B EN VEILLE : vendre le bitcoin = 3e dollar acheté (USDCAD + EURUSD déjà posés), interdit par la règle 2."
+  },
+  {
+   "date": "2026-11-26",
+   "version": 2,
+   "decision": "A et B restent en veille (raison mise à jour : règle 2 levée, mais pas de nouvelle entrée jeudi-vendredi et retrait vendredi 20h30)",
+   "resume": "Clôture D1 25/11 60 250 $ (plus bas 57 261,81 $ mercredi, sous le PWL 57 735 mais clôture au-dessus) ; prix ≈ 60 870 $ sous le seuil 62 000 $ du rapport = risk-off renforcé."
+  },
+  {
+   "date": "2026-11-29",
+   "version": 3,
+   "decision": "préparation du dimanche pour la semaine du 30/11 : plan A en_veille « À CONFIRMER LUNDI » + raison de veille",
+   "resume": "Baisse D1 3/4 (clôture samedi 59 247 $ < MM20 64 377 < MM50 73 835 ; MM200 D1 71 741), RSI D1 26 : très étiré. Plus bas 57 262 $ mercredi (cassure du plancher de 57 735 ratée, clôture 60 250). Sous 62 000 $ = « risk-off renforcé » selon le rapport. Bougie de dimanche en cours ignorée (prix ≈ 59 900 "
+  },
+  {
+   "date": "2026-11-30",
+   "version": 4,
+   "decision": "A reste en veille (règle 2)",
+   "resume": "prix 59 290 $, sous 62 000 $ (baromètre risk-off)"
+  },
+  {
+   "date": "2026-11-30",
+   "version": 5,
+   "decision": "A en veille ; même sens que le rapport du 30/11 (seuils 58 525 / 64 600)",
+   "resume": "prix 59 400"
+  },
+  {
+   "date": "2026-12-03",
+   "version": 6,
+   "decision": "A annulé : TP1 58 000 dépassé sans nous, entrée 6 870 $ plus haut",
+   "resume": "BTC 55 930 $ (plus bas 55 835), sous le signal 58 525 $ du rapport en séance (clôture D1 ce soir à confirmer)"
+  },
+  {
+   "date": "2026-12-04",
+   "version": 7,
+   "decision": "plan d'AVANCE de la semaine du 07/12 écrit le vendredi 04/12 (rapport USD exceptionnel NFP) : statut en_veille, À CONFIRMER LUNDI",
+   "resume": "Vente du rebond vers 53 000 $ (sous le dernier sommet H4 54 331) ; entrée 53000.0, SL 56850.0, lot 0.06"
+  },
+  {
+   "date": "2026-12-06",
+   "version": 8,
+   "decision": "préparation du dimanche 06/12 pour la semaine du 07/12 : plan A en_veille « À CONFIRMER LUNDI »",
+   "resume": "Vente du rebond sous l'ancien plus bas de vendredi (47 700) ; LIMIT sell entrée 47700.0, SL 55400.0, TP [41300.0, 38000.0], lot 0.03 (0.23 %) ; EN VEILLE : règle 2 (3e dollar acheté) + rapport gain/risque faible (0,83 R au TP1)."
+  },
+  {
+   "date": "2026-12-07",
+   "version": 9,
+   "decision": "A MODIFIÉ + CONFIRMÉ (en_attente) : SELL LIMIT 49 500 / SL 55 400 / TP 42 700-41 100, 0,04 lot = 0,25 %",
+   "resume": "entrée 47 700 dépassée (prix 48 400) → 49 500 dans la résistance 48-50k du rapport ; invalidation 52 000"
+  },
+  {
+   "date": "2026-12-07",
+   "version": 10,
+   "decision": "A choisi par l'utilisatrice (accord rapport + MT5 : 4/5) : à poser",
+   "resume": "combinaison AUDCAD + bitcoin + CADJPY"
+  },
+  {
+   "date": "2026-12-08",
+   "version": 11,
+   "decision": "A poursuit (SELL LIMIT posé, non déclenché) ; SL recopié : 54 500, TP recopié : 41 100 (valeurs choisies dans MT5)",
+   "resume": "robot : fausse alerte REPOSER corrigée par recopie ; SL réel sous le sommet H4 55 029 signalé, décision à l'utilisatrice"
+  },
+  {
+   "date": "2026-12-10",
+   "version": 12,
+   "decision": "A DÉCLENCHÉ : vente 0,04 @49 517 mer. 09/12 14:42 serveur (ticket 599589525)",
+   "resume": "statut passé en déclenché ; clôture D1 09/12 49 924 < 52 000"
+  },
+  {
+   "date": "2026-12-11",
+   "version": 13,
+   "decision": "A poursuit (position ouverte +116 $ = +0,58 R) ; marché ouvert le week-end : décision avant 20h30 Paris",
+   "resume": "suivi du vendredi 11/12 (10h Paris)"
+  },
+  {
+   "date": "2026-12-13",
+   "version": 14,
+   "decision": "préparation du dimanche 13/12 : position ouverte gardée, aucun nouveau plan",
+   "resume": "13/12 (dimanche) : position ouverte depuis le 09/12 (vente 0,04 @49 517), +59 $ (≈ +0,30 R) au cours de dimanche ≈ 48 000. Clôtures D1 : 46 750 vendredi, 48 025 samedi (bougie de dimanche ignorée). H4 et D1 baissiers (BO"
+  },
+  {
+   "date": "2026-12-14",
+   "version": 15,
+   "decision": "A poursuit (position ouverte +88 $) ; TP recopié : 41 164,77 (valeur MT5)",
+   "resume": "rapport du 14/12 baissier sous 53 000 : ACCORD"
+  },
+  {
+   "date": "2026-12-15",
+   "version": 16,
+   "decision": "A poursuit (position +206 $ ≈ +1,03 R) ; SL recopié : 46 408,29 (déplacé en gain par l'utilisatrice)",
+   "resume": "H4+D1 baissiers ; ACCORD rapport ; sous 45 000 en séance"
+  },
+  "2026-12-17 v17 position vente fermée avec la fin de l'ancien compte ; résultat à confirmer. Aucun ordre BTC sur le nouveau compte. Ancien compte 1515470133 désactivé cette nuit (fin de l'essai de 14 jours) ; nouveau compte 1515615157 (100 000 $, vide) : les ordres en attente ne se transfèrent pas.",
+  {
+   "date": "2026-12-20",
+   "version": 18,
+   "decision": "préparation du dimanche 20/12 pour la semaine du 21 au 24/12 : plan A en_veille « À CONFIRMER LUNDI » (CONTRAIRE (H4 ≠ D1), priorité veille (aucun ordre))",
+   "resume": "SELL LIMIT 45250.0 / SL 48650.0 / TP [40900.0], 0.07 lot (0.24 %) ; ancien plan archivé en plan_v17_2026-12-20_fin.json"
+  },
+  {
+   "date": "2026-12-21",
+   "version": 19,
+   "decision": "AUCUN ORDRE (H4 haussier, D1 baissier : pas d'accord ; rapport baissier sous 49 100 $)",
+   "resume": "Prix 45 362 $ (MT5), clôture de dimanche 46 356 $. Rapport : biais baissier sous 49 100 $, stress sous 42 600 $, reprise au-dessus de 49 100 $ avec entrées d'ETF ; sorties d'ETF ≈ −915 M$. H4 BOS haussier 19/12 (dernier creux 43 802), D1 BOS baissier 05/12 → aucun trade."
+  }
+ ]
+}

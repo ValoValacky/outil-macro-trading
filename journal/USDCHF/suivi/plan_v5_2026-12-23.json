@@ -1,0 +1,115 @@
+{
+ "created": "2026-12-21 12:00",
+ "created_server_date": "2026-12-21",
+ "valid_until": "2026-12-24",
+ "version": 5,
+ "pip": 0.0001,
+ "timeframe": "D1",
+ "pair": "USDCHF",
+ "bias": "Rapport du 21/12 (« Rapport fondamental Forex - semaine du 21 decembre 2026.pdf », lu en entier) : actions RISK-ON (S&P 500 7 301, VIX < 17,5) mais dollar fort (DXY 8e hausse). Classement : USD 8 > EUR 5 > JPY 5 > CAD 4 > AUD 3 > NZD 3 > CHF 2 > GBP 2. Top : achat EURGBP, achat EURCHF, achat EURNZD, vente GBPCAD, vente GBPUSD (lun.-mar. seulement, sortie mar. 22/12 au soir), achat CADCHF (demi-taille) ; or neutre (achat sur balayage de 3 615 $). À éviter : USDJPY, AUDJPY, CADJPY, NZDJPY, EURUSD, USDCAD, AUDUSD, NZDUSD, USDCHF, AUDNZD, AUDCAD, GBPCHF, EURJPY. Pas de nouvel achat de dollar à partir de mercredi ; pas de nouvelle position après jeu. 24/12 12h00 Paris. Règle fin d'année (20/12) : 0,25 % maximum, rien de posé avant le PCE/PIB US du mer. 23/12 14h30 Paris.",
+ "levels": {
+  "dernier_cours": 0.86934,
+  "atr_d1": 0.00726,
+  "mm20_d1": 0.85273,
+  "mm50_d1": 0.83832,
+  "plus_haut_20j": 0.87421,
+  "plus_bas_20j": 0.8285
+ },
+ "plans": [
+  {
+   "id": "A",
+   "nom": "Achat du repli à 0,8665, sous le milieu de la semaine — MT5 contre le rapport (« à éviter »)",
+   "side": "buy",
+   "type": "limit",
+   "entry": 0.8665,
+   "sl": 0.8578,
+   "tp": [
+    0.8735,
+    0.878
+   ],
+   "lot": 0.24,
+   "risque_pct": 0.24,
+   "lot_texte": "BUY LIMIT 0,24 lot = 0,24 % (≈ 243 $, bouton 0,25 % de Magic Panel) ; entrée à 0,39 ATR du cours (0,86934) ; SL 0,8578 = 87 pip = 1,20 ATR ; TP1 0,8735 = +70 pip = +0,80 R ; TP2 0,8780 = +115 pip = +1,32 R ; déclenchement avant jeudi soir 293 fois sur 412 semaines depuis 2019, soit 71 % (35 % dès lundi)",
+   "condition_texte": "EN VEILLE : MT5 PRIORITAIRE (achat) ; fenêtre dollar rouverte après le PCE, mais règle 2 : dollar acheté 2 fois (GBPUSD + NZDUSD) et franc vendu 2 fois (EURCHF + CADCHF). NE PAS acheter au marché.",
+   "invalidation_texte": "clôture H4 sous 0,85946 (PWL) avant déclenchement ; creux structurel 0,85521",
+   "invalidation": {
+    "type": "h4_close_below",
+    "level": 0.85946
+   },
+   "statut": "en_veille",
+   "condition": {
+    "type": "none"
+   },
+   "source": "MT5 contre le rapport",
+   "contre_argument": "Fin du rallye des actions (S&P 500 sous 7 130, VIX > 22) : le franc redevient refuge."
+  }
+ ],
+ "positions_suivies": [],
+ "evenements": [
+  {
+   "quand_serveur": "2026-12-22 02:30",
+   "texte": "Mar. 22/12 01h30 Paris (02h30 serveur) : compte rendu de la RBA. Moyen pour l'AUD."
+  },
+  {
+   "quand_serveur": "2026-12-22 09:00",
+   "texte": "Mar. 22/12 08h00 Paris (09h00 serveur) : PIB T3 final britannique. Moyen pour la livre."
+  },
+  {
+   "quand_serveur": "2026-12-22 17:00",
+   "texte": "Mar. 22/12 16h00 Paris (17h00 serveur) : confiance des consommateurs (Conference Board, cité par une seule source). Moyen pour le dollar."
+  },
+  {
+   "quand_serveur": "2026-12-23 15:30",
+   "texte": "Mer. 23/12 14h30 Paris (15h30 serveur) : PCE core, revenus/dépenses, biens durables, PIB T3 final américains + PIB canadien d'octobre. FORT pour le dollar, l'or et le CAD : rien de nouveau avant (règle fin d'année) ; rapport : aucune nouvelle position de 14h00 à 15h30 Paris."
+  },
+  {
+   "quand_serveur": "2026-12-23 20:30",
+   "texte": "Mer. 23/12 19h30 Paris (20h30 serveur) : résumé des délibérations de la BoC. Moyen pour le CAD."
+  },
+  {
+   "quand_serveur": "2026-12-24 03:05",
+   "texte": "Jeu. 24/12 (heure à vérifier ; calendrier du dimanche : 02h05 Paris, 03h05 serveur) : discours d'Ueda (BoJ). Moyen à fort pour le yen."
+  },
+  {
+   "quand_serveur": "2026-12-24 13:00",
+   "texte": "Jeu. 24/12 12h00 Paris (13h00 serveur) : plus aucune nouvelle position (rapport) ; Londres ferme à 13h30 Paris, New York à 19h00 ; Allemagne et Suisse fermées. Retirer tout ordre non déclenché avant la fermeture ; décider des positions avant Noël."
+  },
+  {
+   "quand_serveur": "2026-12-25 01:30",
+   "texte": "Ven. 25/12 : Noël, marchés fermés (00h30 Paris : CPI de Tokyo). Écarts de prix (spreads) très larges autour de minuit serveur."
+  }
+ ],
+ "regles": "Acheter USDCHF = USD acheté (3e, règle 2) + CHF vendu (2e, avec EURCHF).",
+ "journal": [
+  {
+   "date": "2026-12-13",
+   "version": 1,
+   "decision": "préparation du dimanche 13/12 pour la semaine du 14/12 : plan A en_veille « À CONFIRMER LUNDI »",
+   "resume": "Achat d'un repli à 0,8605 — achat n°3 du rapport du 07/12, en veille (horizon + règle 2) ; limit buy entrée 0.8605, SL 0.8505, TP [0.8655, 0.87], lot 0.22 (0.25 %)"
+  },
+  {
+   "date": "2026-12-14",
+   "version": 2,
+   "decision": "A reste en veille : rapport « à éviter », 3e dollar (règle 2)",
+   "resume": "niveaux inchangés"
+  },
+  {
+   "date": "2026-12-20",
+   "version": 3,
+   "decision": "préparation du dimanche 20/12 pour la semaine du 21 au 24/12 : plan A en_veille « À CONFIRMER LUNDI » (MT5 contre le rapport, priorité veille)",
+   "resume": "BUY LIMIT 0.8665 / SL 0.8578 / TP [0.8735, 0.878], 0.24 lot (0.24 %) ; ancien plan archivé en plan_v2_2026-12-20_fin.json"
+  },
+  {
+   "date": "2026-12-21",
+   "version": 4,
+   "decision": "reste EN VEILLE (MT5 contre le rapport ; règle 2 avec CADCHF)",
+   "resume": "MT5 : H4 et D1 BOS haussiers du 14/12 = MT5 PRIORITAIRE (achat). pas de fenêtre pour un trade en dollar cette semaine : le rapport ne veut plus de nouvel achat de dollar à partir de mercredi, et la règle fin d'année interdit toute pose avant le PCE de mercredi 14h30 ; et 3e franc vendu si CADCHF se pose (règle 2)."
+  },
+  {
+   "date": "2026-12-21",
+   "version": 5,
+   "decision": "en veille : règle 2 (dollar et franc)",
+   "resume": "Fenêtre dollar rouverte après le PCE (décision de l'utilisatrice du 21/12)."
+  }
+ ]
+}

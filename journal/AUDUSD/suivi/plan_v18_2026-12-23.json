@@ -1,0 +1,193 @@
+{
+ "created": "2026-12-21 12:00",
+ "created_server_date": "2026-12-21",
+ "valid_until": "2026-12-24",
+ "version": 18,
+ "pip": 0.0001,
+ "timeframe": "D1",
+ "pair": "AUDUSD",
+ "bias": "Rapport du 21/12 (« Rapport fondamental Forex - semaine du 21 decembre 2026.pdf », lu en entier) : actions RISK-ON (S&P 500 7 301, VIX < 17,5) mais dollar fort (DXY 8e hausse). Classement : USD 8 > EUR 5 > JPY 5 > CAD 4 > AUD 3 > NZD 3 > CHF 2 > GBP 2. Top : achat EURGBP, achat EURCHF, achat EURNZD, vente GBPCAD, vente GBPUSD (lun.-mar. seulement, sortie mar. 22/12 au soir), achat CADCHF (demi-taille) ; or neutre (achat sur balayage de 3 615 $). À éviter : USDJPY, AUDJPY, CADJPY, NZDJPY, EURUSD, USDCAD, AUDUSD, NZDUSD, USDCHF, AUDNZD, AUDCAD, GBPCHF, EURJPY. Pas de nouvel achat de dollar à partir de mercredi ; pas de nouvelle position après jeu. 24/12 12h00 Paris. Règle fin d'année (20/12) : 0,25 % maximum, rien de posé avant le PCE/PIB US du mer. 23/12 14h30 Paris.",
+ "levels": {
+  "dernier_cours": 0.64613,
+  "atr_d1": 0.00569,
+  "mm20_d1": 0.65617,
+  "mm50_d1": 0.67732,
+  "plus_haut_20j": 0.66816,
+  "plus_bas_20j": 0.63752
+ },
+ "plans": [
+  {
+   "id": "A",
+   "nom": "Vente d'un rebond à 0,6485, au-dessus du haut de la correction 0,64787 — vente n°5 du rapport du 14/12",
+   "side": "sell",
+   "type": "limit",
+   "entry": 0.6485,
+   "sl": 0.6555,
+   "tp": [
+    0.6425,
+    0.639
+   ],
+   "lot": 0.35,
+   "risque_pct": 0.25,
+   "lot_texte": "SELL LIMIT 0,35 lot = 0,25 % (≈ 245 $, bouton 0,25 % de Magic Panel) ; entrée à 0,42 ATR du cours (0,64613) ; SL 0,6555 = 70 pip = 1,23 ATR ; TP1 0,6425 = +60 pip = +0,86 R ; TP2 0,6390 = +95 pip = +1,36 R ; déclenchement avant jeudi soir 300 fois sur 412 semaines depuis 2019, soit 73 % (29 % dès lundi)",
+   "condition_texte": "EN VEILLE (remplaçant) : MT5 PRIORITAIRE (vente) ; fenêtre dollar rouverte après le PCE par l'utilisatrice, mais règle 2 : le dollar sera déjà acheté 2 fois (GBPUSD + NZDUSD). Remplace NZDUSD seulement si elle le préfère (TP1 +0,86 R au lieu de +1,05 R). NE PAS vendre au marché.",
+   "invalidation_texte": "clôture H4 au-dessus de 0,65317 (PWH, haut du lundi 14/12) avant déclenchement ; structure : dernier sommet H4 0,66121",
+   "invalidation": {
+    "type": "h4_close_above",
+    "level": 0.65317
+   },
+   "statut": "en_veille",
+   "condition": {
+    "type": "none"
+   },
+   "source": "MT5 contre le rapport",
+   "contre_argument": "Saison : AUDUSD en hausse 19 fois sur 26 du 18 au 31/12 (73 %, MT5) ; un PCE doux mercredi ferait baisser le dollar."
+  }
+ ],
+ "positions_suivies": [],
+ "evenements": [
+  {
+   "quand_serveur": "2026-12-22 02:30",
+   "texte": "Mar. 22/12 01h30 Paris (02h30 serveur) : compte rendu de la RBA. Moyen pour l'AUD."
+  },
+  {
+   "quand_serveur": "2026-12-22 09:00",
+   "texte": "Mar. 22/12 08h00 Paris (09h00 serveur) : PIB T3 final britannique. Moyen pour la livre."
+  },
+  {
+   "quand_serveur": "2026-12-22 17:00",
+   "texte": "Mar. 22/12 16h00 Paris (17h00 serveur) : confiance des consommateurs (Conference Board, cité par une seule source). Moyen pour le dollar."
+  },
+  {
+   "quand_serveur": "2026-12-23 15:30",
+   "texte": "Mer. 23/12 14h30 Paris (15h30 serveur) : PCE core, revenus/dépenses, biens durables, PIB T3 final américains + PIB canadien d'octobre. FORT pour le dollar, l'or et le CAD : rien de nouveau avant (règle fin d'année) ; rapport : aucune nouvelle position de 14h00 à 15h30 Paris."
+  },
+  {
+   "quand_serveur": "2026-12-23 20:30",
+   "texte": "Mer. 23/12 19h30 Paris (20h30 serveur) : résumé des délibérations de la BoC. Moyen pour le CAD."
+  },
+  {
+   "quand_serveur": "2026-12-24 03:05",
+   "texte": "Jeu. 24/12 (heure à vérifier ; calendrier du dimanche : 02h05 Paris, 03h05 serveur) : discours d'Ueda (BoJ). Moyen à fort pour le yen."
+  },
+  {
+   "quand_serveur": "2026-12-24 13:00",
+   "texte": "Jeu. 24/12 12h00 Paris (13h00 serveur) : plus aucune nouvelle position (rapport) ; Londres ferme à 13h30 Paris, New York à 19h00 ; Allemagne et Suisse fermées. Retirer tout ordre non déclenché avant la fermeture ; décider des positions avant Noël."
+  },
+  {
+   "quand_serveur": "2026-12-25 01:30",
+   "texte": "Ven. 25/12 : Noël, marchés fermés (00h30 Paris : CPI de Tokyo). Écarts de prix (spreads) très larges autour de minuit serveur."
+  }
+ ],
+ "regles": "Vendre AUDUSD = AUD vendu (2e pari, avec EURAUD) + USD acheté (2e pari, avec USDCAD A) : 0,25 %. Avec USDCAD A : USD 499 + 249 = 748 $ ≤ 750 $ (règle 3, juste).",
+ "journal": [
+  {
+   "date": "2026-11-12",
+   "version": 1,
+   "decision": "plan initial D1 (analyse du 12/11) : A et B en veille (règle 2) ; B : précaution volume ajoutée",
+   "resume": "prix 0,6824 ; plancher 0,6894 cassé le 06/11 ; RSI H4 28 : on attend un rebond pour vendre"
+  },
+  {
+   "date": "2026-11-16",
+   "version": 2,
+   "decision": "compte bloqué (FTMO) : rien à poser ; règle 2 levée (plus aucune exposition) ; B armé (clôture 13/11 0,67739) mais prix 0,6760 déjà sous l'entrée 0,6790 : ne pas le poser",
+   "resume": "prix 0,6760 ; rapport fondamental du 16/11 : vente AUDUSD n°1 (zone 0,6800-0,6830)"
+  },
+  {
+   "date": "2026-11-16",
+   "version": 3,
+   "decision": "nouveau compte 1515301801 (100 000 USD) : plan A redevient posable à 0,25 % (lot recalculé en USD)",
+   "resume": "prix 0,6756 ; nouveau compte 1515301801 branché"
+  },
+  {
+   "date": "2026-11-16",
+   "version": 4,
+   "decision": "A remis en veille : entrée 0,6895 au-dessus de l'invalidation du rapport fondamental (0,6875 / 0,69) ; variante 0,6815 proposée, à valider",
+   "resume": "prix 0,6756 ; rapport fondamental 16/11 relu"
+  },
+  {
+   "date": "2026-11-16",
+   "version": 5,
+   "decision": "A reposable à 0,6895 (choix de l'utilisatrice), variante 0,6815 abandonnée",
+   "resume": "prix 0,6756"
+  },
+  {
+   "date": "2026-11-16",
+   "version": 6,
+   "decision": "plans A et B recalculés en dollars (0,25 % de 100 000 USD = 250 USD, pip 10 USD par lot)",
+   "resume": "A passe de 0,36 à 0,35 lot (arrondi vers le bas, comme Magic Panel qui arrondit au centième inférieur) ; B 0,22 lot mais toujours non posable (prix 0,6756 déjà sous l'entrée 0,6790)"
+  },
+  {
+   "date": "2026-11-16",
+   "version": 7,
+   "decision": "A posé chez le courtier sur le compte 1515301801, conforme au plan",
+   "resume": "ordre réel vérifié dans MT5 (compte USD 100 000, trading automatique autorisé)"
+  },
+  {
+   "date": "2026-11-20",
+   "version": 8,
+   "decision": "fin de semaine : A à retirer ce soir (expire) ; B jamais posable",
+   "resume": "prix 0,6668, plus bas de la semaine 0,66454 ; A jamais atteint"
+  },
+  {
+   "date": "2026-11-23",
+   "version": 9,
+   "decision": "bilan de semaine : A et B expirés le 20/11 ; B aurait touché son TP1 0,6700 sans nous",
+   "resume": "prix 0,6652 ; rapport du 23/11 : VENTE AUDUSD n°5 demi-taille (3e AUD vendu avec AUDJPY A + AUDCHF A : règle 2)"
+  },
+  {
+   "date": "2026-12-04",
+   "version": 10,
+   "decision": "plan d'AVANCE de la semaine du 07/12 écrit le vendredi 04/12 (rapport USD exceptionnel NFP) : statut en_veille, À CONFIRMER LUNDI",
+   "resume": "Vente du rebond vers 0,6610 (sous le milieu de la semaine passée 0,6620) ; entrée 0.661, SL 0.6675, lot 0.38"
+  },
+  {
+   "date": "2026-12-06",
+   "version": 11,
+   "decision": "préparation du dimanche 06/12 pour la semaine du 07/12 : plan A en_veille « À CONFIRMER LUNDI »",
+   "resume": "Vente du rebond sous le milieu de semaine (0,6605) ; LIMIT sell entrée 0.6605, SL 0.6669, TP [0.656, 0.65], lot 0.39 (0.25 %) ; EN VEILLE : règle 2 (3e dollar acheté) + rapport du 30/11 « à éviter » ; AUDCAD A vend déjà l'AUD."
+  },
+  {
+   "date": "2026-12-07",
+   "version": 12,
+   "decision": "A en veille, non confirmé : rapport du 07/12 « à éviter » + règle 2",
+   "resume": "prix 0,6604 à 1 pip de l'entrée 0,6605"
+  },
+  {
+   "date": "2026-12-11",
+   "version": 13,
+   "decision": "A reste en veille, expire ce soir (jamais posé)",
+   "resume": "suivi du vendredi 11/12 (10h Paris)"
+  },
+  {
+   "date": "2026-12-13",
+   "version": 14,
+   "decision": "préparation du dimanche 13/12 pour la semaine du 14/12 : plan A en_veille « À CONFIRMER LUNDI »",
+   "resume": "Vente d'un retour à 0,6545 sous le milieu de la semaine — MT5 contre le rapport, en veille (règle 2) ; limit sell entrée 0.6545, SL 0.662, TP [0.649, 0.644], lot 0.33 (0.25 %)"
+  },
+  {
+   "date": "2026-12-14",
+   "version": 15,
+   "decision": "A reste en veille : accord rapport + MT5, mais règle 2 (AUDJPY préféré)",
+   "resume": "SELL LIMIT 0,6535 / SL 0,6625 / TP 0,6490-0,6440 (si AUDJPY n'est pas posé)"
+  },
+  {
+   "date": "2026-12-20",
+   "version": 16,
+   "decision": "préparation du dimanche 20/12 pour la semaine du 21 au 24/12 : plan A en_veille « À CONFIRMER LUNDI » (ACCORD rapport + MT5, priorité 2 (posable))",
+   "resume": "SELL LIMIT 0.6485 / SL 0.6555 / TP [0.6425, 0.639], 0.35 lot (0.25 %) ; ancien plan archivé en plan_v15_2026-12-20_fin.json"
+  },
+  {
+   "date": "2026-12-21",
+   "version": 17,
+   "decision": "MODIFIÉ → « MT5 contre le rapport » (rapport du 21/12 : « à éviter », saison) ; reste EN VEILLE",
+   "resume": "Rapport : à éviter (saison favorable à l'AUD, plus bas de 18 mois déjà testé). MT5 : H4 et D1 BOS baissiers du 10/12 = MT5 PRIORITAIRE (vente). Prix 0,6483 juste sous l'entrée 0,6485. pas de fenêtre pour un trade en dollar cette semaine : le rapport ne veut plus de nouvel achat de dollar à partir de mercredi, et la règle fin d'année interdit toute pose avant le PCE de mercredi 14h30"
+  },
+  {
+   "date": "2026-12-21",
+   "version": 18,
+   "decision": "en veille : remplaçant de NZDUSD (règle 2 : 2 dollars maximum)",
+   "resume": "Fenêtre dollar rouverte après le PCE (décision de l'utilisatrice du 21/12)."
+  }
+ ]
+}

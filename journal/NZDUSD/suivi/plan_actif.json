@@ -1,8 +1,8 @@
 {
- "created": "2026-12-22 10:50",
- "created_server_date": "2026-12-22",
+ "created": "2026-12-23 11:00",
+ "created_server_date": "2026-12-23",
  "valid_until": "2026-12-24",
- "version": 4,
+ "version": 5,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "NZDUSD",
@@ -30,7 +30,7 @@
    "lot": 0.45,
    "risque_pct": 0.25,
    "lot_texte": "SELL LIMIT 0,45 lot = 0,25 % (≈ 248 $, bouton 0,25 % de Magic Panel) ; NIVEAUX PROVISOIRES à revérifier mercredi 15h30 ; entrée à 0,24 ATR du cours (0,53745) ; SL 0,5440 = 55 pip = 1,26 ATR (au-dessus du sommet H4 0,54042) ; TP1 0,5345 = +40 pip = +0,73 R (avant le milieu de semaine passée 0,53475) ; TP2 0,5310 = +75 pip = +1,36 R (avant le PWL 0,53053)",
-   "condition_texte": "CONFIRMÉ, À POSER APRÈS LE PCE/PIB DU MER. 23/12 : MT5 contre le rapport (« à éviter ») ; H4 BOS baissier 15/12, D1 BOS baissier 14/12 → MT5 PRIORITAIRE (vente), 0,25 %. MODIFIÉ le 22/12 : le prix (0,5375) a dépassé l'ancienne entrée 0,5370, l'ordre n'était plus posable ; entrée remontée à 0,5385. Niveaux PROVISOIRES, revérifiés mercredi à partir de 15h30 Paris (16h30 serveur), fenêtre jusqu'à jeu. 24/12 12h00 Paris. 2e dollar acheté (avec GBPUSD), 2e kiwi vendu (avec NZDJPY). NE PAS vendre au marché ; si le prix est déjà au-dessus de 0,5385, ne pas le poser.",
+   "condition_texte": "CONFIRMÉ, À POSER APRÈS LE PCE/PIB DU MER. 23/12 14h30 : MT5 PRIORITAIRE (vente, H4 et D1 baissiers) contre le rapport (« à éviter »). Revérifié mer. 23/12 10h10 : prix 0,5373, entrée 0,5385 à 0,27 ATR ; le plus fragile des trois (correction H4 de 88 %, kiwi en hausse sur 5 jours, 2e kiwi vendu alors que NZDJPY s'est retourné en H4). À poser tel quel si le prix est entre 0,5363 et 0,5374 à 15h30 ; sinon recalculer ; au-dessus de 0,5385 : ne pas poser. Fenêtre : mer. 23/12 à partir de 15h30 Paris (16h30 serveur) jusqu'à jeu. 24/12 12h00 Paris (13h00 serveur) ; ordre non déclenché retiré jeudi avant la fermeture. 2e dollar acheté, 2e kiwi vendu → 0,25 %. NE PAS vendre au marché.",
    "invalidation_texte": "clôture H4 au-dessus de 0,54042 (dernier sommet H4) avant déclenchement",
    "invalidation": {
     "type": "h4_close_above",
@@ -104,6 +104,12 @@
    "version": 4,
    "decision": "MODIFIÉ : entrée 0,5370 → 0,5385 (prix déjà passé au-dessus), SL 0,5425 → 0,5440, TP 0,5312-0,5280 → 0,5345-0,5310 ; provisoire jusqu'au PCE",
    "resume": "Prix 0,5375 ; TP1 +0,73 R au lieu de +1,05 R ; même risque 0,25 %"
+  },
+  {
+   "date": "2026-12-23",
+   "version": 5,
+   "decision": "revérifié mer. 23/12 10h : niveaux inchangés, à poser après le PCE (priorité 3, le plus fragile)",
+   "resume": "prix 0,5373, entrée à 0,27 ATR ; correction H4 de 88 % ; 2e vente du kiwi alors que NZDJPY s'est retourné en H4"
   }
  ]
 }
