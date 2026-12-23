@@ -1,0 +1,115 @@
+{
+ "created": "2026-12-23 11:00",
+ "created_server_date": "2026-12-23",
+ "valid_until": "2026-12-24",
+ "version": 5,
+ "pip": 0.0001,
+ "timeframe": "D1",
+ "pair": "NZDUSD",
+ "bias": "Rapport du 21/12 (« Rapport fondamental Forex - semaine du 21 decembre 2026.pdf », lu en entier) : actions RISK-ON (S&P 500 7 301, VIX < 17,5) mais dollar fort (DXY 8e hausse). Classement : USD 8 > EUR 5 > JPY 5 > CAD 4 > AUD 3 > NZD 3 > CHF 2 > GBP 2. Top : achat EURGBP, achat EURCHF, achat EURNZD, vente GBPCAD, vente GBPUSD (lun.-mar. seulement, sortie mar. 22/12 au soir), achat CADCHF (demi-taille) ; or neutre (achat sur balayage de 3 615 $). À éviter : USDJPY, AUDJPY, CADJPY, NZDJPY, EURUSD, USDCAD, AUDUSD, NZDUSD, USDCHF, AUDNZD, AUDCAD, GBPCHF, EURJPY. Pas de nouvel achat de dollar à partir de mercredi ; pas de nouvelle position après jeu. 24/12 12h00 Paris. Règle fin d'année (20/12) : 0,25 % maximum, rien de posé avant le PCE/PIB US du mer. 23/12 14h30 Paris.",
+ "levels": {
+  "dernier_cours": 0.53745,
+  "atr_d1": 0.00435,
+  "mm20_d1": 0.54054,
+  "mm50_d1": 0.5522,
+  "plus_haut_20j": 0.55049,
+  "plus_bas_20j": 0.53053
+ },
+ "plans": [
+  {
+   "id": "A",
+   "nom": "Vente du retour à 0,5385, sous le plus haut de la semaine passée 0,53898 — MT5 contre le rapport (« à éviter »)",
+   "side": "sell",
+   "type": "limit",
+   "entry": 0.5385,
+   "sl": 0.544,
+   "tp": [
+    0.5345,
+    0.531
+   ],
+   "lot": 0.45,
+   "risque_pct": 0.25,
+   "lot_texte": "SELL LIMIT 0,45 lot = 0,25 % (≈ 248 $, bouton 0,25 % de Magic Panel) ; NIVEAUX PROVISOIRES à revérifier mercredi 15h30 ; entrée à 0,24 ATR du cours (0,53745) ; SL 0,5440 = 55 pip = 1,26 ATR (au-dessus du sommet H4 0,54042) ; TP1 0,5345 = +40 pip = +0,73 R (avant le milieu de semaine passée 0,53475) ; TP2 0,5310 = +75 pip = +1,36 R (avant le PWL 0,53053)",
+   "condition_texte": "CONFIRMÉ, À POSER APRÈS LE PCE/PIB DU MER. 23/12 14h30 : MT5 PRIORITAIRE (vente, H4 et D1 baissiers) contre le rapport (« à éviter »). Revérifié mer. 23/12 10h10 : prix 0,5373, entrée 0,5385 à 0,27 ATR ; le plus fragile des trois (correction H4 de 88 %, kiwi en hausse sur 5 jours, 2e kiwi vendu alors que NZDJPY s'est retourné en H4). À poser tel quel si le prix est entre 0,5363 et 0,5374 à 15h30 ; sinon recalculer ; au-dessus de 0,5385 : ne pas poser. Fenêtre : mer. 23/12 à partir de 15h30 Paris (16h30 serveur) jusqu'à jeu. 24/12 12h00 Paris (13h00 serveur) ; ordre non déclenché retiré jeudi avant la fermeture. 2e dollar acheté, 2e kiwi vendu → 0,25 %. NE PAS vendre au marché.",
+   "invalidation_texte": "clôture H4 au-dessus de 0,54042 (dernier sommet H4) avant déclenchement",
+   "invalidation": {
+    "type": "h4_close_above",
+    "level": 0.54042
+   },
+   "statut": "en_veille",
+   "condition": {
+    "type": "none"
+   },
+   "source": "MT5 contre le rapport",
+   "contre_argument": "COT « ACHAT FORT » NZDUSD (10 semaines) + saison : un PCE doux ferait rebondir le kiwi au-dessus de 0,5400."
+  }
+ ],
+ "positions_suivies": [],
+ "evenements": [
+  {
+   "quand_serveur": "2026-12-22 02:30",
+   "texte": "Mar. 22/12 01h30 Paris (02h30 serveur) : compte rendu de la RBA. Moyen pour l'AUD."
+  },
+  {
+   "quand_serveur": "2026-12-22 09:00",
+   "texte": "Mar. 22/12 08h00 Paris (09h00 serveur) : PIB T3 final britannique. Moyen pour la livre."
+  },
+  {
+   "quand_serveur": "2026-12-22 17:00",
+   "texte": "Mar. 22/12 16h00 Paris (17h00 serveur) : confiance des consommateurs (Conference Board, cité par une seule source). Moyen pour le dollar."
+  },
+  {
+   "quand_serveur": "2026-12-23 15:30",
+   "texte": "Mer. 23/12 14h30 Paris (15h30 serveur) : PCE core, revenus/dépenses, biens durables, PIB T3 final américains + PIB canadien d'octobre. FORT pour le dollar, l'or et le CAD : rien de nouveau avant (règle fin d'année) ; rapport : aucune nouvelle position de 14h00 à 15h30 Paris."
+  },
+  {
+   "quand_serveur": "2026-12-23 20:30",
+   "texte": "Mer. 23/12 19h30 Paris (20h30 serveur) : résumé des délibérations de la BoC. Moyen pour le CAD."
+  },
+  {
+   "quand_serveur": "2026-12-24 03:05",
+   "texte": "Jeu. 24/12 (heure à vérifier ; calendrier du dimanche : 02h05 Paris, 03h05 serveur) : discours d'Ueda (BoJ). Moyen à fort pour le yen."
+  },
+  {
+   "quand_serveur": "2026-12-24 13:00",
+   "texte": "Jeu. 24/12 12h00 Paris (13h00 serveur) : plus aucune nouvelle position (rapport) ; Londres ferme à 13h30 Paris, New York à 19h00 ; Allemagne et Suisse fermées. Retirer tout ordre non déclenché avant la fermeture ; décider des positions avant Noël."
+  },
+  {
+   "quand_serveur": "2026-12-25 01:30",
+   "texte": "Ven. 25/12 : Noël, marchés fermés (00h30 Paris : CPI de Tokyo). Écarts de prix (spreads) très larges autour de minuit serveur."
+  }
+ ],
+ "regles": "Vendre NZDUSD = NZD vendu (2e, avec NZDJPY ouvert) + USD acheté : 3e dollar (règle 2).",
+ "journal": [
+  {
+   "date": "2026-12-20",
+   "version": 1,
+   "decision": "préparation du dimanche 20/12 pour la semaine du 21 au 24/12 : plan A en_veille « À CONFIRMER LUNDI » (MT5 contre le rapport, priorité veille)",
+   "resume": "SELL LIMIT 0.537 / SL 0.5425 / TP [0.5312, 0.528], 0.45 lot (0.25 %) ; ancien plan archivé en plan_v0_2026-12-20_fin.json"
+  },
+  {
+   "date": "2026-12-21",
+   "version": 2,
+   "decision": "reste EN VEILLE (MT5 contre le rapport, rapport « à éviter »)",
+   "resume": "MT5 : H4 BOS baissier 15/12, D1 BOS baissier 14/12 = MT5 PRIORITAIRE (vente). pas de fenêtre pour un trade en dollar cette semaine : le rapport ne veut plus de nouvel achat de dollar à partir de mercredi, et la règle fin d'année interdit toute pose avant le PCE de mercredi 14h30"
+  },
+  {
+   "date": "2026-12-21",
+   "version": 3,
+   "decision": "CONFIRMÉ « MT5 contre le rapport » : 2e dollar recommandé, à poser après le PCE (meilleur gain possible : TP1 +1,05 R)",
+   "resume": "Fenêtre dollar rouverte après le PCE (décision de l'utilisatrice du 21/12)."
+  },
+  {
+   "date": "2026-12-22",
+   "version": 4,
+   "decision": "MODIFIÉ : entrée 0,5370 → 0,5385 (prix déjà passé au-dessus), SL 0,5425 → 0,5440, TP 0,5312-0,5280 → 0,5345-0,5310 ; provisoire jusqu'au PCE",
+   "resume": "Prix 0,5375 ; TP1 +0,73 R au lieu de +1,05 R ; même risque 0,25 %"
+  },
+  {
+   "date": "2026-12-23",
+   "version": 5,
+   "decision": "revérifié mer. 23/12 10h : niveaux inchangés, à poser après le PCE (priorité 3, le plus fragile)",
+   "resume": "prix 0,5373, entrée à 0,27 ATR ; correction H4 de 88 % ; 2e vente du kiwi alors que NZDJPY s'est retourné en H4"
+  }
+ ]
+}

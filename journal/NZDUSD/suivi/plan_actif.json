@@ -1,8 +1,8 @@
 {
- "created": "2026-12-23 11:00",
+ "created": "2026-12-23 16:21",
  "created_server_date": "2026-12-23",
  "valid_until": "2026-12-24",
- "version": 5,
+ "version": 6,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "NZDUSD",
@@ -30,13 +30,13 @@
    "lot": 0.45,
    "risque_pct": 0.25,
    "lot_texte": "SELL LIMIT 0,45 lot = 0,25 % (≈ 248 $, bouton 0,25 % de Magic Panel) ; NIVEAUX PROVISOIRES à revérifier mercredi 15h30 ; entrée à 0,24 ATR du cours (0,53745) ; SL 0,5440 = 55 pip = 1,26 ATR (au-dessus du sommet H4 0,54042) ; TP1 0,5345 = +40 pip = +0,73 R (avant le milieu de semaine passée 0,53475) ; TP2 0,5310 = +75 pip = +1,36 R (avant le PWL 0,53053)",
-   "condition_texte": "CONFIRMÉ, À POSER APRÈS LE PCE/PIB DU MER. 23/12 14h30 : MT5 PRIORITAIRE (vente, H4 et D1 baissiers) contre le rapport (« à éviter »). Revérifié mer. 23/12 10h10 : prix 0,5373, entrée 0,5385 à 0,27 ATR ; le plus fragile des trois (correction H4 de 88 %, kiwi en hausse sur 5 jours, 2e kiwi vendu alors que NZDJPY s'est retourné en H4). À poser tel quel si le prix est entre 0,5363 et 0,5374 à 15h30 ; sinon recalculer ; au-dessus de 0,5385 : ne pas poser. Fenêtre : mer. 23/12 à partir de 15h30 Paris (16h30 serveur) jusqu'à jeu. 24/12 12h00 Paris (13h00 serveur) ; ordre non déclenché retiré jeudi avant la fermeture. 2e dollar acheté, 2e kiwi vendu → 0,25 %. NE PAS vendre au marché.",
+   "condition_texte": "MT5 PRIORITAIRE (vente) contre le rapport. Prix 0,5364, entrée 0,5385 à 0,48 ATR ; le plus fragile. À poser à partir de 15h30 Paris (16h30 serveur) jusqu'à jeu. 24/12 12h00 Paris ; ordre non déclenché retiré jeudi avant la fermeture. NE PAS entrer au marché.",
    "invalidation_texte": "clôture H4 au-dessus de 0,54042 (dernier sommet H4) avant déclenchement",
    "invalidation": {
     "type": "h4_close_above",
     "level": 0.54042
    },
-   "statut": "en_veille",
+   "statut": "en_attente",
    "condition": {
     "type": "none"
    },
@@ -110,6 +110,12 @@
    "version": 5,
    "decision": "revérifié mer. 23/12 10h : niveaux inchangés, à poser après le PCE (priorité 3, le plus fragile)",
    "resume": "prix 0,5373, entrée à 0,27 ATR ; correction H4 de 88 % ; 2e vente du kiwi alors que NZDJPY s'est retourné en H4"
+  },
+  {
+   "date": "2026-12-23",
+   "version": 6,
+   "decision": "CONFIRMÉ au choix (en_attente) : SELL LIMIT 0,5385 / 0,5440 / 0,5345, 0,25 %.",
+   "resume": "Prix 0,5364, entrée à 0,48 ATR ; le plus fragile des trois."
   }
  ]
 }
