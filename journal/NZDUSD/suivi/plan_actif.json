@@ -122,6 +122,12 @@
    "version": 6,
    "decision": "POSÉ par l'utilisatrice (ticket 609830051, posé 15h40 Paris)",
    "resume": "ÉCART : TP réel 0,53764 au lieu de 0,5345 (gain +0,16 R au lieu de +0,73 R) ; correction demandée, non recopié"
+  },
+  {
+   "date": "2026-12-23",
+   "version": 6,
+   "decision": "TP corrigé à 0,5345 par l'utilisatrice (vérifié mt5.orders_get, 15h58 Paris)",
+   "resume": "ordre 609830051 conforme au plan"
   }
  ]
 }
