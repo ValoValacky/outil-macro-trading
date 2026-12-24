@@ -1,8 +1,8 @@
 {
- "created": "2026-12-23 11:00",
- "created_server_date": "2026-12-23",
+ "created": "2026-12-24 11:01",
+ "created_server_date": "2026-12-24",
  "valid_until": "2026-12-24",
- "version": 6,
+ "version": 7,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "USDCHF",
@@ -30,7 +30,7 @@
    "lot": 0.24,
    "risque_pct": 0.24,
    "lot_texte": "BUY LIMIT 0,24 lot = 0,24 % (≈ 243 $, bouton 0,25 % de Magic Panel) ; entrée à 0,39 ATR du cours (0,86934) ; SL 0,8578 = 87 pip = 1,20 ATR ; TP1 0,8735 = +70 pip = +0,80 R ; TP2 0,8780 = +115 pip = +1,32 R ; déclenchement avant jeudi soir 293 fois sur 412 semaines depuis 2019, soit 71 % (35 % dès lundi)",
-   "condition_texte": "23/12 10h10 : ANCIENS NIVEAUX PÉRIMÉS, à recalculer si l'utilisatrice choisit ce plan. Prix 0,8657 sous l'entrée 0,8665 | EN VEILLE : MT5 PRIORITAIRE (achat) ; fenêtre dollar rouverte après le PCE, mais règle 2 : dollar acheté 2 fois (GBPUSD + NZDUSD) et franc vendu 2 fois (EURCHF + CADCHF). NE PAS acheter au marché.",
+   "condition_texte": "AUCUN ORDRE (24/12) : règle 2 (dollar déjà acheté 2 fois). Rapport : aucune nouvelle position après jeu. 24/12 12h00 Paris ; plan à refaire dimanche 27/12 si la paire reste intéressante. NE PAS entrer au marché.",
    "invalidation_texte": "clôture H4 sous 0,85946 (PWL) avant déclenchement ; creux structurel 0,85521",
    "invalidation": {
     "type": "h4_close_below",
@@ -116,6 +116,12 @@
    "version": 6,
    "decision": "en veille ; entrée dépassée, niveaux périmés",
    "resume": "prix 0,8657 sous l'entrée 0,8665"
+  },
+  {
+   "date": "2026-12-24",
+   "version": 7,
+   "decision": "en veille, expire ce soir ; aucun ordre",
+   "resume": "règle 2 (dollar déjà acheté 2 fois)"
   }
  ]
 }

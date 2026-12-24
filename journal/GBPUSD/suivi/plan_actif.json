@@ -1,8 +1,8 @@
 {
- "created": "2026-12-23 16:21",
- "created_server_date": "2026-12-23",
- "valid_until": "2026-12-24",
- "version": 12,
+ "created": "2026-12-24 11:01",
+ "created_server_date": "2026-12-24",
+ "valid_until": "2026-12-31",
+ "version": 13,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "GBPUSD",
@@ -30,13 +30,13 @@
    "lot": 0.26,
    "risque_pct": 0.25,
    "lot_texte": "SELL LIMIT 0,26 lot = 0,25 % (≈ 247 $, bouton 0,25 % de Magic Panel) ; entrée à 0,34 ATR du cours (1,2744) ; SL 1,2865 = 95 pip = 1,23 ATR ; TP1 1,2720 = +50 pip = +0,53 R ; TP2 1,2660 = +110 pip = +1,16 R",
-   "condition_texte": "ACCORD rapport (vente n°5) + MT5. Prix 1,2744, entrée 1,2770 à 0,34 ATR. À poser à partir de 15h30 Paris (16h30 serveur) jusqu'à jeu. 24/12 12h00 Paris ; ordre non déclenché retiré jeudi avant la fermeture. NE PAS entrer au marché.",
+   "condition_texte": "POSITION : prix 1,27615 = +0,09 R (+22 $, frais de nuit compris) jeu. 24/12 à 10h11 Paris. DÉCLENCHÉ jeu. 24/12 à 02h49 Paris (03h49 serveur) à 1,2770, 0,26 lot. Position gardée. Marchés fermés ven. 25/12. Ne jamais fermer seul ; décision de l'utilisatrice.",
    "invalidation_texte": "clôture H4 au-dessus de 1,28179 avant déclenchement",
    "invalidation": {
     "type": "h4_close_above",
     "level": 1.28179
    },
-   "statut": "en_attente",
+   "statut": "déclenché",
    "condition": {
     "type": "none"
    },
@@ -158,6 +158,12 @@
    "version": 12,
    "decision": "POSÉ par l'utilisatrice (ticket 609826673, posé 15h38 Paris)",
    "resume": "identique au plan (0,26 lot, 1,2770 / 1,2865 / 1,2720)"
+  },
+  {
+   "date": "2026-12-24",
+   "version": 13,
+   "decision": "DÉCLENCHÉ jeu. 24/12 à 02h49 Paris (03h49 serveur) à 1,2770, 0,26 lot. Position gardée.",
+   "resume": "prix 1,27615 = +0,09 R (+22 $, frais de nuit compris)"
   }
  ]
 }

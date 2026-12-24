@@ -1,0 +1,180 @@
+{
+ "created": "2026-12-23 11:00",
+ "created_server_date": "2026-12-23",
+ "valid_until": "2026-12-24",
+ "version": 16,
+ "pip": 0.01,
+ "timeframe": "D1",
+ "pair": "CADJPY",
+ "bias": "Rapport du 21/12 (« Rapport fondamental Forex - semaine du 21 decembre 2026.pdf », lu en entier) : actions RISK-ON (S&P 500 7 301, VIX < 17,5) mais dollar fort (DXY 8e hausse). Classement : USD 8 > EUR 5 > JPY 5 > CAD 4 > AUD 3 > NZD 3 > CHF 2 > GBP 2. Top : achat EURGBP, achat EURCHF, achat EURNZD, vente GBPCAD, vente GBPUSD (lun.-mar. seulement, sortie mar. 22/12 au soir), achat CADCHF (demi-taille) ; or neutre (achat sur balayage de 3 615 $). À éviter : USDJPY, AUDJPY, CADJPY, NZDJPY, EURUSD, USDCAD, AUDUSD, NZDUSD, USDCHF, AUDNZD, AUDCAD, GBPCHF, EURJPY. Pas de nouvel achat de dollar à partir de mercredi ; pas de nouvelle position après jeu. 24/12 12h00 Paris. Règle fin d'année (20/12) : 0,25 % maximum, rien de posé avant le PCE/PIB US du mer. 23/12 14h30 Paris.",
+ "levels": {
+  "dernier_cours": 112.205,
+  "atr_d1": 0.67164,
+  "mm20_d1": 112.1982,
+  "mm50_d1": 112.10314,
+  "plus_haut_20j": 113.44,
+  "plus_bas_20j": 110.433
+ },
+ "plans": [
+  {
+   "id": "A",
+   "nom": "Aucun ordre — H4 et D1 haussiers (MT5 PRIORITAIRE achat), mais achat interdit (règle 1 : yen acheté 2 fois)",
+   "side": "buy",
+   "type": "limit",
+   "entry": 112.4,
+   "sl": 111.48,
+   "tp": [
+    113.35
+   ],
+   "lot": 0.0,
+   "risque_pct": 0.0,
+   "lot_texte": "AUCUN ORDRE. Repère seulement (sens MT5) : BUY LIMIT 112,40 / SL 111,48 (1,50 ATR, sous le dernier creux H4 111,548) / TP 113,35 (+1,03 R, avant 113,44) ; interdit par la règle 1.",
+   "condition_texte": "AUCUN ORDRE (23/12) : H4 CHoCH haussier le 22/12 (au-dessus de 112,594) et D1 haussier → MT5 PRIORITAIRE (ACHAT), rapport « à éviter ». Acheter CADJPY = vendre le yen, déjà acheté 2 fois (GBPJPY, NZDJPY) → INTERDIT règle 1. NE PAS acheter ni vendre au marché.",
+   "invalidation_texte": "clôture H4 sous 111,548 (dernier creux H4)",
+   "invalidation": {
+    "type": "h4_close_below",
+    "level": 111.548
+   },
+   "statut": "en_veille",
+   "condition": {
+    "type": "none"
+   },
+   "source": "MT5 contre le rapport",
+   "contre_argument": "Discours d'Ueda jeudi ou intervention japonaise : le yen remonte et CADJPY repasse sous 111,548."
+  }
+ ],
+ "positions_suivies": [],
+ "evenements": [
+  {
+   "quand_serveur": "2026-12-22 02:30",
+   "texte": "Mar. 22/12 01h30 Paris (02h30 serveur) : compte rendu de la RBA. Moyen pour l'AUD."
+  },
+  {
+   "quand_serveur": "2026-12-22 09:00",
+   "texte": "Mar. 22/12 08h00 Paris (09h00 serveur) : PIB T3 final britannique. Moyen pour la livre."
+  },
+  {
+   "quand_serveur": "2026-12-22 17:00",
+   "texte": "Mar. 22/12 16h00 Paris (17h00 serveur) : confiance des consommateurs (Conference Board, cité par une seule source). Moyen pour le dollar."
+  },
+  {
+   "quand_serveur": "2026-12-23 15:30",
+   "texte": "Mer. 23/12 14h30 Paris (15h30 serveur) : PCE core, revenus/dépenses, biens durables, PIB T3 final américains + PIB canadien d'octobre. FORT pour le dollar, l'or et le CAD : rien de nouveau avant (règle fin d'année) ; rapport : aucune nouvelle position de 14h00 à 15h30 Paris."
+  },
+  {
+   "quand_serveur": "2026-12-23 20:30",
+   "texte": "Mer. 23/12 19h30 Paris (20h30 serveur) : résumé des délibérations de la BoC. Moyen pour le CAD."
+  },
+  {
+   "quand_serveur": "2026-12-24 03:05",
+   "texte": "Jeu. 24/12 (heure à vérifier ; calendrier du dimanche : 02h05 Paris, 03h05 serveur) : discours d'Ueda (BoJ). Moyen à fort pour le yen."
+  },
+  {
+   "quand_serveur": "2026-12-24 13:00",
+   "texte": "Jeu. 24/12 12h00 Paris (13h00 serveur) : plus aucune nouvelle position (rapport) ; Londres ferme à 13h30 Paris, New York à 19h00 ; Allemagne et Suisse fermées. Retirer tout ordre non déclenché avant la fermeture ; décider des positions avant Noël."
+  },
+  {
+   "quand_serveur": "2026-12-25 01:30",
+   "texte": "Ven. 25/12 : Noël, marchés fermés (00h30 Paris : CPI de Tokyo). Écarts de prix (spreads) très larges autour de minuit serveur."
+  }
+ ],
+ "regles": "Vendre CADJPY = CAD vendu + JPY acheté (3e, règle 2).",
+ "journal": [
+  {
+   "date": "2026-12-01",
+   "version": 1,
+   "decision": "nouvelle analyse D1 du mardi 01/12 (demandée par l'utilisatrice après l'alerte QML achat CADJPY) : plan A en veille, décision à l'utilisatrice (en plus ou à la place d'AUDCAD)",
+   "resume": "BUY LIMIT 111,40 / SL 110,30 / TP 112,60 ; 0,25 % ≈ 0,36 lot ; ≈ 35 % de chances avant vendredi ; USDJPY 159,8 près du seuil d'intervention"
+  },
+  {
+   "date": "2026-12-01",
+   "version": 2,
+   "decision": "A en_attente : l'utilisatrice choisit de le poser en plus d'AUDCAD",
+   "resume": "prix 112.148 ; 0,25 % ≈ 0,36 lot ; CAD acheté 2 fois (495 $), total 898 $ = 0,90 %"
+  },
+  {
+   "date": "2026-12-01",
+   "version": 3,
+   "decision": "A posé par l'utilisatrice (BUY LIMIT 0,26 @111,40, TP 113,50, ticket 595877085)",
+   "resume": "risque ≈ 179 $ = 0,18 % ; TP2 au lieu du TP1 ; ordre manuel hors Magic Panel"
+  },
+  {
+   "date": "2026-12-02",
+   "version": 4,
+   "decision": "A à reposer sur le nouveau compte (ordre perdu avec l'ancien, jamais déclenché)",
+   "resume": "prix 112,86 ; entrée 146 pip plus bas"
+  },
+  {
+   "date": "2026-12-02",
+   "version": 5,
+   "decision": "A reposé par l'utilisatrice sur le nouveau compte (BUY LIMIT 0,36 @111,40, ticket 596728127)",
+   "resume": "risque ≈ 245 $ = 0,25 % ; conforme au plan"
+  },
+  {
+   "date": "2026-12-03",
+   "version": 6,
+   "decision": "A poursuit (ordre posé conforme) + alerte bitcoin sous 58 525 $ en séance",
+   "resume": "prix 112,67, entrée 111,40 à 127 pip ; retrait prévu si clôture D1 BTC < 58 525 $ ce soir"
+  },
+  {
+   "date": "2026-12-03",
+   "version": 7,
+   "decision": "risque_pct 0,25 fixé (plan d'avant la règle 0,5 % du 03/12 : niveaux et lot gardés jusqu'à la fin de validité)",
+   "resume": "règle entrées proches + 0,5 % validée par l'utilisatrice le 03/12"
+  },
+  {
+   "date": "2026-12-04",
+   "version": 8,
+   "decision": "A annulé : bitcoin clôturé sous 58 525 $ (53 554 $ jeudi), BUY LIMIT 111,40 à retirer",
+   "resume": "invalidation du plan atteinte ; ordre réel encore posé : à retirer par l'utilisatrice"
+  },
+  {
+   "date": "2026-12-07",
+   "version": 9,
+   "decision": "nouveau plan de la semaine du 07/12 : A BUY LIMIT 112,65 / SL 111,75 / TP 113,60-113,95, 0,25 % (choisi par l'utilisatrice)",
+   "resume": "analyse complète règle du 07/12 (paire du rapport analysée directement)"
+  },
+  {
+   "date": "2026-12-08",
+   "version": 10,
+   "decision": "A DÉCLENCHÉ : achat 0,44 @112,649 lun. 07/12 17:54 serveur ; TP recopié : 113,95",
+   "resume": "statut passé en déclenché (règle 3 bis b)"
+  },
+  {
+   "date": "2026-12-11",
+   "version": 11,
+   "decision": "A poursuit (position ouverte -114 $) MAIS structure H4 RETOURNÉE à la baisse (CHoCH 10/12 16h sous 112,337) : signalé, décision de l'utilisatrice",
+   "resume": "suivi du vendredi 11/12 (10h Paris)"
+  },
+  {
+   "date": "2026-12-13",
+   "version": 12,
+   "decision": "préparation du dimanche 13/12 pour la semaine du 14/12 : plan A en_veille « À CONFIRMER LUNDI »",
+   "resume": "Achat seulement après une clôture H4 au-dessus de 113,44 (H4 et D1 de nouveau d'accord) — niveaux indicatifs ; limit buy entrée 113.1, SL 112.25, TP [113.95], lot 0.47 (0.25 %)"
+  },
+  {
+   "date": "2026-12-14",
+   "version": 13,
+   "decision": "ancien plan d'achat remplacé : nouveau plan A de VENTE (rapport du 14/12 n°4, H4 concordant), en veille règle 1",
+   "resume": "SELL LIMIT 112,65 / SL 113,55 / TP 111,95-111,35, 0,25 % (si AUDCAD fermé)"
+  },
+  {
+   "date": "2026-12-20",
+   "version": 14,
+   "decision": "préparation du dimanche 20/12 pour la semaine du 21 au 24/12 : plan A en_veille « À CONFIRMER LUNDI » (CONTRAIRE (H4 ≠ D1), priorité veille (aucun trade))",
+   "resume": "SELL LIMIT 112.45 / SL 113.55 / TP [111.6, 111.0], 0.36 lot (0.25 %) ; ancien plan archivé en plan_v13_2026-12-20_fin.json"
+  },
+  {
+   "date": "2026-12-21",
+   "version": 15,
+   "decision": "AUCUN TRADE (H4 baissier, D1 haussier : pas d'accord ; rapport « à éviter »)",
+   "resume": "H4 CHoCH baissier 10/12, D1 CHoCH haussier 02/11 → aucun trade (règle du 11/12)."
+  },
+  {
+   "date": "2026-12-23",
+   "version": 16,
+   "decision": "MODIFIÉ : l'idée de vente est abandonnée (H4 passé haussier le 22/12) ; AUCUN ORDRE, achat interdit règle 1",
+   "resume": "H4 CHoCH haussier 22/12 12h serveur (au-dessus de 112,594), D1 haussier → MT5 PRIORITAIRE (achat), mais le yen est déjà acheté 2 fois"
+  }
+ ]
+}

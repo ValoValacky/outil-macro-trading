@@ -29,7 +29,7 @@
    "lot": 0.28,
    "risque_pct": 0.24,
    "lot_texte": "PROPOSITION : SELL LIMIT 0,28 lot = 0,24 % (≈ 244 $, bouton 0,25 % de Magic Panel) ; entrée à 0,34 ATR du cours (1,8346) ; SL 1,8500 = 125 pip = 1,47 ATR (au-dessus du sommet H4 1,84917 + 0,1 ATR) ; TP1 1,8305 = +70 pip = +0,56 R (juste avant le creux de mai 1,8302) ; TP2 1,8240 = +135 pip = +1,08 R (avant les creux de mars 1,8232)",
-   "condition_texte": "EN VEILLE, NON RETENU (choix de l'utilisatrice du 22/12 : GBPUSD gardé). ACCORD rapport + MT5, mais règle 2 : la livre est déjà vendue avec GBPJPY et le sera avec GBPUSD. NE PAS vendre au marché.",
+   "condition_texte": "AUCUN ORDRE (24/12) : règle 2 (livre déjà vendue 2 fois) ; le TP1 1,8305 aurait été atteint sans nous le 23/12. Rapport : aucune nouvelle position après jeu. 24/12 12h00 Paris ; plan à refaire dimanche 27/12 si la paire reste intéressante. NE PAS entrer au marché.",
    "invalidation_texte": "clôture H4 au-dessus de 1,84917 (dernier sommet H4) avant déclenchement ; rapport : 1,8500",
    "invalidation": {
     "type": "h4_close_above",
@@ -45,7 +45,7 @@
  ],
  "positions_suivies": [],
  "regles": "Vendre GBPCAD = GBP vendu (2e avec GBPJPY) + CAD acheté (2e avec CADCHF A) → 0,25 %.",
- "version": 12,
+ "version": 13,
  "journal": [
   {
    "date": "2026-11-04",
@@ -118,10 +118,16 @@
    "version": 12,
    "decision": "NON RETENU (choix de l'utilisatrice du 22/12 : GBPUSD gardé) ; reste en veille, règle 2",
    "resume": "NON RETENU (choix de l'utilisatrice du 22/12 : GBPUSD gardé) ; reste en veille, règle 2"
+  },
+  {
+   "date": "2026-12-24",
+   "version": 13,
+   "decision": "en veille, expire ce soir ; aucun ordre",
+   "resume": "règle 2 (livre déjà vendue 2 fois) ; le TP1 1,8305 aurait été atteint sans nous le 23/12"
   }
  ],
- "created": "2026-12-22 10:50",
- "created_server_date": "2026-12-22",
+ "created": "2026-12-24 11:01",
+ "created_server_date": "2026-12-24",
  "valid_until": "2026-12-24",
  "evenements": [
   {

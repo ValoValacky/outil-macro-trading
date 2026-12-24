@@ -25,7 +25,7 @@
    "lot": 0.0,
    "risque_pct": 0.0,
    "lot_texte": "AUCUN ORDRE. Repère seulement (sens MT5) : SELL LIMIT 1,9980 / SL 2,0151 (dernier sommet H4 2,01398 + 0,1 ATR = 1,51 ATR) / TP 1,9800-1,9765 (cible du double sommet D1) ; interdit par la règle 1.",
-   "condition_texte": "AUCUN ORDRE (21/12) : rapport ACHAT n°3 (BCE qui monte contre RBNZ après un PIB à 0,3 %) ; MT5 : H4 CHoCH baissier 18/12 (sous 1,99957), D1 CHoCH baissier 21/10, double sommet D1 actif (cou 1,99381, cible 1,97653) → MT5 PRIORITAIRE (VENTE). Acheter = contre MT5 (refusé) ; vendre = vendre l'euro (acheté 2 fois) et acheter le kiwi (vendu par NZDJPY) → INTERDIT règle 1. NE PAS acheter ni vendre au marché.",
+   "condition_texte": "AUCUN ORDRE (24/12) : rapport achat n°3 contre MT5 vendeur ; vendre EURNZD achète le kiwi, déjà vendu 2 fois : règle 1. Rapport : aucune nouvelle position après jeu. 24/12 12h00 Paris ; plan à refaire dimanche 27/12 si la paire reste intéressante. NE PAS entrer au marché.",
    "invalidation_texte": "le plan se rouvre (achat, sens du rapport) seulement après une clôture H4 au-dessus de 2,01398 (dernier sommet H4)",
    "invalidation": {
     "type": "h4_close_above",
@@ -41,7 +41,7 @@
  ],
  "positions_suivies": [],
  "regles": "Vendre EURNZD = EUR vendu (acheté 2 fois) + NZD acheté (vendu par NZDJPY) : règle 1 deux fois. Acheter EURNZD = 3e euro (règle 2) et contre MT5.",
- "version": 13,
+ "version": 14,
  "journal": [
   {
    "date": "2026-11-03",
@@ -120,10 +120,16 @@
    "version": 13,
    "decision": "paire reprise (rapport du 21/12, achat n°3) : AUCUN ORDRE (MT5 vendeur H4+D1, double sommet D1 ; vente interdite règle 1)",
    "resume": "Prix 1,9952 (rapport ≈ 2,00). H4 CHoCH baissier 18/12, D1 CHoCH baissier 21/10, double sommet D1 actif → MT5 PRIORITAIRE (vente), interdite par la règle 1."
+  },
+  {
+   "date": "2026-12-24",
+   "version": 14,
+   "decision": "en veille, expire ce soir ; aucun ordre",
+   "resume": "rapport achat n°3 contre MT5 vendeur ; vendre EURNZD achète le kiwi, déjà vendu 2 fois : règle 1"
   }
  ],
- "created": "2026-12-21 11:00",
- "created_server_date": "2026-12-21",
+ "created": "2026-12-24 11:01",
+ "created_server_date": "2026-12-24",
  "valid_until": "2026-12-24",
  "evenements": [
   {

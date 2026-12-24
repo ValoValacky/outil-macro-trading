@@ -1,8 +1,8 @@
 {
- "created": "2026-12-23 11:00",
- "created_server_date": "2026-12-23",
- "valid_until": "2026-12-24",
- "version": 8,
+ "created": "2026-12-24 11:01",
+ "created_server_date": "2026-12-24",
+ "valid_until": "2026-12-31",
+ "version": 9,
  "pip": 0.01,
  "timeframe": "D1",
  "pair": "GBPJPY",
@@ -37,7 +37,7 @@
    "risque_pct": 0.25,
    "source": "MT5 contre le rapport",
    "lot_texte": "RÉEL (posé le 18/12 par l'utilisatrice, Magic Panel) : SELL LIMIT 0,25 lot @206,85, SL 208,45, TP 205,00 seul (ticket 607263636, reposé : l'ancien 606520947 supprimé) = 0,25 % (≈ 245-250 $). Un seul TP posé (l'objectif lointain) ; l'ancien TP1 du plan n'est pas dans l'ordre.",
-   "condition_texte": "POSITION (depuis ven. 18/12 14h37 Paris) : vente 0,25 lot @206,851, SL 208,45, TP 205,00 ; 1 R ≈ 247 $. Mer. 23/12 10h10 : prix 206,80 = −0,01 R (−3 $, frais de nuit −11 $ compris). H4 (CHoCH 14/12) et D1 (BOS 15/12) baissiers ; dernier sommet H4 207,128. Risques : discours d'Ueda jeudi, CPI de Tokyo ven. 25/12 00h30 Paris. Décision avant Noël jeu. 24/12 avant 12h00 Paris.",
+   "condition_texte": "POSITION : prix 206,622 = +0,06 R (+14 $, frais de nuit compris) jeu. 24/12 à 10h11 Paris. Position gardée. Le scénario tient : aucune clôture H4 au-dessus de 207,128. Marchés fermés ven. 25/12. Ne jamais fermer seul ; décision de l'utilisatrice.",
    "invalidation_texte": "à SIGNALER (jamais fermer seul) si clôture H4 au-dessus de 207,128 (dernier sommet H4) ; le SL 208,45 fait le travail",
    "invalidation": {
     "type": "h4_close_above",
@@ -130,6 +130,12 @@
    "version": 8,
    "decision": "position gardée ; −0,01 R (−3 $, frais de nuit compris)",
    "resume": "H4 et D1 baissiers ; dernier sommet H4 207,128 à 0,3 ATR du prix"
+  },
+  {
+   "date": "2026-12-24",
+   "version": 9,
+   "decision": "Position gardée. Le scénario tient : aucune clôture H4 au-dessus de 207,128.",
+   "resume": "prix 206,622 = +0,06 R (+14 $, frais de nuit compris)"
   }
  ]
 }

@@ -1,8 +1,8 @@
 {
- "created": "2026-12-23 11:00",
- "created_server_date": "2026-12-23",
+ "created": "2026-12-24 11:01",
+ "created_server_date": "2026-12-24",
  "valid_until": "2026-12-24",
- "version": 20,
+ "version": 21,
  "pip": 1.0,
  "timeframe": "D1",
  "pair": "BTCUSD",
@@ -29,7 +29,7 @@
    "lot": 0.0,
    "risque_pct": 0.0,
    "lot_texte": "AUCUN ORDRE. Les anciens niveaux (45 250 / 48 650 / 40 900) sont périmés et seront recalculés si la condition est remplie.",
-   "condition_texte": "AUCUN ORDRE (23/12) : H4 haussier (BOS du 22/12, dernier creux 44 441) et D1 baissier (BOS du 05/12) = pas d'accord → aucun trade. Clôture D1 du 22/12 : 48 069 $ ; plus haut 49 578 $ cette nuit. Rapport : biais baissier sous 49 100 $ ; reprise au-dessus de 49 100 $ avec entrées d'ETF. NE PAS acheter ni vendre au marché. Vendredi 25/12 : marché ouvert sans suivi.",
+   "condition_texte": "AUCUN ORDRE (24/12) : H4 haussier (BOS 22/12), D1 baissier (BOS 05/12) : pas d'accord ; règle 2 pour une vente (3e achat de dollar). Rapport : aucune nouvelle position après jeu. 24/12 12h00 Paris ; plan à refaire dimanche 27/12 si la paire reste intéressante. NE PAS entrer au marché.",
    "invalidation_texte": "clôture D1 au-dessus de 51 056 (dernier sommet D1) : le D1 rejoindrait le H4 → plan à revoir dans l'autre sens",
    "invalidation": {
     "type": "d1_close_above",
@@ -195,6 +195,12 @@
    "version": 20,
    "decision": "AUCUN ORDRE (H4 haussier, D1 baissier) ; condition de vente relevée au dernier creux H4 44 441",
    "resume": "clôture D1 du 22/12 48 069 $ (+7,11 %) ; plus haut 49 578 $ cette nuit, sans clôture D1 au-dessus de 49 100 $"
+  },
+  {
+   "date": "2026-12-24",
+   "version": 21,
+   "decision": "aucun ordre ; aucun ordre",
+   "resume": "H4 haussier (BOS 22/12), D1 baissier (BOS 05/12) : pas d'accord ; règle 2 pour une vente (3e achat de dollar)"
   }
  ]
 }

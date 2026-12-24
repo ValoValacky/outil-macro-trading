@@ -1,0 +1,84 @@
+{
+ "created": "2026-12-23 11:20",
+ "created_server_date": "2026-12-23",
+ "valid_until": "2026-12-24",
+ "version": 1,
+ "pip": 0.01,
+ "timeframe": "D1",
+ "pair": "CHFJPY",
+ "source": "analyse demandée par l'utilisatrice le 23/12",
+ "bias": "Rapport du 21/12 (« Rapport fondamental Forex - semaine du 21 decembre 2026.pdf », lu en entier) : actions RISK-ON (S&P 500 7 301, VIX < 17,5) mais dollar fort (DXY 8e hausse). Classement : USD 8 > EUR 5 > JPY 5 > CAD 4 > AUD 3 > NZD 3 > CHF 2 > GBP 2. Top : achat EURGBP, achat EURCHF, achat EURNZD, vente GBPCAD, vente GBPUSD (lun.-mar. seulement, sortie mar. 22/12 au soir), achat CADCHF (demi-taille) ; or neutre (achat sur balayage de 3 615 $). À éviter : USDJPY, AUDJPY, CADJPY, NZDJPY, EURUSD, USDCAD, AUDUSD, NZDUSD, USDCHF, AUDNZD, AUDCAD, GBPCHF, EURJPY. Pas de nouvel achat de dollar à partir de mercredi ; pas de nouvelle position après jeu. 24/12 12h00 Paris. Règle fin d'année (20/12) : 0,25 % maximum, rien de posé avant le PCE/PIB US du mer. 23/12 14h30 Paris.",
+ "levels": {
+  "dernier_cours": 186.66,
+  "atr_d1": 1.07,
+  "mm20_d1": 188.116,
+  "mm50_d1": 189.903,
+  "haut_semaine": 187.345,
+  "bas_semaine": 185.821,
+  "dernier_sommet_H4": 188.413,
+  "dernier_sommet_D1": 189.041,
+  "plus_bas_52s": 185.234
+ },
+ "plans": [
+  {
+   "id": "A",
+   "nom": "Aucun ordre — H4 haussier contre D1 baissier ; vente à réétudier après une clôture H4 sous 185,82",
+   "side": "sell",
+   "type": "limit",
+   "entry": 187.1,
+   "sl": 188.52,
+   "tp": [
+    185.85,
+    185.3
+   ],
+   "lot": 0.0,
+   "risque_pct": 0.0,
+   "lot_texte": "AUCUN ORDRE. Repère seulement (sens du D1) : SELL LIMIT 187,10 / SL 188,52 (142 pips = 1,33 ATR) / TP 185,85 (+0,88 R) - 185,30 (+1,27 R) ; à recalculer si la condition est remplie.",
+   "condition_texte": "AUCUN ORDRE (23/12) : H4 haussier (CHoCH 21/12) et D1 baissier (BOS 15/12) = pas d'accord. Vente interdite règle 2 (yen acheté 2 fois : GBPJPY, NZDJPY) ; achat interdit règle 1. NE PAS acheter ni vendre au marché.",
+   "condition": {
+    "type": "h4_close_below",
+    "level": 185.821
+   },
+   "invalidation_texte": "clôture D1 au-dessus de 189,041 (dernier sommet D1)",
+   "invalidation": {
+    "type": "d1_close_above",
+    "level": 189.041
+   },
+   "contre_argument": "Bourse calme et foule acheteuse de yen presque sortie (139 718 → 4 824 contrats du 24/11 au 16/12) : le rebond peut continuer vers 188,41.",
+   "statut": "en_veille",
+   "source": "CONTRAIRE (H4 ≠ D1)"
+  }
+ ],
+ "positions_suivies": [],
+ "regles": "Vendre CHFJPY = franc vendu + yen acheté ; acheter = l'inverse.",
+ "evenements": [
+  {
+   "quand_serveur": "2026-12-23 15:30",
+   "texte": "Mer. 23/12 14h30 Paris (15h30 serveur) : PCE core, revenus/dépenses, biens durables, PIB T3 final américains + PIB canadien d'octobre. FORT pour le dollar, l'or et le CAD : rien de nouveau avant (règle fin d'année) ; rapport : aucune nouvelle position de 14h00 à 15h30 Paris."
+  },
+  {
+   "quand_serveur": "2026-12-23 20:30",
+   "texte": "Mer. 23/12 19h30 Paris (20h30 serveur) : résumé des délibérations de la BoC. Moyen pour le CAD."
+  },
+  {
+   "quand_serveur": "2026-12-24 03:05",
+   "texte": "Jeu. 24/12 (heure à vérifier ; calendrier du dimanche : 02h05 Paris, 03h05 serveur) : discours d'Ueda (BoJ). Moyen à fort pour le yen."
+  },
+  {
+   "quand_serveur": "2026-12-24 13:00",
+   "texte": "Jeu. 24/12 12h00 Paris (13h00 serveur) : plus aucune nouvelle position (rapport) ; Londres ferme à 13h30 Paris, New York à 19h00 ; Allemagne et Suisse fermées. Retirer tout ordre non déclenché avant la fermeture ; décider des positions avant Noël."
+  },
+  {
+   "quand_serveur": "2026-12-25 01:30",
+   "texte": "Ven. 25/12 : Noël, marchés fermés (00h30 Paris : CPI de Tokyo). Écarts de prix (spreads) très larges autour de minuit serveur."
+  }
+ ],
+ "journal": [
+  {
+   "date": "2026-12-23",
+   "version": 1,
+   "decision": "nouvelle paire (analyse demandée par l'utilisatrice) : AUCUN ORDRE",
+   "resume": "H4 et D1 pas d'accord ; interdit règles 1 et 2"
+  }
+ ]
+}

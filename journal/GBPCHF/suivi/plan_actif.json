@@ -1,8 +1,8 @@
 {
- "created": "2026-12-22 19:50",
- "created_server_date": "2026-12-22",
+ "created": "2026-12-24 11:01",
+ "created_server_date": "2026-12-24",
  "valid_until": "2026-12-24",
- "version": 4,
+ "version": 5,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "GBPCHF",
@@ -33,7 +33,7 @@
    ],
    "lot": 0.0,
    "lot_texte": "AUCUN ORDRE. Repère seulement : 0,24 lot = 0,25 % (≈ 245 $), SL à 88 pips (1,27 ATR).",
-   "condition_texte": "AUCUN ORDRE (22/12) : H4 baissier et D1 haussier = pas d'accord ; achat INTERDIT règle 1 (GBPJPY vend la livre, GBPUSD prévu aussi). À réétudier seulement après une clôture H4 au-dessus de 1,11269 ET plus aucune vente de livre. NE PAS acheter ni vendre au marché.",
+   "condition_texte": "AUCUN ORDRE (24/12) : H4 baissier (BOS 23/12), D1 haussier ; achat interdit règle 1 (livre vendue 2 fois). Rapport : aucune nouvelle position après jeu. 24/12 12h00 Paris ; plan à refaire dimanche 27/12 si la paire reste intéressante. NE PAS entrer au marché.",
    "condition": {
     "type": "h4_close_above",
     "level": 1.11269
@@ -95,6 +95,12 @@
    "version": 4,
    "decision": "analyse D1 demandée par l'utilisatrice : AUCUN ORDRE",
    "resume": "retour sous le cou 1,11147 ; H4 et D1 pas d’accord ; interdit règle 1 dans les deux sens"
+  },
+  {
+   "date": "2026-12-24",
+   "version": 5,
+   "decision": "en veille, expire ce soir ; aucun ordre",
+   "resume": "H4 baissier (BOS 23/12), D1 haussier ; achat interdit règle 1 (livre vendue 2 fois)"
   }
  ]
 }

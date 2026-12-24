@@ -1,8 +1,8 @@
 {
- "created": "2026-12-23 11:00",
- "created_server_date": "2026-12-23",
+ "created": "2026-12-24 11:01",
+ "created_server_date": "2026-12-24",
  "valid_until": "2026-12-24",
- "version": 42,
+ "version": 43,
  "pip": 1.0,
  "timeframe": "D1",
  "pair": "XAUUSD",
@@ -30,7 +30,7 @@
    "lot": 0.01,
    "risque_pct": 0.14,
    "lot_texte": "SELL LIMIT 0,01 lot = 0,14 % (≈ 142 $, bouton 0,25 % de Magic Panel) ; entrée à 0,40 ATR du cours (3 657,05) ; SL 3 840 = 142 $ = 1,39 ATR ; TP1 3 620 = +78 $ = +0,55 R ; TP2 3 560 = +138 $ = +0,97 R ; déclenchement avant jeudi soir 299 fois sur 411 semaines depuis 2019, soit 73 % (32 % dès lundi)",
-   "condition_texte": "23/12 10h10 : ANCIENS NIVEAUX PÉRIMÉS, à recalculer si l'utilisatrice choisit ce plan. TP1 3 620 atteint sans nous (plus bas 3 567,75 mardi) | EN VEILLE (remplaçant) : MT5 PRIORITAIRE (vente) ; fenêtre dollar rouverte après le PCE, mais règle 2 (dollar acheté 2 fois avec GBPUSD + NZDUSD) ; gain possible faible (TP1 +0,55 R) et le rapport est neutre/acheteur sur 3 615. NE PAS vendre au marché.",
+   "condition_texte": "AUCUN ORDRE (24/12) : règle 2 (vendre l'or = 3e achat de dollar) ; H4 baissier, D1 relu haussier par l'outil. Rapport : aucune nouvelle position après jeu. 24/12 12h00 Paris ; plan à refaire dimanche 27/12 si la paire reste intéressante. NE PAS entrer au marché.",
    "invalidation_texte": "clôture H4 au-dessus de 3 747,47 (dernier sommet H4 = PWH) avant déclenchement",
    "invalidation": {
     "type": "h4_close_above",
@@ -317,6 +317,12 @@
    "version": 42,
    "decision": "en veille ; TP1 3 620 atteint sans ordre, niveaux périmés",
    "resume": "prix 3 607 ; plus bas 3 567,75 mar. 22/12 ; entrée 3 698 à 0,92 ATR"
+  },
+  {
+   "date": "2026-12-24",
+   "version": 43,
+   "decision": "en veille, expire ce soir ; aucun ordre",
+   "resume": "règle 2 (vendre l'or = 3e achat de dollar) ; H4 baissier, D1 relu haussier par l'outil"
   }
  ]
 }

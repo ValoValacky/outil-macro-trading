@@ -1,8 +1,8 @@
 {
- "created": "2026-12-23 11:50",
- "created_server_date": "2026-12-23",
+ "created": "2026-12-24 11:01",
+ "created_server_date": "2026-12-24",
  "valid_until": "2026-12-24",
- "version": 3,
+ "version": 4,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "EURCAD",
@@ -34,7 +34,7 @@
    "lot": 0.37,
    "risque_pct": 0.25,
    "lot_texte": "SELL LIMIT 0,37 lot = 0,25 % (≈ 245 $, bouton 0,25 % de Magic Panel) ; entrée à 0,34 ATR du cours (1,5349) ; SL 1,5470 = 95 pip = 1,23 ATR ; TP1 1,5335 = +40 pip = +0,42 R ; TP2 1,5235 = +140 pip = +1,47 R",
-   "condition_texte": "EN VEILLE (23/12) : MT5 PRIORITAIRE (vente, H4 CHoCH 16/12 et D1 BOS 22/12), mais INTERDIT règle 1 : EURCHF achète l'euro. Posable seulement si EURCHF est fermé, après 15h30 Paris et avant jeu. 24/12 12h00 Paris, niveaux recalculés. NE PAS vendre au marché.",
+   "condition_texte": "AUCUN ORDRE (24/12) : règle 1 levée (EURCHF fermé cette nuit), mais séance réduite, prix près du plus bas de 52 semaines et TP1 à +0,42 R seulement. Rapport : aucune nouvelle position après jeu. 24/12 12h00 Paris ; plan à refaire dimanche 27/12 si la paire reste intéressante. NE PAS entrer au marché.",
    "condition": {
     "type": "none"
    },
@@ -90,6 +90,12 @@
    "version": 3,
    "decision": "paire reprise (demande de l'utilisatrice) : plan A en réserve, EN VEILLE",
    "resume": "H4 et D1 baissiers ; vente interdite règle 1 (EURCHF)"
+  },
+  {
+   "date": "2026-12-24",
+   "version": 4,
+   "decision": "en veille, expire ce soir ; aucun ordre",
+   "resume": "règle 1 levée (EURCHF fermé cette nuit), mais séance réduite, prix près du plus bas de 52 semaines et TP1 à +0,42 R seulement"
   }
  ]
 }

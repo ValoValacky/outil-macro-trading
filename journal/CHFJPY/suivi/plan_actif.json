@@ -1,8 +1,8 @@
 {
- "created": "2026-12-23 11:20",
- "created_server_date": "2026-12-23",
+ "created": "2026-12-24 11:01",
+ "created_server_date": "2026-12-24",
  "valid_until": "2026-12-24",
- "version": 1,
+ "version": 2,
  "pip": 0.01,
  "timeframe": "D1",
  "pair": "CHFJPY",
@@ -34,7 +34,7 @@
    "lot": 0.0,
    "risque_pct": 0.0,
    "lot_texte": "AUCUN ORDRE. Repère seulement (sens du D1) : SELL LIMIT 187,10 / SL 188,52 (142 pips = 1,33 ATR) / TP 185,85 (+0,88 R) - 185,30 (+1,27 R) ; à recalculer si la condition est remplie.",
-   "condition_texte": "AUCUN ORDRE (23/12) : H4 haussier (CHoCH 21/12) et D1 baissier (BOS 15/12) = pas d'accord. Vente interdite règle 2 (yen acheté 2 fois : GBPJPY, NZDJPY) ; achat interdit règle 1. NE PAS acheter ni vendre au marché.",
+   "condition_texte": "AUCUN ORDRE (24/12) : H4 haussier, D1 baissier ; vente interdite règle 2, achat interdit règle 1. Rapport : aucune nouvelle position après jeu. 24/12 12h00 Paris ; plan à refaire dimanche 27/12 si la paire reste intéressante. NE PAS entrer au marché.",
    "condition": {
     "type": "h4_close_below",
     "level": 185.821
@@ -79,6 +79,12 @@
    "version": 1,
    "decision": "nouvelle paire (analyse demandée par l'utilisatrice) : AUCUN ORDRE",
    "resume": "H4 et D1 pas d'accord ; interdit règles 1 et 2"
+  },
+  {
+   "date": "2026-12-24",
+   "version": 2,
+   "decision": "en veille, expire ce soir ; aucun ordre",
+   "resume": "H4 haussier, D1 baissier ; vente interdite règle 2, achat interdit règle 1"
   }
  ]
 }

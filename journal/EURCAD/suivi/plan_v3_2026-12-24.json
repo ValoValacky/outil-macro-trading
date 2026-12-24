@@ -1,0 +1,95 @@
+{
+ "created": "2026-12-23 11:50",
+ "created_server_date": "2026-12-23",
+ "valid_until": "2026-12-24",
+ "version": 3,
+ "pip": 0.0001,
+ "timeframe": "D1",
+ "pair": "EURCAD",
+ "bias": "Rapport du 21/12 (« Rapport fondamental Forex - semaine du 21 decembre 2026.pdf », lu en entier) : actions RISK-ON (S&P 500 7 301, VIX < 17,5) mais dollar fort (DXY 8e hausse). Classement : USD 8 > EUR 5 > JPY 5 > CAD 4 > AUD 3 > NZD 3 > CHF 2 > GBP 2. Top : achat EURGBP, achat EURCHF, achat EURNZD, vente GBPCAD, vente GBPUSD (lun.-mar. seulement, sortie mar. 22/12 au soir), achat CADCHF (demi-taille) ; or neutre (achat sur balayage de 3 615 $). À éviter : USDJPY, AUDJPY, CADJPY, NZDJPY, EURUSD, USDCAD, AUDUSD, NZDUSD, USDCHF, AUDNZD, AUDCAD, GBPCHF, EURJPY. Pas de nouvel achat de dollar à partir de mercredi ; pas de nouvelle position après jeu. 24/12 12h00 Paris. Règle fin d'année (20/12) : 0,25 % maximum, rien de posé avant le PCE/PIB US du mer. 23/12 14h30 Paris.",
+ "levels": {
+  "dernier_cours": 1.5349,
+  "atr_d1": 0.00775,
+  "mm20_d1": 1.548,
+  "mm50_d1": 1.563,
+  "creux_casse_D1": 1.53696,
+  "pwl": 1.53726,
+  "haut_semaine": 1.54465,
+  "dernier_sommet_H4": 1.55742,
+  "plus_bas_52s": 1.53282,
+  "mm200_w1": 1.5323
+ },
+ "plans": [
+  {
+   "id": "A",
+   "nom": "Réserve : vente du retour à 1,5375 sur l'ancien creux D1 cassé — INTERDITE tant qu'EURCHF est ouvert (règle 1)",
+   "side": "sell",
+   "type": "limit",
+   "entry": 1.5375,
+   "sl": 1.547,
+   "tp": [
+    1.5335,
+    1.5235
+   ],
+   "lot": 0.37,
+   "risque_pct": 0.25,
+   "lot_texte": "SELL LIMIT 0,37 lot = 0,25 % (≈ 245 $, bouton 0,25 % de Magic Panel) ; entrée à 0,34 ATR du cours (1,5349) ; SL 1,5470 = 95 pip = 1,23 ATR ; TP1 1,5335 = +40 pip = +0,42 R ; TP2 1,5235 = +140 pip = +1,47 R",
+   "condition_texte": "EN VEILLE (23/12) : MT5 PRIORITAIRE (vente, H4 CHoCH 16/12 et D1 BOS 22/12), mais INTERDIT règle 1 : EURCHF achète l'euro. Posable seulement si EURCHF est fermé, après 15h30 Paris et avant jeu. 24/12 12h00 Paris, niveaux recalculés. NE PAS vendre au marché.",
+   "condition": {
+    "type": "none"
+   },
+   "invalidation_texte": "clôture H4 au-dessus de 1,54465 (haut de semaine)",
+   "invalidation": {
+    "type": "h4_close_above",
+    "level": 1.54465
+   },
+   "contre_argument": "PIB canadien négatif à 14h30 le 23/12 ou WTI sous 77 $ : le CAD perd son soutien et le prix repart au-dessus de 1,5447.",
+   "statut": "en_veille",
+   "source": "MT5 contre le rapport"
+  }
+ ],
+ "positions_suivies": [],
+ "evenements": [
+  {
+   "quand_serveur": "2026-12-23 15:30",
+   "texte": "Mer. 23/12 14h30 Paris (15h30 serveur) : PCE core, revenus/dépenses, biens durables, PIB T3 final américains + PIB canadien d'octobre. FORT pour le dollar, l'or et le CAD : rien de nouveau avant (règle fin d'année) ; rapport : aucune nouvelle position de 14h00 à 15h30 Paris."
+  },
+  {
+   "quand_serveur": "2026-12-23 20:30",
+   "texte": "Mer. 23/12 19h30 Paris (20h30 serveur) : résumé des délibérations de la BoC. Moyen pour le CAD."
+  },
+  {
+   "quand_serveur": "2026-12-24 03:05",
+   "texte": "Jeu. 24/12 (heure à vérifier ; calendrier du dimanche : 02h05 Paris, 03h05 serveur) : discours d'Ueda (BoJ). Moyen à fort pour le yen."
+  },
+  {
+   "quand_serveur": "2026-12-24 13:00",
+   "texte": "Jeu. 24/12 12h00 Paris (13h00 serveur) : plus aucune nouvelle position (rapport) ; Londres ferme à 13h30 Paris, New York à 19h00 ; Allemagne et Suisse fermées. Retirer tout ordre non déclenché avant la fermeture ; décider des positions avant Noël."
+  },
+  {
+   "quand_serveur": "2026-12-25 01:30",
+   "texte": "Ven. 25/12 : Noël, marchés fermés (00h30 Paris : CPI de Tokyo). Écarts de prix (spreads) très larges autour de minuit serveur."
+  }
+ ],
+ "regles": "Vendre EURCAD = euro vendu + CAD acheté. Interdit tant qu'EURCHF achète l'euro (règle 1).",
+ "journal": [
+  {
+   "date": "2026-11-30",
+   "version": 1,
+   "decision": "nouvelle analyse D1 du lundi 30/11 (demandée par l'utilisatrice après le rapport du 30/11) : plan A en_veille",
+   "resume": "Baisse D1 4/4 (prix 1,55750 < MM20 1,57082 < MM50 1,58257 < MM100 1,59563 < MM200 1,60034) et H4 4/4, W1 sous ses MM20 (1,59185) et MM50 (1,60128). RSI D1 31. Le prix touche le plus bas de 52 semaines (1,55517). On vend un REBOND vers 1,5650, pas le prix actuel."
+  },
+  {
+   "date": "2026-12-03",
+   "version": 2,
+   "decision": "A annulé : TP1 et TP2 dépassés sans nous, entrée 215 pip plus haut",
+   "resume": "prix 1,5435 ; règle 2 l'interdisait aussi"
+  },
+  {
+   "date": "2026-12-23",
+   "version": 3,
+   "decision": "paire reprise (demande de l'utilisatrice) : plan A en réserve, EN VEILLE",
+   "resume": "H4 et D1 baissiers ; vente interdite règle 1 (EURCHF)"
+  }
+ ]
+}
