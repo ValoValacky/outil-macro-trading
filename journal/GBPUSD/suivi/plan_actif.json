@@ -30,7 +30,7 @@
    "lot": 0.26,
    "risque_pct": 0.25,
    "lot_texte": "SELL LIMIT 0,26 lot = 0,25 % (≈ 247 $, bouton 0,25 % de Magic Panel) ; entrée à 0,34 ATR du cours (1,2744) ; SL 1,2865 = 95 pip = 1,23 ATR ; TP1 1,2720 = +50 pip = +0,53 R ; TP2 1,2660 = +110 pip = +1,16 R",
-   "condition_texte": "POSITION : prix 1,27615 = +0,09 R (+22 $, frais de nuit compris) jeu. 24/12 à 10h11 Paris. DÉCLENCHÉ jeu. 24/12 à 02h49 Paris (03h49 serveur) à 1,2770, 0,26 lot. Position gardée. Marchés fermés ven. 25/12. Ne jamais fermer seul ; décision de l'utilisatrice.",
+   "condition_texte": "POSITION : prix 1,27615 = +0,09 R (+22 $, frais de nuit compris) jeu. 24/12 à 10h11 Paris. DÉCLENCHÉ jeu. 24/12 à 02h49 Paris (03h49 serveur) à 1,2770, 0,26 lot. Position gardée. Marchés fermés ven. 25/12. Ne jamais fermer seul ; décision de l'utilisatrice. SIGNAL D'ALERTE (validé par l'utilisatrice le 24/12) : clôture D1 du DXY.cash sous 105,81 → rediscuter de la position avec elle, jamais de fermeture automatique.",
    "invalidation_texte": "clôture H4 au-dessus de 1,28179 avant déclenchement",
    "invalidation": {
     "type": "h4_close_above",
@@ -164,6 +164,12 @@
    "version": 13,
    "decision": "DÉCLENCHÉ jeu. 24/12 à 02h49 Paris (03h49 serveur) à 1,2770, 0,26 lot. Position gardée.",
    "resume": "prix 1,27615 = +0,09 R (+22 $, frais de nuit compris)"
+  },
+  {
+   "date": "2026-12-24",
+   "version": 13,
+   "decision": "signal d'alerte ajouté : clôture D1 du DXY sous 105,81",
+   "resume": "saison du dollar pas commencée le 24/12 (DXY 106,34) ; à vérifier à chaque suivi"
   }
  ]
 }

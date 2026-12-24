@@ -30,7 +30,7 @@
    "lot": 0.45,
    "risque_pct": 0.25,
    "lot_texte": "SELL LIMIT 0,45 lot = 0,25 % (≈ 248 $, bouton 0,25 % de Magic Panel) ; NIVEAUX PROVISOIRES à revérifier mercredi 15h30 ; entrée à 0,24 ATR du cours (0,53745) ; SL 0,5440 = 55 pip = 1,26 ATR (au-dessus du sommet H4 0,54042) ; TP1 0,5345 = +40 pip = +0,73 R (avant le milieu de semaine passée 0,53475) ; TP2 0,5310 = +75 pip = +1,36 R (avant le PWL 0,53053)",
-   "condition_texte": "POSITION : prix 0,53820 = +0,05 R (+14 $, frais de nuit compris) jeu. 24/12 à 10h11 Paris. DÉCLENCHÉ jeu. 24/12 à 03h01 Paris (04h01 serveur) à 0,5385, 0,45 lot. Position gardée ; « MT5 contre le rapport ». Marchés fermés ven. 25/12. Ne jamais fermer seul ; décision de l'utilisatrice.",
+   "condition_texte": "POSITION : prix 0,53820 = +0,05 R (+14 $, frais de nuit compris) jeu. 24/12 à 10h11 Paris. DÉCLENCHÉ jeu. 24/12 à 03h01 Paris (04h01 serveur) à 0,5385, 0,45 lot. Position gardée ; « MT5 contre le rapport ». Marchés fermés ven. 25/12. Ne jamais fermer seul ; décision de l'utilisatrice. SIGNAL D'ALERTE (validé par l'utilisatrice le 24/12) : clôture D1 du DXY.cash sous 105,81 → rediscuter de la position avec elle, jamais de fermeture automatique.",
    "invalidation_texte": "clôture H4 au-dessus de 0,54042 (dernier sommet H4) avant déclenchement",
    "invalidation": {
     "type": "h4_close_above",
@@ -134,6 +134,12 @@
    "version": 7,
    "decision": "DÉCLENCHÉ jeu. 24/12 à 03h01 Paris (04h01 serveur) à 0,5385, 0,45 lot. Position gardée ; « MT5 contre le rapport ».",
    "resume": "prix 0,53820 = +0,05 R (+14 $, frais de nuit compris)"
+  },
+  {
+   "date": "2026-12-24",
+   "version": 7,
+   "decision": "signal d'alerte ajouté : clôture D1 du DXY sous 105,81",
+   "resume": "saison du dollar pas commencée le 24/12 (DXY 106,34) ; à vérifier à chaque suivi"
   }
  ]
 }
