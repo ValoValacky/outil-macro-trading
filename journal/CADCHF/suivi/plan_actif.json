@@ -30,13 +30,13 @@
    "lot": 0.43,
    "risque_pct": 0.25,
    "lot_texte": "BUY LIMIT 0,43 lot = 0,25 % (≈ 248 $, bouton 0,25 % de Magic Panel ; règle fin d'année) ; entrée à 0,27 ATR du cours (0,6021) ; SL 0,5960 = 50 pip = 1,21 ATR (sous le dernier creux H4 0,59676 − 0,1 ATR) ; TP1 0,6038 = +28 pip = +0,56 R (juste sous le PWH 0,60404) ; TP2 0,6052 = +42 pip = +0,84 R",
-   "condition_texte": "POSÉ, NON DÉCLENCHÉ : à RETIRER jeu. 24/12 avant 12h00 Paris (13h00 serveur) s'il n'est toujours pas déclenché. Bourse suisse fermée, aucune nouvelle position après midi (rapport). NE PAS acheter au marché.",
+   "condition_texte": "ORDRE RETIRÉ par l'utilisatrice jeu. 24/12, jamais déclenché. À réétudier dimanche 27/12. NE PAS acheter au marché.",
    "invalidation_texte": "clôture H4 sous 0,59676 (dernier creux H4) avant déclenchement ; rapport : WTI sous 77 $, retour du risk-off (VIX > 22)",
    "invalidation": {
     "type": "h4_close_below",
     "level": 0.59676
    },
-   "statut": "en_attente",
+   "statut": "en_veille",
    "condition": {
     "type": "none"
    },
@@ -153,6 +153,12 @@
    "version": 10,
    "decision": "ordre à RETIRER avant 12h00 Paris s'il n'est pas déclenché",
    "resume": "prix 0,60239, entrée 0,6010 non touchée"
+  },
+  {
+   "date": "2026-12-24",
+   "version": 10,
+   "decision": "ordre RETIRÉ par l'utilisatrice, jamais déclenché",
+   "resume": "vérifié dans MT5 à 10h52 Paris ; 0 $, 0 R"
   }
  ]
 }
