@@ -61,8 +61,29 @@ def mesures(sym, F):
     return m, a
 
 
+def signe(sens):
+    """+1 achat, -1 vente, 0 si pas de sens (« neutre », « mixte »)."""
+    return {"achat": 1, "vente": -1}.get(sens, 0)
+
+
+def verdict(mv_prix, sens_rapport, sens_mt5):
+    """Qui avait raison ? mv_prix = mouvement du PRIX en ATR (+ = hausse).
+    Corrigé le 25/12/2026 : un côté n'a raison que s'il avait un sens ET que le prix est allé dans ce sens.
+    Avant, toute perte du rapport était comptée « MT5 », même si MT5 avait tort ou était « mixte »."""
+    r, m = signe(sens_rapport), signe(sens_mt5)
+    if r and r == m:
+        return "accord (non compté)"
+    if r and mv_prix * r >= SEUIL:
+        return "RAPPORT"
+    if m and mv_prix * m >= SEUIL:
+        return "MT5"
+    return "neutre"
+
+
 def score(m, sens):
-    k = 1 if sens == "achat" else -1
+    k = signe(sens)
+    if k == 0:
+        return 0, len(m)
     return sum(1 for v in m.values() if v == k), len(m)
 
 
@@ -94,8 +115,8 @@ def main():
         m, a = mesures(sym, F)
         sr, n = score(m, p["sens_rapport"]); sm, _ = score(m, p["sens_mt5"])
         prix = mt5.symbol_info_tick(sym).bid
-        k = 1 if p["sens_rapport"] == "achat" else -1
-        mv = (prix - p["prix_lundi"]) / p["atr_lundi"] * k
+        mv_prix = (prix - p["prix_lundi"]) / p["atr_lundi"]
+        mv = mv_prix * (signe(p["sens_rapport"]) or 1)  # rapport sans sens : mouvement brut du prix
         avant = p.get("mesures_lundi", {})
         chg = [f"{nom} {'+' if v > 0 else ('-' if v < 0 else '0')} (lundi {'+' if avant.get(nom, 0) > 0 else ('-' if avant.get(nom, 0) < 0 else '0')})"
                for nom, v in m.items() if avant and avant.get(nom) != v]
@@ -109,11 +130,11 @@ def main():
         else:
             etat = "mixte"
         if x.bilan:
-            if mv >= SEUIL: qui = "RAPPORT"
-            elif mv <= -SEUIL: qui = "MT5"
-            else: qui = "neutre"
-            lignes_reg.append([S["lundi"], sym, p["rapport"], p["sens_rapport"], p["sens_mt5"], p["raison"], p["prix_lundi"], prix, round(mv, 2), qui])
-            L.append(f"- **{sym}** : rapport « {p['rapport']} » ({p['sens_rapport']}) contre MT5 ({p['sens_mt5']}) : {p['prix_lundi']} → {prix} = {mv:+.2f} ATR dans le sens du rapport → **{qui}**")
+            qui = verdict(mv_prix, p["sens_rapport"], p["sens_mt5"])
+            ref = "dans le sens du rapport" if signe(p["sens_rapport"]) else "de mouvement du prix (rapport sans sens)"
+            if not qui.startswith("accord"):
+                lignes_reg.append([S["lundi"], sym, p["rapport"], p["sens_rapport"], p["sens_mt5"], p["raison"], p["prix_lundi"], prix, round(mv, 2), qui])
+            L.append(f"- **{sym}** : rapport « {p['rapport']} » ({p['sens_rapport']}) contre MT5 ({p['sens_mt5']}) : {p['prix_lundi']} → {prix} = {mv:+.2f} ATR {ref} → **{qui}**")
         else:
             L.append(f"| {sym} | {p['rapport']} ({p['sens_rapport']}) | {p['sens_mt5']} | {p['prix_lundi']} → {prix} ({mv:+.2f}) | {sr}/{n} | {sm}/{n} | {', '.join(chg) or 'rien'} | {etat} |")
     mt5.shutdown()
