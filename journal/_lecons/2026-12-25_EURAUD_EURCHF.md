@@ -29,4 +29,10 @@
 
 ## Leçon
 Deux stops touchés ne prouvent pas deux mauvaises analyses. Ce qui est à corriger est la tenue du plan : figer le niveau d'alerte au moment de l'entrée et ne plus le changer.
-Proposition (à valider par l'utilisatrice) : champ « niveau_fige » dans plan_actif.json à l'entrée ; s'il casse en clôture H4, décision garder/couper demandée le jour même, sans nouveau seuil.
+Règle VALIDÉE par l'utilisatrice le 25/12 : champ « niveau_fige » à l'entrée, contrôlé chaque jour par suivi_plan.py.
+
+## Correction (25/12, en appliquant la règle)
+Les niveaux inscrits dans les plans en vigueur à l'entrée étaient 1,64640 (EURAUD, v5) et 0,92643 (EURCHF, v9), pas 1,65115 et 0,92705, qui ont été cités après l'entrée. Avec la règle stricte :
+- EURAUD : première clôture H4 sous 1,64640 le 22/12 (1,64543), après la sortie au stop : la règle n'aurait rien évité.
+- EURCHF : première clôture H4 sous 0,92643 le 22/12, bougie de 04h serveur (0,92546) = −0,49 R au lieu de −1,03 R, soit environ 0,5 R de moins.
+Le gain d'« environ 1 R » écrit plus haut supposait d'autres niveaux : il ne vaut pas pour la règle adoptée.

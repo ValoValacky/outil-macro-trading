@@ -1,0 +1,147 @@
+{
+ "created": "2026-12-25 11:00",
+ "created_server_date": "2026-12-25",
+ "valid_until": "2026-12-31",
+ "version": 10,
+ "pip": 0.01,
+ "timeframe": "D1",
+ "pair": "GBPJPY",
+ "source": "MT5 contre le rapport",
+ "bias": "Rapport du 21/12 (« Rapport fondamental Forex - semaine du 21 decembre 2026.pdf », lu en entier) : actions RISK-ON (S&P 500 7 301, VIX < 17,5) mais dollar fort (DXY 8e hausse). Classement : USD 8 > EUR 5 > JPY 5 > CAD 4 > AUD 3 > NZD 3 > CHF 2 > GBP 2. Top : achat EURGBP, achat EURCHF, achat EURNZD, vente GBPCAD, vente GBPUSD (lun.-mar. seulement, sortie mar. 22/12 au soir), achat CADCHF (demi-taille) ; or neutre (achat sur balayage de 3 615 $). À éviter : USDJPY, AUDJPY, CADJPY, NZDJPY, EURUSD, USDCAD, AUDUSD, NZDUSD, USDCHF, AUDNZD, AUDCAD, GBPCHF, EURJPY. Pas de nouvel achat de dollar à partir de mercredi ; pas de nouvelle position après jeu. 24/12 12h00 Paris. Règle fin d'année (20/12) : 0,25 % maximum, rien de posé avant le PCE/PIB US du mer. 23/12 14h30 Paris.",
+ "levels": {
+  "pwh": 210.578,
+  "pwl": 208.099,
+  "milieu_sem": 209.339,
+  "ouverture_sem": 208.374,
+  "haut_semaine": 208.841,
+  "bas_semaine": 206.859,
+  "ancien_creux_casse": 207.837,
+  "support_triple": 206.871,
+  "dernier_sommet_H4": 210.578,
+  "atr_d1": 1.172,
+  "support_cassé_D1": "206,871-206,955",
+  "plus_bas_52s": "205,189-205,415"
+ },
+ "plans": [
+  {
+   "id": "A",
+   "nom": "Vente du retour à 206,85 sous l'ancien support D1 cassé 206,87-206,96 — MT5 contre le rapport (« à éviter »)",
+   "side": "sell",
+   "type": "limit",
+   "entry": 206.85,
+   "sl": 208.45,
+   "tp": [
+    205.0
+   ],
+   "lot": 0.25,
+   "risque_pct": 0.25,
+   "source": "MT5 contre le rapport",
+   "lot_texte": "RÉEL (posé le 18/12 par l'utilisatrice, Magic Panel) : SELL LIMIT 0,25 lot @206,85, SL 208,45, TP 205,00 seul (ticket 607263636, reposé : l'ancien 606520947 supprimé) = 0,25 % (≈ 245-250 $). Un seul TP posé (l'objectif lointain) ; l'ancien TP1 du plan n'est pas dans l'ordre.",
+   "condition_texte": "POSITION À RELIRE. Le niveau d'alerte est franchi : clôture H4 à 207,203 le 24/12 (bougie de 16h serveur), au-dessus de 207,128. H4 haussier, D1 encore baissier : la règle MT5 prioritaire n'est plus remplie. Clôture du 24/12 : 207,074 = −0,32 R (−80 $, frais de nuit compris). Marché fermé, réouverture dim. 27/12 vers 23h Paris. Ne jamais fermer seul ; décision de l'utilisatrice.",
+   "invalidation_texte": "H4 déjà franchi le 24/12 (clôture 207,203 > 207,128) : signalé. À SIGNALER aussi si clôture D1 au-dessus de 207,837 ; le SL 208,45 fait le travail",
+   "invalidation": {
+    "type": "d1_close_above",
+    "level": 207.837
+   },
+   "statut": "déclenché",
+   "condition": {
+    "type": "none"
+   },
+   "contre_argument": "PIB britannique révisé en hausse mardi 08h00 ou risk-on qui affaiblit le yen : le prix repasse au-dessus de 207,128 (dernier sommet H4)."
+  }
+ ],
+ "positions_suivies": [],
+ "regles": "Vendre GBPJPY = livre vendue + yen acheté. 2e yen acheté (avec AUDJPY) : 0,25 % (règle 2). Incompatible avec NZDJPY ou CADJPY (3e yen acheté, règle 2). Risque 0,25 % obligatoire (règle MT5 prioritaire, avant 20 trades fermés).",
+ "evenements": [
+  {
+   "quand_serveur": "2026-12-22 02:30",
+   "texte": "Mar. 22/12 01h30 Paris (02h30 serveur) : compte rendu de la RBA. Moyen pour l'AUD."
+  },
+  {
+   "quand_serveur": "2026-12-22 09:00",
+   "texte": "Mar. 22/12 08h00 Paris (09h00 serveur) : PIB T3 final britannique. Moyen pour la livre."
+  },
+  {
+   "quand_serveur": "2026-12-22 17:00",
+   "texte": "Mar. 22/12 16h00 Paris (17h00 serveur) : confiance des consommateurs (Conference Board, cité par une seule source). Moyen pour le dollar."
+  },
+  {
+   "quand_serveur": "2026-12-23 15:30",
+   "texte": "Mer. 23/12 14h30 Paris (15h30 serveur) : PCE core, revenus/dépenses, biens durables, PIB T3 final américains + PIB canadien d'octobre. FORT pour le dollar, l'or et le CAD : rien de nouveau avant (règle fin d'année) ; rapport : aucune nouvelle position de 14h00 à 15h30 Paris."
+  },
+  {
+   "quand_serveur": "2026-12-23 20:30",
+   "texte": "Mer. 23/12 19h30 Paris (20h30 serveur) : résumé des délibérations de la BoC. Moyen pour le CAD."
+  },
+  {
+   "quand_serveur": "2026-12-24 03:05",
+   "texte": "Jeu. 24/12 (heure à vérifier ; calendrier du dimanche : 02h05 Paris, 03h05 serveur) : discours d'Ueda (BoJ). Moyen à fort pour le yen."
+  },
+  {
+   "quand_serveur": "2026-12-24 13:00",
+   "texte": "Jeu. 24/12 12h00 Paris (13h00 serveur) : plus aucune nouvelle position (rapport) ; Londres ferme à 13h30 Paris, New York à 19h00 ; Allemagne et Suisse fermées. Retirer tout ordre non déclenché avant la fermeture ; décider des positions avant Noël."
+  },
+  {
+   "quand_serveur": "2026-12-25 01:30",
+   "texte": "Ven. 25/12 : Noël, marchés fermés (00h30 Paris : CPI de Tokyo). Écarts de prix (spreads) très larges autour de minuit serveur."
+  }
+ ],
+ "journal": [
+  {
+   "date": "2026-12-16",
+   "version": 1,
+   "decision": "nouvelle paire, analyse demandée par l'utilisatrice : plan A SELL LIMIT 207,70 / SL 209,25 / TP 206,15-205,40, 0,25 %, « MT5 contre le rapport », EN VEILLE jusqu'à sa décision",
+   "resume": "déclenchement d'une entrée à 0,46 ATR un mercredi : 206 fois sur 333 depuis juillet 2020, soit 62 %"
+  },
+  {
+   "date": "2026-12-16",
+   "version": 2,
+   "decision": "POSÉ par l'utilisatrice : SELL LIMIT 0,26 lot @207,70 / SL 209,25 / TP 206,15 (ticket 605692952) ; plan passé en_attente",
+   "resume": "identique à l'ordre réel (vérifié dans MT5) ; prix 206,93 au moment de la vérification"
+  },
+  "2026-12-17 v3 ancien compte fini, ordre perdu ; A à reposer à l'identique (SELL LIMIT 0,26 @207,70/209,25/206,15, 0,25 %, MT5 contre le rapport) : 1 des 3 idées recommandées. Ancien compte 1515470133 désactivé cette nuit (fin de l'essai de 14 jours) ; nouveau compte 1515615157 (100 000 $, vide) : les ordres en attente ne se transfèrent pas.",
+  "2026-12-17 v4 A posé par l'utilisatrice, identique au plan (vérifié mt5.orders_get) : SELL LIMIT 0,26 lot @207,70, SL 209,25, TP 206,15 (ticket 606520947, Magic Panel, posé jeu. 17/12 11h22 Paris) = 0,25 % (≈ 249 $) ; MT5 contre le rapport.",
+  {
+   "date": "2026-12-18",
+   "version": 5,
+   "decision": "entrée rapprochée de 207,70 à 206,85, SL 208,45, TP 205,45/205,00 (l'ordre réel reste 207,70/209,25/206,15 tant que l'utilisatrice ne l'a pas modifié)",
+   "resume": "207,70 = 2 % de chances d'être touché avant 20h30 ; 206,85 ≈ 28 % ; prix 206,26 à 52 semaines bas proche (205,415)"
+  },
+  {
+   "date": "2026-12-18",
+   "version": 5,
+   "decision": "POSÉ par l'utilisatrice : SELL LIMIT 0,25 lot @206,85, SL 208,45, TP 205,00 seul (ticket 607263636, reposé : l'ancien 606520947 supprimé)",
+   "resume": "vérifié dans MT5 (mt5.orders_get) ; plan identique sauf TP unique"
+  },
+  {
+   "date": "2026-12-20",
+   "version": 6,
+   "decision": "A DÉCLENCHÉ : vente 0,25 @206,851 ven. 18/12 14h37 Paris (vérifié mt5.positions_get) ; valable jusqu'au 24/12",
+   "resume": "préparation du dimanche 20/12 : position suivie, rien à faire ; SL en place ; Noël : décision jeudi 24/12"
+  },
+  {
+   "date": "2026-12-21",
+   "version": 7,
+   "decision": "position gardée ; +0,30 R ; rapport du 21/12 : livre 8e (dernière), yen 3e → sens cohérent (paire non citée)",
+   "resume": "MT5 : H4 CHoCH baissier 14/12 (correction 93 %, dernier sommet 207,128 à 0,4 ATR), D1 BOS baissier 16/12. Prix 206,34. Rien à faire."
+  },
+  {
+   "date": "2026-12-23",
+   "version": 8,
+   "decision": "position gardée ; −0,01 R (−3 $, frais de nuit compris)",
+   "resume": "H4 et D1 baissiers ; dernier sommet H4 207,128 à 0,3 ATR du prix"
+  },
+  {
+   "date": "2026-12-24",
+   "version": 9,
+   "decision": "Position gardée. Le scénario tient : aucune clôture H4 au-dessus de 207,128.",
+   "resume": "prix 206,622 = +0,06 R (+14 $, frais de nuit compris)"
+  },
+  {
+   "date": "2026-12-25",
+   "version": 10,
+   "decision": "à surveiller ; POSITION À RELIRE. Le niveau d'alerte est franchi : clôture H4 à 207,203 le 24/12 (bougie de 16h serveur), au-dessus de 207,128. H4 haussier",
+   "resume": "clôture du 24/12 207,074 = −0,32 R (−80 $, frais de nuit compris)"
+  }
+ ]
+}

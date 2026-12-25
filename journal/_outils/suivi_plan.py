@@ -145,6 +145,31 @@ for p in pos:
     print(f"POSITION {ty} {p.volume} lot @ {p.price_open:.5f} | SL {p.sl:.5f} | TP {p.tp:.5f} | P&L {p.profit:+.2f} EUR | magic {p.magic} ({p.comment}) | ticket {p.ticket} | ouverte {dt.datetime.utcfromtimestamp(p.time):%a %d/%m %H:%M}")
     tp_d = abs(p.tp - bid) / PIP if p.tp else None; sl_d = abs(p.sl - bid) / PIP if p.sl else None
     print(f"   distance : SL {sl_d:.0f} pip, TP {tp_d:.0f} pip" if sl_d and tp_d else "   (SL ou TP absent)")
+# NIVEAU FIGE (regle du 25/12/2026) : niveau d'alerte H4 du plan AU MOMENT DE L'ENTREE, jamais recalcule ensuite.
+def niveau_fige_etat(pl, position):
+    nf = pl.get("niveau_fige")
+    if not nf:
+        return "NIVEAU FIGÉ MANQUANT : recopier l'invalidation H4 de la version du plan en vigueur à l'entrée (archives plan_v*.json), pas celle d'aujourd'hui"
+    niv, vente = nf["level"], position.type == 1
+    paris_plus_1 = pd.Timestamp(dt.datetime.now() + dt.timedelta(hours=1))   # serveur = Paris + 1 h (jour ferie compris)
+    ouv = pd.Timestamp(dt.datetime.utcfromtimestamp(position.time))
+    b = h4[(h4.index + pd.Timedelta(hours=4) > ouv) & (h4.index + pd.Timedelta(hours=4) <= paris_plus_1)]
+    c = b[b.close > niv] if vente else b[b.close < niv]
+    sens = "au-dessus de" if vente else "sous"
+    if len(c):
+        t = f"NIVEAU FIGÉ {niv} FRANCHI : 1re clôture H4 {sens} ce niveau, bougie du {c.index[0]:%d/%m %H:%M} serveur ({c.close.iloc[0]:.5f}) -> "
+        t += f"décision déjà prise : {nf['decision']}" if nf.get("decision") else "DEMANDER GARDER OU COUPER AUJOURD'HUI, sans nouveau seuil (jamais dans l'heure après une annonce forte)"
+    else:
+        ext = b.close.max() if vente else b.close.min()
+        t = f"NIVEAU FIGÉ {niv} : tient (aucune clôture H4 {sens} ce niveau depuis l'entrée" + (f" ; la plus proche : {ext:.5f})" if len(b) else ")")
+    iv = pl.get("invalidation") or {}
+    if iv.get("level") is not None and abs(iv["level"] - niv) > 1e-9:
+        t += f"\n   ATTENTION : l'invalidation du plan ({iv['level']}) diffère du niveau figé ({niv}) : remettre le niveau figé"
+    return t
+for p in pos:
+    for pl in plan["plans"]:
+        if pl["statut"] == "déclenché" and pl["side"] == ("buy" if p.type == 0 else "sell"):
+            print(f"   [Plan {pl['id']}] {niveau_fige_etat(pl, p)}")
 if not pos: print("Aucune position ouverte sur la paire.")
 for o in orders: print(f"ORDRE EN ATTENTE type {o.type} {o.volume_current} lot @ {o.price_open:.5f} SL {o.sl:.5f} TP {o.tp:.5f} magic {o.magic} ({o.comment})")
 for sp in plan.get("positions_suivies", []):

@@ -2,7 +2,7 @@
  "created": "2026-12-25 11:00",
  "created_server_date": "2026-12-25",
  "valid_until": "2026-12-31",
- "version": 14,
+ "version": 15,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "GBPUSD",
@@ -31,7 +31,7 @@
    "risque_pct": 0.25,
    "lot_texte": "SELL LIMIT 0,26 lot = 0,25 % (≈ 247 $, bouton 0,25 % de Magic Panel) ; entrée à 0,34 ATR du cours (1,2744) ; SL 1,2865 = 95 pip = 1,23 ATR ; TP1 1,2720 = +50 pip = +0,53 R ; TP2 1,2660 = +110 pip = +1,16 R",
    "condition_texte": "POSITION GARDÉE : le scénario tient, H4 et D1 baissiers. Clôture du 24/12 : 1,27903 = −0,26 R (−64 $, frais de nuit compris). Marché fermé, réouverture dim. 27/12 vers 23h Paris. Ne jamais fermer seul ; décision de l'utilisatrice. SIGNAL D'ALERTE (validé le 24/12) : clôture D1 du DXY.cash sous 105,81 → en rediscuter avec elle ; 106,043 le 24/12, pas atteint.",
-   "invalidation_texte": "clôture H4 au-dessus de 1,28179 avant déclenchement",
+   "invalidation_texte": "NIVEAU FIGÉ à l'entrée : clôture H4 au-dessus de 1,28179 -> garder ou couper décidé le jour même par l'utilisatrice, sans nouveau seuil (jamais fermer seul) ; le SL reste en place",
    "invalidation": {
     "type": "h4_close_above",
     "level": 1.28179
@@ -41,7 +41,13 @@
     "type": "none"
    },
    "source": "rapport + MT5 (ACCORD)",
-   "contre_argument": "PIB britannique révisé en hausse mardi 08h00, ou DXY sous 105,81 (début de la baisse saisonnière du dollar)."
+   "contre_argument": "PIB britannique révisé en hausse mardi 08h00, ou DXY sous 105,81 (début de la baisse saisonnière du dollar).",
+   "niveau_fige": {
+    "level": 1.28179,
+    "type": "h4_close_above",
+    "origine": "invalidation H4 du plan v12, en vigueur au déclenchement du 24/12 02h49 Paris",
+    "regle": "ne change jamais après l'entrée"
+   }
   }
  ],
  "positions_suivies": [],
@@ -176,6 +182,12 @@
    "version": 14,
    "decision": "garder ; POSITION GARDÉE : le scénario tient, H4 et D1 baissiers.",
    "resume": "clôture du 24/12 1,27903 = −0,26 R (−64 $, frais de nuit compris)"
+  },
+  {
+   "date": "2026-12-25",
+   "version": 15,
+   "decision": "niveau d'alerte H4 figé : 1.28179",
+   "resume": "règle validée par l'utilisatrice le 25/12"
   }
  ]
 }

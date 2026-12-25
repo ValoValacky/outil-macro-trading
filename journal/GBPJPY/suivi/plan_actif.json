@@ -2,7 +2,7 @@
  "created": "2026-12-25 11:00",
  "created_server_date": "2026-12-25",
  "valid_until": "2026-12-31",
- "version": 10,
+ "version": 11,
  "pip": 0.01,
  "timeframe": "D1",
  "pair": "GBPJPY",
@@ -37,17 +37,23 @@
    "risque_pct": 0.25,
    "source": "MT5 contre le rapport",
    "lot_texte": "RÉEL (posé le 18/12 par l'utilisatrice, Magic Panel) : SELL LIMIT 0,25 lot @206,85, SL 208,45, TP 205,00 seul (ticket 607263636, reposé : l'ancien 606520947 supprimé) = 0,25 % (≈ 245-250 $). Un seul TP posé (l'objectif lointain) ; l'ancien TP1 du plan n'est pas dans l'ordre.",
-   "condition_texte": "POSITION À RELIRE. Le niveau d'alerte est franchi : clôture H4 à 207,203 le 24/12 (bougie de 16h serveur), au-dessus de 207,128. H4 haussier, D1 encore baissier : la règle MT5 prioritaire n'est plus remplie. Clôture du 24/12 : 207,074 = −0,32 R (−80 $, frais de nuit compris). Marché fermé, réouverture dim. 27/12 vers 23h Paris. Ne jamais fermer seul ; décision de l'utilisatrice.",
-   "invalidation_texte": "H4 déjà franchi le 24/12 (clôture 207,203 > 207,128) : signalé. À SIGNALER aussi si clôture D1 au-dessus de 207,837 ; le SL 208,45 fait le travail",
+   "condition_texte": "POSITION GARDÉE. CORRECTION du 25/12 : le niveau à l'entrée était 207,24 et non 207,128 (remplacé par erreur le 20/12) ; plus haute clôture H4 207,203 : PAS franchi. Le H4 selon l'outil est tout de même passé haussier le 24/12. | Avant : POSITION À RELIRE. Le niveau d'alerte est franchi : clôture H4 à 207,203 le 24/12 (bougie de 16h serveur), au-dessus de 207,128. H4 haussier, D1 encore baissier : la règle MT5 prioritaire n'est plus r",
+   "invalidation_texte": "NIVEAU FIGÉ à l'entrée : clôture H4 au-dessus de 207,24 -> garder ou couper décidé le jour même par l'utilisatrice, sans nouveau seuil (jamais fermer seul) ; le SL reste en place",
    "invalidation": {
-    "type": "d1_close_above",
-    "level": 207.837
+    "type": "h4_close_above",
+    "level": 207.24
    },
    "statut": "déclenché",
    "condition": {
     "type": "none"
    },
-   "contre_argument": "PIB britannique révisé en hausse mardi 08h00 ou risk-on qui affaiblit le yen : le prix repasse au-dessus de 207,128 (dernier sommet H4)."
+   "contre_argument": "PIB britannique révisé en hausse mardi 08h00 ou risk-on qui affaiblit le yen : le prix repasse au-dessus de 207,128 (dernier sommet H4).",
+   "niveau_fige": {
+    "level": 207.24,
+    "type": "h4_close_above",
+    "origine": "invalidation H4 du plan v5, en vigueur au déclenchement du 18/12 14h37 Paris",
+    "regle": "ne change jamais après l'entrée"
+   }
   }
  ],
  "positions_suivies": [],
@@ -142,6 +148,12 @@
    "version": 10,
    "decision": "à surveiller ; POSITION À RELIRE. Le niveau d'alerte est franchi : clôture H4 à 207,203 le 24/12 (bougie de 16h serveur), au-dessus de 207,128. H4 haussier",
    "resume": "clôture du 24/12 207,074 = −0,32 R (−80 $, frais de nuit compris)"
+  },
+  {
+   "date": "2026-12-25",
+   "version": 11,
+   "decision": "niveau d'alerte H4 figé : 207.24",
+   "resume": "règle validée par l'utilisatrice le 25/12"
   }
  ]
 }

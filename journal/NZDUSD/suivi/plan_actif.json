@@ -2,7 +2,7 @@
  "created": "2026-12-25 11:00",
  "created_server_date": "2026-12-25",
  "valid_until": "2026-12-31",
- "version": 8,
+ "version": 9,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "NZDUSD",
@@ -31,7 +31,7 @@
    "risque_pct": 0.25,
    "lot_texte": "SELL LIMIT 0,45 lot = 0,25 % (≈ 248 $, bouton 0,25 % de Magic Panel) ; NIVEAUX PROVISOIRES à revérifier mercredi 15h30 ; entrée à 0,24 ATR du cours (0,53745) ; SL 0,5440 = 55 pip = 1,26 ATR (au-dessus du sommet H4 0,54042) ; TP1 0,5345 = +40 pip = +0,73 R (avant le milieu de semaine passée 0,53475) ; TP2 0,5310 = +75 pip = +1,36 R (avant le PWL 0,53053)",
    "condition_texte": "POSITION GARDÉE : le scénario tient, H4 et D1 baissiers, mais le prix est monté tout près du sommet 0,54042. Clôture du 24/12 : 0,53898 = −0,11 R (−28 $, frais de nuit compris). Marché fermé, réouverture dim. 27/12 vers 23h Paris. Ne jamais fermer seul ; décision de l'utilisatrice. SIGNAL D'ALERTE (validé le 24/12) : clôture D1 du DXY.cash sous 105,81 → en rediscuter avec elle ; 106,043 le 24/12, pas atteint.",
-   "invalidation_texte": "clôture H4 au-dessus de 0,54042 (dernier sommet H4) avant déclenchement",
+   "invalidation_texte": "NIVEAU FIGÉ à l'entrée : clôture H4 au-dessus de 0,54042 -> garder ou couper décidé le jour même par l'utilisatrice, sans nouveau seuil (jamais fermer seul) ; le SL reste en place",
    "invalidation": {
     "type": "h4_close_above",
     "level": 0.54042
@@ -41,7 +41,13 @@
     "type": "none"
    },
    "source": "MT5 contre le rapport",
-   "contre_argument": "COT « ACHAT FORT » NZDUSD (10 semaines) + saison : un PCE doux ferait rebondir le kiwi au-dessus de 0,5400."
+   "contre_argument": "COT « ACHAT FORT » NZDUSD (10 semaines) + saison : un PCE doux ferait rebondir le kiwi au-dessus de 0,5400.",
+   "niveau_fige": {
+    "level": 0.54042,
+    "type": "h4_close_above",
+    "origine": "invalidation H4 du plan v6, en vigueur au déclenchement du 24/12 03h01 Paris",
+    "regle": "ne change jamais après l'entrée"
+   }
   }
  ],
  "positions_suivies": [],
@@ -146,6 +152,12 @@
    "version": 8,
    "decision": "garder ; POSITION GARDÉE : le scénario tient, H4 et D1 baissiers, mais le prix est monté tout près du sommet 0,54042.",
    "resume": "clôture du 24/12 0,53898 = −0,11 R (−28 $, frais de nuit compris)"
+  },
+  {
+   "date": "2026-12-25",
+   "version": 9,
+   "decision": "niveau d'alerte H4 figé : 0.54042",
+   "resume": "règle validée par l'utilisatrice le 25/12"
   }
  ]
 }
