@@ -1,8 +1,8 @@
 {
- "created": "2026-12-24 11:01",
- "created_server_date": "2026-12-24",
+ "created": "2026-12-25 11:00",
+ "created_server_date": "2026-12-25",
  "valid_until": "2026-12-24",
- "version": 4,
+ "version": 5,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "EURCAD",
@@ -34,7 +34,7 @@
    "lot": 0.37,
    "risque_pct": 0.25,
    "lot_texte": "SELL LIMIT 0,37 lot = 0,25 % (≈ 245 $, bouton 0,25 % de Magic Panel) ; entrée à 0,34 ATR du cours (1,5349) ; SL 1,5470 = 95 pip = 1,23 ATR ; TP1 1,5335 = +40 pip = +0,42 R ; TP2 1,5235 = +140 pip = +1,47 R",
-   "condition_texte": "AUCUN ORDRE (24/12) : règle 1 levée (EURCHF fermé cette nuit), mais séance réduite, prix près du plus bas de 52 semaines et TP1 à +0,42 R seulement. Rapport : aucune nouvelle position après jeu. 24/12 12h00 Paris ; plan à refaire dimanche 27/12 si la paire reste intéressante. NE PAS entrer au marché.",
+   "condition_texte": "EXPIRÉ le 24/12 (fin de validité), aucun ordre chez le courtier. Analyse à refaire dimanche 27/12. NE PAS entrer au marché. | Avant : AUCUN ORDRE (24/12) : règle 1 levée (EURCHF fermé cette nuit), mais séance réduite, prix près du plus bas de 52 semaines et TP1 à +0,42 R seulement. Rapport : aucune nouvelle position après jeu. 24/12 12h00 Paris ; plan ",
    "condition": {
     "type": "none"
    },
@@ -44,7 +44,7 @@
     "level": 1.54465
    },
    "contre_argument": "PIB canadien négatif à 14h30 le 23/12 ou WTI sous 77 $ : le CAD perd son soutien et le prix repart au-dessus de 1,5447.",
-   "statut": "en_veille",
+   "statut": "annulé",
    "source": "MT5 contre le rapport"
   }
  ],
@@ -96,6 +96,12 @@
    "version": 4,
    "decision": "en veille, expire ce soir ; aucun ordre",
    "resume": "règle 1 levée (EURCHF fermé cette nuit), mais séance réduite, prix près du plus bas de 52 semaines et TP1 à +0,42 R seulement"
+  },
+  {
+   "date": "2026-12-25",
+   "version": 5,
+   "decision": "plan expiré, annulé",
+   "resume": "fin de validité 24/12 dépassée ; à refaire dimanche 27/12"
   }
  ]
 }

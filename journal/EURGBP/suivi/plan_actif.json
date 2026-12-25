@@ -26,13 +26,13 @@
    "lot": 0.0,
    "risque_pct": 0.0,
    "lot_texte": "AUCUN ORDRE. Repère seulement (sens MT5) : SELL LIMIT 0,8375 / SL 0,8418 (1,25 ATR, au-dessus du PWH 0,84135) / TP 0,8345-0,8335 ; interdit par la règle 1.",
-   "condition_texte": "AUCUN ORDRE (24/12) : rapport achat n°1 contre MT5 vendeur ; vendre EURGBP achète la livre, déjà vendue 2 fois : règle 1. Rapport : aucune nouvelle position après jeu. 24/12 12h00 Paris ; plan à refaire dimanche 27/12 si la paire reste intéressante. NE PAS entrer au marché.",
+   "condition_texte": "EXPIRÉ le 24/12 (fin de validité), aucun ordre chez le courtier. Analyse à refaire dimanche 27/12. NE PAS entrer au marché. | Avant : AUCUN ORDRE (24/12) : rapport achat n°1 contre MT5 vendeur ; vendre EURGBP achète la livre, déjà vendue 2 fois : règle 1. Rapport : aucune nouvelle position après jeu. 24/12 12h00 Paris ; plan à refaire dimanche 27/12 si",
    "invalidation_texte": "le plan se rouvre (achat, sens du rapport) seulement après une clôture H4 au-dessus de 0,83888 (dernier sommet H4)",
    "invalidation": {
     "type": "h4_close_above",
     "level": 0.83888
    },
-   "statut": "en_veille",
+   "statut": "annulé",
    "condition": {
     "type": "none"
    },
@@ -42,7 +42,7 @@
  ],
  "positions_suivies": [],
  "regles": "Vendre EURGBP = EUR vendu + GBP acheté : règle 1 (euro acheté 2 fois). Acheter EURGBP = 3e euro acheté (règle 2) et contre MT5.",
- "version": 2,
+ "version": 3,
  "journal": [
   {
    "date": "2026-12-21",
@@ -55,10 +55,16 @@
    "version": 2,
    "decision": "en veille, expire ce soir ; aucun ordre",
    "resume": "rapport achat n°1 contre MT5 vendeur ; vendre EURGBP achète la livre, déjà vendue 2 fois : règle 1"
+  },
+  {
+   "date": "2026-12-25",
+   "version": 3,
+   "decision": "plan expiré, annulé",
+   "resume": "fin de validité 24/12 dépassée ; à refaire dimanche 27/12"
   }
  ],
- "created": "2026-12-24 11:01",
- "created_server_date": "2026-12-24",
+ "created": "2026-12-25 11:00",
+ "created_server_date": "2026-12-25",
  "valid_until": "2026-12-24",
  "evenements": [
   {

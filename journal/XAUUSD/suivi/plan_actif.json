@@ -1,8 +1,8 @@
 {
- "created": "2026-12-24 11:01",
- "created_server_date": "2026-12-24",
+ "created": "2026-12-25 11:00",
+ "created_server_date": "2026-12-25",
  "valid_until": "2026-12-24",
- "version": 43,
+ "version": 44,
  "pip": 1.0,
  "timeframe": "D1",
  "pair": "XAUUSD",
@@ -30,13 +30,13 @@
    "lot": 0.01,
    "risque_pct": 0.14,
    "lot_texte": "SELL LIMIT 0,01 lot = 0,14 % (≈ 142 $, bouton 0,25 % de Magic Panel) ; entrée à 0,40 ATR du cours (3 657,05) ; SL 3 840 = 142 $ = 1,39 ATR ; TP1 3 620 = +78 $ = +0,55 R ; TP2 3 560 = +138 $ = +0,97 R ; déclenchement avant jeudi soir 299 fois sur 411 semaines depuis 2019, soit 73 % (32 % dès lundi)",
-   "condition_texte": "AUCUN ORDRE (24/12) : règle 2 (vendre l'or = 3e achat de dollar) ; H4 baissier, D1 relu haussier par l'outil. Rapport : aucune nouvelle position après jeu. 24/12 12h00 Paris ; plan à refaire dimanche 27/12 si la paire reste intéressante. NE PAS entrer au marché.",
+   "condition_texte": "EXPIRÉ le 24/12 (fin de validité), aucun ordre chez le courtier. Analyse à refaire dimanche 27/12. NE PAS entrer au marché. | Avant : AUCUN ORDRE (24/12) : règle 2 (vendre l'or = 3e achat de dollar) ; H4 baissier, D1 relu haussier par l'outil. Rapport : aucune nouvelle position après jeu. 24/12 12h00 Paris ; plan à refaire dimanche 27/12 si la paire re",
    "invalidation_texte": "clôture H4 au-dessus de 3 747,47 (dernier sommet H4 = PWH) avant déclenchement",
    "invalidation": {
     "type": "h4_close_above",
     "level": 3747.47
    },
-   "statut": "en_veille",
+   "statut": "annulé",
    "condition": {
     "type": "none"
    },
@@ -323,6 +323,12 @@
    "version": 43,
    "decision": "en veille, expire ce soir ; aucun ordre",
    "resume": "règle 2 (vendre l'or = 3e achat de dollar) ; H4 baissier, D1 relu haussier par l'outil"
+  },
+  {
+   "date": "2026-12-25",
+   "version": 44,
+   "decision": "plan expiré, annulé",
+   "resume": "fin de validité 24/12 dépassée ; à refaire dimanche 27/12"
   }
  ]
 }

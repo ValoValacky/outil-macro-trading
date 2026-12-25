@@ -29,13 +29,13 @@
    "lot": 0.28,
    "risque_pct": 0.24,
    "lot_texte": "PROPOSITION : SELL LIMIT 0,28 lot = 0,24 % (≈ 244 $, bouton 0,25 % de Magic Panel) ; entrée à 0,34 ATR du cours (1,8346) ; SL 1,8500 = 125 pip = 1,47 ATR (au-dessus du sommet H4 1,84917 + 0,1 ATR) ; TP1 1,8305 = +70 pip = +0,56 R (juste avant le creux de mai 1,8302) ; TP2 1,8240 = +135 pip = +1,08 R (avant les creux de mars 1,8232)",
-   "condition_texte": "AUCUN ORDRE (24/12) : règle 2 (livre déjà vendue 2 fois) ; le TP1 1,8305 aurait été atteint sans nous le 23/12. Rapport : aucune nouvelle position après jeu. 24/12 12h00 Paris ; plan à refaire dimanche 27/12 si la paire reste intéressante. NE PAS entrer au marché.",
+   "condition_texte": "EXPIRÉ le 24/12 (fin de validité), aucun ordre chez le courtier. Analyse à refaire dimanche 27/12. NE PAS entrer au marché. | Avant : AUCUN ORDRE (24/12) : règle 2 (livre déjà vendue 2 fois) ; le TP1 1,8305 aurait été atteint sans nous le 23/12. Rapport : aucune nouvelle position après jeu. 24/12 12h00 Paris ; plan à refaire dimanche 27/12 si la paire ",
    "invalidation_texte": "clôture H4 au-dessus de 1,84917 (dernier sommet H4) avant déclenchement ; rapport : 1,8500",
    "invalidation": {
     "type": "h4_close_above",
     "level": 1.84917
    },
-   "statut": "en_veille",
+   "statut": "annulé",
    "condition": {
     "type": "none"
    },
@@ -45,7 +45,7 @@
  ],
  "positions_suivies": [],
  "regles": "Vendre GBPCAD = GBP vendu (2e avec GBPJPY) + CAD acheté (2e avec CADCHF A) → 0,25 %.",
- "version": 13,
+ "version": 14,
  "journal": [
   {
    "date": "2026-11-04",
@@ -124,10 +124,16 @@
    "version": 13,
    "decision": "en veille, expire ce soir ; aucun ordre",
    "resume": "règle 2 (livre déjà vendue 2 fois) ; le TP1 1,8305 aurait été atteint sans nous le 23/12"
+  },
+  {
+   "date": "2026-12-25",
+   "version": 14,
+   "decision": "plan expiré, annulé",
+   "resume": "fin de validité 24/12 dépassée ; à refaire dimanche 27/12"
   }
  ],
- "created": "2026-12-24 11:01",
- "created_server_date": "2026-12-24",
+ "created": "2026-12-25 11:00",
+ "created_server_date": "2026-12-25",
  "valid_until": "2026-12-24",
  "evenements": [
   {

@@ -1,8 +1,8 @@
 {
- "created": "2026-12-24 11:01",
- "created_server_date": "2026-12-24",
+ "created": "2026-12-25 11:00",
+ "created_server_date": "2026-12-25",
  "valid_until": "2026-12-24",
- "version": 25,
+ "version": 26,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "USDCAD",
@@ -30,13 +30,13 @@
    "lot": 0.35,
    "risque_pct": 0.25,
    "lot_texte": "BUY LIMIT ≈ 0,35 lot = 0,25 % (≈ 250 $, bouton 0,25 % de Magic Panel ; règle fin d'année du 20/12) ; entrée à 0,31 ATR du cours (1,44188) ; SL 1,4295 = 100 pip = 1,32 ATR ; TP1 1,4485 = +90 pip = +0,90 R ; TP2 1,4530 = +135 pip = +1,35 R ; déclenchement avant jeudi soir 322 fois sur 412 semaines depuis 2019, soit 78 % (45 % dès lundi)",
-   "condition_texte": "AUCUN ORDRE (24/12) : règle 1 (CAD acheté par l'ordre CADCHF) et règle 2 (dollar acheté 2 fois). Rapport : aucune nouvelle position après jeu. 24/12 12h00 Paris ; plan à refaire dimanche 27/12 si la paire reste intéressante. NE PAS entrer au marché.",
+   "condition_texte": "EXPIRÉ le 24/12 (fin de validité), aucun ordre chez le courtier. Analyse à refaire dimanche 27/12. NE PAS entrer au marché. | Avant : AUCUN ORDRE (24/12) : règle 1 (CAD acheté par l'ordre CADCHF) et règle 2 (dollar acheté 2 fois). Rapport : aucune nouvelle position après jeu. 24/12 12h00 Paris ; plan à refaire dimanche 27/12 si la paire reste intéressa",
    "invalidation_texte": "clôture H4 sous 1,43295 (dernier creux H4) avant déclenchement ; rapport : rebond durable du pétrole, Brent au-dessus de 90 $",
    "invalidation": {
     "type": "h4_close_below",
     "level": 1.43295
    },
-   "statut": "en_veille",
+   "statut": "annulé",
    "condition": {
     "type": "none"
    },
@@ -226,6 +226,12 @@
    "version": 25,
    "decision": "en veille, expire ce soir ; aucun ordre",
    "resume": "règle 1 (CAD acheté par l'ordre CADCHF) et règle 2 (dollar acheté 2 fois)"
+  },
+  {
+   "date": "2026-12-25",
+   "version": 26,
+   "decision": "plan expiré, annulé",
+   "resume": "fin de validité 24/12 dépassée ; à refaire dimanche 27/12"
   }
  ]
 }

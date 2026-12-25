@@ -1,8 +1,8 @@
 {
- "created": "2026-12-24 11:01",
- "created_server_date": "2026-12-24",
+ "created": "2026-12-25 11:00",
+ "created_server_date": "2026-12-25",
  "valid_until": "2026-12-24",
- "version": 36,
+ "version": 37,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "EURUSD",
@@ -30,13 +30,13 @@
    "lot": 0.27,
    "risque_pct": 0.24,
    "lot_texte": "SELL LIMIT 0,27 lot = 0,24 % (≈ 243 $, bouton 0,25 % de Magic Panel) ; entrée à 0,42 ATR du cours (1,06647) ; SL 1,0785 = 90 pip = 1,26 ATR ; TP1 1,0625 = +70 pip = +0,78 R ; TP2 1,0590 = +105 pip = +1,17 R ; déclenchement avant jeudi soir 280 fois sur 412 semaines depuis 2019, soit 68 % (36 % dès lundi)",
-   "condition_texte": "AUCUN ORDRE (24/12) : règle 1 levée (plus d'euro acheté), mais règle 2 : le dollar est déjà acheté 2 fois. Rapport : aucune nouvelle position après jeu. 24/12 12h00 Paris ; plan à refaire dimanche 27/12 si la paire reste intéressante. NE PAS entrer au marché.",
+   "condition_texte": "EXPIRÉ le 24/12 (fin de validité), aucun ordre chez le courtier. Analyse à refaire dimanche 27/12. NE PAS entrer au marché. | Avant : AUCUN ORDRE (24/12) : règle 1 levée (plus d'euro acheté), mais règle 2 : le dollar est déjà acheté 2 fois. Rapport : aucune nouvelle position après jeu. 24/12 12h00 Paris ; plan à refaire dimanche 27/12 si la paire reste",
    "invalidation_texte": "clôture H4 au-dessus de 1,07458 (dernier sommet H4)",
    "invalidation": {
     "type": "h4_close_above",
     "level": 1.07458
    },
-   "statut": "en_veille",
+   "statut": "annulé",
    "condition": {
     "type": "none"
    },
@@ -286,6 +286,12 @@
    "version": 36,
    "decision": "en veille, expire ce soir ; aucun ordre",
    "resume": "règle 1 levée (plus d'euro acheté), mais règle 2 : le dollar est déjà acheté 2 fois"
+  },
+  {
+   "date": "2026-12-25",
+   "version": 37,
+   "decision": "plan expiré, annulé",
+   "resume": "fin de validité 24/12 dépassée ; à refaire dimanche 27/12"
   }
  ]
 }

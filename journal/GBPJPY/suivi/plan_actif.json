@@ -1,8 +1,8 @@
 {
- "created": "2026-12-24 11:01",
- "created_server_date": "2026-12-24",
+ "created": "2026-12-25 11:00",
+ "created_server_date": "2026-12-25",
  "valid_until": "2026-12-31",
- "version": 9,
+ "version": 10,
  "pip": 0.01,
  "timeframe": "D1",
  "pair": "GBPJPY",
@@ -37,11 +37,11 @@
    "risque_pct": 0.25,
    "source": "MT5 contre le rapport",
    "lot_texte": "RÉEL (posé le 18/12 par l'utilisatrice, Magic Panel) : SELL LIMIT 0,25 lot @206,85, SL 208,45, TP 205,00 seul (ticket 607263636, reposé : l'ancien 606520947 supprimé) = 0,25 % (≈ 245-250 $). Un seul TP posé (l'objectif lointain) ; l'ancien TP1 du plan n'est pas dans l'ordre.",
-   "condition_texte": "POSITION : prix 206,622 = +0,06 R (+14 $, frais de nuit compris) jeu. 24/12 à 10h11 Paris. Position gardée. Le scénario tient : aucune clôture H4 au-dessus de 207,128. Marchés fermés ven. 25/12. Ne jamais fermer seul ; décision de l'utilisatrice.",
-   "invalidation_texte": "à SIGNALER (jamais fermer seul) si clôture H4 au-dessus de 207,128 (dernier sommet H4) ; le SL 208,45 fait le travail",
+   "condition_texte": "POSITION À RELIRE. Le niveau d'alerte est franchi : clôture H4 à 207,203 le 24/12 (bougie de 16h serveur), au-dessus de 207,128. H4 haussier, D1 encore baissier : la règle MT5 prioritaire n'est plus remplie. Clôture du 24/12 : 207,074 = −0,32 R (−80 $, frais de nuit compris). Marché fermé, réouverture dim. 27/12 vers 23h Paris. Ne jamais fermer seul ; décision de l'utilisatrice.",
+   "invalidation_texte": "H4 déjà franchi le 24/12 (clôture 207,203 > 207,128) : signalé. À SIGNALER aussi si clôture D1 au-dessus de 207,837 ; le SL 208,45 fait le travail",
    "invalidation": {
-    "type": "h4_close_above",
-    "level": 207.128
+    "type": "d1_close_above",
+    "level": 207.837
    },
    "statut": "déclenché",
    "condition": {
@@ -136,6 +136,12 @@
    "version": 9,
    "decision": "Position gardée. Le scénario tient : aucune clôture H4 au-dessus de 207,128.",
    "resume": "prix 206,622 = +0,06 R (+14 $, frais de nuit compris)"
+  },
+  {
+   "date": "2026-12-25",
+   "version": 10,
+   "decision": "à surveiller ; POSITION À RELIRE. Le niveau d'alerte est franchi : clôture H4 à 207,203 le 24/12 (bougie de 16h serveur), au-dessus de 207,128. H4 haussier",
+   "resume": "clôture du 24/12 207,074 = −0,32 R (−80 $, frais de nuit compris)"
   }
  ]
 }

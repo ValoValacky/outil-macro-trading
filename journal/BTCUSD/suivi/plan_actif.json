@@ -1,8 +1,8 @@
 {
- "created": "2026-12-24 11:01",
- "created_server_date": "2026-12-24",
- "valid_until": "2026-12-24",
- "version": 21,
+ "created": "2026-12-25 11:00",
+ "created_server_date": "2026-12-25",
+ "valid_until": "2026-12-31",
+ "version": 22,
  "pip": 1.0,
  "timeframe": "D1",
  "pair": "BTCUSD",
@@ -18,7 +18,7 @@
  "plans": [
   {
    "id": "A",
-   "nom": "Aucun ordre : H4 haussier (BOS 22/12) contre D1 baissier — vente à réétudier seulement après une clôture H4 sous 44 441",
+   "nom": "Aucun ordre : H4 haussier (BOS 25/12) contre D1 baissier",
    "side": "sell",
    "type": "limit",
    "entry": 45250.0,
@@ -29,7 +29,7 @@
    "lot": 0.0,
    "risque_pct": 0.0,
    "lot_texte": "AUCUN ORDRE. Les anciens niveaux (45 250 / 48 650 / 40 900) sont périmés et seront recalculés si la condition est remplie.",
-   "condition_texte": "AUCUN ORDRE (24/12) : H4 haussier (BOS 22/12), D1 baissier (BOS 05/12) : pas d'accord ; règle 2 pour une vente (3e achat de dollar). Rapport : aucune nouvelle position après jeu. 24/12 12h00 Paris ; plan à refaire dimanche 27/12 si la paire reste intéressante. NE PAS entrer au marché.",
+   "condition_texte": "AUCUN ORDRE (25/12) : H4 haussier (BOS 25/12, clôture 49 672 au-dessus de 49 578,52), D1 baissier (BOS 05/12) : pas d'accord ; règle 2 pour une vente (3e achat de dollar). Le bitcoin est ouvert à Noël et le week-end, sans suivi : ne rien laisser en attente. À refaire dimanche 27/12. NE PAS entrer au marché.",
    "invalidation_texte": "clôture D1 au-dessus de 51 056 (dernier sommet D1) : le D1 rejoindrait le H4 → plan à revoir dans l'autre sens",
    "invalidation": {
     "type": "d1_close_above",
@@ -201,6 +201,12 @@
    "version": 21,
    "decision": "aucun ordre ; aucun ordre",
    "resume": "H4 haussier (BOS 22/12), D1 baissier (BOS 05/12) : pas d'accord ; règle 2 pour une vente (3e achat de dollar)"
+  },
+  {
+   "date": "2026-12-25",
+   "version": 22,
+   "decision": "aucun ordre, en veille",
+   "resume": "H4 haussier (BOS 25/12), D1 baissier ; clôture D1 du 24/12 : 48 551,53 (+3,49 %)"
   }
  ]
 }

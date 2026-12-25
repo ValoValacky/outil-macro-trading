@@ -1,0 +1,106 @@
+{
+ "created": "2026-12-24 11:01",
+ "created_server_date": "2026-12-24",
+ "valid_until": "2026-12-24",
+ "version": 5,
+ "pip": 0.0001,
+ "timeframe": "D1",
+ "pair": "GBPCHF",
+ "bias": "Double creux D1 confirmé le 08/12 (cou 1,11147, cible 1,13939, creux 1,08236), mais prix revenu SOUS le cou depuis la clôture du 17/12 (1,10896). H4 baissier (CHoCH 17/12), D1 haussier (CHoCH 08/12) : pas d'accord → aucun trade. Rapport du 21/12 : « à éviter » (GBP 2 contre CHF 2).",
+ "levels": {
+  "cou_double_creux": 1.11147,
+  "sommet_H4": 1.11269,
+  "plus_haut_10_12": 1.12,
+  "cible_motif": 1.13939,
+  "mm20": 1.10622,
+  "mm50": 1.10388,
+  "bas_semaine": 1.10345,
+  "creux_03_12": 1.09914,
+  "creux_25_11": 1.08236,
+  "atr_d1": 0.00695
+ },
+ "plans": [
+  {
+   "id": "A",
+   "nom": "Achat du retour sur la ligne de cou, seulement si le H4 repasse haussier",
+   "side": "buy",
+   "type": "limit",
+   "entry": 1.1115,
+   "sl": 1.1027,
+   "tp": [
+    1.1194,
+    1.139
+   ],
+   "lot": 0.0,
+   "lot_texte": "AUCUN ORDRE. Repère seulement : 0,24 lot = 0,25 % (≈ 245 $), SL à 88 pips (1,27 ATR).",
+   "condition_texte": "AUCUN ORDRE (24/12) : H4 baissier (BOS 23/12), D1 haussier ; achat interdit règle 1 (livre vendue 2 fois). Rapport : aucune nouvelle position après jeu. 24/12 12h00 Paris ; plan à refaire dimanche 27/12 si la paire reste intéressante. NE PAS entrer au marché.",
+   "condition": {
+    "type": "h4_close_above",
+    "level": 1.11269
+   },
+   "invalidation_texte": "clôture D1 sous 1,1034 (sous la MM50 et le bas de la semaine)",
+   "invalidation": {
+    "type": "d1_close_below",
+    "level": 1.1034
+   },
+   "contre_argument": "La livre partage la dernière place du classement du rapport (2/10, BoE en statu quo par 5 voix contre 4) : la hausse peut manquer d’acheteurs.",
+   "statut": "en_veille"
+  }
+ ],
+ "positions_suivies": [],
+ "evenements": [
+  {
+   "quand_serveur": "2026-12-23 15:30",
+   "texte": "Mer. 23/12 14h30 Paris (15h30 serveur) : PCE core, revenus/dépenses, biens durables, PIB T3 final américains + PIB canadien d'octobre. FORT pour le dollar, l'or et le CAD : rien de nouveau avant (règle fin d'année) ; rapport : aucune nouvelle position de 14h00 à 15h30 Paris."
+  },
+  {
+   "quand_serveur": "2026-12-23 20:30",
+   "texte": "Mer. 23/12 19h30 Paris (20h30 serveur) : résumé des délibérations de la BoC. Moyen pour le CAD."
+  },
+  {
+   "quand_serveur": "2026-12-24 03:05",
+   "texte": "Jeu. 24/12 (heure à vérifier ; calendrier du dimanche : 02h05 Paris, 03h05 serveur) : discours d'Ueda (BoJ). Moyen à fort pour le yen."
+  },
+  {
+   "quand_serveur": "2026-12-24 13:00",
+   "texte": "Jeu. 24/12 12h00 Paris (13h00 serveur) : plus aucune nouvelle position (rapport) ; Londres ferme à 13h30 Paris, New York à 19h00 ; Allemagne et Suisse fermées. Retirer tout ordre non déclenché avant la fermeture ; décider des positions avant Noël."
+  },
+  {
+   "quand_serveur": "2026-12-25 01:30",
+   "texte": "Ven. 25/12 : Noël, marchés fermés (00h30 Paris : CPI de Tokyo). Écarts de prix (spreads) très larges autour de minuit serveur."
+  }
+ ],
+ "regles": "Acheter GBPCHF = livre achetée + franc vendu : INTERDIT règle 1 tant que GBPJPY (vente) est ouvert. Vendre = livre vendue + franc acheté : INTERDIT règle 1 tant qu'EURCHF (achat) est ouvert. Frais de nuit relevés dans MT5 le 22/12 : positifs pour l'acheteur (+3,48), négatifs pour le vendeur (−22,62), unité MT5 ; la note du 17/11 disait l'inverse.",
+ "journal": [
+  {
+   "date": "2026-11-17",
+   "version": 1,
+   "decision": "plan initial D1 en veille (étude protocole + profil de semaine apportée par l'utilisatrice)",
+   "resume": "A et B en veille : INTERDIT par les règles devises ; on surveille la clôture D1 > 1,1105 ou < 1,1051"
+  },
+  {
+   "date": "2026-11-20",
+   "version": 2,
+   "decision": "A annulé (clôture D1 1,10454 < 1,1051) ; B armé mais interdit règle 1 : en veille",
+   "resume": "prix 1,1043, à 7 pip sous l'entrée B 1,1050"
+  },
+  {
+   "date": "2026-11-30",
+   "version": 3,
+   "decision": "plan expiré, annulé",
+   "resume": "fin de validité dépassée, pas de plan pour la semaine du 30/11"
+  },
+  {
+   "date": "2026-12-22",
+   "version": 4,
+   "decision": "analyse D1 demandée par l'utilisatrice : AUCUN ORDRE",
+   "resume": "retour sous le cou 1,11147 ; H4 et D1 pas d’accord ; interdit règle 1 dans les deux sens"
+  },
+  {
+   "date": "2026-12-24",
+   "version": 5,
+   "decision": "en veille, expire ce soir ; aucun ordre",
+   "resume": "H4 baissier (BOS 23/12), D1 haussier ; achat interdit règle 1 (livre vendue 2 fois)"
+  }
+ ]
+}

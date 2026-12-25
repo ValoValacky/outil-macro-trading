@@ -1,8 +1,8 @@
 {
- "created": "2026-12-24 11:01",
- "created_server_date": "2026-12-24",
+ "created": "2026-12-25 11:00",
+ "created_server_date": "2026-12-25",
  "valid_until": "2026-12-24",
- "version": 18,
+ "version": 19,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "AUDCAD",
@@ -30,13 +30,13 @@
    "lot": 0.41,
    "risque_pct": 0.25,
    "lot_texte": "SELL LIMIT 0,41 lot = 0,25 % (≈ 250 $, bouton 0,25 % de Magic Panel) ; entrée à 0,26 ATR au-dessus du cours (0,9346) ; SL 0,9450 = 88 pip = 1,43 ATR (dernier sommet H4 0,94436 + 0,1 ATR) ; TP1 0,9315 = +47 pip = +0,53 R (avant le milieu de semaine 0,93114) ; TP2 0,9300 = +62 pip = +0,70 R",
-   "condition_texte": "AUCUN ORDRE (24/12) : l'entrée 0,9362 a été atteinte cette nuit sans ordre (plus haut 0,93636) ; autorisé par les règles, mais trop tard. Rapport : aucune nouvelle position après jeu. 24/12 12h00 Paris ; plan à refaire dimanche 27/12 si la paire reste intéressante. NE PAS entrer au marché.",
+   "condition_texte": "EXPIRÉ le 24/12 (fin de validité), aucun ordre chez le courtier. Analyse à refaire dimanche 27/12. NE PAS entrer au marché. | Avant : AUCUN ORDRE (24/12) : l'entrée 0,9362 a été atteinte cette nuit sans ordre (plus haut 0,93636) ; autorisé par les règles, mais trop tard. Rapport : aucune nouvelle position après jeu. 24/12 12h00 Paris ; plan à refaire d",
    "invalidation_texte": "clôture H4 au-dessus de 0,94436 (dernier sommet H4) avant déclenchement",
    "invalidation": {
     "type": "h4_close_above",
     "level": 0.94436
    },
-   "statut": "en_veille",
+   "statut": "annulé",
    "condition": {
     "type": "none"
    },
@@ -194,6 +194,12 @@
    "version": 18,
    "decision": "en veille, expire ce soir ; aucun ordre",
    "resume": "l'entrée 0,9362 a été atteinte cette nuit sans ordre (plus haut 0,93636) ; autorisé par les règles, mais trop tard"
+  },
+  {
+   "date": "2026-12-25",
+   "version": 19,
+   "decision": "plan expiré, annulé",
+   "resume": "fin de validité 24/12 dépassée ; à refaire dimanche 27/12"
   }
  ]
 }
