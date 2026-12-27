@@ -1,48 +1,89 @@
 {
- "pair": "EURGBP",
+ "created": "2026-12-27 19:05",
+ "created_server_date": "2026-12-27",
+ "valid_until": "2026-12-31",
+ "version": 4,
  "pip": 0.0001,
  "timeframe": "D1",
- "bias": "Rapport du 21/12 (« Rapport fondamental Forex - semaine du 21 decembre 2026.pdf », lu en entier) : actions RISK-ON (S&P 500 7 301, VIX < 17,5) mais dollar fort (DXY 8e hausse). Classement : USD 8 > EUR 5 > JPY 5 > CAD 4 > AUD 3 > NZD 3 > CHF 2 > GBP 2. Top : achat EURGBP, achat EURCHF, achat EURNZD, vente GBPCAD, vente GBPUSD (lun.-mar. seulement, sortie mar. 22/12 au soir), achat CADCHF (demi-taille) ; or neutre (achat sur balayage de 3 615 $). À éviter : USDJPY, AUDJPY, CADJPY, NZDJPY, EURUSD, USDCAD, AUDUSD, NZDUSD, USDCHF, AUDNZD, AUDCAD, GBPCHF, EURJPY. Pas de nouvel achat de dollar à partir de mercredi ; pas de nouvelle position après jeu. 24/12 12h00 Paris. Règle fin d'année (20/12) : 0,25 % maximum, rien de posé avant le PCE/PIB US du mer. 23/12 14h30 Paris.",
+ "pair": "EURGBP",
+ "bias": "Rapport du 21/12 (semaine qui se termine, lu en entier ; le nouveau est attendu lundi 28/12 et peut tout changer). EUR 5/10, 2e ; GBP 2/10, 8e. Paire : ACHAT n°1, conviction moyenne à élevée ; zone 0,8370-0,8390, stop 0,8340, objectifs 0,8440 / 0,8480. Bilan au 24/12 : 0,83698 lundi → 0,83665, soit −0,10 ATR : neutre. MT5 (clôtures du 24/12) : H4 : sommets et creux descendants (0,84135 → 0,83494 → 0,83888 → 0,83408) ; dernière cassure baissière le 18/12 ; correction de 95 %. Concordance : rapport ACHAT n°1 ; H4 et D1 baissiers → MT5 PRIORITAIRE (VENTE).",
  "levels": {
-  "dernier_cours": 0.83684,
-  "atr_d1": 0.00345,
-  "dernier_sommet_H4": 0.83888,
-  "pwh": 0.84135,
-  "pwl": 0.83345,
-  "plus_bas_d1": 0.83095
+  "dernier_cours": 0.83665,
+  "atr_d1": 0.00353,
+  "mm20_d1": 0.8354,
+  "mm50_d1": 0.83591,
+  "plus_haut_20j": 0.84135,
+  "plus_bas_20j": 0.83095
  },
  "plans": [
   {
    "id": "A",
-   "nom": "Aucun ordre — achat n°1 du rapport, mais H4 ET D1 baissiers (MT5 PRIORITAIRE vente) et vente interdite (règle 1)",
+   "nom": "Vente d'un rebond à 0,8380, sous le dernier sommet H4 0,83888 — MT5 contre le rapport (achat n°1)",
    "side": "sell",
    "type": "limit",
-   "entry": 0.8375,
-   "sl": 0.8418,
+   "entry": 0.838,
+   "sl": 0.8424,
    "tp": [
-    0.8345,
-    0.8335
+    0.8344,
+    0.8315
    ],
-   "lot": 0.0,
-   "risque_pct": 0.0,
-   "lot_texte": "AUCUN ORDRE. Repère seulement (sens MT5) : SELL LIMIT 0,8375 / SL 0,8418 (1,25 ATR, au-dessus du PWH 0,84135) / TP 0,8345-0,8335 ; interdit par la règle 1.",
-   "condition_texte": "EXPIRÉ le 24/12 (fin de validité), aucun ordre chez le courtier. Analyse à refaire dimanche 27/12. NE PAS entrer au marché. | Avant : AUCUN ORDRE (24/12) : rapport achat n°1 contre MT5 vendeur ; vendre EURGBP achète la livre, déjà vendue 2 fois : règle 1. Rapport : aucune nouvelle position après jeu. 24/12 12h00 Paris ; plan à refaire dimanche 27/12 si",
-   "invalidation_texte": "le plan se rouvre (achat, sens du rapport) seulement après une clôture H4 au-dessus de 0,83888 (dernier sommet H4)",
+   "lot": 0.44,
+   "risque_pct": 0.25,
+   "lot_texte": "SELL LIMIT 0,44 lot = 0,25 % (≈ 248 $, bouton 0,25 % de Magic Panel) ; entrée à 0,38 ATR du dernier cours (0,83665) ; SL 0,8424 = 44 pips = 1,25 ATR ; TP1 0,8344 = +36 pips = +0,82 R ; TP2 0,8315 = +65 pips = +1,48 R ; déclenchement avant jeudi soir 279 fois sur 413 semaines depuis 2019, soit 68 % (34 % dès lundi)",
+   "condition_texte": "À CONFIRMER LUNDI : MT5 contre le rapport (achat n°1) ; H4 et D1 baissiers, H4 en correction de 95 %. EN VEILLE : vendre EURGBP achète la livre, déjà vendue par GBPJPY et GBPUSD (règle 1). Règle fin d'année (jusqu'au 31/12) : 0,25 % maximum pour tout nouvel ordre. NE PAS vendre au marché.",
+   "invalidation_texte": "clôture H4 au-dessus de 0,83888 (dernier sommet H4) avant le déclenchement",
    "invalidation": {
     "type": "h4_close_above",
     "level": 0.83888
    },
-   "statut": "annulé",
+   "statut": "en_veille",
    "condition": {
     "type": "none"
    },
    "source": "MT5 contre le rapport",
-   "contre_argument": "Lane qui ferme la porte à une autre hausse de la BCE (lun.) ou PIB britannique révisé en hausse (mar.) : l'écart de politique monétaire se réduit."
+   "contre_argument": "C'est l'idée n°1 du rapport dans l'autre sens : une clôture H4 au-dessus de 0,83888 rendrait le H4 haussier et lui donnerait raison."
   }
  ],
  "positions_suivies": [],
- "regles": "Vendre EURGBP = EUR vendu + GBP acheté : règle 1 (euro acheté 2 fois). Acheter EURGBP = 3e euro acheté (règle 2) et contre MT5.",
- "version": 3,
+ "evenements": [
+  {
+   "quand_serveur": "2026-12-28 01:50",
+   "texte": "Lun. 28/12 00h50 Paris (01h50 serveur) : résumé des opinions de la Banque du Japon + ventes au détail japonaises. Moyen à fort pour le yen (positions GBPJPY et NZDJPY)."
+  },
+  {
+   "quand_serveur": "2026-12-28 11:00",
+   "texte": "Lun. 28/12 10h00 Paris (11h00 serveur) : confirmation du lundi, si le nouveau rapport est arrivé. RIEN n'est posé avant. Jour férié au Royaume-Uni, au Canada, en Australie et en Nouvelle-Zélande : peu de monde, écarts de prix plus larges."
+  },
+  {
+   "quand_serveur": "2026-12-28 22:30",
+   "texte": "Lun. 28/12 21h30 Paris (22h30 serveur) : positions COT de la CFTC (selon le calendrier MT5). Contexte."
+  },
+  {
+   "quand_serveur": "2026-12-30 16:45",
+   "texte": "Mer. 30/12 15h45 Paris (16h45 serveur) : PMI de Chicago. Fort selon MT5 pour le dollar."
+  },
+  {
+   "quand_serveur": "2026-12-30 17:30",
+   "texte": "Mer. 30/12 16h30 Paris (17h30 serveur) : stocks de pétrole américains (EIA). Fort selon MT5 ; le pétrole touche le CAD : aucun nouvel ordre en CAD de 15h30 à 16h30 Paris (règle 7)."
+  },
+  {
+   "quand_serveur": "2026-12-30 21:00",
+   "texte": "Mer. 30/12 20h00 Paris (21h00 serveur) : compte rendu de la réunion de la Fed (FOMC Minutes). FORT pour le dollar et l'or : aucun nouvel ordre en dollar de 19h00 à 20h00 Paris (règle 7) ; aucune décision de fermeture dans l'heure qui suit."
+  },
+  {
+   "quand_serveur": "2026-12-31 15:30",
+   "texte": "Jeu. 31/12 14h30 Paris (15h30 serveur) : inscriptions au chômage américaines. Fort selon MT5 pour le dollar."
+  },
+  {
+   "quand_serveur": "2026-12-31 18:00",
+   "texte": "Jeu. 31/12 : Saint-Sylvestre, séance réduite (Allemagne et Japon fermés). Retirer tout ordre non déclenché avant 17h00 Paris (18h00 serveur ; heure exacte de fermeture à vérifier dans MT5) ; décider des positions avant la fermeture."
+  },
+  {
+   "quand_serveur": "2027-01-01 09:00",
+   "texte": "Ven. 01/01 : jour de l'An, marchés fermés. Aucun suivi."
+  }
+ ],
+ "regles": "Vendre EURGBP = EUR vendu + GBP achetée : interdit (règle 1, livre déjà vendue 2 fois). L'acheter (sens du rapport) serait une 3e vente de livre (règle 2) et contre MT5.",
  "journal": [
   {
    "date": "2026-12-21",
@@ -61,43 +102,12 @@
    "version": 3,
    "decision": "plan expiré, annulé",
    "resume": "fin de validité 24/12 dépassée ; à refaire dimanche 27/12"
-  }
- ],
- "created": "2026-12-25 11:00",
- "created_server_date": "2026-12-25",
- "valid_until": "2026-12-24",
- "evenements": [
-  {
-   "quand_serveur": "2026-12-22 02:30",
-   "texte": "Mar. 22/12 01h30 Paris (02h30 serveur) : compte rendu de la RBA. Moyen pour l'AUD."
   },
   {
-   "quand_serveur": "2026-12-22 09:00",
-   "texte": "Mar. 22/12 08h00 Paris (09h00 serveur) : PIB T3 final britannique. Moyen pour la livre."
-  },
-  {
-   "quand_serveur": "2026-12-22 17:00",
-   "texte": "Mar. 22/12 16h00 Paris (17h00 serveur) : confiance des consommateurs (Conference Board, cité par une seule source). Moyen pour le dollar."
-  },
-  {
-   "quand_serveur": "2026-12-23 15:30",
-   "texte": "Mer. 23/12 14h30 Paris (15h30 serveur) : PCE core, revenus/dépenses, biens durables, PIB T3 final américains + PIB canadien d'octobre. FORT pour le dollar, l'or et le CAD : rien de nouveau avant (règle fin d'année) ; rapport : aucune nouvelle position de 14h00 à 15h30 Paris."
-  },
-  {
-   "quand_serveur": "2026-12-23 20:30",
-   "texte": "Mer. 23/12 19h30 Paris (20h30 serveur) : résumé des délibérations de la BoC. Moyen pour le CAD."
-  },
-  {
-   "quand_serveur": "2026-12-24 03:05",
-   "texte": "Jeu. 24/12 (heure à vérifier ; calendrier du dimanche : 02h05 Paris, 03h05 serveur) : discours d'Ueda (BoJ). Moyen à fort pour le yen."
-  },
-  {
-   "quand_serveur": "2026-12-24 13:00",
-   "texte": "Jeu. 24/12 12h00 Paris (13h00 serveur) : plus aucune nouvelle position (rapport) ; Londres ferme à 13h30 Paris, New York à 19h00 ; Allemagne et Suisse fermées. Retirer tout ordre non déclenché avant la fermeture ; décider des positions avant Noël."
-  },
-  {
-   "quand_serveur": "2026-12-25 01:30",
-   "texte": "Ven. 25/12 : Noël, marchés fermés (00h30 Paris : CPI de Tokyo). Écarts de prix (spreads) très larges autour de minuit serveur."
+   "date": "2026-12-27",
+   "version": 4,
+   "decision": "préparation du dimanche 27/12 pour la semaine du 28 au 31/12 : plan A en_veille « À CONFIRMER LUNDI » (MT5 contre le rapport, priorité veille)",
+   "resume": "SELL LIMIT 0,8380 / SL 0,8424 / TP 0,8344 - 0,8315, 0,44 lot (0,25 %)"
   }
  ]
 }

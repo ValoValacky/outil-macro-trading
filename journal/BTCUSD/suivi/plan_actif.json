@@ -1,85 +1,90 @@
 {
- "created": "2026-12-25 11:00",
- "created_server_date": "2026-12-25",
+ "created": "2026-12-27 19:05",
+ "created_server_date": "2026-12-27",
  "valid_until": "2026-12-31",
- "version": 22,
+ "version": 23,
  "pip": 1.0,
  "timeframe": "D1",
  "pair": "BTCUSD",
- "bias": "Rapport du 21/12 (« Rapport fondamental Forex - semaine du 21 decembre 2026.pdf », lu en entier) : actions RISK-ON (S&P 500 7 301, VIX < 17,5) mais dollar fort (DXY 8e hausse). Classement : USD 8 > EUR 5 > JPY 5 > CAD 4 > AUD 3 > NZD 3 > CHF 2 > GBP 2. Top : achat EURGBP, achat EURCHF, achat EURNZD, vente GBPCAD, vente GBPUSD (lun.-mar. seulement, sortie mar. 22/12 au soir), achat CADCHF (demi-taille) ; or neutre (achat sur balayage de 3 615 $). À éviter : USDJPY, AUDJPY, CADJPY, NZDJPY, EURUSD, USDCAD, AUDUSD, NZDUSD, USDCHF, AUDNZD, AUDCAD, GBPCHF, EURJPY. Pas de nouvel achat de dollar à partir de mercredi ; pas de nouvelle position après jeu. 24/12 12h00 Paris. Règle fin d'année (20/12) : 0,25 % maximum, rien de posé avant le PCE/PIB US du mer. 23/12 14h30 Paris.",
+ "bias": "Rapport du 21/12 (semaine qui se termine, lu en entier ; le nouveau est attendu lundi 28/12 et peut tout changer). Bitcoin : biais BAISSIER « tant qu'il reste sous 49 100 $ ». Il a clôturé au-dessus le 25/12 (49 671 $) et le 26/12 (49 215 $) : la condition du rapport n'est plus remplie. Signal de reprise du rapport : retour au-dessus de 49 100 $ AVEC des entrées dans les ETF ; les flux ETF de la semaine de Noël n'ont pas été vérifiés. Résistances du rapport : 49 095 $, puis 52 900-53 000 $ ; supports : 45 555 $, 43 500 $, 42 607 $. MT5 (clôtures du 24/12) : H4 : creux et sommets montants (43 802 → 49 579 → 46 104 $) ; dernière cassure haussière le 25/12 au-dessus de 49 579 $. Concordance : rapport BAISSIER ; H4 haussier, D1 baissier (cassure du 05/12) → pas d'accord entre eux.",
  "levels": {
-  "dernier_cours": 47248.82,
-  "atr_d1": 2641.95143,
-  "mm20_d1": 49007.082,
-  "mm50_d1": 60390.5964,
-  "plus_haut_20j": 61474.31,
-  "plus_bas_20j": 40822.48
+  "dernier_cours": 49215.14,
+  "atr_d1": 2365.45857,
+  "mm20_d1": 47184.7535,
+  "mm50_d1": 56225.6022,
+  "plus_haut_20j": 51056.2,
+  "plus_bas_20j": 42490.68
  },
  "plans": [
   {
    "id": "A",
-   "nom": "Aucun ordre : H4 haussier (BOS 25/12) contre D1 baissier",
-   "side": "sell",
+   "nom": "AUCUN ORDRE : achat du repli à 50 400 $ étudié seulement après une clôture D1 au-dessus de 51 056 $",
+   "side": "buy",
    "type": "limit",
-   "entry": 45250.0,
-   "sl": 48650.0,
+   "entry": 50400.0,
+   "sl": 47400.0,
    "tp": [
-    40900.0
+    52800.0,
+    54200.0
    ],
-   "lot": 0.0,
-   "risque_pct": 0.0,
-   "lot_texte": "AUCUN ORDRE. Les anciens niveaux (45 250 / 48 650 / 40 900) sont périmés et seront recalculés si la condition est remplie.",
-   "condition_texte": "AUCUN ORDRE (25/12) : H4 haussier (BOS 25/12, clôture 49 672 au-dessus de 49 578,52), D1 baissier (BOS 05/12) : pas d'accord ; règle 2 pour une vente (3e achat de dollar). Le bitcoin est ouvert à Noël et le week-end, sans suivi : ne rien laisser en attente. À refaire dimanche 27/12. NE PAS entrer au marché.",
-   "invalidation_texte": "clôture D1 au-dessus de 51 056 (dernier sommet D1) : le D1 rejoindrait le H4 → plan à revoir dans l'autre sens",
+   "lot": 0.08,
+   "risque_pct": 0.24,
+   "lot_texte": "BUY LIMIT 0,08 lot = 0,24 % (≈ 240 $, bouton 0,25 % de Magic Panel) ; entrée à 0,50 ATR du dernier cours (49 215) ; SL 47 400 = 3 000 $ = 1,27 ATR ; TP1 52 800 = +2 400 $ = +0,80 R ; TP2 54 200 = +3 800 $ = +1,27 R ; repère d'étude, aucun ordre",
+   "condition_texte": "À CONFIRMER LUNDI : AUCUN ORDRE. Le H4 monte et le D1 baisse encore : pas d'accord, donc pas de trade. En plus, acheter le bitcoin = vendre le dollar, déjà acheté 2 fois (règle 1). Le plan n'est qu'un repère d'étude. Règle fin d'année (jusqu'au 31/12) : 0,25 % maximum pour tout nouvel ordre. NE PAS acheter au marché.",
+   "invalidation_texte": "clôture H4 sous 46 104 $ (dernier creux H4) : l'idée d'achat tombe",
    "invalidation": {
-    "type": "d1_close_above",
-    "level": 51056.2
+    "type": "h4_close_below",
+    "level": 46104.41
    },
    "statut": "en_veille",
    "condition": {
-    "type": "h4_close_below",
-    "level": 44441.35
+    "type": "d1_close_above",
+    "level": 51056.2
    },
-   "source": "CONTRAIRE (H4 ≠ D1)",
-   "contre_argument": "Retour au-dessus de 49 100 $ avec des entrées d'ETF (rapport) : le D1 rejoindrait le H4 à la hausse."
+   "source": "aucun trade (H4 et D1 pas d'accord)",
+   "contre_argument": "Sorties des ETF (≈ −915 M$ la semaine du 14 au 18/12 selon le rapport) : si elles continuent, le rebond manque d'acheteurs."
   }
  ],
  "positions_suivies": [],
  "evenements": [
   {
-   "quand_serveur": "2026-12-22 02:30",
-   "texte": "Mar. 22/12 01h30 Paris (02h30 serveur) : compte rendu de la RBA. Moyen pour l'AUD."
+   "quand_serveur": "2026-12-28 01:50",
+   "texte": "Lun. 28/12 00h50 Paris (01h50 serveur) : résumé des opinions de la Banque du Japon + ventes au détail japonaises. Moyen à fort pour le yen (positions GBPJPY et NZDJPY)."
   },
   {
-   "quand_serveur": "2026-12-22 09:00",
-   "texte": "Mar. 22/12 08h00 Paris (09h00 serveur) : PIB T3 final britannique. Moyen pour la livre."
+   "quand_serveur": "2026-12-28 11:00",
+   "texte": "Lun. 28/12 10h00 Paris (11h00 serveur) : confirmation du lundi, si le nouveau rapport est arrivé. RIEN n'est posé avant. Jour férié au Royaume-Uni, au Canada, en Australie et en Nouvelle-Zélande : peu de monde, écarts de prix plus larges."
   },
   {
-   "quand_serveur": "2026-12-22 17:00",
-   "texte": "Mar. 22/12 16h00 Paris (17h00 serveur) : confiance des consommateurs (Conference Board, cité par une seule source). Moyen pour le dollar."
+   "quand_serveur": "2026-12-28 22:30",
+   "texte": "Lun. 28/12 21h30 Paris (22h30 serveur) : positions COT de la CFTC (selon le calendrier MT5). Contexte."
   },
   {
-   "quand_serveur": "2026-12-23 15:30",
-   "texte": "Mer. 23/12 14h30 Paris (15h30 serveur) : PCE core, revenus/dépenses, biens durables, PIB T3 final américains + PIB canadien d'octobre. FORT pour le dollar, l'or et le CAD : rien de nouveau avant (règle fin d'année) ; rapport : aucune nouvelle position de 14h00 à 15h30 Paris."
+   "quand_serveur": "2026-12-30 16:45",
+   "texte": "Mer. 30/12 15h45 Paris (16h45 serveur) : PMI de Chicago. Fort selon MT5 pour le dollar."
   },
   {
-   "quand_serveur": "2026-12-23 20:30",
-   "texte": "Mer. 23/12 19h30 Paris (20h30 serveur) : résumé des délibérations de la BoC. Moyen pour le CAD."
+   "quand_serveur": "2026-12-30 17:30",
+   "texte": "Mer. 30/12 16h30 Paris (17h30 serveur) : stocks de pétrole américains (EIA). Fort selon MT5 ; le pétrole touche le CAD : aucun nouvel ordre en CAD de 15h30 à 16h30 Paris (règle 7)."
   },
   {
-   "quand_serveur": "2026-12-24 03:05",
-   "texte": "Jeu. 24/12 (heure à vérifier ; calendrier du dimanche : 02h05 Paris, 03h05 serveur) : discours d'Ueda (BoJ). Moyen à fort pour le yen."
+   "quand_serveur": "2026-12-30 21:00",
+   "texte": "Mer. 30/12 20h00 Paris (21h00 serveur) : compte rendu de la réunion de la Fed (FOMC Minutes). FORT pour le dollar et l'or : aucun nouvel ordre en dollar de 19h00 à 20h00 Paris (règle 7) ; aucune décision de fermeture dans l'heure qui suit."
   },
   {
-   "quand_serveur": "2026-12-24 13:00",
-   "texte": "Jeu. 24/12 12h00 Paris (13h00 serveur) : plus aucune nouvelle position (rapport) ; Londres ferme à 13h30 Paris, New York à 19h00 ; Allemagne et Suisse fermées. Retirer tout ordre non déclenché avant la fermeture ; décider des positions avant Noël."
+   "quand_serveur": "2026-12-31 15:30",
+   "texte": "Jeu. 31/12 14h30 Paris (15h30 serveur) : inscriptions au chômage américaines. Fort selon MT5 pour le dollar."
   },
   {
-   "quand_serveur": "2026-12-25 01:30",
-   "texte": "Ven. 25/12 : Noël, marchés fermés (00h30 Paris : CPI de Tokyo). Écarts de prix (spreads) très larges autour de minuit serveur."
+   "quand_serveur": "2026-12-31 18:00",
+   "texte": "Jeu. 31/12 : Saint-Sylvestre, séance réduite (Allemagne et Japon fermés). Retirer tout ordre non déclenché avant 17h00 Paris (18h00 serveur ; heure exacte de fermeture à vérifier dans MT5) ; décider des positions avant la fermeture."
+  },
+  {
+   "quand_serveur": "2027-01-01 09:00",
+   "texte": "Ven. 01/01 : jour de l'An, marchés fermés. Aucun suivi."
   }
  ],
- "regles": "Vendre le bitcoin = dollar acheté : ce serait un 3e dollar avec USDCAD A et AUDUSD A (règle 2) ; aucun ordre de toute façon.",
+ "regles": "Acheter BTCUSD = dollar vendu : interdit (règle 1). Le vendre = 3e dollar acheté (règle 2).",
  "journal": [
   {
    "date": "2026-11-23",
@@ -207,6 +212,12 @@
    "version": 22,
    "decision": "aucun ordre, en veille",
    "resume": "H4 haussier (BOS 25/12), D1 baissier ; clôture D1 du 24/12 : 48 551,53 (+3,49 %)"
+  },
+  {
+   "date": "2026-12-27",
+   "version": 23,
+   "decision": "préparation du dimanche 27/12 pour la semaine du 28 au 31/12 : plan A en_veille « À CONFIRMER LUNDI » (aucun trade (H4 et D1 pas d'accord), priorité veille (aucun ordre))",
+   "resume": "BUY LIMIT 50 400 / SL 47 400 / TP 52 800 - 54 200, 0,08 lot (0,24 %)"
   }
  ]
 }

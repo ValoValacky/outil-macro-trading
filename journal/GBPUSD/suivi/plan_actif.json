@@ -1,8 +1,8 @@
 {
- "created": "2026-12-25 11:00",
- "created_server_date": "2026-12-25",
+ "created": "2026-12-27 19:09",
+ "created_server_date": "2026-12-27",
  "valid_until": "2026-12-31",
- "version": 15,
+ "version": 16,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "GBPUSD",
@@ -30,7 +30,7 @@
    "lot": 0.26,
    "risque_pct": 0.25,
    "lot_texte": "SELL LIMIT 0,26 lot = 0,25 % (≈ 247 $, bouton 0,25 % de Magic Panel) ; entrée à 0,34 ATR du cours (1,2744) ; SL 1,2865 = 95 pip = 1,23 ATR ; TP1 1,2720 = +50 pip = +0,53 R ; TP2 1,2660 = +110 pip = +1,16 R",
-   "condition_texte": "POSITION GARDÉE : le scénario tient, H4 et D1 baissiers. Clôture du 24/12 : 1,27903 = −0,26 R (−64 $, frais de nuit compris). Marché fermé, réouverture dim. 27/12 vers 23h Paris. Ne jamais fermer seul ; décision de l'utilisatrice. SIGNAL D'ALERTE (validé le 24/12) : clôture D1 du DXY.cash sous 105,81 → en rediscuter avec elle ; 106,043 le 24/12, pas atteint.",
+   "condition_texte": "POSITION OUVERTE, rien à faire dimanche. −0,26 R (−65 $, frais de nuit compris) au dernier cours du 24/12. Niveau d'alerte figé 1,28179 : tient (plus haute clôture H4 depuis l'entrée : 1,28029). SL et TP inchangés. Ne jamais fermer seul ; décision de l'utilisatrice.",
    "invalidation_texte": "NIVEAU FIGÉ à l'entrée : clôture H4 au-dessus de 1,28179 -> garder ou couper décidé le jour même par l'utilisatrice, sans nouveau seuil (jamais fermer seul) ; le SL reste en place",
    "invalidation": {
     "type": "h4_close_above",
@@ -41,7 +41,7 @@
     "type": "none"
    },
    "source": "rapport + MT5 (ACCORD)",
-   "contre_argument": "PIB britannique révisé en hausse mardi 08h00, ou DXY sous 105,81 (début de la baisse saisonnière du dollar).",
+   "contre_argument": "Une clôture D1 du DXY.cash sous 105,81 (106,04 le 24/12) : le dollar perdrait son avance.",
    "niveau_fige": {
     "level": 1.28179,
     "type": "h4_close_above",
@@ -53,36 +53,40 @@
  "positions_suivies": [],
  "evenements": [
   {
-   "quand_serveur": "2026-12-22 02:30",
-   "texte": "Mar. 22/12 01h30 Paris (02h30 serveur) : compte rendu de la RBA. Moyen pour l'AUD."
+   "quand_serveur": "2026-12-28 01:50",
+   "texte": "Lun. 28/12 00h50 Paris (01h50 serveur) : résumé des opinions de la Banque du Japon + ventes au détail japonaises. Moyen à fort pour le yen (positions GBPJPY et NZDJPY)."
   },
   {
-   "quand_serveur": "2026-12-22 09:00",
-   "texte": "Mar. 22/12 08h00 Paris (09h00 serveur) : PIB T3 final britannique. Moyen pour la livre."
+   "quand_serveur": "2026-12-28 11:00",
+   "texte": "Lun. 28/12 10h00 Paris (11h00 serveur) : confirmation du lundi, si le nouveau rapport est arrivé. RIEN n'est posé avant. Jour férié au Royaume-Uni, au Canada, en Australie et en Nouvelle-Zélande : peu de monde, écarts de prix plus larges."
   },
   {
-   "quand_serveur": "2026-12-22 17:00",
-   "texte": "Mar. 22/12 16h00 Paris (17h00 serveur) : confiance des consommateurs (Conference Board, cité par une seule source). Moyen pour le dollar."
+   "quand_serveur": "2026-12-28 22:30",
+   "texte": "Lun. 28/12 21h30 Paris (22h30 serveur) : positions COT de la CFTC (selon le calendrier MT5). Contexte."
   },
   {
-   "quand_serveur": "2026-12-23 15:30",
-   "texte": "Mer. 23/12 14h30 Paris (15h30 serveur) : PCE core, revenus/dépenses, biens durables, PIB T3 final américains + PIB canadien d'octobre. FORT pour le dollar, l'or et le CAD : rien de nouveau avant (règle fin d'année) ; rapport : aucune nouvelle position de 14h00 à 15h30 Paris."
+   "quand_serveur": "2026-12-30 16:45",
+   "texte": "Mer. 30/12 15h45 Paris (16h45 serveur) : PMI de Chicago. Fort selon MT5 pour le dollar."
   },
   {
-   "quand_serveur": "2026-12-23 20:30",
-   "texte": "Mer. 23/12 19h30 Paris (20h30 serveur) : résumé des délibérations de la BoC. Moyen pour le CAD."
+   "quand_serveur": "2026-12-30 17:30",
+   "texte": "Mer. 30/12 16h30 Paris (17h30 serveur) : stocks de pétrole américains (EIA). Fort selon MT5 ; le pétrole touche le CAD : aucun nouvel ordre en CAD de 15h30 à 16h30 Paris (règle 7)."
   },
   {
-   "quand_serveur": "2026-12-24 03:05",
-   "texte": "Jeu. 24/12 (heure à vérifier ; calendrier du dimanche : 02h05 Paris, 03h05 serveur) : discours d'Ueda (BoJ). Moyen à fort pour le yen."
+   "quand_serveur": "2026-12-30 21:00",
+   "texte": "Mer. 30/12 20h00 Paris (21h00 serveur) : compte rendu de la réunion de la Fed (FOMC Minutes). FORT pour le dollar et l'or : aucun nouvel ordre en dollar de 19h00 à 20h00 Paris (règle 7) ; aucune décision de fermeture dans l'heure qui suit."
   },
   {
-   "quand_serveur": "2026-12-24 13:00",
-   "texte": "Jeu. 24/12 12h00 Paris (13h00 serveur) : plus aucune nouvelle position (rapport) ; Londres ferme à 13h30 Paris, New York à 19h00 ; Allemagne et Suisse fermées. Retirer tout ordre non déclenché avant la fermeture ; décider des positions avant Noël."
+   "quand_serveur": "2026-12-31 15:30",
+   "texte": "Jeu. 31/12 14h30 Paris (15h30 serveur) : inscriptions au chômage américaines. Fort selon MT5 pour le dollar."
   },
   {
-   "quand_serveur": "2026-12-25 01:30",
-   "texte": "Ven. 25/12 : Noël, marchés fermés (00h30 Paris : CPI de Tokyo). Écarts de prix (spreads) très larges autour de minuit serveur."
+   "quand_serveur": "2026-12-31 18:00",
+   "texte": "Jeu. 31/12 : Saint-Sylvestre, séance réduite (Allemagne et Japon fermés). Retirer tout ordre non déclenché avant 17h00 Paris (18h00 serveur ; heure exacte de fermeture à vérifier dans MT5) ; décider des positions avant la fermeture."
+  },
+  {
+   "quand_serveur": "2027-01-01 09:00",
+   "texte": "Ven. 01/01 : jour de l'An, marchés fermés. Aucun suivi."
   }
  ],
  "regles": "Vendre GBPUSD = GBP vendu (2e, avec GBPJPY ouvert) + USD acheté : 3e dollar avec USDCAD A + AUDUSD A (règle 2).",
@@ -188,6 +192,12 @@
    "version": 15,
    "decision": "niveau d'alerte H4 figé : 1.28179",
    "resume": "règle validée par l'utilisatrice le 25/12"
+  },
+  {
+   "date": "2026-12-27",
+   "version": 16,
+   "decision": "préparation du dimanche 27/12 : position suivie, rien à faire",
+   "resume": "−0,26 R (−65 $, frais de nuit compris) ; niveau figé 1,28179 tient (plus haute clôture H4 depuis l'entrée : 1,28029)"
   }
  ]
 }
