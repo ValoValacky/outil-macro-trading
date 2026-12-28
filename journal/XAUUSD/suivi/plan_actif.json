@@ -1,8 +1,8 @@
 {
- "created": "2026-12-28 11:00",
+ "created": "2026-12-28 20:07",
  "created_server_date": "2026-12-28",
  "valid_until": "2026-12-31",
- "version": 46,
+ "version": 47,
  "pip": 1.0,
  "timeframe": "D1",
  "pair": "XAUUSD",
@@ -81,6 +81,10 @@
   {
    "quand_serveur": "2027-01-01 09:00",
    "texte": "Ven. 01/01 : jour de l'An, marchés fermés. Aucun suivi."
+  },
+  {
+   "quand_serveur": "2027-01-27 21:00",
+   "texte": "Mer. 27/01/2027 20h00 Paris (21h00 serveur) : décision de la Fed. TRÈS FORT pour l'or et le dollar ; le rapport or demande aucun trade 2 h avant et 2 h après."
   }
  ],
  "regles": "Vendre l'or = acheter le dollar (3e pari : interdit règle 2).",
@@ -345,6 +349,19 @@
    "version": 46,
    "decision": "confirmation du lundi 28/12 : MODIFIÉ (vente), en veille",
    "resume": "SELL LIMIT 0,02 lot = 0,21 % (≈ 204 $, bouton 0,25 % de Magic Panel) ; prix 3 600, entrée 3 645 à 45 $ (0,53 ATR) ; SL 3 747 = 102 $ = 1,21 ATR ; TP1 3 570 = +75 $ = +0,74 R ; TP2 3 505 = +140 $ = +1,37 R ; touché avant jeudi soir : 237 semaines sur 361 depuis 2020, soit 66 % (25 % dès lundi)"
+  },
+  {
+   "date": "2026-12-28",
+   "version": 47,
+   "decision": "rapport or de janvier 2027 intégré au suivi",
+   "resume": "2e rapport reçu (or, janvier 2027, ACHETEUR) : contraire au rapport hebdomadaire (vente sur rebond). Plan A inchangé, en veille. Achat d'or interdit règle 1 tant que le dollar est acheté (GBPUSD, NZDUSD). Niveaux dessinés dans MT5 (RJ27_), comparaison quotidienne par rapport_or.py à partir du mardi 29/12."
   }
- ]
+ ],
+ "rapport_or": {
+  "fichier": "rapport_or_janvier_2027.json",
+  "sens": "achat",
+  "valable_jusqu_au": "2027-01-31",
+  "outil": "rapport_or.py",
+  "dessins_mt5": "préfixe RJ27_ sur XAUUSD H4"
+ }
 }

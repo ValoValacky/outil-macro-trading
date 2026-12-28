@@ -1,0 +1,15 @@
+{
+ "titre": "Rapport Fondamental & Plan de Trading Or (XAU/USD) — Janvier 2027",
+ "redige_le": "2026-12-28", "valable_jusqu_au": "2027-01-31", "sens": "achat (haussier pour janvier et 2027)",
+ "prefixe_objets_mt5": "RJ27_",
+ "zones": [
+  {"nom": "Objectif 2", "bas": 3850, "haut": 3940}, {"nom": "Objectif 1", "bas": 3760, "haut": 3760},
+  {"nom": "Résistance 1", "bas": 3667, "haut": 3710}, {"nom": "Support majeur", "bas": 3600, "haut": 3635},
+  {"nom": "Extension du support", "bas": 3565, "haut": 3582}, {"nom": "Invalidation (clôture H4 dessous)", "bas": 3560, "haut": 3560},
+  {"nom": "Stabilisation", "bas": 3430, "haut": 3430}],
+ "long_terme": {"3000": "scénario prudent", "4500": "consensus fin 2027", "4650": "Goldman fin 2027", "5000-5100": "DB / UBS / BofA fin 2027", "5600": "Goldman fin 2028"},
+ "scenarios": {
+  "A": {"nom": "achat sur repli (privilégié)", "entree": [3615, 3635], "sl": 3560, "tp": [3710, 3760, 3850], "condition": "bougie H4 de rejet haussier dans 3600-3635 et RSI H4 qui sort de la survente"},
+  "B": {"nom": "cassure", "entree": [3670, 3685], "sl": 3620, "tp": [3760, 3850], "condition": "clôture H4 au-dessus de 3670 avec du volume, puis retest"}},
+ "evenement": "Fed, mercredi 27/01/2027 20h00 Paris (21h00 serveur)"
+}
