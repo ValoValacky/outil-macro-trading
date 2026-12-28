@@ -1,0 +1,131 @@
+{
+ "created": "2026-12-28 11:00",
+ "created_server_date": "2026-12-28",
+ "valid_until": "2026-12-31",
+ "version": 7,
+ "pip": 0.0001,
+ "timeframe": "D1",
+ "pair": "EURCAD",
+ "bias": "Rapport du 28/12 (lu en entier) : bourse en hausse modérée, USD 8 > EUR 5 > AUD 4 > JPY 4 > GBP 3 > CAD 3 > NZD 3 > CHF 2. ACHAT n°4, conviction moyenne : zone 1,5330-1,5355, stop 1,5295, objectifs 1,5420 / 1,5470. EUR 5/10 (2e), CAD 3/10 (6e). MT5 : H4 : dernière cassure baissière le 16/12 sous 1,54698 ; jambe de baisse en cours jusqu'à 1,53208. Concordance : rapport ACHAT n°4 ; H4 et D1 baissiers → MT5 PRIORITAIRE (VENTE).",
+ "levels": {
+  "dernier_cours": 1.53558,
+  "atr_d1": 0.00749,
+  "mm20_d1": 1.54576,
+  "mm50_d1": 1.56112,
+  "plus_haut_20j": 1.56346,
+  "plus_bas_20j": 1.53208
+ },
+ "plans": [
+  {
+   "id": "A",
+   "nom": "Vente d'un rebond à 1,5368, au-dessus du haut du jour 1,53566 — MT5 contre le rapport (achat n°4)",
+   "side": "sell",
+   "type": "limit",
+   "entry": 1.5368,
+   "sl": 1.546,
+   "tp": [
+    1.5325,
+    1.5235
+   ],
+   "lot": 0.38,
+   "risque_pct": 0.25,
+   "lot_texte": "SELL LIMIT 0,38 lot = 0,25 % (≈ 243 $, bouton 0,25 % de Magic Panel) ; prix 1,53328, entrée 1,5368 à 35 pips (0,47 ATR) ; SL 1,5460 = 92 pips = 1,23 ATR ; TP1 1,5325 = +43 pips = +0,47 R ; TP2 1,5235 = +133 pips = +1,45 R ; touché avant jeudi soir : 241 semaines sur 362 depuis 2020, soit 67 % (33 % dès lundi)",
+   "condition_texte": "EN VEILLE, AU CHOIX DE L'UTILISATRICE : 2e pari CAD acheté possible avec CADCHF (règle 2 : AUDCAD ou EURCAD, pas les deux). Contraire au rapport (achat n°4). Ne rien poser sans sa réponse. Règle fin d'année (jusqu'au 31/12) : 0,25 % maximum pour tout nouvel ordre. NE PAS vendre au marché.",
+   "invalidation_texte": "clôture H4 au-dessus de 1,54465 (plus haut de la semaine passée) avant le déclenchement",
+   "invalidation": {
+    "type": "h4_close_above",
+    "level": 1.54465
+   },
+   "statut": "en_veille",
+   "condition": {
+    "type": "none"
+   },
+   "source": "MT5 contre le rapport",
+   "contre_argument": "Le CPI flash espagnol (mer. 30/12 09h00 Paris) au-dessus de 4,0 % : la BCE pourrait monter encore, l'euro repartirait. Le pétrole WTI (USOIL.cash dans MT5) sous 77 $ (81,38 $ lundi matin) : le CAD perd son principal soutien."
+  }
+ ],
+ "positions_suivies": [],
+ "evenements": [
+  {
+   "quand_serveur": "2026-12-28 22:30",
+   "texte": "Lun. 28/12 21h30 Paris (22h30 serveur) : positions COT de la CFTC (selon le calendrier MT5). Contexte."
+  },
+  {
+   "quand_serveur": "2026-12-30 10:00",
+   "texte": "Mer. 30/12 09h00 Paris (10h00 serveur, heure habituelle non confirmée) : CPI flash espagnol. Moyen pour l'euro."
+  },
+  {
+   "quand_serveur": "2026-12-30 16:45",
+   "texte": "Mer. 30/12 15h45 Paris (16h45 serveur) : PMI de Chicago. Fort selon MT5 pour le dollar."
+  },
+  {
+   "quand_serveur": "2026-12-30 17:30",
+   "texte": "Mer. 30/12 16h30 Paris (17h30 serveur) : stocks de pétrole américains (EIA). Fort selon MT5 ; le pétrole touche le CAD : aucun nouvel ordre en CAD de 15h30 à 16h30 Paris (règle 7)."
+  },
+  {
+   "quand_serveur": "2026-12-30 21:00",
+   "texte": "Mer. 30/12 20h00 Paris (21h00 serveur) : compte rendu de la réunion de la Fed (FOMC Minutes). FORT pour le dollar et l'or : aucun nouvel ordre en dollar de 19h00 à 20h00 Paris (règle 7) ; aucune décision de fermeture dans l'heure qui suit."
+  },
+  {
+   "quand_serveur": "2026-12-31 03:30",
+   "texte": "Jeu. 31/12 02h30 Paris (03h30 serveur, heure habituelle non confirmée) : PMI chinois (NBS). Moyen pour l'AUD et le NZD."
+  },
+  {
+   "quand_serveur": "2026-12-31 15:30",
+   "texte": "Jeu. 31/12 14h30 Paris (15h30 serveur) : inscriptions au chômage américaines. Fort selon MT5 pour le dollar."
+  },
+  {
+   "quand_serveur": "2026-12-31 18:00",
+   "texte": "Jeu. 31/12 : Saint-Sylvestre, séance réduite (Allemagne et Japon fermés). Retirer tout ordre non déclenché avant 17h00 Paris (18h00 serveur ; heure exacte de fermeture à vérifier dans MT5) ; décider des positions avant la fermeture."
+  },
+  {
+   "quand_serveur": "2027-01-01 09:00",
+   "texte": "Ven. 01/01 : jour de l'An, marchés fermés. Aucun suivi."
+  }
+ ],
+ "regles": "EUR vendu (1er pari) + CAD acheté (2e pari avec CADCHF). Jamais avec AUDCAD en même temps (3e CAD).",
+ "journal": [
+  {
+   "date": "2026-11-30",
+   "version": 1,
+   "decision": "nouvelle analyse D1 du lundi 30/11 (demandée par l'utilisatrice après le rapport du 30/11) : plan A en_veille",
+   "resume": "Baisse D1 4/4 (prix 1,55750 < MM20 1,57082 < MM50 1,58257 < MM100 1,59563 < MM200 1,60034) et H4 4/4, W1 sous ses MM20 (1,59185) et MM50 (1,60128). RSI D1 31. Le prix touche le plus bas de 52 semaines (1,55517). On vend un REBOND vers 1,5650, pas le prix actuel."
+  },
+  {
+   "date": "2026-12-03",
+   "version": 2,
+   "decision": "A annulé : TP1 et TP2 dépassés sans nous, entrée 215 pip plus haut",
+   "resume": "prix 1,5435 ; règle 2 l'interdisait aussi"
+  },
+  {
+   "date": "2026-12-23",
+   "version": 3,
+   "decision": "paire reprise (demande de l'utilisatrice) : plan A en réserve, EN VEILLE",
+   "resume": "H4 et D1 baissiers ; vente interdite règle 1 (EURCHF)"
+  },
+  {
+   "date": "2026-12-24",
+   "version": 4,
+   "decision": "en veille, expire ce soir ; aucun ordre",
+   "resume": "règle 1 levée (EURCHF fermé cette nuit), mais séance réduite, prix près du plus bas de 52 semaines et TP1 à +0,42 R seulement"
+  },
+  {
+   "date": "2026-12-25",
+   "version": 5,
+   "decision": "plan expiré, annulé",
+   "resume": "fin de validité 24/12 dépassée ; à refaire dimanche 27/12"
+  },
+  {
+   "date": "2026-12-27",
+   "version": 6,
+   "decision": "préparation du dimanche 27/12 pour la semaine du 28 au 31/12 : plan A en_veille « À CONFIRMER LUNDI » (MT5 seul (paire non citée par le rapport), priorité veille (remplaçant d'AUDCAD))",
+   "resume": "SELL LIMIT 1,5385 / SL 1,5476 / TP 1,5325 - 1,5235, 0,39 lot (0,25 %)"
+  },
+  {
+   "date": "2026-12-28",
+   "version": 7,
+   "decision": "confirmation du lundi 28/12 : MODIFIÉ, au choix",
+   "resume": "SELL LIMIT 0,38 lot = 0,25 % (≈ 243 $, bouton 0,25 % de Magic Panel) ; prix 1,53328, entrée 1,5368 à 35 pips (0,47 ATR) ; SL 1,5460 = 92 pips = 1,23 ATR ; TP1 1,5325 = +43 pips = +0,47 R ; TP2 1,5235 = +133 pips = +1,45 R ; touché avant jeudi soir : 241 semaines sur 362 depuis 2020, soit 67 % (33 % dès lundi)"
+  }
+ ]
+}

@@ -1,8 +1,8 @@
 {
- "created": "2026-12-28 11:00",
+ "created": "2026-12-28 11:42",
  "created_server_date": "2026-12-28",
  "valid_until": "2026-12-31",
- "version": 13,
+ "version": 14,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "CADCHF",
@@ -24,13 +24,12 @@
    "entry": 0.601,
    "sl": 0.597,
    "tp": [
-    0.6031,
     0.6038
    ],
    "lot": 0.53,
    "risque_pct": 0.25,
    "lot_texte": "BUY LIMIT 0,53 lot = 0,25 % (≈ 245 $, bouton 0,25 % de Magic Panel) ; prix 0,60264, entrée 0,6010 à 16 pips (0,50 ATR) ; SL 0,5970 = 40 pips = 1,22 ATR ; TP1 0,6031 = +21 pips = +0,52 R ; TP2 0,6038 = +28 pips = +0,70 R ; touché avant jeudi soir : 248 semaines sur 362 depuis 2020, soit 69 % (31 % dès lundi)",
-   "condition_texte": "CONFIRMÉ LUNDI 28/12, À POSER : H4 et D1 haussiers ; paire absente du nouveau rapport (elle était achat n°6 le 21/12), qui vend le CAD ailleurs. Entrée rapprochée de 0,6001 à 0,6010 car le prix est monté. Si le prix est déjà sous 0,6010, ne pas poser. Règle fin d'année (jusqu'au 31/12) : 0,25 % maximum pour tout nouvel ordre. NE PAS acheter au marché.",
+   "condition_texte": "POSÉ lun. 28/12 à 10h41 Paris (ticket 611146713), identique au plan ; TP recopié : 0,6038. CONFIRMÉ LUNDI 28/12, À POSER : H4 et D1 haussiers ; paire absente du nouveau rapport (elle était achat n°6 le 21/12), qui vend le CAD ailleurs. Entrée rapprochée de 0,6001 à 0,6010 car le prix est monté. Si le prix est déjà sous 0,6010, ne pas poser. Règle fin d'année (jusqu'au 31/12) : 0,25 % maximum pour tout nouvel ordre. NE PAS acheter au marché.",
    "invalidation_texte": "clôture H4 sous 0,59972 (dernier creux H4) avant le déclenchement",
    "invalidation": {
     "type": "h4_close_below",
@@ -181,6 +180,12 @@
    "version": 13,
    "decision": "confirmation du lundi 28/12 : MODIFIÉ et CONFIRMÉ",
    "resume": "BUY LIMIT 0,53 lot = 0,25 % (≈ 245 $, bouton 0,25 % de Magic Panel) ; prix 0,60264, entrée 0,6010 à 16 pips (0,50 ATR) ; SL 0,5970 = 40 pips = 1,22 ATR ; TP1 0,6031 = +21 pips = +0,52 R ; TP2 0,6038 = +28 pips = +0,70 R ; touché avant jeudi soir : 248 semaines sur 362 depuis 2020, soit 69 % (31 % dès lundi)"
+  },
+  {
+   "date": "2026-12-28",
+   "version": 14,
+   "decision": "A posé par l'utilisatrice",
+   "resume": "BUY LIMIT 0,53 lot @0,6010, SL 0,5970, TP 0,6038 (ticket 611146713, posé 10h41 Paris) : identique au plan, vérifié mt5.orders_get. Dans MT5 : rien de plus."
   }
  ]
 }

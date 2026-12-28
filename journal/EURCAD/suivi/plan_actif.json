@@ -1,8 +1,8 @@
 {
- "created": "2026-12-28 11:00",
+ "created": "2026-12-28 11:42",
  "created_server_date": "2026-12-28",
  "valid_until": "2026-12-31",
- "version": 7,
+ "version": 8,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "EURCAD",
@@ -30,13 +30,13 @@
    "lot": 0.38,
    "risque_pct": 0.25,
    "lot_texte": "SELL LIMIT 0,38 lot = 0,25 % (≈ 243 $, bouton 0,25 % de Magic Panel) ; prix 1,53328, entrée 1,5368 à 35 pips (0,47 ATR) ; SL 1,5460 = 92 pips = 1,23 ATR ; TP1 1,5325 = +43 pips = +0,47 R ; TP2 1,5235 = +133 pips = +1,45 R ; touché avant jeudi soir : 241 semaines sur 362 depuis 2020, soit 67 % (33 % dès lundi)",
-   "condition_texte": "EN VEILLE, AU CHOIX DE L'UTILISATRICE : 2e pari CAD acheté possible avec CADCHF (règle 2 : AUDCAD ou EURCAD, pas les deux). Contraire au rapport (achat n°4). Ne rien poser sans sa réponse. Règle fin d'année (jusqu'au 31/12) : 0,25 % maximum pour tout nouvel ordre. NE PAS vendre au marché.",
+   "condition_texte": "CHOISI par l'utilisatrice le 28/12, À POSER : SELL LIMIT 1,5368, SL 1,5460, TP 1,5235, 0,25 %. 2e pari CAD acheté avec CADCHF (règle 2 : maximum atteint, donc pas d'AUDCAD). MT5 contre le rapport (achat n°4). Si le prix est déjà au-dessus de 1,5368, ne pas poser. NE PAS vendre au marché.",
    "invalidation_texte": "clôture H4 au-dessus de 1,54465 (plus haut de la semaine passée) avant le déclenchement",
    "invalidation": {
     "type": "h4_close_above",
     "level": 1.54465
    },
-   "statut": "en_veille",
+   "statut": "en_attente",
    "condition": {
     "type": "none"
    },
@@ -126,6 +126,12 @@
    "version": 7,
    "decision": "confirmation du lundi 28/12 : MODIFIÉ, au choix",
    "resume": "SELL LIMIT 0,38 lot = 0,25 % (≈ 243 $, bouton 0,25 % de Magic Panel) ; prix 1,53328, entrée 1,5368 à 35 pips (0,47 ATR) ; SL 1,5460 = 92 pips = 1,23 ATR ; TP1 1,5325 = +43 pips = +0,47 R ; TP2 1,5235 = +133 pips = +1,45 R ; touché avant jeudi soir : 241 semaines sur 362 depuis 2020, soit 67 % (33 % dès lundi)"
+  },
+  {
+   "date": "2026-12-28",
+   "version": 8,
+   "decision": "A choisi par l'utilisatrice, à poser",
+   "resume": "L'utilisatrice veut poser l'option. Vérifié : prix 1,5342, entrée 1,5368 à 26 pips (0,35 ATR), H4 et D1 baissiers, règles devises respectées. Dans MT5 : poser SELL LIMIT 1,5368, 0,25 %."
   }
  ]
 }
