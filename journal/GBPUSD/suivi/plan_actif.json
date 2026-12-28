@@ -1,12 +1,12 @@
 {
- "created": "2026-12-27 19:09",
- "created_server_date": "2026-12-27",
+ "created": "2026-12-28 11:00",
+ "created_server_date": "2026-12-28",
  "valid_until": "2026-12-31",
- "version": 16,
+ "version": 17,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "GBPUSD",
- "bias": "Rapport du 21/12 (« Rapport fondamental Forex - semaine du 21 decembre 2026.pdf », lu en entier) : actions RISK-ON (S&P 500 7 301, VIX < 17,5) mais dollar fort (DXY 8e hausse). Classement : USD 8 > EUR 5 > JPY 5 > CAD 4 > AUD 3 > NZD 3 > CHF 2 > GBP 2. Top : achat EURGBP, achat EURCHF, achat EURNZD, vente GBPCAD, vente GBPUSD (lun.-mar. seulement, sortie mar. 22/12 au soir), achat CADCHF (demi-taille) ; or neutre (achat sur balayage de 3 615 $). À éviter : USDJPY, AUDJPY, CADJPY, NZDJPY, EURUSD, USDCAD, AUDUSD, NZDUSD, USDCHF, AUDNZD, AUDCAD, GBPCHF, EURJPY. Pas de nouvel achat de dollar à partir de mercredi ; pas de nouvelle position après jeu. 24/12 12h00 Paris. Règle fin d'année (20/12) : 0,25 % maximum, rien de posé avant le PCE/PIB US du mer. 23/12 14h30 Paris.",
+ "bias": "Rapport du 28/12 (lu en entier) : bourse en hausse modérée, USD 8 > EUR 5 > AUD 4 > JPY 4 > GBP 3 > CAD 3 > NZD 3 > CHF 2. Paire : à éviter (était vente n°5).",
  "levels": {
   "dernier_cours": 1.27691,
   "atr_d1": 0.00767,
@@ -30,7 +30,7 @@
    "lot": 0.26,
    "risque_pct": 0.25,
    "lot_texte": "SELL LIMIT 0,26 lot = 0,25 % (≈ 247 $, bouton 0,25 % de Magic Panel) ; entrée à 0,34 ATR du cours (1,2744) ; SL 1,2865 = 95 pip = 1,23 ATR ; TP1 1,2720 = +50 pip = +0,53 R ; TP2 1,2660 = +110 pip = +1,16 R",
-   "condition_texte": "POSITION OUVERTE, rien à faire dimanche. −0,26 R (−65 $, frais de nuit compris) au dernier cours du 24/12. Niveau d'alerte figé 1,28179 : tient (plus haute clôture H4 depuis l'entrée : 1,28029). SL et TP inchangés. Ne jamais fermer seul ; décision de l'utilisatrice.",
+   "condition_texte": "POSITION OUVERTE. +0,18 R (+44 $, frais de nuit compris) au prix 1,27521. Niveau figé 1,28179 : tient (plus haute clôture H4 depuis l'entrée : 1,28029). H4 et D1 baissiers. SL et TP inchangés. Ne jamais fermer seul ; décision de l'utilisatrice.",
    "invalidation_texte": "NIVEAU FIGÉ à l'entrée : clôture H4 au-dessus de 1,28179 -> garder ou couper décidé le jour même par l'utilisatrice, sans nouveau seuil (jamais fermer seul) ; le SL reste en place",
    "invalidation": {
     "type": "h4_close_above",
@@ -53,16 +53,12 @@
  "positions_suivies": [],
  "evenements": [
   {
-   "quand_serveur": "2026-12-28 01:50",
-   "texte": "Lun. 28/12 00h50 Paris (01h50 serveur) : résumé des opinions de la Banque du Japon + ventes au détail japonaises. Moyen à fort pour le yen (positions GBPJPY et NZDJPY)."
-  },
-  {
-   "quand_serveur": "2026-12-28 11:00",
-   "texte": "Lun. 28/12 10h00 Paris (11h00 serveur) : confirmation du lundi, si le nouveau rapport est arrivé. RIEN n'est posé avant. Jour férié au Royaume-Uni, au Canada, en Australie et en Nouvelle-Zélande : peu de monde, écarts de prix plus larges."
-  },
-  {
    "quand_serveur": "2026-12-28 22:30",
    "texte": "Lun. 28/12 21h30 Paris (22h30 serveur) : positions COT de la CFTC (selon le calendrier MT5). Contexte."
+  },
+  {
+   "quand_serveur": "2026-12-30 10:00",
+   "texte": "Mer. 30/12 09h00 Paris (10h00 serveur, heure habituelle non confirmée) : CPI flash espagnol. Moyen pour l'euro."
   },
   {
    "quand_serveur": "2026-12-30 16:45",
@@ -75,6 +71,10 @@
   {
    "quand_serveur": "2026-12-30 21:00",
    "texte": "Mer. 30/12 20h00 Paris (21h00 serveur) : compte rendu de la réunion de la Fed (FOMC Minutes). FORT pour le dollar et l'or : aucun nouvel ordre en dollar de 19h00 à 20h00 Paris (règle 7) ; aucune décision de fermeture dans l'heure qui suit."
+  },
+  {
+   "quand_serveur": "2026-12-31 03:30",
+   "texte": "Jeu. 31/12 02h30 Paris (03h30 serveur, heure habituelle non confirmée) : PMI chinois (NBS). Moyen pour l'AUD et le NZD."
   },
   {
    "quand_serveur": "2026-12-31 15:30",
@@ -198,6 +198,12 @@
    "version": 16,
    "decision": "préparation du dimanche 27/12 : position suivie, rien à faire",
    "resume": "−0,26 R (−65 $, frais de nuit compris) ; niveau figé 1,28179 tient (plus haute clôture H4 depuis l'entrée : 1,28029)"
+  },
+  {
+   "date": "2026-12-28",
+   "version": 17,
+   "decision": "suivi du lundi 28/12 : gardée",
+   "resume": "+0,18 R (+44 $, frais de nuit compris) au prix 1,27521. Niveau figé 1,28179 : tient (plus haute clôture H4 depuis l'entrée : 1,28029). H4 et D1 baissiers. SL et TP inchangés."
   }
  ]
 }

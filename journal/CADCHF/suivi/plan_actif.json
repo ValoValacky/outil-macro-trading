@@ -1,12 +1,12 @@
 {
- "created": "2026-12-27 19:05",
- "created_server_date": "2026-12-27",
+ "created": "2026-12-28 11:00",
+ "created_server_date": "2026-12-28",
  "valid_until": "2026-12-31",
- "version": 12,
+ "version": 13,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "CADCHF",
- "bias": "Rapport du 21/12 (semaine qui se termine, lu en entier ; le nouveau est attendu lundi 28/12 et peut tout changer). CAD 4/10, 4e (+1) : pétrole soutenu par Ormuz, mais inflation à 2,4 % et asset managers très vendeurs (−83 782 contrats). CHF 2/10, 7e : Banque nationale suisse à 0 %, devise vendue quand les actions montent. Paire : ACHAT n°6, conviction faible, demi-taille ; zone 0,6000-0,6015, stop 0,5975, objectifs 0,6060 / 0,6090. MT5 (clôtures du 24/12) : H4 : creux et sommets montants (0,59676 → 0,60404 → 0,59972) ; dernière cassure haussière le 15/12 au-dessus de 0,60130 ; plus haut de la jambe en cours 0,60338, sans dépasser 0,60404. Concordance : rapport ACHAT n°6 ; H4 et D1 haussiers → CONCORDANT.",
+ "bias": "Rapport du 28/12 (lu en entier) : bourse en hausse modérée, USD 8 > EUR 5 > AUD 4 > JPY 4 > GBP 3 > CAD 3 > NZD 3 > CHF 2. CAD 3/10, 6e (−1) : BoC qui temporise, pétrole en baisse le 23/12, asset managers très vendeurs (−98 872 contrats). CHF 2/10, 8e : taux à 0 %, devise vendue quand la bourse monte. CADCHF n'est ni proposée ni « à éviter ». MT5 : H4 : creux montant 0,59972, dernière cassure haussière le 15/12 au-dessus de 0,60130 ; jambe de hausse en cours, plus haut 0,60338. Concordance : paire non citée ; H4 et D1 haussiers.",
  "levels": {
   "dernier_cours": 0.60104,
   "atr_d1": 0.00329,
@@ -18,45 +18,41 @@
  "plans": [
   {
    "id": "A",
-   "nom": "Achat du repli à 0,6001, juste au-dessus du dernier creux H4 0,59972 — achat n°6 du rapport du 21/12 (ACCORD)",
+   "nom": "Achat du repli à 0,6010, entre l'ouverture 0,60148 et le bas du jour 0,60078",
    "side": "buy",
    "type": "limit",
-   "entry": 0.6001,
-   "sl": 0.596,
+   "entry": 0.601,
+   "sl": 0.597,
    "tp": [
     0.6031,
     0.6038
    ],
-   "lot": 0.52,
+   "lot": 0.53,
    "risque_pct": 0.25,
-   "lot_texte": "BUY LIMIT 0,52 lot = 0,25 % (≈ 247 $, bouton 0,25 % de Magic Panel) ; entrée à 0,29 ATR du dernier cours (0,60104) ; SL 0,5960 = 41 pips = 1,25 ATR ; TP1 0,6031 = +30 pips = +0,73 R ; TP2 0,6038 = +37 pips = +0,90 R ; déclenchement avant jeudi soir 339 fois sur 413 semaines depuis 2019, soit 82 % (54 % dès lundi)",
-   "condition_texte": "À CONFIRMER LUNDI : ACCORD rapport du 21/12 (achat n°6, demi-taille) + MT5 (H4 et D1 haussiers). 1er pari CAD acheté, 1er pari CHF vendu. Règle fin d'année (jusqu'au 31/12) : 0,25 % maximum pour tout nouvel ordre. Rien n'est posé le dimanche ; pas de nouveau rapport lundi = pas de confirmation. NE PAS acheter au marché.",
-   "invalidation_texte": "clôture H4 sous 0,59972 (dernier creux H4) avant le déclenchement ; rapport : pétrole WTI sous 77 $ ou retour de la peur (VIX au-dessus de 22)",
+   "lot_texte": "BUY LIMIT 0,53 lot = 0,25 % (≈ 245 $, bouton 0,25 % de Magic Panel) ; prix 0,60264, entrée 0,6010 à 16 pips (0,50 ATR) ; SL 0,5970 = 40 pips = 1,22 ATR ; TP1 0,6031 = +21 pips = +0,52 R ; TP2 0,6038 = +28 pips = +0,70 R ; touché avant jeudi soir : 248 semaines sur 362 depuis 2020, soit 69 % (31 % dès lundi)",
+   "condition_texte": "CONFIRMÉ LUNDI 28/12, À POSER : H4 et D1 haussiers ; paire absente du nouveau rapport (elle était achat n°6 le 21/12), qui vend le CAD ailleurs. Entrée rapprochée de 0,6001 à 0,6010 car le prix est monté. Si le prix est déjà sous 0,6010, ne pas poser. Règle fin d'année (jusqu'au 31/12) : 0,25 % maximum pour tout nouvel ordre. NE PAS acheter au marché.",
+   "invalidation_texte": "clôture H4 sous 0,59972 (dernier creux H4) avant le déclenchement",
    "invalidation": {
     "type": "h4_close_below",
     "level": 0.59972
    },
-   "statut": "en_veille",
+   "statut": "en_attente",
    "condition": {
     "type": "none"
    },
-   "source": "rapport + MT5 (ACCORD)",
-   "contre_argument": "Le pétrole WTI (USOIL dans MT5) repasse sous 77 $ (80,91 $ le 24/12) : le CAD perd son principal soutien. La Foule vend déjà massivement le CAD."
+   "source": "MT5 seul (paire non citée par le rapport du 28/12 ; son classement va dans le même sens : CAD 3/10, CHF 2/10)",
+   "contre_argument": "Le pétrole WTI (USOIL.cash dans MT5) sous 77 $ (81,38 $ lundi matin) : le CAD perd son principal soutien. Le rapport baisse le CAD de 4 à 3/10 et conseille de le vendre contre USD et EUR."
   }
  ],
  "positions_suivies": [],
  "evenements": [
   {
-   "quand_serveur": "2026-12-28 01:50",
-   "texte": "Lun. 28/12 00h50 Paris (01h50 serveur) : résumé des opinions de la Banque du Japon + ventes au détail japonaises. Moyen à fort pour le yen (positions GBPJPY et NZDJPY)."
-  },
-  {
-   "quand_serveur": "2026-12-28 11:00",
-   "texte": "Lun. 28/12 10h00 Paris (11h00 serveur) : confirmation du lundi, si le nouveau rapport est arrivé. RIEN n'est posé avant. Jour férié au Royaume-Uni, au Canada, en Australie et en Nouvelle-Zélande : peu de monde, écarts de prix plus larges."
-  },
-  {
    "quand_serveur": "2026-12-28 22:30",
    "texte": "Lun. 28/12 21h30 Paris (22h30 serveur) : positions COT de la CFTC (selon le calendrier MT5). Contexte."
+  },
+  {
+   "quand_serveur": "2026-12-30 10:00",
+   "texte": "Mer. 30/12 09h00 Paris (10h00 serveur, heure habituelle non confirmée) : CPI flash espagnol. Moyen pour l'euro."
   },
   {
    "quand_serveur": "2026-12-30 16:45",
@@ -71,6 +67,10 @@
    "texte": "Mer. 30/12 20h00 Paris (21h00 serveur) : compte rendu de la réunion de la Fed (FOMC Minutes). FORT pour le dollar et l'or : aucun nouvel ordre en dollar de 19h00 à 20h00 Paris (règle 7) ; aucune décision de fermeture dans l'heure qui suit."
   },
   {
+   "quand_serveur": "2026-12-31 03:30",
+   "texte": "Jeu. 31/12 02h30 Paris (03h30 serveur, heure habituelle non confirmée) : PMI chinois (NBS). Moyen pour l'AUD et le NZD."
+  },
+  {
    "quand_serveur": "2026-12-31 15:30",
    "texte": "Jeu. 31/12 14h30 Paris (15h30 serveur) : inscriptions au chômage américaines. Fort selon MT5 pour le dollar."
   },
@@ -83,7 +83,7 @@
    "texte": "Ven. 01/01 : jour de l'An, marchés fermés. Aucun suivi."
   }
  ],
- "regles": "Acheter CADCHF = CAD acheté (1er pari) + CHF vendu (1er pari). Va avec AUDCAD A (2e CAD acheté). Jamais avec AUDCAD et EURCAD en même temps (3e CAD, règle 2).",
+ "regles": "CAD acheté (1er pari) + CHF vendu (1er pari). Interdit avec un achat USDCAD (règle 1).",
  "journal": [
   {
    "date": "2026-12-13",
@@ -175,6 +175,12 @@
    "version": 12,
    "decision": "préparation du dimanche 27/12 pour la semaine du 28 au 31/12 : plan A en_veille « À CONFIRMER LUNDI » (rapport + MT5 (ACCORD), priorité 1 (posable))",
    "resume": "BUY LIMIT 0,6001 / SL 0,5960 / TP 0,6031 - 0,6038, 0,52 lot (0,25 %)"
+  },
+  {
+   "date": "2026-12-28",
+   "version": 13,
+   "decision": "confirmation du lundi 28/12 : MODIFIÉ et CONFIRMÉ",
+   "resume": "BUY LIMIT 0,53 lot = 0,25 % (≈ 245 $, bouton 0,25 % de Magic Panel) ; prix 0,60264, entrée 0,6010 à 16 pips (0,50 ATR) ; SL 0,5970 = 40 pips = 1,22 ATR ; TP1 0,6031 = +21 pips = +0,52 R ; TP2 0,6038 = +28 pips = +0,70 R ; touché avant jeudi soir : 248 semaines sur 362 depuis 2020, soit 69 % (31 % dès lundi)"
   }
  ]
 }

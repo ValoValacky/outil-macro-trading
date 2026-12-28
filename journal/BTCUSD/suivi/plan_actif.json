@@ -1,17 +1,17 @@
 {
- "created": "2026-12-27 19:05",
- "created_server_date": "2026-12-27",
+ "created": "2026-12-28 11:00",
+ "created_server_date": "2026-12-28",
  "valid_until": "2026-12-31",
- "version": 23,
+ "version": 24,
  "pip": 1.0,
  "timeframe": "D1",
  "pair": "BTCUSD",
- "bias": "Rapport du 21/12 (semaine qui se termine, lu en entier ; le nouveau est attendu lundi 28/12 et peut tout changer). Bitcoin : biais BAISSIER « tant qu'il reste sous 49 100 $ ». Il a clôturé au-dessus le 25/12 (49 671 $) et le 26/12 (49 215 $) : la condition du rapport n'est plus remplie. Signal de reprise du rapport : retour au-dessus de 49 100 $ AVEC des entrées dans les ETF ; les flux ETF de la semaine de Noël n'ont pas été vérifiés. Résistances du rapport : 49 095 $, puis 52 900-53 000 $ ; supports : 45 555 $, 43 500 $, 42 607 $. MT5 (clôtures du 24/12) : H4 : creux et sommets montants (43 802 → 49 579 → 46 104 $) ; dernière cassure haussière le 25/12 au-dessus de 49 579 $. Concordance : rapport BAISSIER ; H4 haussier, D1 baissier (cassure du 05/12) → pas d'accord entre eux.",
+ "bias": "Rapport du 28/12 (lu en entier) : bourse en hausse modérée, USD 8 > EUR 5 > AUD 4 > JPY 4 > GBP 3 > CAD 3 > NZD 3 > CHF 2. NEUTRE à baissier sous 49 500 $, haussier seulement au-dessus de 51 100 $. ETF à l'équilibre (+7,6 M$), indice de peur à 13, prix sous le prix réalisé (≈ 49 490 $). MT5 : H4 : creux et sommets montants, dernière cassure haussière le 25/12 au-dessus de 49 578,52 $ ; recul depuis 50 666,39 $. Concordance : rapport neutre à baissier ; H4 haussier, D1 baissier (05/12) → CONTRAIRE.",
  "levels": {
-  "dernier_cours": 49215.14,
-  "atr_d1": 2365.45857,
-  "mm20_d1": 47184.7535,
-  "mm50_d1": 56225.6022,
+  "dernier_cours": 49608.79,
+  "atr_d1": 2361.83929,
+  "mm20_d1": 47275.8725,
+  "mm50_d1": 55704.2818,
   "plus_haut_20j": 51056.2,
   "plus_bas_20j": 42490.68
  },
@@ -29,8 +29,8 @@
    ],
    "lot": 0.08,
    "risque_pct": 0.24,
-   "lot_texte": "BUY LIMIT 0,08 lot = 0,24 % (≈ 240 $, bouton 0,25 % de Magic Panel) ; entrée à 0,50 ATR du dernier cours (49 215) ; SL 47 400 = 3 000 $ = 1,27 ATR ; TP1 52 800 = +2 400 $ = +0,80 R ; TP2 54 200 = +3 800 $ = +1,27 R ; repère d'étude, aucun ordre",
-   "condition_texte": "À CONFIRMER LUNDI : AUCUN ORDRE. Le H4 monte et le D1 baisse encore : pas d'accord, donc pas de trade. En plus, acheter le bitcoin = vendre le dollar, déjà acheté 2 fois (règle 1). Le plan n'est qu'un repère d'étude. Règle fin d'année (jusqu'au 31/12) : 0,25 % maximum pour tout nouvel ordre. NE PAS acheter au marché.",
+   "lot_texte": "BUY LIMIT 0,08 lot = 0,24 % (≈ 240 $, bouton 0,25 % de Magic Panel) ; prix 48 129, entrée 50 400 à 2 271 $ (0,96 ATR) ; SL 47 400 = 3 000 $ = 1,27 ATR ; TP1 52 800 = +2 400 $ = +0,80 R ; TP2 54 200 = +3 800 $ = +1,27 R ; repère d'étude, aucun ordre",
+   "condition_texte": "AUCUN ORDRE : H4 haussier, D1 baissier, rapport neutre à baissier. Acheter vendrait le dollar (règle 1), vendre serait un 3e achat de dollar (règle 2). Repère d'étude seulement. Règle fin d'année (jusqu'au 31/12) : 0,25 % maximum pour tout nouvel ordre. NE PAS acheter au marché.",
    "invalidation_texte": "clôture H4 sous 46 104 $ (dernier creux H4) : l'idée d'achat tombe",
    "invalidation": {
     "type": "h4_close_below",
@@ -42,22 +42,18 @@
     "level": 51056.2
    },
    "source": "aucun trade (H4 et D1 pas d'accord)",
-   "contre_argument": "Sorties des ETF (≈ −915 M$ la semaine du 14 au 18/12 selon le rapport) : si elles continuent, le rebond manque d'acheteurs."
+   "contre_argument": "Pour l'idée d'achat : des ETF toujours sans entrées nettes (+7,6 M$ seulement sur la semaine, selon le rapport)."
   }
  ],
  "positions_suivies": [],
  "evenements": [
   {
-   "quand_serveur": "2026-12-28 01:50",
-   "texte": "Lun. 28/12 00h50 Paris (01h50 serveur) : résumé des opinions de la Banque du Japon + ventes au détail japonaises. Moyen à fort pour le yen (positions GBPJPY et NZDJPY)."
-  },
-  {
-   "quand_serveur": "2026-12-28 11:00",
-   "texte": "Lun. 28/12 10h00 Paris (11h00 serveur) : confirmation du lundi, si le nouveau rapport est arrivé. RIEN n'est posé avant. Jour férié au Royaume-Uni, au Canada, en Australie et en Nouvelle-Zélande : peu de monde, écarts de prix plus larges."
-  },
-  {
    "quand_serveur": "2026-12-28 22:30",
    "texte": "Lun. 28/12 21h30 Paris (22h30 serveur) : positions COT de la CFTC (selon le calendrier MT5). Contexte."
+  },
+  {
+   "quand_serveur": "2026-12-30 10:00",
+   "texte": "Mer. 30/12 09h00 Paris (10h00 serveur, heure habituelle non confirmée) : CPI flash espagnol. Moyen pour l'euro."
   },
   {
    "quand_serveur": "2026-12-30 16:45",
@@ -72,6 +68,10 @@
    "texte": "Mer. 30/12 20h00 Paris (21h00 serveur) : compte rendu de la réunion de la Fed (FOMC Minutes). FORT pour le dollar et l'or : aucun nouvel ordre en dollar de 19h00 à 20h00 Paris (règle 7) ; aucune décision de fermeture dans l'heure qui suit."
   },
   {
+   "quand_serveur": "2026-12-31 03:30",
+   "texte": "Jeu. 31/12 02h30 Paris (03h30 serveur, heure habituelle non confirmée) : PMI chinois (NBS). Moyen pour l'AUD et le NZD."
+  },
+  {
    "quand_serveur": "2026-12-31 15:30",
    "texte": "Jeu. 31/12 14h30 Paris (15h30 serveur) : inscriptions au chômage américaines. Fort selon MT5 pour le dollar."
   },
@@ -84,7 +84,7 @@
    "texte": "Ven. 01/01 : jour de l'An, marchés fermés. Aucun suivi."
   }
  ],
- "regles": "Acheter BTCUSD = dollar vendu : interdit (règle 1). Le vendre = 3e dollar acheté (règle 2).",
+ "regles": "Acheter = dollar vendu (interdit règle 1) ; vendre = dollar acheté une 3e fois (interdit règle 2). Baromètre : sous 62 000 $ = peur renforcée.",
  "journal": [
   {
    "date": "2026-11-23",
@@ -218,6 +218,12 @@
    "version": 23,
    "decision": "préparation du dimanche 27/12 pour la semaine du 28 au 31/12 : plan A en_veille « À CONFIRMER LUNDI » (aucun trade (H4 et D1 pas d'accord), priorité veille (aucun ordre))",
    "resume": "BUY LIMIT 50 400 / SL 47 400 / TP 52 800 - 54 200, 0,08 lot (0,24 %)"
+  },
+  {
+   "date": "2026-12-28",
+   "version": 24,
+   "decision": "confirmation du lundi 28/12 : en veille, aucun ordre",
+   "resume": "BUY LIMIT 0,08 lot = 0,24 % (≈ 240 $, bouton 0,25 % de Magic Panel) ; prix 48 129, entrée 50 400 à 2 271 $ (0,96 ATR) ; SL 47 400 = 3 000 $ = 1,27 ATR ; TP1 52 800 = +2 400 $ = +0,80 R ; TP2 54 200 = +3 800 $ = +1,27 R ; repère d'étude, aucun ordre"
   }
  ]
 }

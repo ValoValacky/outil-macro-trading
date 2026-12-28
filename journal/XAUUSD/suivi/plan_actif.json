@@ -1,12 +1,12 @@
 {
- "created": "2026-12-27 19:05",
- "created_server_date": "2026-12-27",
+ "created": "2026-12-28 11:00",
+ "created_server_date": "2026-12-28",
  "valid_until": "2026-12-31",
- "version": 45,
+ "version": 46,
  "pip": 1.0,
  "timeframe": "D1",
  "pair": "XAUUSD",
- "bias": "Rapport du 21/12 (semaine qui se termine, lu en entier ; le nouveau est attendu lundi 28/12 et peut tout changer). Or : biais NEUTRE, conviction faible : on joue les bords de 3 615-3 712 $. Plan du rapport : achat après une mèche sous 3 615 $ et un retournement H4, stop 3 585 $, objectifs 3 700 / 3 760 $. Bilan au 24/12 : le prix est descendu à 3 567,75 $ mardi, sous le stop 3 585 $ du rapport. MT5 (clôtures du 24/12) : H4 : dernière cassure baissière le 22/12 sous 3 613,33 $ ; rebond en cours de 63 % (3 567,75 → 3 662,34 $). Concordance : rapport neutre ; H4 baissier, D1 haussier (cassure du 03/12) → pas d'accord entre eux.",
+ "bias": "Rapport du 28/12 (lu en entier) : bourse en hausse modérée, USD 8 > EUR 5 > AUD 4 > JPY 4 > GBP 3 > CAD 3 > NZD 3 > CHF 2. Biais BAISSIER sur rebond, conviction faible à moyenne : vente 3 660-3 700 $, stop 3 725 $, objectifs 3 600 / 3 570 $. Taux américain à 10 ans à 5,03 %, hausse de la Fed en janvier à ≈ 86 %. MT5 : H4 : dernière cassure baissière le 22/12 sous 3 613,33 $ ; rebond jusqu'à 3 662,34 $ (63 % de la baisse), puis rechute à 3 584,93 $ ce matin. Concordance : rapport VENDEUR sur rebond ; H4 baissier, D1 haussier → d'accord en H4 seulement.",
  "levels": {
   "dernier_cours": 3636.76,
   "atr_d1": 84.35857,
@@ -18,46 +18,41 @@
  "plans": [
   {
    "id": "A",
-   "nom": "AUCUN ORDRE : achat du repli à 3 695 $ étudié seulement après une clôture H4 au-dessus de 3 719,07 $",
-   "side": "buy",
+   "nom": "Vente d'un rebond à 3 645 $, juste au-dessus du haut du jour 3 642,90 $ — vente du rapport",
+   "side": "sell",
    "type": "limit",
-   "entry": 3695.0,
-   "sl": 3590.0,
+   "entry": 3645.0,
+   "sl": 3747.0,
    "tp": [
-    3765.0,
-    3850.0
+    3570.0,
+    3505.0
    ],
    "lot": 0.02,
    "risque_pct": 0.21,
-   "lot_texte": "BUY LIMIT 0,02 lot = 0,21 % (≈ 210 $, bouton 0,25 % de Magic Panel) ; entrée à 0,69 ATR du dernier cours (3 636,76) ; SL 3 590 = 105 $ = 1,24 ATR ; TP1 3 765 = +70 $ = +0,67 R ; TP2 3 850 = +155 $ = +1,48 R ; repère d'étude, aucun ordre",
-   "condition_texte": "À CONFIRMER LUNDI : AUCUN ORDRE. Le H4 baisse et le D1 monte : pas d'accord, donc pas de trade. En plus, acheter l'or = vendre le dollar, déjà acheté 2 fois (règle 1). Le plan n'est qu'un repère d'étude. Règle fin d'année (jusqu'au 31/12) : 0,25 % maximum pour tout nouvel ordre. NE PAS acheter au marché.",
-   "invalidation_texte": "clôture H4 sous 3 567,75 $ (plus bas de la semaine passée) : l'idée d'achat tombe",
+   "lot_texte": "SELL LIMIT 0,02 lot = 0,21 % (≈ 204 $, bouton 0,25 % de Magic Panel) ; prix 3 600, entrée 3 645 à 45 $ (0,53 ATR) ; SL 3 747 = 102 $ = 1,21 ATR ; TP1 3 570 = +75 $ = +0,74 R ; TP2 3 505 = +140 $ = +1,37 R ; touché avant jeudi soir : 237 semaines sur 361 depuis 2020, soit 66 % (25 % dès lundi)",
+   "condition_texte": "EN VEILLE, INTERDIT règle 2 : vendre l'or achète le dollar, déjà acheté 2 fois (GBPUSD, NZDUSD). De plus le D1 est encore haussier (cassure du 03/12). Règle fin d'année (jusqu'au 31/12) : 0,25 % maximum pour tout nouvel ordre. NE PAS vendre au marché.",
+   "invalidation_texte": "clôture H4 au-dessus de 3 719,07 $ (dernier sommet H4)",
    "invalidation": {
-    "type": "h4_close_below",
-    "level": 3567.75
-   },
-   "statut": "en_veille",
-   "condition": {
     "type": "h4_close_above",
     "level": 3719.07
    },
-   "source": "aucun trade (H4 et D1 pas d'accord)",
-   "contre_argument": "Le compte rendu de la Fed (mer. 30/12 20h00 Paris) qui confirme la hausse de taux de janvier : l'or, qui ne rapporte pas d'intérêt, perdrait de l'attrait."
+   "statut": "en_veille",
+   "condition": {
+    "type": "none"
+   },
+   "source": "rapport + MT5 H4 (D1 pas d'accord)",
+   "contre_argument": "Un compte rendu de la Fed partagé (mer. 30/12 20h00 Paris) ou une clôture D1 du DXY.cash sous 105,81 : l'or repartirait au-dessus de 3 700 $."
   }
  ],
  "positions_suivies": [],
  "evenements": [
   {
-   "quand_serveur": "2026-12-28 01:50",
-   "texte": "Lun. 28/12 00h50 Paris (01h50 serveur) : résumé des opinions de la Banque du Japon + ventes au détail japonaises. Moyen à fort pour le yen (positions GBPJPY et NZDJPY)."
-  },
-  {
-   "quand_serveur": "2026-12-28 11:00",
-   "texte": "Lun. 28/12 10h00 Paris (11h00 serveur) : confirmation du lundi, si le nouveau rapport est arrivé. RIEN n'est posé avant. Jour férié au Royaume-Uni, au Canada, en Australie et en Nouvelle-Zélande : peu de monde, écarts de prix plus larges."
-  },
-  {
    "quand_serveur": "2026-12-28 22:30",
    "texte": "Lun. 28/12 21h30 Paris (22h30 serveur) : positions COT de la CFTC (selon le calendrier MT5). Contexte."
+  },
+  {
+   "quand_serveur": "2026-12-30 10:00",
+   "texte": "Mer. 30/12 09h00 Paris (10h00 serveur, heure habituelle non confirmée) : CPI flash espagnol. Moyen pour l'euro."
   },
   {
    "quand_serveur": "2026-12-30 16:45",
@@ -72,6 +67,10 @@
    "texte": "Mer. 30/12 20h00 Paris (21h00 serveur) : compte rendu de la réunion de la Fed (FOMC Minutes). FORT pour le dollar et l'or : aucun nouvel ordre en dollar de 19h00 à 20h00 Paris (règle 7) ; aucune décision de fermeture dans l'heure qui suit."
   },
   {
+   "quand_serveur": "2026-12-31 03:30",
+   "texte": "Jeu. 31/12 02h30 Paris (03h30 serveur, heure habituelle non confirmée) : PMI chinois (NBS). Moyen pour l'AUD et le NZD."
+  },
+  {
    "quand_serveur": "2026-12-31 15:30",
    "texte": "Jeu. 31/12 14h30 Paris (15h30 serveur) : inscriptions au chômage américaines. Fort selon MT5 pour le dollar."
   },
@@ -84,7 +83,7 @@
    "texte": "Ven. 01/01 : jour de l'An, marchés fermés. Aucun suivi."
   }
  ],
- "regles": "Acheter l'or = dollar vendu : interdit (règle 1, dollar acheté par GBPUSD et NZDUSD). Le vendre = 3e dollar acheté (règle 2).",
+ "regles": "Vendre l'or = acheter le dollar (3e pari : interdit règle 2).",
  "journal": [
   {
    "date": "2026-11-05",
@@ -340,6 +339,12 @@
    "version": 45,
    "decision": "préparation du dimanche 27/12 pour la semaine du 28 au 31/12 : plan A en_veille « À CONFIRMER LUNDI » (aucun trade (H4 et D1 pas d'accord), priorité veille (aucun ordre))",
    "resume": "BUY LIMIT 3 695 / SL 3 590 / TP 3 765 - 3 850, 0,02 lot (0,21 %)"
+  },
+  {
+   "date": "2026-12-28",
+   "version": 46,
+   "decision": "confirmation du lundi 28/12 : MODIFIÉ (vente), en veille",
+   "resume": "SELL LIMIT 0,02 lot = 0,21 % (≈ 204 $, bouton 0,25 % de Magic Panel) ; prix 3 600, entrée 3 645 à 45 $ (0,53 ATR) ; SL 3 747 = 102 $ = 1,21 ATR ; TP1 3 570 = +75 $ = +0,74 R ; TP2 3 505 = +140 $ = +1,37 R ; touché avant jeudi soir : 237 semaines sur 361 depuis 2020, soit 66 % (25 % dès lundi)"
   }
  ]
 }

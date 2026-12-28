@@ -1,65 +1,89 @@
 {
- "created": "2026-11-30 11:05",
- "created_server_date": "2026-11-30",
- "valid_until": "2026-11-27",
- "version": 4,
+ "created": "2026-12-28 11:00",
+ "created_server_date": "2026-12-28",
+ "valid_until": "2026-12-31",
+ "version": 5,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "AUDNZD",
- "bias": "Retournement : sommets hebdomadaires 1,2602 -> 1,2521 -> 1,2370 -> 1,2289, support 1,2200-1,2231 cassé jeudi 19/11 (volume 1,41) et vendredi (1,66, clôture 1,20999, plus bas 1,20863). D1 sous le nuage et sous MM20/MM50/MM100 ; MM200 D1 1,2153 cassée ; W1 encore au-dessus du nuage W1 ; RSI D1 28 / H4 28. Rapport du 16/11 : paire à éviter (« trop étirée pour acheter, tendance trop forte pour vendre ») : la tendance a tourné depuis.",
+ "bias": "Rapport du 28/12 (lu en entier) : bourse en hausse modérée, USD 8 > EUR 5 > AUD 4 > JPY 4 > GBP 3 > CAD 3 > NZD 3 > CHF 2. ACHAT n°5, conviction faible à moyenne : zone 1,2070-1,2090, stop 1,2045, objectifs 1,2140 / 1,2175. AUD 4/10 (3e), NZD 3/10 (7e). MT5 : H4 : hauts et creux descendants, dernière cassure baissière le 14/12 sous 1,20968 ; rebond de 1,19807 à 1,21106. Concordance : rapport ACHAT n°5 ; H4 et D1 baissiers → MT5 PRIORITAIRE (VENTE).",
  "levels": {
-  "pwh": 1.22894,
-  "milieu_sem": 1.21879,
-  "mm200_d1_casse": 1.21533,
-  "mm100_d1": 1.22206,
-  "creux_10_11": 1.22315,
-  "pwl": 1.20863,
-  "mm50_w1": 1.20387,
-  "creux_aout": 1.19445,
-  "atr_d1": 0.00721
+  "dernier_cours": 1.20853,
+  "atr_d1": 0.00625,
+  "mm20_d1": 1.21294,
+  "mm50_d1": 1.22345,
+  "plus_haut_20j": 1.22951,
+  "plus_bas_20j": 1.19807
  },
  "plans": [
   {
    "id": "A",
-   "nom": "Vente du rebond sur la MM200 D1 cassée (1,2150)",
+   "nom": "Vente d'un rebond à 1,2105, sous le sommet 1,21106 — MT5 contre le rapport (achat n°5)",
    "side": "sell",
    "type": "limit",
-   "entry": 1.215,
-   "sl": 1.2245,
+   "entry": 1.2105,
+   "sl": 1.2181,
    "tp": [
-    1.203,
-    1.199
+    1.2045,
+    1.1985
    ],
-   "lot": 0.48,
-   "lot_texte": "SELL LIMIT 0.48 lot = 0.25 % (≈ 249 USD, SL à 95 pip ; pip ≈ 5.47 USD par lot) ; R/R 1.26 / 1.68",
-   "condition_texte": "EXPIRÉ le 27/11 (fin de validité), jamais posé ; non repris dans les plans de la semaine du 30/11. EN VEILLE : INTERDIT règle 1 (vendre AUDNZD = NZD acheté, GBPNZD ouvert vend le NZD) et règle 2 (3e AUD vendu avec AUDJPY A + AUDCHF A) ; rapport « à éviter » ; élection néo-zélandaise le 27/11. Posable seulement après la clôture de GBPNZD ET le retrait d'un plan AUD. NE PAS vendre au marché.",
+   "lot": 0.6,
+   "risque_pct": 0.25,
+   "lot_texte": "SELL LIMIT 0,60 lot = 0,25 % (≈ 245 $, bouton 0,25 % de Magic Panel) ; prix 1,20899, entrée 1,2105 à 15 pips (0,24 ATR) ; SL 1,2181 = 76 pips = 1,22 ATR ; TP1 1,2045 = +60 pips = +0,79 R ; TP2 1,1985 = +120 pips = +1,58 R ; touché avant jeudi soir : 294 semaines sur 362 depuis 2020, soit 81 % (46 % dès lundi)",
+   "condition_texte": "EN VEILLE, INTERDIT règle 1 : vendre AUDNZD achète le kiwi, déjà vendu 2 fois (NZDJPY, NZDUSD). L'achat du rapport serait une 3e vente de kiwi (règle 2). Règle fin d'année (jusqu'au 31/12) : 0,25 % maximum pour tout nouvel ordre. NE PAS vendre au marché.",
+   "invalidation_texte": "clôture H4 au-dessus de 1,21106 (dernier sommet H4)",
+   "invalidation": {
+    "type": "h4_close_above",
+    "level": 1.21106
+   },
+   "statut": "en_veille",
    "condition": {
     "type": "none"
    },
-   "invalidation_texte": "clôture D1 au-dessus de 1,2250 avant déclenchement",
-   "invalidation": {
-    "type": "d1_close_above",
-    "level": 1.225
-   },
-   "statut": "annulé"
+   "source": "MT5 contre le rapport",
+   "contre_argument": "Une clôture H4 au-dessus de 1,21106 après un PMI chinois solide (jeu. 31/12 02h30 Paris) : l'AUD, très lié à la Chine, donnerait raison au rapport."
   }
  ],
  "positions_suivies": [],
  "evenements": [
   {
-   "quand_serveur": "2026-11-23 00:00",
-   "texte": "Calendrier de la semaine du 23/11 NON PUBLIÉ au 21/11 (le flux économique ne bascule que le week-end) : le suivi de 10h le lit lundi. Aucun nouvel ordre dans l'heure avant une annonce forte."
+   "quand_serveur": "2026-12-28 22:30",
+   "texte": "Lun. 28/12 21h30 Paris (22h30 serveur) : positions COT de la CFTC (selon le calendrier MT5). Contexte."
   },
   {
-   "quand_serveur": "2026-11-26 00:00",
-   "texte": "Jeudi 26/11 : Thanksgiving aux États-Unis, marchés US fermés, volumes faibles : cassures peu fiables, pas de nouvel ordre sur ce jour."
+   "quand_serveur": "2026-12-30 10:00",
+   "texte": "Mer. 30/12 09h00 Paris (10h00 serveur, heure habituelle non confirmée) : CPI flash espagnol. Moyen pour l'euro."
   },
   {
-   "quand_serveur": "2026-11-27 00:00",
-   "texte": "NZD : résultats électoraux néo-zélandais définitifs attendus le 27/11 (rapport du 16/11) : risque binaire sur toutes les paires NZD."
+   "quand_serveur": "2026-12-30 16:45",
+   "texte": "Mer. 30/12 15h45 Paris (16h45 serveur) : PMI de Chicago. Fort selon MT5 pour le dollar."
+  },
+  {
+   "quand_serveur": "2026-12-30 17:30",
+   "texte": "Mer. 30/12 16h30 Paris (17h30 serveur) : stocks de pétrole américains (EIA). Fort selon MT5 ; le pétrole touche le CAD : aucun nouvel ordre en CAD de 15h30 à 16h30 Paris (règle 7)."
+  },
+  {
+   "quand_serveur": "2026-12-30 21:00",
+   "texte": "Mer. 30/12 20h00 Paris (21h00 serveur) : compte rendu de la réunion de la Fed (FOMC Minutes). FORT pour le dollar et l'or : aucun nouvel ordre en dollar de 19h00 à 20h00 Paris (règle 7) ; aucune décision de fermeture dans l'heure qui suit."
+  },
+  {
+   "quand_serveur": "2026-12-31 03:30",
+   "texte": "Jeu. 31/12 02h30 Paris (03h30 serveur, heure habituelle non confirmée) : PMI chinois (NBS). Moyen pour l'AUD et le NZD."
+  },
+  {
+   "quand_serveur": "2026-12-31 15:30",
+   "texte": "Jeu. 31/12 14h30 Paris (15h30 serveur) : inscriptions au chômage américaines. Fort selon MT5 pour le dollar."
+  },
+  {
+   "quand_serveur": "2026-12-31 18:00",
+   "texte": "Jeu. 31/12 : Saint-Sylvestre, séance réduite (Allemagne et Japon fermés). Retirer tout ordre non déclenché avant 17h00 Paris (18h00 serveur ; heure exacte de fermeture à vérifier dans MT5) ; décider des positions avant la fermeture."
+  },
+  {
+   "quand_serveur": "2027-01-01 09:00",
+   "texte": "Ven. 01/01 : jour de l'An, marchés fermés. Aucun suivi."
   }
  ],
- "regles": "Vendre AUDNZD = AUD vendu (3e : INTERDIT règle 2) + NZD acheté (INTERDIT règle 1 tant que GBPNZD est ouvert). Acheter AUDNZD = AUD acheté (contre AUDJPY A, AUDCHF A : INTERDIT règle 1).",
+ "regles": "AUD vendu + NZD acheté : interdit règle 1 (NZD vendu 2 fois).",
  "journal": [
   {
    "date": "2026-11-17",
@@ -84,6 +108,12 @@
    "version": 4,
    "decision": "plan expiré, annulé",
    "resume": "fin de validité dépassée, pas de plan pour la semaine du 30/11"
+  },
+  {
+   "date": "2026-12-28",
+   "version": 5,
+   "decision": "confirmation du lundi 28/12 : NOUVEAU, en veille",
+   "resume": "SELL LIMIT 0,60 lot = 0,25 % (≈ 245 $, bouton 0,25 % de Magic Panel) ; prix 1,20899, entrée 1,2105 à 15 pips (0,24 ATR) ; SL 1,2181 = 76 pips = 1,22 ATR ; TP1 1,2045 = +60 pips = +0,79 R ; TP2 1,1985 = +120 pips = +1,58 R ; touché avant jeudi soir : 294 semaines sur 362 depuis 2020, soit 81 % (46 % dès lundi)"
   }
  ]
 }

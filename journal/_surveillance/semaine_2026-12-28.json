@@ -1,0 +1,421 @@
+{
+ "lundi": "2026-12-28",
+ "cree": "2026-12-28 ~10h15 Paris",
+ "rapport": "Rapport fondamental Forex - semaine du 28 decembre 2026.pdf",
+ "paires": [
+  {
+   "paire": "EURCHF",
+   "rapport": "achat n°1",
+   "sens_rapport": "achat",
+   "sens_mt5": "mixte",
+   "rapport_trade": true,
+   "raison": "MT5 : H4 baisse 21/12, D1 hausse 08/12",
+   "prix_lundi": 0.92413,
+   "atr_lundi": 0.00444,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": 1,
+    "MM H4": 0,
+    "MM D1": 0,
+    "Force 20 j": 1
+   },
+   "blocage": "CONTRAIRE (H4/D1 pas d'accord) : aucun trade"
+  },
+  {
+   "paire": "AUDCHF",
+   "rapport": "achat n°2",
+   "sens_rapport": "achat",
+   "sens_mt5": "mixte",
+   "rapport_trade": true,
+   "raison": "MT5 : H4 baisse 15/12, D1 hausse 01/12",
+   "prix_lundi": 0.5618,
+   "atr_lundi": 0.00373,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": 1,
+    "MM H4": -1,
+    "MM D1": 0,
+    "Force 20 j": 1
+   },
+   "blocage": "CONTRAIRE : aucun trade ; à réétudier après une clôture H4 au-dessus de 0,56401"
+  },
+  {
+   "paire": "USDCAD",
+   "rapport": "achat n°3 (demi-taille)",
+   "sens_rapport": "achat",
+   "sens_mt5": "achat",
+   "rapport_trade": true,
+   "raison": "MT5 : ACCORD : H4 hausse 14/12, D1 hausse 10/12",
+   "prix_lundi": 1.43646,
+   "atr_lundi": 0.00723,
+   "mesures_lundi": {
+    "H4": 1,
+    "D1": 1,
+    "MM H4": 0,
+    "MM D1": 1,
+    "Force 20 j": 1
+   },
+   "blocage": "règle 2 (3e dollar) ; possible si GBPUSD ou NZDUSD se ferme"
+  },
+  {
+   "paire": "EURCAD",
+   "rapport": "achat n°4",
+   "sens_rapport": "achat",
+   "sens_mt5": "vente",
+   "rapport_trade": true,
+   "raison": "MT5 : H4 baisse 16/12, D1 baisse 22/12",
+   "prix_lundi": 1.53372,
+   "atr_lundi": 0.00749,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": -1,
+    "MM H4": -1,
+    "MM D1": -1,
+    "Force 20 j": -1
+   },
+   "blocage": "MT5 contre le rapport : proposé à 0,25 %, au choix de l'utilisatrice"
+  },
+  {
+   "paire": "AUDNZD",
+   "rapport": "achat n°5",
+   "sens_rapport": "achat",
+   "sens_mt5": "vente",
+   "rapport_trade": true,
+   "raison": "MT5 : H4 baisse 14/12, D1 baisse 15/12",
+   "prix_lundi": 1.20893,
+   "atr_lundi": 0.00625,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": -1,
+    "MM H4": -1,
+    "MM D1": -1,
+    "Force 20 j": -1
+   },
+   "blocage": "règle 1 (kiwi vendu 2 fois) ; achat interdit règle 2"
+  },
+  {
+   "paire": "EURGBP",
+   "rapport": "achat n°6 (bas de range)",
+   "sens_rapport": "achat",
+   "sens_mt5": "vente",
+   "rapport_trade": true,
+   "raison": "MT5 : H4 baisse 18/12, D1 baisse 12/10",
+   "prix_lundi": 0.83712,
+   "atr_lundi": 0.00353,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": -1,
+    "MM H4": 0,
+    "MM D1": -1,
+    "Force 20 j": -1
+   },
+   "blocage": "règle 1 (livre vendue 2 fois)"
+  },
+  {
+   "paire": "XAUUSD",
+   "rapport": "vente sur rebond",
+   "sens_rapport": "vente",
+   "sens_mt5": "mixte",
+   "rapport_trade": true,
+   "raison": "MT5 : H4 baisse 22/12, D1 hausse 03/12",
+   "prix_lundi": 3600.785,
+   "atr_lundi": 84.35857,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": 1,
+    "MM H4": -1,
+    "MM D1": -1,
+    "Force 20 j": 0
+   },
+   "blocage": "règle 2 (3e dollar) ; D1 pas d'accord"
+  },
+  {
+   "paire": "BTCUSD",
+   "rapport": "neutre à baissier",
+   "sens_rapport": "neutre",
+   "sens_mt5": "mixte",
+   "rapport_trade": false,
+   "raison": "MT5 : H4 hausse 25/12, D1 baisse 05/12",
+   "prix_lundi": 48167.99,
+   "atr_lundi": 2361.83929,
+   "mesures_lundi": {
+    "H4": 1,
+    "D1": -1,
+    "MM H4": 0,
+    "MM D1": 0,
+    "Force 20 j": 0
+   },
+   "blocage": "aucun trade (H4/D1 pas d'accord) ; règles 1 et 2"
+  },
+  {
+   "paire": "GBPUSD",
+   "rapport": "à éviter",
+   "sens_rapport": "neutre",
+   "sens_mt5": "vente",
+   "rapport_trade": false,
+   "raison": "MT5 : H4 baisse 10/12, D1 baisse 19/11",
+   "prix_lundi": 1.2756,
+   "atr_lundi": 0.00763,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": -1,
+    "MM H4": -1,
+    "MM D1": -1,
+    "Force 20 j": -1
+   },
+   "blocage": "position ouverte"
+  },
+  {
+   "paire": "NZDUSD",
+   "rapport": "à éviter",
+   "sens_rapport": "neutre",
+   "sens_mt5": "vente",
+   "rapport_trade": false,
+   "raison": "MT5 : H4 baisse 15/12, D1 baisse 14/12",
+   "prix_lundi": 0.53695,
+   "atr_lundi": 0.00437,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": -1,
+    "MM H4": -1,
+    "MM D1": -1,
+    "Force 20 j": -1
+   },
+   "blocage": "position ouverte"
+  },
+  {
+   "paire": "GBPJPY",
+   "rapport": "à éviter",
+   "sens_rapport": "neutre",
+   "sens_mt5": "mixte",
+   "rapport_trade": false,
+   "raison": "MT5 : H4 hausse 24/12, D1 baisse 15/12",
+   "prix_lundi": 207.662,
+   "atr_lundi": 1.23107,
+   "mesures_lundi": {
+    "H4": 1,
+    "D1": -1,
+    "MM H4": -1,
+    "MM D1": -1,
+    "Force 20 j": -1
+   },
+   "blocage": "position ouverte, niveau figé franchi le 28/12"
+  },
+  {
+   "paire": "NZDJPY",
+   "rapport": "à éviter",
+   "sens_rapport": "neutre",
+   "sens_mt5": "mixte",
+   "rapport_trade": false,
+   "raison": "MT5 : H4 hausse 23/12, D1 baisse 16/12",
+   "prix_lundi": 87.4125,
+   "atr_lundi": 0.65014,
+   "mesures_lundi": {
+    "H4": 1,
+    "D1": -1,
+    "MM H4": 0,
+    "MM D1": -1,
+    "Force 20 j": 1
+   },
+   "blocage": "position ouverte, niveau figé franchi le 23/12"
+  },
+  {
+   "paire": "EURUSD",
+   "rapport": "à éviter",
+   "sens_rapport": "neutre",
+   "sens_mt5": "vente",
+   "rapport_trade": false,
+   "raison": "MT5 : H4 baisse 14/12, D1 baisse 14/12",
+   "prix_lundi": 1.0678,
+   "atr_lundi": 0.00689,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": -1,
+    "MM H4": -1,
+    "MM D1": -1,
+    "Force 20 j": -1
+   },
+   "blocage": "règle 2 (3e dollar)"
+  },
+  {
+   "paire": "AUDUSD",
+   "rapport": "à éviter",
+   "sens_rapport": "neutre",
+   "sens_mt5": "vente",
+   "rapport_trade": false,
+   "raison": "MT5 : H4 baisse 14/12, D1 baisse 10/12",
+   "prix_lundi": 0.64913,
+   "atr_lundi": 0.0052,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": -1,
+    "MM H4": -1,
+    "MM D1": -1,
+    "Force 20 j": -1
+   },
+   "blocage": "règle 2 (3e dollar)"
+  },
+  {
+   "paire": "USDCHF",
+   "rapport": "à éviter",
+   "sens_rapport": "neutre",
+   "sens_mt5": "achat",
+   "rapport_trade": false,
+   "raison": "MT5 : H4 hausse 14/12, D1 hausse 14/12",
+   "prix_lundi": 0.86546,
+   "atr_lundi": 0.00655,
+   "mesures_lundi": {
+    "H4": 1,
+    "D1": 1,
+    "MM H4": 1,
+    "MM D1": 1,
+    "Force 20 j": 1
+   },
+   "blocage": "règle 2 (3e dollar)"
+  },
+  {
+   "paire": "USDJPY",
+   "rapport": "à éviter",
+   "sens_rapport": "neutre",
+   "sens_mt5": "achat",
+   "rapport_trade": false,
+   "raison": "MT5 : H4 hausse 28/12, D1 hausse 01/12",
+   "prix_lundi": 162.7945,
+   "atr_lundi": 0.71457,
+   "mesures_lundi": {
+    "H4": 1,
+    "D1": 1,
+    "MM H4": 1,
+    "MM D1": 1,
+    "Force 20 j": 1
+   },
+   "blocage": "règles 1 (yen) et 2 (dollar)"
+  },
+  {
+   "paire": "AUDJPY",
+   "rapport": "à éviter",
+   "sens_rapport": "neutre",
+   "sens_mt5": "vente",
+   "rapport_trade": false,
+   "raison": "MT5 : H4 baisse 10/12, D1 baisse 15/12",
+   "prix_lundi": 105.676,
+   "atr_lundi": 0.76193,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": -1,
+    "MM H4": 0,
+    "MM D1": -1,
+    "Force 20 j": -1
+   },
+   "blocage": "règle 2 (3e yen)"
+  },
+  {
+   "paire": "EURJPY",
+   "rapport": "à éviter",
+   "sens_rapport": "neutre",
+   "sens_mt5": "mixte",
+   "rapport_trade": false,
+   "raison": "MT5 : H4 hausse 28/12, D1 baisse 16/12",
+   "prix_lundi": 173.8335,
+   "atr_lundi": 0.91329,
+   "mesures_lundi": {
+    "H4": 1,
+    "D1": -1,
+    "MM H4": -1,
+    "MM D1": -1,
+    "Force 20 j": -1
+   },
+   "blocage": "CONTRAIRE : aucun trade"
+  },
+  {
+   "paire": "CADJPY",
+   "rapport": "à éviter",
+   "sens_rapport": "neutre",
+   "sens_mt5": "mixte",
+   "rapport_trade": false,
+   "raison": "MT5 : H4 hausse 22/12, D1 baisse 17/11",
+   "prix_lundi": 113.3375,
+   "atr_lundi": 0.5815,
+   "mesures_lundi": {
+    "H4": 1,
+    "D1": -1,
+    "MM H4": 1,
+    "MM D1": 0,
+    "Force 20 j": 1
+   },
+   "blocage": "CONTRAIRE : aucun trade"
+  },
+  {
+   "paire": "GBPCAD",
+   "rapport": "à éviter",
+   "sens_rapport": "neutre",
+   "sens_mt5": "vente",
+   "rapport_trade": false,
+   "raison": "MT5 : H4 baisse 21/12, D1 baisse 18/12",
+   "prix_lundi": 1.83224,
+   "atr_lundi": 0.00837,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": -1,
+    "MM H4": -1,
+    "MM D1": -1,
+    "Force 20 j": -1
+   },
+   "blocage": "règle 2 (3e livre vendue)"
+  },
+  {
+   "paire": "NZDCAD",
+   "rapport": "à éviter",
+   "sens_rapport": "neutre",
+   "sens_mt5": "vente",
+   "rapport_trade": false,
+   "raison": "MT5 : H4 baisse 17/12, D1 baisse 30/11",
+   "prix_lundi": 0.77126,
+   "atr_lundi": 0.00466,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": -1,
+    "MM H4": 0,
+    "MM D1": -1,
+    "Force 20 j": -1
+   },
+   "blocage": "règle 2 (3e kiwi vendu)"
+  },
+  {
+   "paire": "GBPNZD",
+   "rapport": "à éviter",
+   "sens_rapport": "neutre",
+   "sens_mt5": "vente",
+   "rapport_trade": false,
+   "raison": "MT5 : H4 baisse 18/12, D1 baisse 18/12",
+   "prix_lundi": 2.37566,
+   "atr_lundi": 0.01208,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": -1,
+    "MM H4": 0,
+    "MM D1": 1,
+    "Force 20 j": -1
+   },
+   "blocage": "règles 1 (kiwi) et 2 (livre)"
+  },
+  {
+   "paire": "EURNZD",
+   "rapport": "à éviter",
+   "sens_rapport": "neutre",
+   "sens_mt5": "vente",
+   "rapport_trade": false,
+   "raison": "MT5 : H4 baisse 18/12, D1 baisse 21/10",
+   "prix_lundi": 1.98867,
+   "atr_lundi": 0.01053,
+   "mesures_lundi": {
+    "H4": -1,
+    "D1": -1,
+    "MM H4": 0,
+    "MM D1": 1,
+    "Force 20 j": -1
+   },
+   "blocage": "règle 1 (kiwi)"
+  }
+ ]
+}
