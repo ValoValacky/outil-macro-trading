@@ -1,8 +1,8 @@
 {
- "created": "2026-12-28 11:42",
+ "created": "2026-12-28 11:53",
  "created_server_date": "2026-12-28",
  "valid_until": "2026-12-31",
- "version": 8,
+ "version": 9,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "EURCAD",
@@ -24,13 +24,12 @@
    "entry": 1.5368,
    "sl": 1.546,
    "tp": [
-    1.5325,
     1.5235
    ],
    "lot": 0.38,
    "risque_pct": 0.25,
    "lot_texte": "SELL LIMIT 0,38 lot = 0,25 % (≈ 243 $, bouton 0,25 % de Magic Panel) ; prix 1,53328, entrée 1,5368 à 35 pips (0,47 ATR) ; SL 1,5460 = 92 pips = 1,23 ATR ; TP1 1,5325 = +43 pips = +0,47 R ; TP2 1,5235 = +133 pips = +1,45 R ; touché avant jeudi soir : 241 semaines sur 362 depuis 2020, soit 67 % (33 % dès lundi)",
-   "condition_texte": "CHOISI par l'utilisatrice le 28/12, À POSER : SELL LIMIT 1,5368, SL 1,5460, TP 1,5235, 0,25 %. 2e pari CAD acheté avec CADCHF (règle 2 : maximum atteint, donc pas d'AUDCAD). MT5 contre le rapport (achat n°4). Si le prix est déjà au-dessus de 1,5368, ne pas poser. NE PAS vendre au marché.",
+   "condition_texte": "POSÉ lun. 28/12 à 10h57 Paris (ticket 611151248), identique au plan ; TP recopié : 1,5235. 2e pari CAD acheté (règle 2 : maximum atteint). MT5 contre le rapport (achat n°4). NE PAS vendre au marché.",
    "invalidation_texte": "clôture H4 au-dessus de 1,54465 (plus haut de la semaine passée) avant le déclenchement",
    "invalidation": {
     "type": "h4_close_above",
@@ -132,6 +131,12 @@
    "version": 8,
    "decision": "A choisi par l'utilisatrice, à poser",
    "resume": "L'utilisatrice veut poser l'option. Vérifié : prix 1,5342, entrée 1,5368 à 26 pips (0,35 ATR), H4 et D1 baissiers, règles devises respectées. Dans MT5 : poser SELL LIMIT 1,5368, 0,25 %."
+  },
+  {
+   "date": "2026-12-28",
+   "version": 9,
+   "decision": "A posé par l'utilisatrice",
+   "resume": "SELL LIMIT 0,38 lot @1,5368, SL 1,5460, TP 1,5235 (ticket 611151248, posé 10h57 Paris) : identique au plan, vérifié mt5.orders_get. Dans MT5 : rien de plus."
   }
  ]
 }

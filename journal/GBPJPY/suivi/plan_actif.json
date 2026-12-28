@@ -1,8 +1,8 @@
 {
- "created": "2026-12-28 11:42",
+ "created": "2026-12-28 11:53",
  "created_server_date": "2026-12-28",
  "valid_until": "2026-12-31",
- "version": 14,
+ "version": 15,
  "pip": 0.01,
  "timeframe": "D1",
  "pair": "GBPJPY",
@@ -37,7 +37,7 @@
    "risque_pct": 0.25,
    "source": "MT5 contre le rapport",
    "lot_texte": "RÉEL (posé le 18/12 par l'utilisatrice, Magic Panel) : SELL LIMIT 0,25 lot @206,85, SL 208,45, TP 205,00 seul (ticket 607263636, reposé : l'ancien 606520947 supprimé) = 0,25 % (≈ 245-250 $). Un seul TP posé (l'objectif lointain) ; l'ancien TP1 du plan n'est pas dans l'ordre.",
-   "condition_texte": "POSITION OUVERTE. −0,59 R (−145 $, frais de nuit compris) au prix 207,607. NIVEAU FIGÉ 207,24 FRANCHI ce matin : clôture H4 à 207,375 (bougie de 04h00 serveur, close à 07h00 Paris), volume 0,93 fois la moyenne de 20 bougies. Garder ou couper : décision de l'utilisatrice, aujourd'hui, sans nouveau seuil. SL et TP inchangés. Ne jamais fermer seul ; décision de l'utilisatrice.",
+   "condition_texte": "POSITION OUVERTE, GARDÉE jusqu'au SL 208,45 ou au TP 205,00 (choix de l'utilisatrice, 28/12). Niveau figé 207,24 franchi le 28/12 (207,375) : décision prise, ne plus reposer la question. SL et TP inchangés.",
    "invalidation_texte": "NIVEAU FIGÉ à l'entrée : clôture H4 au-dessus de 207,24 -> garder ou couper décidé le jour même par l'utilisatrice, sans nouveau seuil (jamais fermer seul) ; le SL reste en place",
    "invalidation": {
     "type": "h4_close_above",
@@ -52,7 +52,8 @@
     "level": 207.24,
     "type": "h4_close_above",
     "origine": "invalidation H4 du plan v5, en vigueur au déclenchement du 18/12 14h37 Paris",
-    "regle": "ne change jamais après l'entrée"
+    "regle": "ne change jamais après l'entrée",
+    "decision": "GARDER jusqu'au SL 208,45 ou au TP 205,00 (choix de l'utilisatrice, 28/12 vers 11h00 Paris)"
    }
   }
  ],
@@ -176,6 +177,12 @@
    "version": 14,
    "decision": "décision garder ou couper toujours ouverte : contrôle livre contre yen",
    "resume": "Contrôle livre contre yen demandé par l'utilisatrice (MT5, 10h51 Paris, prix 207,865 ; position −184 $, −0,75 R).\n\n- Force moyenne contre les 7 autres devises, GBP / JPY : aujourd'hui +0,05 % / −0,39 % ; 5 jours −0,23 % / −0,93 % ; 20 jours −0,75 % / −0,20 % ; 60 jours −0,12 % / +0,42 % ; 120 jours −0,61 % / +3,96 %.\n- GBPJPY : +0,60 % sur 5 jours, −0,50 % sur 20 jours, −0,52 % sur 60 jours.\n- Rapport : JPY 4/10, GBP 3/10. Point 7 quater : Banque du Japon sans urgence, aucun trade sur le yen cette semaine, seul soutien = menace d'intervention vers 163-164. USDJPY : plus haut du jour 162,902.\n- Lecture : léger avantage de fond au yen, mais yen le plus faible des 8 à court terme. Décision de l'utilisatrice attendue."
+  },
+  {
+   "date": "2026-12-28",
+   "version": 15,
+   "decision": "GARDÉE jusqu'au SL ou au TP (choix de l'utilisatrice)",
+   "resume": "Décision de l'utilisatrice vers 11h00 Paris : garder jusqu'au SL 208,45 ou au TP 205,00. Position à −199 $ (−0,81 R, frais compris) au prix 207,961. SL et TP inchangés. Dans MT5 : rien."
   }
  ]
 }
