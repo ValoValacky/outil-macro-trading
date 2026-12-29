@@ -1,0 +1,188 @@
+{
+ "created": "2026-12-28 11:53",
+ "created_server_date": "2026-12-28",
+ "valid_until": "2026-12-31",
+ "version": 15,
+ "pip": 0.01,
+ "timeframe": "D1",
+ "pair": "GBPJPY",
+ "source": "MT5 contre le rapport",
+ "bias": "Rapport du 28/12 (lu en entier) : bourse en hausse modérée, USD 8 > EUR 5 > AUD 4 > JPY 4 > GBP 3 > CAD 3 > NZD 3 > CHF 2. Paire : à éviter (croisés yen).",
+ "levels": {
+  "pwh": 210.578,
+  "pwl": 208.099,
+  "milieu_sem": 209.339,
+  "ouverture_sem": 208.374,
+  "haut_semaine": 208.841,
+  "bas_semaine": 206.859,
+  "ancien_creux_casse": 207.837,
+  "support_triple": 206.871,
+  "dernier_sommet_H4": 210.578,
+  "atr_d1": 1.172,
+  "support_cassé_D1": "206,871-206,955",
+  "plus_bas_52s": "205,189-205,415"
+ },
+ "plans": [
+  {
+   "id": "A",
+   "nom": "Vente du retour à 206,85 sous l'ancien support D1 cassé 206,87-206,96 — MT5 contre le rapport (« à éviter »)",
+   "side": "sell",
+   "type": "limit",
+   "entry": 206.85,
+   "sl": 208.45,
+   "tp": [
+    205.0
+   ],
+   "lot": 0.25,
+   "risque_pct": 0.25,
+   "source": "MT5 contre le rapport",
+   "lot_texte": "RÉEL (posé le 18/12 par l'utilisatrice, Magic Panel) : SELL LIMIT 0,25 lot @206,85, SL 208,45, TP 205,00 seul (ticket 607263636, reposé : l'ancien 606520947 supprimé) = 0,25 % (≈ 245-250 $). Un seul TP posé (l'objectif lointain) ; l'ancien TP1 du plan n'est pas dans l'ordre.",
+   "condition_texte": "POSITION OUVERTE, GARDÉE jusqu'au SL 208,45 ou au TP 205,00 (choix de l'utilisatrice, 28/12). Niveau figé 207,24 franchi le 28/12 (207,375) : décision prise, ne plus reposer la question. SL et TP inchangés.",
+   "invalidation_texte": "NIVEAU FIGÉ à l'entrée : clôture H4 au-dessus de 207,24 -> garder ou couper décidé le jour même par l'utilisatrice, sans nouveau seuil (jamais fermer seul) ; le SL reste en place",
+   "invalidation": {
+    "type": "h4_close_above",
+    "level": 207.24
+   },
+   "statut": "déclenché",
+   "condition": {
+    "type": "none"
+   },
+   "contre_argument": "Le résumé de la Banque du Japon (lun. 28/12 00h50 Paris) sans nouvelle hausse de taux en vue, avec des actions qui montent : le yen reste faible et GBPJPY monte.",
+   "niveau_fige": {
+    "level": 207.24,
+    "type": "h4_close_above",
+    "origine": "invalidation H4 du plan v5, en vigueur au déclenchement du 18/12 14h37 Paris",
+    "regle": "ne change jamais après l'entrée",
+    "decision": "GARDER jusqu'au SL 208,45 ou au TP 205,00 (choix de l'utilisatrice, 28/12 vers 11h00 Paris)"
+   }
+  }
+ ],
+ "positions_suivies": [],
+ "regles": "Vendre GBPJPY = livre vendue + yen acheté. 2e yen acheté (avec AUDJPY) : 0,25 % (règle 2). Incompatible avec NZDJPY ou CADJPY (3e yen acheté, règle 2). Risque 0,25 % obligatoire (règle MT5 prioritaire, avant 20 trades fermés).",
+ "evenements": [
+  {
+   "quand_serveur": "2026-12-28 22:30",
+   "texte": "Lun. 28/12 21h30 Paris (22h30 serveur) : positions COT de la CFTC (selon le calendrier MT5). Contexte."
+  },
+  {
+   "quand_serveur": "2026-12-30 10:00",
+   "texte": "Mer. 30/12 09h00 Paris (10h00 serveur, heure habituelle non confirmée) : CPI flash espagnol. Moyen pour l'euro."
+  },
+  {
+   "quand_serveur": "2026-12-30 16:45",
+   "texte": "Mer. 30/12 15h45 Paris (16h45 serveur) : PMI de Chicago. Fort selon MT5 pour le dollar."
+  },
+  {
+   "quand_serveur": "2026-12-30 17:30",
+   "texte": "Mer. 30/12 16h30 Paris (17h30 serveur) : stocks de pétrole américains (EIA). Fort selon MT5 ; le pétrole touche le CAD : aucun nouvel ordre en CAD de 15h30 à 16h30 Paris (règle 7)."
+  },
+  {
+   "quand_serveur": "2026-12-30 21:00",
+   "texte": "Mer. 30/12 20h00 Paris (21h00 serveur) : compte rendu de la réunion de la Fed (FOMC Minutes). FORT pour le dollar et l'or : aucun nouvel ordre en dollar de 19h00 à 20h00 Paris (règle 7) ; aucune décision de fermeture dans l'heure qui suit."
+  },
+  {
+   "quand_serveur": "2026-12-31 03:30",
+   "texte": "Jeu. 31/12 02h30 Paris (03h30 serveur, heure habituelle non confirmée) : PMI chinois (NBS). Moyen pour l'AUD et le NZD."
+  },
+  {
+   "quand_serveur": "2026-12-31 15:30",
+   "texte": "Jeu. 31/12 14h30 Paris (15h30 serveur) : inscriptions au chômage américaines. Fort selon MT5 pour le dollar."
+  },
+  {
+   "quand_serveur": "2026-12-31 18:00",
+   "texte": "Jeu. 31/12 : Saint-Sylvestre, séance réduite (Allemagne et Japon fermés). Retirer tout ordre non déclenché avant 17h00 Paris (18h00 serveur ; heure exacte de fermeture à vérifier dans MT5) ; décider des positions avant la fermeture."
+  },
+  {
+   "quand_serveur": "2027-01-01 09:00",
+   "texte": "Ven. 01/01 : jour de l'An, marchés fermés. Aucun suivi."
+  }
+ ],
+ "journal": [
+  {
+   "date": "2026-12-16",
+   "version": 1,
+   "decision": "nouvelle paire, analyse demandée par l'utilisatrice : plan A SELL LIMIT 207,70 / SL 209,25 / TP 206,15-205,40, 0,25 %, « MT5 contre le rapport », EN VEILLE jusqu'à sa décision",
+   "resume": "déclenchement d'une entrée à 0,46 ATR un mercredi : 206 fois sur 333 depuis juillet 2020, soit 62 %"
+  },
+  {
+   "date": "2026-12-16",
+   "version": 2,
+   "decision": "POSÉ par l'utilisatrice : SELL LIMIT 0,26 lot @207,70 / SL 209,25 / TP 206,15 (ticket 605692952) ; plan passé en_attente",
+   "resume": "identique à l'ordre réel (vérifié dans MT5) ; prix 206,93 au moment de la vérification"
+  },
+  "2026-12-17 v3 ancien compte fini, ordre perdu ; A à reposer à l'identique (SELL LIMIT 0,26 @207,70/209,25/206,15, 0,25 %, MT5 contre le rapport) : 1 des 3 idées recommandées. Ancien compte 1515470133 désactivé cette nuit (fin de l'essai de 14 jours) ; nouveau compte 1515615157 (100 000 $, vide) : les ordres en attente ne se transfèrent pas.",
+  "2026-12-17 v4 A posé par l'utilisatrice, identique au plan (vérifié mt5.orders_get) : SELL LIMIT 0,26 lot @207,70, SL 209,25, TP 206,15 (ticket 606520947, Magic Panel, posé jeu. 17/12 11h22 Paris) = 0,25 % (≈ 249 $) ; MT5 contre le rapport.",
+  {
+   "date": "2026-12-18",
+   "version": 5,
+   "decision": "entrée rapprochée de 207,70 à 206,85, SL 208,45, TP 205,45/205,00 (l'ordre réel reste 207,70/209,25/206,15 tant que l'utilisatrice ne l'a pas modifié)",
+   "resume": "207,70 = 2 % de chances d'être touché avant 20h30 ; 206,85 ≈ 28 % ; prix 206,26 à 52 semaines bas proche (205,415)"
+  },
+  {
+   "date": "2026-12-18",
+   "version": 5,
+   "decision": "POSÉ par l'utilisatrice : SELL LIMIT 0,25 lot @206,85, SL 208,45, TP 205,00 seul (ticket 607263636, reposé : l'ancien 606520947 supprimé)",
+   "resume": "vérifié dans MT5 (mt5.orders_get) ; plan identique sauf TP unique"
+  },
+  {
+   "date": "2026-12-20",
+   "version": 6,
+   "decision": "A DÉCLENCHÉ : vente 0,25 @206,851 ven. 18/12 14h37 Paris (vérifié mt5.positions_get) ; valable jusqu'au 24/12",
+   "resume": "préparation du dimanche 20/12 : position suivie, rien à faire ; SL en place ; Noël : décision jeudi 24/12"
+  },
+  {
+   "date": "2026-12-21",
+   "version": 7,
+   "decision": "position gardée ; +0,30 R ; rapport du 21/12 : livre 8e (dernière), yen 3e → sens cohérent (paire non citée)",
+   "resume": "MT5 : H4 CHoCH baissier 14/12 (correction 93 %, dernier sommet 207,128 à 0,4 ATR), D1 BOS baissier 16/12. Prix 206,34. Rien à faire."
+  },
+  {
+   "date": "2026-12-23",
+   "version": 8,
+   "decision": "position gardée ; −0,01 R (−3 $, frais de nuit compris)",
+   "resume": "H4 et D1 baissiers ; dernier sommet H4 207,128 à 0,3 ATR du prix"
+  },
+  {
+   "date": "2026-12-24",
+   "version": 9,
+   "decision": "Position gardée. Le scénario tient : aucune clôture H4 au-dessus de 207,128.",
+   "resume": "prix 206,622 = +0,06 R (+14 $, frais de nuit compris)"
+  },
+  {
+   "date": "2026-12-25",
+   "version": 10,
+   "decision": "à surveiller ; POSITION À RELIRE. Le niveau d'alerte est franchi : clôture H4 à 207,203 le 24/12 (bougie de 16h serveur), au-dessus de 207,128. H4 haussier",
+   "resume": "clôture du 24/12 207,074 = −0,32 R (−80 $, frais de nuit compris)"
+  },
+  {
+   "date": "2026-12-25",
+   "version": 11,
+   "decision": "niveau d'alerte H4 figé : 207.24",
+   "resume": "règle validée par l'utilisatrice le 25/12"
+  },
+  {
+   "date": "2026-12-27",
+   "version": 12,
+   "decision": "préparation du dimanche 27/12 : position suivie, rien à faire",
+   "resume": "−0,34 R (−83 $, frais de nuit compris) ; niveau figé 207,24 tient (plus haute clôture H4 depuis l'entrée : 207,203)"
+  },
+  {
+   "date": "2026-12-28",
+   "version": 13,
+   "decision": "suivi du lundi 28/12 : À TON CHOIX : garder ou couper aujourd'hui",
+   "resume": "−0,59 R (−145 $, frais de nuit compris) au prix 207,607. NIVEAU FIGÉ 207,24 FRANCHI ce matin : clôture H4 à 207,375 (bougie de 04h00 serveur, close à 07h00 Paris), volume 0,93 fois la moyenne de 20 bougies. Garder ou couper : décision de l'utilisatrice, aujourd'hui, sans nouveau seuil. SL et TP inchangés."
+  },
+  {
+   "date": "2026-12-28",
+   "version": 14,
+   "decision": "décision garder ou couper toujours ouverte : contrôle livre contre yen",
+   "resume": "Contrôle livre contre yen demandé par l'utilisatrice (MT5, 10h51 Paris, prix 207,865 ; position −184 $, −0,75 R).\n\n- Force moyenne contre les 7 autres devises, GBP / JPY : aujourd'hui +0,05 % / −0,39 % ; 5 jours −0,23 % / −0,93 % ; 20 jours −0,75 % / −0,20 % ; 60 jours −0,12 % / +0,42 % ; 120 jours −0,61 % / +3,96 %.\n- GBPJPY : +0,60 % sur 5 jours, −0,50 % sur 20 jours, −0,52 % sur 60 jours.\n- Rapport : JPY 4/10, GBP 3/10. Point 7 quater : Banque du Japon sans urgence, aucun trade sur le yen cette semaine, seul soutien = menace d'intervention vers 163-164. USDJPY : plus haut du jour 162,902.\n- Lecture : léger avantage de fond au yen, mais yen le plus faible des 8 à court terme. Décision de l'utilisatrice attendue."
+  },
+  {
+   "date": "2026-12-28",
+   "version": 15,
+   "decision": "GARDÉE jusqu'au SL ou au TP (choix de l'utilisatrice)",
+   "resume": "Décision de l'utilisatrice vers 11h00 Paris : garder jusqu'au SL 208,45 ou au TP 205,00. Position à −199 $ (−0,81 R, frais compris) au prix 207,961. SL et TP inchangés. Dans MT5 : rien."
+  }
+ ]
+}

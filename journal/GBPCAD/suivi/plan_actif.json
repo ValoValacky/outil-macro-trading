@@ -1,185 +1,195 @@
 {
- "created": "2026-12-28 11:00",
- "created_server_date": "2026-12-28",
- "valid_until": "2026-12-31",
- "version": 16,
- "pip": 0.0001,
- "timeframe": "D1",
- "pair": "GBPCAD",
- "bias": "Rapport du 28/12 (lu en entier) : bourse en hausse modérée, USD 8 > EUR 5 > AUD 4 > JPY 4 > GBP 3 > CAD 3 > NZD 3 > CHF 2. EN VEILLE, INTERDIT règle 2 : la livre est déjà vendue 2 fois. Le nouveau rapport classe la paire « à éviter » (scores égaux 3 contre 3), il la vendait le 21/12. Niveaux à refaire si une vente de livre se ferme.",
- "levels": {
-  "dernier_cours": 1.83484,
-  "atr_d1": 0.00837,
-  "mm20_d1": 1.85007,
-  "mm50_d1": 1.86733,
-  "plus_haut_20j": 1.87058,
-  "plus_bas_20j": 1.83009
- },
- "plans": [
-  {
-   "id": "A",
-   "nom": "Vente d'un rebond à 1,8380, au-dessus du milieu de la semaine passée 1,83750 — vente n°4 du rapport du 21/12 (ACCORD)",
-   "side": "sell",
-   "type": "limit",
-   "entry": 1.838,
-   "sl": 1.8505,
-   "tp": [
-    1.831,
-    1.824
-   ],
-   "lot": 0.28,
-   "risque_pct": 0.25,
-   "lot_texte": "SELL LIMIT 0,28 lot = 0,25 % (≈ 244 $, bouton 0,25 % de Magic Panel) ; entrée à 0,38 ATR du dernier cours (1,83484) ; SL 1,8505 = 125 pips = 1,49 ATR ; TP1 1,8310 = +70 pips = +0,56 R ; TP2 1,8240 = +140 pips = +1,12 R ; déclenchement avant jeudi soir 312 fois sur 412 semaines depuis 2019, soit 76 % (40 % dès lundi)",
-   "condition_texte": "EN VEILLE, INTERDIT règle 2 : la livre est déjà vendue 2 fois. Le nouveau rapport classe la paire « à éviter » (scores égaux 3 contre 3), il la vendait le 21/12. Niveaux à refaire si une vente de livre se ferme. Règle fin d'année (jusqu'au 31/12) : 0,25 % maximum pour tout nouvel ordre. NE PAS vendre au marché.",
-   "invalidation_texte": "clôture H4 au-dessus de 1,84917 (dernier sommet H4) avant le déclenchement ; rapport : Brent sous 85 $",
-   "invalidation": {
-    "type": "h4_close_above",
-    "level": 1.84917
-   },
-   "statut": "en_veille",
-   "condition": {
-    "type": "none"
-   },
-   "source": "rapport + MT5 (ACCORD)",
-   "contre_argument": "Le Brent sous 85 $ (seuil du rapport) retirerait son soutien au CAD, alors que la Foule en vend déjà beaucoup."
-  }
- ],
- "positions_suivies": [],
- "evenements": [
-  {
-   "quand_serveur": "2026-12-28 22:30",
-   "texte": "Lun. 28/12 21h30 Paris (22h30 serveur) : positions COT de la CFTC (selon le calendrier MT5). Contexte."
+  "created": "2026-12-29 11:55",
+  "created_server_date": "2026-12-29",
+  "valid_until": "2026-12-31",
+  "version": 17,
+  "pip": 0.0001,
+  "timeframe": "D1",
+  "pair": "GBPCAD",
+  "bias": "Rapport du 28/12 (lu en entier) : bourse en hausse modérée, USD 8 > EUR 5 > AUD 4 > JPY 4 > GBP 3 > CAD 3 > NZD 3 > CHF 2. EN VEILLE, INTERDIT règle 2 : la livre est déjà vendue 2 fois. Le nouveau rapport classe la paire « à éviter » (scores égaux 3 contre 3), il la vendait le 21/12. Niveaux à refaire si une vente de livre se ferme.",
+  "levels": {
+    "dernier_cours": 1.83484,
+    "atr_d1": 0.00837,
+    "mm20_d1": 1.85007,
+    "mm50_d1": 1.86733,
+    "plus_haut_20j": 1.87058,
+    "plus_bas_20j": 1.83009
   },
-  {
-   "quand_serveur": "2026-12-30 10:00",
-   "texte": "Mer. 30/12 09h00 Paris (10h00 serveur, heure habituelle non confirmée) : CPI flash espagnol. Moyen pour l'euro."
-  },
-  {
-   "quand_serveur": "2026-12-30 16:45",
-   "texte": "Mer. 30/12 15h45 Paris (16h45 serveur) : PMI de Chicago. Fort selon MT5 pour le dollar."
-  },
-  {
-   "quand_serveur": "2026-12-30 17:30",
-   "texte": "Mer. 30/12 16h30 Paris (17h30 serveur) : stocks de pétrole américains (EIA). Fort selon MT5 ; le pétrole touche le CAD : aucun nouvel ordre en CAD de 15h30 à 16h30 Paris (règle 7)."
-  },
-  {
-   "quand_serveur": "2026-12-30 21:00",
-   "texte": "Mer. 30/12 20h00 Paris (21h00 serveur) : compte rendu de la réunion de la Fed (FOMC Minutes). FORT pour le dollar et l'or : aucun nouvel ordre en dollar de 19h00 à 20h00 Paris (règle 7) ; aucune décision de fermeture dans l'heure qui suit."
-  },
-  {
-   "quand_serveur": "2026-12-31 03:30",
-   "texte": "Jeu. 31/12 02h30 Paris (03h30 serveur, heure habituelle non confirmée) : PMI chinois (NBS). Moyen pour l'AUD et le NZD."
-  },
-  {
-   "quand_serveur": "2026-12-31 15:30",
-   "texte": "Jeu. 31/12 14h30 Paris (15h30 serveur) : inscriptions au chômage américaines. Fort selon MT5 pour le dollar."
-  },
-  {
-   "quand_serveur": "2026-12-31 18:00",
-   "texte": "Jeu. 31/12 : Saint-Sylvestre, séance réduite (Allemagne et Japon fermés). Retirer tout ordre non déclenché avant 17h00 Paris (18h00 serveur ; heure exacte de fermeture à vérifier dans MT5) ; décider des positions avant la fermeture."
-  },
-  {
-   "quand_serveur": "2027-01-01 09:00",
-   "texte": "Ven. 01/01 : jour de l'An, marchés fermés. Aucun suivi."
-  }
- ],
- "regles": "Vendre GBPCAD = GBP vendue (3e pari avec GBPJPY et GBPUSD : interdit, règle 2) + CAD acheté.",
- "journal": [
-  {
-   "date": "2026-11-04",
-   "version": 1,
-   "decision": "plan initial D1",
-   "resume": "GBPCAD 1,8816, range 1,8607-1,8926, reprise du nuage D1"
-  },
-  {
-   "date": "2026-11-10",
-   "version": 2,
-   "decision": "nouveau plan après la cassure du range (analyse D1 du 10/11)",
-   "resume": "A BUY LIMIT 1,8940 retest (en_attente) ; B SELL STOP 1,8870 si cassure ratée (en_veille, règle 1) ; anciens A/B annulés"
-  },
-  {
-   "date": "2026-11-10",
-   "version": 3,
-   "decision": "A posé (BUY LIMIT 1,89396, 0,84 lot), conforme au plan",
-   "resume": "ordre réel vérifié dans MT5 à 13h20 serveur"
-  },
-  {
-   "date": "2026-11-10",
-   "version": 4,
-   "decision": "A retiré par l'utilisatrice (remplacé par GBPNZD), B toujours en veille",
-   "resume": "plus aucun ordre GBPCAD"
-  },
-  {
-   "date": "2026-11-12",
-   "version": 5,
-   "decision": "B reste en veille (pas de clôture D1 < 1,8900 ; règle 1 désormais à cause de GBPNZD)",
-   "resume": "clôtures D1 10/11 1,89323 et 11/11 1,89154 ; prix 1,8908"
-  },
-  {
-   "date": "2026-11-13",
-   "version": 6,
-   "decision": "B armé par la clôture D1 du 12/11 (1,88672 < 1,8900, volume 0,99x) mais reste en veille : INTERDIT règle 1 (livre achetée via GBPAUD A et GBPNZD A) et prix déjà sous l'entrée 1,8870",
-   "resume": "prix 1,8860 ; aucun ordre GBPCAD ; rien à faire dans MT5"
-  },
-  {
-   "date": "2026-11-16",
-   "version": 7,
-   "decision": "compte bloqué : rien à poser ; règle 1 levée, prix 1,8875 revenu au-dessus de l'entrée 1,8870 mais le rapport du 16/11 conseille l'inverse (achat 1,883-1,886) : B reste en veille, décision à l'utilisatrice",
-   "resume": "prix 1,8875 ; rapport du 16/11 : ACHAT GBPCAD (contraire de notre B)"
-  },
-  {
-   "date": "2026-11-17",
-   "version": 8,
-   "decision": "B reste en veille : bloqué règle 1 (livre achetée 2 fois : GBPAUD A + GBPNZD)",
-   "resume": "prix 1,8870 ; rapport fondamental en sens contraire (achat) ; aucun ordre"
-  },
-  {
-   "date": "2026-11-20",
-   "version": 9,
-   "decision": "fin de validité (19/11) : B expiré, jamais posé (règle 1)",
-   "resume": "prix 1,8775 ; plus aucun plan GBPCAD actif"
-  },
-  {
-   "date": "2026-12-21",
-   "version": 10,
-   "decision": "paire reprise (rapport du 21/12, vente n°4) : AUCUN TRADE (H4 haussier, D1 baissier : CONTRAIRE)",
-   "resume": "Prix 1,8415 (rapport ≈ 1,8387). H4 CHoCH haussier 18/12, D1 BOS baissier 18/12 → pas d'accord. À rouvrir après une clôture H4 sous 1,83887."
-  },
-  {
-   "date": "2026-12-22",
-   "version": 11,
-   "decision": "MT5 rejoint le rapport : plan PROPOSÉ (en veille) à la place de GBPUSD, au choix de l'utilisatrice",
-   "resume": "H4 CHoCH baissier 21/12 16h serveur, D1 BOS baissier 18/12 ; SELL LIMIT 1,8375 / SL 1,8500 / TP 1,8305-1,8240, 0,28 lot = 0,24 % ; règle 2 : pas avec GBPUSD"
-  },
-  {
-   "date": "2026-12-22",
-   "version": 12,
-   "decision": "NON RETENU (choix de l'utilisatrice du 22/12 : GBPUSD gardé) ; reste en veille, règle 2",
-   "resume": "NON RETENU (choix de l'utilisatrice du 22/12 : GBPUSD gardé) ; reste en veille, règle 2"
-  },
-  {
-   "date": "2026-12-24",
-   "version": 13,
-   "decision": "en veille, expire ce soir ; aucun ordre",
-   "resume": "règle 2 (livre déjà vendue 2 fois) ; le TP1 1,8305 aurait été atteint sans nous le 23/12"
-  },
-  {
-   "date": "2026-12-25",
-   "version": 14,
-   "decision": "plan expiré, annulé",
-   "resume": "fin de validité 24/12 dépassée ; à refaire dimanche 27/12"
-  },
-  {
-   "date": "2026-12-27",
-   "version": 15,
-   "decision": "préparation du dimanche 27/12 pour la semaine du 28 au 31/12 : plan A en_veille « À CONFIRMER LUNDI » (rapport + MT5 (ACCORD), priorité veille)",
-   "resume": "SELL LIMIT 1,8380 / SL 1,8505 / TP 1,8310 - 1,8240, 0,28 lot (0,25 %)"
-  },
-  {
-   "date": "2026-12-28",
-   "version": 16,
-   "decision": "confirmation du lundi 28/12 : reste en veille",
-   "resume": "EN VEILLE, INTERDIT règle 2 : la livre est déjà vendue 2 fois. Le nouveau rapport classe la paire « à éviter » (scores égaux 3 contre 3), il la vendait le 21/12. Niveaux à refaire si une vente de livre se ferme."
-  }
- ]
+  "plans": [
+    {
+      "id": "A",
+      "nom": "Vente d'un rebond à 1,8380, au-dessus du milieu de la semaine passée 1,83750 — vente n°4 du rapport du 21/12 (ACCORD)",
+      "side": "sell",
+      "type": "limit",
+      "entry": 1.838,
+      "sl": 1.8505,
+      "tp": [
+        1.831,
+        1.824
+      ],
+      "lot": 0.28,
+      "risque_pct": 0.25,
+      "lot_texte": "SELL LIMIT 0,28 lot = 0,25 % (≈ 244 $, bouton 0,25 % de Magic Panel) ; entrée à 0,38 ATR du dernier cours (1,83484) ; SL 1,8505 = 125 pips = 1,49 ATR ; TP1 1,8310 = +70 pips = +0,56 R ; TP2 1,8240 = +140 pips = +1,12 R ; déclenchement avant jeudi soir 312 fois sur 412 semaines depuis 2019, soit 76 % (40 % dès lundi)",
+      "condition_texte": "EN VEILLE, INTERDIT règle 2 : livre déjà vendue 2 fois et CAD déjà acheté 2 fois. Prix 1,8354 ; entrée 1,8380 manquée de 2 pips ce matin. NE PAS vendre au marché.",
+      "invalidation_texte": "clôture H4 au-dessus de 1,84917 (dernier sommet H4) avant le déclenchement ; rapport : Brent sous 85 $",
+      "invalidation": {
+        "type": "h4_close_above",
+        "level": 1.84917
+      },
+      "statut": "en_veille",
+      "condition": {
+        "type": "none"
+      },
+      "source": "rapport + MT5 (ACCORD)",
+      "contre_argument": "Le Brent sous 85 $ (seuil du rapport) retirerait son soutien au CAD, alors que la Foule en vend déjà beaucoup."
+    }
+  ],
+  "positions_suivies": [],
+  "evenements": [
+    {
+      "quand_serveur": "2026-12-29 16:00",
+      "texte": "Mar. 29/12 15h00 Paris (16h00 serveur) : prix immobiliers américains (Case-Shiller, FHFA). Faible."
+    },
+    {
+      "quand_serveur": "2026-12-29 17:30",
+      "texte": "Mar. 29/12 16h30 Paris (17h30 serveur) : services de la Fed de Dallas. Faible."
+    },
+    {
+      "quand_serveur": "2026-12-30 10:00",
+      "texte": "Mer. 30/12 09h00 Paris (10h00 serveur, heure habituelle non confirmée) : CPI flash espagnol. Moyen pour l'euro."
+    },
+    {
+      "quand_serveur": "2026-12-30 16:45",
+      "texte": "Mer. 30/12 15h45 Paris (16h45 serveur) : PMI de Chicago. Fort selon MT5 pour le dollar."
+    },
+    {
+      "quand_serveur": "2026-12-30 17:30",
+      "texte": "Mer. 30/12 16h30 Paris (17h30 serveur) : stocks de pétrole américains (EIA). Fort selon MT5 ; le pétrole touche le CAD : aucun nouvel ordre en CAD de 15h30 à 16h30 Paris (règle 7)."
+    },
+    {
+      "quand_serveur": "2026-12-30 21:00",
+      "texte": "Mer. 30/12 20h00 Paris (21h00 serveur) : compte rendu de la réunion de la Fed (FOMC Minutes). FORT pour le dollar et l'or : aucun nouvel ordre en dollar de 19h00 à 20h00 Paris (règle 7) ; aucune décision de fermeture dans l'heure qui suit."
+    },
+    {
+      "quand_serveur": "2026-12-31 03:30",
+      "texte": "Jeu. 31/12 02h30 Paris (03h30 serveur, heure habituelle non confirmée) : PMI chinois (NBS). Moyen pour l'AUD et le NZD."
+    },
+    {
+      "quand_serveur": "2026-12-31 15:30",
+      "texte": "Jeu. 31/12 14h30 Paris (15h30 serveur) : inscriptions au chômage américaines. Fort selon MT5 pour le dollar."
+    },
+    {
+      "quand_serveur": "2026-12-31 18:00",
+      "texte": "Jeu. 31/12 : Saint-Sylvestre, séance réduite (Allemagne et Japon fermés). Retirer tout ordre non déclenché avant 17h00 Paris (18h00 serveur ; heure exacte de fermeture à vérifier dans MT5) ; décider des positions avant la fermeture."
+    },
+    {
+      "quand_serveur": "2027-01-01 09:00",
+      "texte": "Ven. 01/01 : jour de l'An, marchés fermés. Aucun suivi."
+    }
+  ],
+  "regles": "Vendre GBPCAD = GBP vendue (3e pari avec GBPJPY et GBPUSD : interdit, règle 2) + CAD acheté.",
+  "journal": [
+    {
+      "date": "2026-11-04",
+      "version": 1,
+      "decision": "plan initial D1",
+      "resume": "GBPCAD 1,8816, range 1,8607-1,8926, reprise du nuage D1"
+    },
+    {
+      "date": "2026-11-10",
+      "version": 2,
+      "decision": "nouveau plan après la cassure du range (analyse D1 du 10/11)",
+      "resume": "A BUY LIMIT 1,8940 retest (en_attente) ; B SELL STOP 1,8870 si cassure ratée (en_veille, règle 1) ; anciens A/B annulés"
+    },
+    {
+      "date": "2026-11-10",
+      "version": 3,
+      "decision": "A posé (BUY LIMIT 1,89396, 0,84 lot), conforme au plan",
+      "resume": "ordre réel vérifié dans MT5 à 13h20 serveur"
+    },
+    {
+      "date": "2026-11-10",
+      "version": 4,
+      "decision": "A retiré par l'utilisatrice (remplacé par GBPNZD), B toujours en veille",
+      "resume": "plus aucun ordre GBPCAD"
+    },
+    {
+      "date": "2026-11-12",
+      "version": 5,
+      "decision": "B reste en veille (pas de clôture D1 < 1,8900 ; règle 1 désormais à cause de GBPNZD)",
+      "resume": "clôtures D1 10/11 1,89323 et 11/11 1,89154 ; prix 1,8908"
+    },
+    {
+      "date": "2026-11-13",
+      "version": 6,
+      "decision": "B armé par la clôture D1 du 12/11 (1,88672 < 1,8900, volume 0,99x) mais reste en veille : INTERDIT règle 1 (livre achetée via GBPAUD A et GBPNZD A) et prix déjà sous l'entrée 1,8870",
+      "resume": "prix 1,8860 ; aucun ordre GBPCAD ; rien à faire dans MT5"
+    },
+    {
+      "date": "2026-11-16",
+      "version": 7,
+      "decision": "compte bloqué : rien à poser ; règle 1 levée, prix 1,8875 revenu au-dessus de l'entrée 1,8870 mais le rapport du 16/11 conseille l'inverse (achat 1,883-1,886) : B reste en veille, décision à l'utilisatrice",
+      "resume": "prix 1,8875 ; rapport du 16/11 : ACHAT GBPCAD (contraire de notre B)"
+    },
+    {
+      "date": "2026-11-17",
+      "version": 8,
+      "decision": "B reste en veille : bloqué règle 1 (livre achetée 2 fois : GBPAUD A + GBPNZD)",
+      "resume": "prix 1,8870 ; rapport fondamental en sens contraire (achat) ; aucun ordre"
+    },
+    {
+      "date": "2026-11-20",
+      "version": 9,
+      "decision": "fin de validité (19/11) : B expiré, jamais posé (règle 1)",
+      "resume": "prix 1,8775 ; plus aucun plan GBPCAD actif"
+    },
+    {
+      "date": "2026-12-21",
+      "version": 10,
+      "decision": "paire reprise (rapport du 21/12, vente n°4) : AUCUN TRADE (H4 haussier, D1 baissier : CONTRAIRE)",
+      "resume": "Prix 1,8415 (rapport ≈ 1,8387). H4 CHoCH haussier 18/12, D1 BOS baissier 18/12 → pas d'accord. À rouvrir après une clôture H4 sous 1,83887."
+    },
+    {
+      "date": "2026-12-22",
+      "version": 11,
+      "decision": "MT5 rejoint le rapport : plan PROPOSÉ (en veille) à la place de GBPUSD, au choix de l'utilisatrice",
+      "resume": "H4 CHoCH baissier 21/12 16h serveur, D1 BOS baissier 18/12 ; SELL LIMIT 1,8375 / SL 1,8500 / TP 1,8305-1,8240, 0,28 lot = 0,24 % ; règle 2 : pas avec GBPUSD"
+    },
+    {
+      "date": "2026-12-22",
+      "version": 12,
+      "decision": "NON RETENU (choix de l'utilisatrice du 22/12 : GBPUSD gardé) ; reste en veille, règle 2",
+      "resume": "NON RETENU (choix de l'utilisatrice du 22/12 : GBPUSD gardé) ; reste en veille, règle 2"
+    },
+    {
+      "date": "2026-12-24",
+      "version": 13,
+      "decision": "en veille, expire ce soir ; aucun ordre",
+      "resume": "règle 2 (livre déjà vendue 2 fois) ; le TP1 1,8305 aurait été atteint sans nous le 23/12"
+    },
+    {
+      "date": "2026-12-25",
+      "version": 14,
+      "decision": "plan expiré, annulé",
+      "resume": "fin de validité 24/12 dépassée ; à refaire dimanche 27/12"
+    },
+    {
+      "date": "2026-12-27",
+      "version": 15,
+      "decision": "préparation du dimanche 27/12 pour la semaine du 28 au 31/12 : plan A en_veille « À CONFIRMER LUNDI » (rapport + MT5 (ACCORD), priorité veille)",
+      "resume": "SELL LIMIT 1,8380 / SL 1,8505 / TP 1,8310 - 1,8240, 0,28 lot (0,25 %)"
+    },
+    {
+      "date": "2026-12-28",
+      "version": 16,
+      "decision": "confirmation du lundi 28/12 : reste en veille",
+      "resume": "EN VEILLE, INTERDIT règle 2 : la livre est déjà vendue 2 fois. Le nouveau rapport classe la paire « à éviter » (scores égaux 3 contre 3), il la vendait le 21/12. Niveaux à refaire si une vente de livre se ferme."
+    },
+    {
+      "date": "2026-12-29",
+      "version": 17,
+      "decision": "suivi du mardi 29/12 : EN VEILLE",
+      "resume": "EN VEILLE, INTERDIT règle 2 : livre déjà vendue 2 fois et CAD déjà acheté 2 fois. Prix 1,8354 ; entrée 1,8380 manquée de 2 pips ce matin. NE PAS vendre au marché."
+    }
+  ]
 }

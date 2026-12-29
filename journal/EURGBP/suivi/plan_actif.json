@@ -1,119 +1,129 @@
 {
- "created": "2026-12-28 11:00",
- "created_server_date": "2026-12-28",
- "valid_until": "2026-12-31",
- "version": 5,
- "pip": 0.0001,
- "timeframe": "D1",
- "pair": "EURGBP",
- "bias": "Rapport du 28/12 (lu en entier) : bourse en hausse modérée, USD 8 > EUR 5 > AUD 4 > JPY 4 > GBP 3 > CAD 3 > NZD 3 > CHF 2. EN VEILLE, INTERDIT règle 1 : vendre EURGBP achète la livre, déjà vendue 2 fois. Rapport : achat n°6, seulement en bas de range 0,8320-0,8345.",
- "levels": {
-  "dernier_cours": 0.83665,
-  "atr_d1": 0.00353,
-  "mm20_d1": 0.8354,
-  "mm50_d1": 0.83591,
-  "plus_haut_20j": 0.84135,
-  "plus_bas_20j": 0.83095
- },
- "plans": [
-  {
-   "id": "A",
-   "nom": "Vente d'un rebond à 0,8380, sous le dernier sommet H4 0,83888 — MT5 contre le rapport (achat n°1)",
-   "side": "sell",
-   "type": "limit",
-   "entry": 0.838,
-   "sl": 0.8424,
-   "tp": [
-    0.8344,
-    0.8315
-   ],
-   "lot": 0.44,
-   "risque_pct": 0.25,
-   "lot_texte": "SELL LIMIT 0,44 lot = 0,25 % (≈ 248 $, bouton 0,25 % de Magic Panel) ; entrée à 0,38 ATR du dernier cours (0,83665) ; SL 0,8424 = 44 pips = 1,25 ATR ; TP1 0,8344 = +36 pips = +0,82 R ; TP2 0,8315 = +65 pips = +1,48 R ; déclenchement avant jeudi soir 279 fois sur 413 semaines depuis 2019, soit 68 % (34 % dès lundi)",
-   "condition_texte": "EN VEILLE, INTERDIT règle 1 : vendre EURGBP achète la livre, déjà vendue 2 fois. Rapport : achat n°6, seulement en bas de range 0,8320-0,8345. Règle fin d'année (jusqu'au 31/12) : 0,25 % maximum pour tout nouvel ordre. NE PAS vendre au marché.",
-   "invalidation_texte": "clôture H4 au-dessus de 0,83888 (dernier sommet H4) avant le déclenchement",
-   "invalidation": {
-    "type": "h4_close_above",
-    "level": 0.83888
-   },
-   "statut": "en_veille",
-   "condition": {
-    "type": "none"
-   },
-   "source": "MT5 contre le rapport",
-   "contre_argument": "C'est l'idée n°1 du rapport dans l'autre sens : une clôture H4 au-dessus de 0,83888 rendrait le H4 haussier et lui donnerait raison."
-  }
- ],
- "positions_suivies": [],
- "evenements": [
-  {
-   "quand_serveur": "2026-12-28 22:30",
-   "texte": "Lun. 28/12 21h30 Paris (22h30 serveur) : positions COT de la CFTC (selon le calendrier MT5). Contexte."
+  "created": "2026-12-29 11:55",
+  "created_server_date": "2026-12-29",
+  "valid_until": "2026-12-31",
+  "version": 6,
+  "pip": 0.0001,
+  "timeframe": "D1",
+  "pair": "EURGBP",
+  "bias": "Rapport du 28/12 (lu en entier) : bourse en hausse modérée, USD 8 > EUR 5 > AUD 4 > JPY 4 > GBP 3 > CAD 3 > NZD 3 > CHF 2. EN VEILLE, INTERDIT règle 1 : vendre EURGBP achète la livre, déjà vendue 2 fois. Rapport : achat n°6, seulement en bas de range 0,8320-0,8345.",
+  "levels": {
+    "dernier_cours": 0.83665,
+    "atr_d1": 0.00353,
+    "mm20_d1": 0.8354,
+    "mm50_d1": 0.83591,
+    "plus_haut_20j": 0.84135,
+    "plus_bas_20j": 0.83095
   },
-  {
-   "quand_serveur": "2026-12-30 10:00",
-   "texte": "Mer. 30/12 09h00 Paris (10h00 serveur, heure habituelle non confirmée) : CPI flash espagnol. Moyen pour l'euro."
-  },
-  {
-   "quand_serveur": "2026-12-30 16:45",
-   "texte": "Mer. 30/12 15h45 Paris (16h45 serveur) : PMI de Chicago. Fort selon MT5 pour le dollar."
-  },
-  {
-   "quand_serveur": "2026-12-30 17:30",
-   "texte": "Mer. 30/12 16h30 Paris (17h30 serveur) : stocks de pétrole américains (EIA). Fort selon MT5 ; le pétrole touche le CAD : aucun nouvel ordre en CAD de 15h30 à 16h30 Paris (règle 7)."
-  },
-  {
-   "quand_serveur": "2026-12-30 21:00",
-   "texte": "Mer. 30/12 20h00 Paris (21h00 serveur) : compte rendu de la réunion de la Fed (FOMC Minutes). FORT pour le dollar et l'or : aucun nouvel ordre en dollar de 19h00 à 20h00 Paris (règle 7) ; aucune décision de fermeture dans l'heure qui suit."
-  },
-  {
-   "quand_serveur": "2026-12-31 03:30",
-   "texte": "Jeu. 31/12 02h30 Paris (03h30 serveur, heure habituelle non confirmée) : PMI chinois (NBS). Moyen pour l'AUD et le NZD."
-  },
-  {
-   "quand_serveur": "2026-12-31 15:30",
-   "texte": "Jeu. 31/12 14h30 Paris (15h30 serveur) : inscriptions au chômage américaines. Fort selon MT5 pour le dollar."
-  },
-  {
-   "quand_serveur": "2026-12-31 18:00",
-   "texte": "Jeu. 31/12 : Saint-Sylvestre, séance réduite (Allemagne et Japon fermés). Retirer tout ordre non déclenché avant 17h00 Paris (18h00 serveur ; heure exacte de fermeture à vérifier dans MT5) ; décider des positions avant la fermeture."
-  },
-  {
-   "quand_serveur": "2027-01-01 09:00",
-   "texte": "Ven. 01/01 : jour de l'An, marchés fermés. Aucun suivi."
-  }
- ],
- "regles": "Vendre EURGBP = EUR vendu + GBP achetée : interdit (règle 1, livre déjà vendue 2 fois). L'acheter (sens du rapport) serait une 3e vente de livre (règle 2) et contre MT5.",
- "journal": [
-  {
-   "date": "2026-12-21",
-   "version": 1,
-   "decision": "nouvelle paire (rapport du 21/12, achat n°1) : AUCUN ORDRE (MT5 vendeur H4+D1 ; vente interdite règle 1)",
-   "resume": "Prix 0,8368 (rapport ≈ 0,8400 : écart, on garde MT5). H4 CHoCH baissier 18/12, D1 CHoCH baissier 12/10 → MT5 PRIORITAIRE (vente), mais l'euro est déjà acheté 2 fois."
-  },
-  {
-   "date": "2026-12-24",
-   "version": 2,
-   "decision": "en veille, expire ce soir ; aucun ordre",
-   "resume": "rapport achat n°1 contre MT5 vendeur ; vendre EURGBP achète la livre, déjà vendue 2 fois : règle 1"
-  },
-  {
-   "date": "2026-12-25",
-   "version": 3,
-   "decision": "plan expiré, annulé",
-   "resume": "fin de validité 24/12 dépassée ; à refaire dimanche 27/12"
-  },
-  {
-   "date": "2026-12-27",
-   "version": 4,
-   "decision": "préparation du dimanche 27/12 pour la semaine du 28 au 31/12 : plan A en_veille « À CONFIRMER LUNDI » (MT5 contre le rapport, priorité veille)",
-   "resume": "SELL LIMIT 0,8380 / SL 0,8424 / TP 0,8344 - 0,8315, 0,44 lot (0,25 %)"
-  },
-  {
-   "date": "2026-12-28",
-   "version": 5,
-   "decision": "confirmation du lundi 28/12 : reste en veille",
-   "resume": "EN VEILLE, INTERDIT règle 1 : vendre EURGBP achète la livre, déjà vendue 2 fois. Rapport : achat n°6, seulement en bas de range 0,8320-0,8345."
-  }
- ]
+  "plans": [
+    {
+      "id": "A",
+      "nom": "Vente d'un rebond à 0,8380, sous le dernier sommet H4 0,83888 — MT5 contre le rapport (achat n°1)",
+      "side": "sell",
+      "type": "limit",
+      "entry": 0.838,
+      "sl": 0.8424,
+      "tp": [
+        0.8344,
+        0.8315
+      ],
+      "lot": 0.44,
+      "risque_pct": 0.25,
+      "lot_texte": "SELL LIMIT 0,44 lot = 0,25 % (≈ 248 $, bouton 0,25 % de Magic Panel) ; entrée à 0,38 ATR du dernier cours (0,83665) ; SL 0,8424 = 44 pips = 1,25 ATR ; TP1 0,8344 = +36 pips = +0,82 R ; TP2 0,8315 = +65 pips = +1,48 R ; déclenchement avant jeudi soir 279 fois sur 413 semaines depuis 2019, soit 68 % (34 % dès lundi)",
+      "condition_texte": "ANNULÉ le 29/12 : TP1 0,8344 atteint sans que l'entrée 0,8380 soit touchée (haut de la semaine 0,83739). Aucun ordre n'était posé (interdit règle 1).",
+      "invalidation_texte": "clôture H4 au-dessus de 0,83888 (dernier sommet H4) avant le déclenchement",
+      "invalidation": {
+        "type": "h4_close_above",
+        "level": 0.83888
+      },
+      "statut": "annulé",
+      "condition": {
+        "type": "none"
+      },
+      "source": "MT5 contre le rapport",
+      "contre_argument": "C'est l'idée n°1 du rapport dans l'autre sens : une clôture H4 au-dessus de 0,83888 rendrait le H4 haussier et lui donnerait raison."
+    }
+  ],
+  "positions_suivies": [],
+  "evenements": [
+    {
+      "quand_serveur": "2026-12-29 16:00",
+      "texte": "Mar. 29/12 15h00 Paris (16h00 serveur) : prix immobiliers américains (Case-Shiller, FHFA). Faible."
+    },
+    {
+      "quand_serveur": "2026-12-29 17:30",
+      "texte": "Mar. 29/12 16h30 Paris (17h30 serveur) : services de la Fed de Dallas. Faible."
+    },
+    {
+      "quand_serveur": "2026-12-30 10:00",
+      "texte": "Mer. 30/12 09h00 Paris (10h00 serveur, heure habituelle non confirmée) : CPI flash espagnol. Moyen pour l'euro."
+    },
+    {
+      "quand_serveur": "2026-12-30 16:45",
+      "texte": "Mer. 30/12 15h45 Paris (16h45 serveur) : PMI de Chicago. Fort selon MT5 pour le dollar."
+    },
+    {
+      "quand_serveur": "2026-12-30 17:30",
+      "texte": "Mer. 30/12 16h30 Paris (17h30 serveur) : stocks de pétrole américains (EIA). Fort selon MT5 ; le pétrole touche le CAD : aucun nouvel ordre en CAD de 15h30 à 16h30 Paris (règle 7)."
+    },
+    {
+      "quand_serveur": "2026-12-30 21:00",
+      "texte": "Mer. 30/12 20h00 Paris (21h00 serveur) : compte rendu de la réunion de la Fed (FOMC Minutes). FORT pour le dollar et l'or : aucun nouvel ordre en dollar de 19h00 à 20h00 Paris (règle 7) ; aucune décision de fermeture dans l'heure qui suit."
+    },
+    {
+      "quand_serveur": "2026-12-31 03:30",
+      "texte": "Jeu. 31/12 02h30 Paris (03h30 serveur, heure habituelle non confirmée) : PMI chinois (NBS). Moyen pour l'AUD et le NZD."
+    },
+    {
+      "quand_serveur": "2026-12-31 15:30",
+      "texte": "Jeu. 31/12 14h30 Paris (15h30 serveur) : inscriptions au chômage américaines. Fort selon MT5 pour le dollar."
+    },
+    {
+      "quand_serveur": "2026-12-31 18:00",
+      "texte": "Jeu. 31/12 : Saint-Sylvestre, séance réduite (Allemagne et Japon fermés). Retirer tout ordre non déclenché avant 17h00 Paris (18h00 serveur ; heure exacte de fermeture à vérifier dans MT5) ; décider des positions avant la fermeture."
+    },
+    {
+      "quand_serveur": "2027-01-01 09:00",
+      "texte": "Ven. 01/01 : jour de l'An, marchés fermés. Aucun suivi."
+    }
+  ],
+  "regles": "Vendre EURGBP = EUR vendu + GBP achetée : interdit (règle 1, livre déjà vendue 2 fois). L'acheter (sens du rapport) serait une 3e vente de livre (règle 2) et contre MT5.",
+  "journal": [
+    {
+      "date": "2026-12-21",
+      "version": 1,
+      "decision": "nouvelle paire (rapport du 21/12, achat n°1) : AUCUN ORDRE (MT5 vendeur H4+D1 ; vente interdite règle 1)",
+      "resume": "Prix 0,8368 (rapport ≈ 0,8400 : écart, on garde MT5). H4 CHoCH baissier 18/12, D1 CHoCH baissier 12/10 → MT5 PRIORITAIRE (vente), mais l'euro est déjà acheté 2 fois."
+    },
+    {
+      "date": "2026-12-24",
+      "version": 2,
+      "decision": "en veille, expire ce soir ; aucun ordre",
+      "resume": "rapport achat n°1 contre MT5 vendeur ; vendre EURGBP achète la livre, déjà vendue 2 fois : règle 1"
+    },
+    {
+      "date": "2026-12-25",
+      "version": 3,
+      "decision": "plan expiré, annulé",
+      "resume": "fin de validité 24/12 dépassée ; à refaire dimanche 27/12"
+    },
+    {
+      "date": "2026-12-27",
+      "version": 4,
+      "decision": "préparation du dimanche 27/12 pour la semaine du 28 au 31/12 : plan A en_veille « À CONFIRMER LUNDI » (MT5 contre le rapport, priorité veille)",
+      "resume": "SELL LIMIT 0,8380 / SL 0,8424 / TP 0,8344 - 0,8315, 0,44 lot (0,25 %)"
+    },
+    {
+      "date": "2026-12-28",
+      "version": 5,
+      "decision": "confirmation du lundi 28/12 : reste en veille",
+      "resume": "EN VEILLE, INTERDIT règle 1 : vendre EURGBP achète la livre, déjà vendue 2 fois. Rapport : achat n°6, seulement en bas de range 0,8320-0,8345."
+    },
+    {
+      "date": "2026-12-29",
+      "version": 6,
+      "decision": "suivi du mardi 29/12 : ANNULÉ (objectif 1 atteint sans nous)",
+      "resume": "ANNULÉ le 29/12 : TP1 0,8344 atteint sans que l'entrée 0,8380 soit touchée (haut de la semaine 0,83739). Aucun ordre n'était posé (interdit règle 1)."
+    }
+  ]
 }
