@@ -239,3 +239,79 @@ def test_reposer_reel_garde_l_ancien_ordre_si_la_nouvelle_pose_est_refusee():
          "lot": 0.3, "ticket_a_retirer": 99, "symbole": "EURUSD"}
     txt = r.executer(m, d, True, logging.getLogger("t"))
     assert "GARDÉ" in txt and m.envois == []                            # rien envoyé : l'ancien ordre n'est pas retiré
+
+
+# ---------------------------------------------------------------- 29/12/2026 : un pari coupé en 2 ordres = 1 pari
+def _o(ticket, vol, tp, sl=0.5579, prix=0.5625, magic=20260900, typ=2, sym="AUDCHF"):
+    from types import SimpleNamespace as NS
+    return NS(ticket=ticket, symbol=sym, type=typ, volume_current=vol, price_open=prix, sl=sl, tp=tp, magic=magic, time_setup=0)
+
+
+def _l(sym, achat, prix, risque=122.0, qui="Magic Panel", statut="ordre en attente"):
+    return dict(sym=sym, achat=achat, prix=prix, risque=risque, qui=qui, statut=statut)
+
+
+def test_controle_pari_coupe_compte_une_fois():
+    import controle_devises as cd
+    deux = [_l("AUDCHF", True, 0.5625), _l("AUDCHF", True, 0.5625)]
+    t = cd.tableau([_l("CADCHF", True, 0.601, 245.0)] + deux)
+    assert t["CHF"]["vente"] == 2 and t["CHF"]["r_vente"] == 489.0 and t["AUD"]["achat"] == 1
+    assert cd.etat("CHF", t["CHF"]).startswith("OK")
+    # un vrai 3e pari reste refusé, et le risque des moitiés compte toujours pour les plafonds
+    assert cd.verdict_nouveau("EURCHF", True, 100, t, 1000).startswith("INTERDIT règle 2")
+    t3 = cd.tableau([_l("AUDCHF", True, 0.5625, 400.0), _l("AUDCHF", True, 0.5625, 400.0)])
+    assert cd.etat("CHF", t3["CHF"]).startswith("TROP règle 3")
+    # une moitié déclenchée avec un léger glissement, l'autre encore en attente : toujours 1 pari
+    assert len(cd.paris([_l("AUDCHF", True, 0.56251, statut="position"), deux[0]])) == 1
+
+
+def test_controle_paris_differents_restent_separes():
+    import controle_devises as cd
+    a = _l("AUDCHF", True, 0.5625)
+    assert len(cd.paris([a, _l("AUDCHF", True, 0.5600)])) == 2                     # autre niveau
+    assert len(cd.paris([a, _l("AUDCHF", False, 0.5625)])) == 2                    # sens contraire
+    assert len(cd.paris([a, _l("AUDCHF", True, 0.5625, qui="robot HORIIZON")])) == 2   # autre auteur
+    assert cd.etat("AUD", cd.tableau([a, _l("AUDCHF", False, 0.5625)])["AUD"]).startswith("CONFLIT règle 1")
+
+
+def test_robot_lots_additionnes():
+    tps = [0.5660, 0.5690]
+    deux = [_o(1, 0.23, 0.5690), _o(2, 0.23, 0.5660)]
+    assert r.parts_du_pari(deux) == deux
+    assert r.ecarts_pari(deux, 0.46, 0.01, 0.5579, tps, 0.0002) == ([], False)
+    # posé deux fois au lot entier -> risque doublé, toujours signalé
+    e, rep = r.ecarts_pari([_o(1, 0.46, 0.5690), _o(2, 0.46, 0.5660)], 0.46, 0.01, 0.5579, tps, 0.0002)
+    assert rep and "0.92" in e[0]
+    # SL ou TP faux sur la 2e moitié seulement -> signalé avec son numéro
+    e, rep = r.ecarts_pari([deux[0], _o(2, 0.23, 0.5660, sl=0.5550)], 0.46, 0.01, 0.5579, tps, 0.0002)
+    assert rep and "#2 SL" in e[0]
+    assert r.ecarts_pari([deux[0], _o(2, 0.23, 0.5800)], 0.46, 0.01, 0.5579, tps, 0.0002)[1]
+    # autre auteur ou autre prix -> pas le même pari
+    assert len(r.parts_du_pari([deux[0], _o(3, 0.23, 0.5660, magic=0)])) == 1
+    assert len(r.parts_du_pari([deux[0], _o(3, 0.23, 0.5660, prix=0.5600)])) == 1
+
+
+def test_robot_decision_complete_pari_coupe():
+    from types import SimpleNamespace as NS
+    class FauxMT5:
+        TIMEFRAME_D1, TIMEFRAME_H4, ORDER_TYPE_BUY, ORDER_TYPE_SELL = 16408, 16388, 0, 1
+        def symbol_info(self, s): return NS(point=0.00001, volume_step=0.01, volume_min=0.01, volume_max=50, digits=5)
+        def symbol_info_tick(self, s): return NS(bid=0.5639, ask=0.5640)
+        def order_calc_profit(self, t, s, v, a, b): return (b - a) * v * 115600
+        def copy_rates_from_pos(self, *a): return []
+        def copy_rates_range(self, *a): return []
+    p = {"id": "A", "side": "buy", "type": "limit", "entry": 0.5625, "sl": 0.5579, "tp": [0.5660, 0.5690], "risque_pct": 0.25,
+         "statut": "en_attente", "condition": {"type": "none"}}
+    def passe(ordres, fin="2099-01-01"):
+        ctx = {"symboles": {}, "ordres": ordres, "ordres_rattaches": set(), "positions": [], "equite": 99000.0,
+               "srv_now": dt.datetime(2026, 12, 29, 15, 0), "garde": "ok"}
+        plan = {"pair": "AUDCHF", "valid_until": fin, "created": "2026-12-29 12:15", "created_server_date": "2026-12-29"}
+        return r.decider(FauxMT5(), None, plan, p, ctx), ctx
+    d, ctx = passe([_o(1, 0.23, 0.5690), _o(2, 0.23, 0.5660)])
+    assert d["action"] == "RIEN" and "1 pari en 2 ordres" in d["raison"] and ctx["ordres_rattaches"] == {1, 2}
+    d, _ = passe([_o(1, 0.46, 0.5690), _o(2, 0.46, 0.5660)])
+    assert d["action"] == "SIGNALER" and "risque trop gros" in d["raison"]        # jamais REPOSER sur un pari coupé
+    d, _ = passe([_o(1, 0.23, 0.5690), _o(2, 0.23, 0.5660)], fin="2026-12-28")
+    assert d["action"] == "RETIRER" and "#1 et #2" in d["raison"]
+    d, _ = passe([_o(1, 0.92, 0.5690)])
+    assert d["action"] == "REPOSER"                                              # un seul ordre : comportement inchangé

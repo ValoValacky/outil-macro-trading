@@ -10,6 +10,7 @@ Regles verifiees :
  4 plafond de risque total positions + ordres (2 000 USD, 2 % du compte)
  5 un ordre en attente compte comme une position
  6 les positions des robots comptent
+Un pari coupé en plusieurs ordres (même paire, sens, entrée, auteur) compte UNE fois ; les risques s'additionnent.
 Les plans du journal encore posables (statut en_attente / armé, pas encore poses
 chez le courtier) sont testes un par un : « si tu le poses, est-ce permis ? ».
 """
@@ -57,14 +58,40 @@ def lignes_compte():
     return out
 
 
+TOL_MEME_PARI = 0.0003        # 0,03 % du prix (environ 2 pips) : écart d'entrée accepté entre deux moitiés d'un même pari
+
+
+def meme_pari(sym1, achat1, prix1, qui1, sym2, achat2, prix2, qui2):
+    """Un même pari coupé en plusieurs objectifs (Magic Panel : 2 ordres, même entrée, TP différents), corrigé le
+    29/12/2026 (AUDCHF : 2 x 0,23 lot comptés comme 2 paris). Même paire, même sens, même auteur, même entrée.
+    Le SL n'est pas comparé : il peut être déplacé ensuite sur une seule moitié. Le risque de chaque moitié reste compté."""
+    return sym1 == sym2 and achat1 == achat2 and qui1 == qui2 and abs(prix1 - prix2) <= TOL_MEME_PARI * abs(prix1)
+
+
+def paris(lignes):
+    """Regroupe les lignes (positions + ordres) en paris : liste de listes de lignes."""
+    groupes = []
+    for l in lignes:
+        for g in groupes:
+            r = g[0]
+            if meme_pari(r["sym"], r["achat"], r["prix"], r["qui"], l["sym"], l["achat"], l["prix"], l["qui"]):
+                g.append(l)
+                break
+        else:
+            groupes.append([l])
+    return groupes
+
+
 def tableau(lignes):
     t = {d: dict(achat=0, vente=0, r_achat=0.0, r_vente=0.0, qui_achat=[], qui_vente=[]) for d in NOMS}
-    for l in lignes:
+    for g in paris(lignes):                     # 1 pari = 1 fois, même coupé en plusieurs ordres ; les risques s'additionnent
+        l = g[0]
         a, b = devises(l["sym"])
         if not a:
             continue
-        r = l["risque"] or 0.0
-        etiquette = f"{l['sym']} {'achat' if l['achat'] else 'vente'} ({l['statut']})"
+        r = sum(x["risque"] or 0.0 for x in g)
+        statut = " + ".join(dict.fromkeys(x["statut"] for x in g))
+        etiquette = f"{l['sym']} {'achat' if l['achat'] else 'vente'} ({statut}{f', {len(g)} moitiés' if len(g) == 2 else f', {len(g)} parts' if len(g) > 2 else ''})"
         for dev, achetee in ((a, l["achat"]), (b, not l["achat"])):
             k = "achat" if achetee else "vente"
             t[dev][k] += 1; t[dev]["r_" + k] += r; t[dev]["qui_" + k].append(etiquette)
@@ -184,6 +211,12 @@ def main():
         clair = (f"j'achète {a}, je vends {b}" if l["achat"] else f"je vends {a}, j'achète {b}") if a else "hors devises"
         r = "SANS STOP" if l["risque"] is None else f"{l['risque']:,.0f} $".replace(",", " ")
         P(f"| {l['sym']} | {'ACHAT' if l['achat'] else 'VENTE'} | {l['statut']} | {l['qui']} | {clair} | {r} |")
+    coupes = [g for g in paris(lignes) if len(g) > 1]
+    if coupes:
+        P("")
+        for g in coupes:
+            tot = f"{sum(x['risque'] or 0 for x in g):,.0f}".replace(",", " ")
+            P(f"{g[0]['sym']} : {len(g)} lignes au même prix d'entrée = 1 seul pari, risque total {tot} $.")
     P("")
     P("### Chaque devise")
     P("| Devise | En achat | En vente | État |")

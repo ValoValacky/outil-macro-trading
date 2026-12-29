@@ -190,6 +190,27 @@ def ecarts_ordre(lot_ordre: float, lot_plan: float, step: float, sl_ordre: float
     return e, reposer
 
 
+def parts_du_pari(ordres: list) -> list:
+    """Ordres qui forment le même pari que le premier : même auteur et même prix d'entrée (0,03 %), TP différents.
+    Corrigé le 29/12/2026 : Magic Panel coupe un pari en 2 ordres (AUDCHF 2 x 0,23 lot)."""
+    if not ordres:
+        return []
+    o = ordres[0]
+    return [x for x in ordres if x.symbol == o.symbol and x.type == o.type and getattr(x, "magic", 0) == getattr(o, "magic", 0)
+            and abs(x.price_open - o.price_open) <= 0.0003 * abs(o.price_open)]
+
+
+def ecarts_pari(parts: list, lot_plan: float, step: float, sl_plan: float, tp_plan, tol_prix: float) -> tuple[list[str], bool]:
+    """Écarts d'un pari posé en 1 ou plusieurs ordres : lots ADDITIONNÉS, SL et TP vérifiés sur chaque ordre."""
+    total = round(sum(o.volume_current for o in parts), 2)
+    e, reposer = [], False
+    for i, o in enumerate(parts):
+        ei, ri = ecarts_ordre(total if i == 0 else lot_plan, lot_plan, step * (1 if i else len(parts)), o.sl, sl_plan, o.tp, tp_plan, tol_prix)
+        e += [x if len(parts) == 1 or x.startswith("lot ") else f"#{o.ticket} {x}" for x in ei]
+        reposer = reposer or ri
+    return e, reposer
+
+
 def ordre_recent(o, srv_now: dt.datetime, minutes: int = DELAI_RECOPIE_MIN) -> bool:
     """Défaut corrigé le 11/12/2026 (bilan du stagiaire, EURCHF 09/12) : un ordre posé à la main il y a moins d'une
     heure n'est pas encore recopié dans plan_actif.json par le suivi -> pas d'alerte pendant ce délai."""
@@ -304,8 +325,10 @@ def decider(mt5, cd, plan: dict, p: dict, ctx: dict) -> dict:
         return {**d, "action": "SIGNALER", "raison": f"symbole {sym} introuvable dans MT5"}
     ordres = [o for o in ctx["ordres"] if correspond(pair, side, typ, entry, o.symbol, o.type, o.price_open)]
     ordre = ordres[0] if ordres else None
+    parts = parts_du_pari(ordres)
+    tickets = " et ".join(f"#{o.ticket}" for o in parts)
     if ordre:
-        ctx["ordres_rattaches"].add(ordre.ticket)
+        ctx["ordres_rattaches"].update(o.ticket for o in parts)
         d["ticket"] = ordre.ticket
     srv_date = ctx["srv_now"].date().isoformat()
 
@@ -318,9 +341,9 @@ def decider(mt5, cd, plan: dict, p: dict, ctx: dict) -> dict:
 
     if plan.get("valid_until", "9999") < srv_date:
         return {**d, "action": "RETIRER" if ordre else "RIEN",
-                "raison": f"plan expiré le {plan['valid_until']}" + ("" if ordre else " (rien de posé)")}
+                "raison": f"plan expiré le {plan['valid_until']}" + (f" : retirer {tickets}" if len(parts) > 1 else "" if ordre else " (rien de posé)")}
     if ordre and ctx.get("garde") == "stop":
-        return {**d, "action": "RETIRER", "raison": f"garde-fou du jour : perte ≥ {SEUIL_JOUR} $, on retire les ordres en attente"}
+        return {**d, "action": "RETIRER", "raison": f"garde-fou du jour : perte ≥ {SEUIL_JOUR} $, on retire les ordres en attente" + (f" : {tickets}" if len(parts) > 1 else "")}
     autres = exclusifs(p) & ctx.get("occupes", {}).get(pair, set())
     excl_txt = f"plan exclusif avec {', '.join(sorted(autres))} (déjà posé ou en position)" if autres else ""
 
@@ -332,7 +355,7 @@ def decider(mt5, cd, plan: dict, p: dict, ctx: dict) -> dict:
     inv_ok, inv_txt, _ = (False, "", None) if inv.get("type", "none") == "none" else condition(inv, d1, h4)
     if inv_ok:
         return {**d, "action": "RETIRER" if ordre else "RIEN",
-                "raison": f"plan invalidé : {inv_txt}" + ("" if ordre else " (rien de posé ; à passer en « annulé » au prochain suivi)")}
+                "raison": f"plan invalidé : {inv_txt}" + (f" : retirer {tickets}" if len(parts) > 1 else "" if ordre else " (rien de posé ; à passer en « annulé » au prochain suivi)")}
 
     cond_ok, cond_txt, barre = condition(p.get("condition", {"type": "none"}), d1, h4)
     statut = p.get("statut")
@@ -370,17 +393,18 @@ def decider(mt5, cd, plan: dict, p: dict, ctx: dict) -> dict:
     if ordre:                                   # déjà posé : on contrôle, et on repose si le risque a dérivé
         if lot <= 0:                            # défaut corrigé le 02/12 : lot du plan incalculable -> jamais « reposer à 0 lot »
             return {**d, "action": "SIGNALER", "raison": "ordre posé mais lot du plan incalculable (symbole, SL ou calcul de profit indisponible) : rien à reposer, vérifier à la main"}
-        ecarts, reposer = ecarts_ordre(ordre.volume_current, lot, info.volume_step, ordre.sl, sl, ordre.tp, tps,
-                                       2 * info.point * 10)
-        r_reel = ordre.volume_current * perte_par_lot(mt5, sym, side, entry, ordre.sl or sl)
+        ecarts, reposer = ecarts_pari(parts, lot, info.volume_step, sl, tps, 2 * info.point * 10)
+        r_reel = sum(o.volume_current * perte_par_lot(mt5, sym, side, entry, o.sl or sl) for o in parts)
         d["risque_reel_pct"] = round(r_reel / ctx["equite"] * 100, 2) if ctx["equite"] else None
         if not ecarts:
-            return {**d, "action": "RIEN", "raison": "ordre déjà posé, conforme au plan"}
+            return {**d, "action": "RIEN", "raison": "ordre déjà posé, conforme au plan" + (f" (1 pari en {len(parts)} ordres : {tickets})" if len(parts) > 1 else "")}
         txt_e = " ; ".join(ecarts) + f" | risque réel {d['risque_reel_pct']} %"
         if not reposer:                         # seulement un lot plus petit : risque moindre, noté sans alerte (11/12)
             return {**d, "action": "RIEN", "raison": "ordre posé, conforme sauf : " + txt_e}
-        if ordre_recent(ordre, ctx["srv_now"]):
+        if any(ordre_recent(o, ctx["srv_now"]) for o in parts):
             return {**d, "action": "RIEN", "raison": f"ordre posé il y a moins de {DELAI_RECOPIE_MIN} min, écart : {txt_e} : à recopier ou corriger au suivi"}
+        if len(parts) > 1:                      # jamais de REPOSER automatique sur un pari coupé (risque de doubler le lot)
+            return {**d, "action": "SIGNALER", "raison": f"pari en {len(parts)} ordres ({tickets}), écart : {txt_e} : à corriger à la main"}
         ok, txt = cote_ok(side, typ, entry, tick.bid, tick.ask)
         if not ok:
             return {**d, "action": "SIGNALER", "raison": f"ordre posé, écart : {txt_e} ; à reposer mais {txt} : le garder ou le retirer (humain)"}
