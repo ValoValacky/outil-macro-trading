@@ -1,8 +1,8 @@
 {
-  "created": "2026-12-29 11:55",
+  "created": "2026-12-29 20:30",
   "created_server_date": "2026-12-29",
   "valid_until": "2026-12-31",
-  "version": 48,
+  "version": 49,
   "pip": 1.0,
   "timeframe": "D1",
   "pair": "XAUUSD",
@@ -18,23 +18,23 @@
   "plans": [
     {
       "id": "A",
-      "nom": "Vente d'un rebond à 3 645 $, juste au-dessus du haut du jour 3 642,90 $ — vente du rapport",
+      "nom": "Vente d'un rebond à 3 580 $, dans l'ancien support cassé 3 565-3 582 $ — vente du rapport hebdomadaire",
       "side": "sell",
       "type": "limit",
-      "entry": 3645.0,
-      "sl": 3747.0,
+      "entry": 3580.0,
+      "sl": 3681.0,
       "tp": [
-        3570.0,
-        3505.0
+        3505.0,
+        3430.0
       ],
       "lot": 0.02,
       "risque_pct": 0.21,
-      "lot_texte": "SELL LIMIT 0,02 lot = 0,21 % (≈ 204 $, bouton 0,25 % de Magic Panel) ; prix 3 600, entrée 3 645 à 45 $ (0,53 ATR) ; SL 3 747 = 102 $ = 1,21 ATR ; TP1 3 570 = +75 $ = +0,74 R ; TP2 3 505 = +140 $ = +1,37 R ; touché avant jeudi soir : 237 semaines sur 361 depuis 2020, soit 66 % (25 % dès lundi)",
-      "condition_texte": "EN VEILLE, INTERDIT règle 2 : vendre l'or achète le dollar, déjà acheté 2 fois (GBPUSD, NZDUSD). D1 encore haussier (03/12). Prix 3 611 $, entrée 3 645 $ à 34 $ (0,41 ATR). NE PAS vendre au marché.",
-      "invalidation_texte": "clôture H4 au-dessus de 3 719,07 $ (dernier sommet H4)",
+      "lot_texte": "SELL LIMIT 0,02 lot = 0,20 % (≈ 202 $, bouton 0,25 % de Magic Panel) ; prix 3 549 $, entrée 3 580 $ à 31 $ (0,37 ATR) ; SL 3 681 $ = 101 $ = 1,21 ATR ; TP1 3 505 $ = +0,74 R ; TP2 3 430 $ = +1,49 R",
+      "condition_texte": "EN VEILLE, INTERDIT règle 2 tant que GBPUSD et NZDUSD sont ouverts (dollar déjà acheté 2 fois). Possible seulement si l'une des deux se ferme, avant mer. 30/12 18h00 Paris (rapport : pas de nouvelle position ensuite). D1 encore haussier. Règle fin d'année : 0,25 % maximum. NE PAS vendre au marché.",
+      "invalidation_texte": "clôture H4 au-dessus de 3 662,34 $ (dernier sommet H4) avant le déclenchement",
       "invalidation": {
         "type": "h4_close_above",
-        "level": 3719.07
+        "level": 3662.34
       },
       "statut": "en_veille",
       "condition": {
@@ -365,6 +365,12 @@
       "version": 48,
       "decision": "suivi du mardi 29/12 : EN VEILLE",
       "resume": "EN VEILLE, INTERDIT règle 2 : vendre l'or achète le dollar, déjà acheté 2 fois (GBPUSD, NZDUSD). D1 encore haussier (03/12). Prix 3 611 $, entrée 3 645 $ à 34 $ (0,41 ATR). NE PAS vendre au marché."
+    },
+    {
+      "date": "2026-12-29",
+      "version": 49,
+      "decision": "A MODIFIÉ, toujours en veille : support 3 567,75 $ cassé en clôture H4",
+      "resume": "SELL LIMIT 0,02 lot = 0,20 % (≈ 202 $, bouton 0,25 % de Magic Panel) ; prix 3 549 $, entrée 3 580 $ à 31 $ (0,37 ATR) ; SL 3 681 $ = 101 $ = 1,21 ATR ; TP1 3 505 $ = +0,74 R ; TP2 3 430 $ = +1,49 R"
     }
   ],
   "rapport_or": {
