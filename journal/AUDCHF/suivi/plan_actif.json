@@ -1,8 +1,8 @@
 {
-  "created": "2026-12-29 11:55",
+  "created": "2026-12-29 12:15",
   "created_server_date": "2026-12-29",
   "valid_until": "2026-12-31",
-  "version": 15,
+  "version": 16,
   "pip": 0.0001,
   "timeframe": "D1",
   "pair": "AUDCHF",
@@ -30,14 +30,14 @@
       ],
       "lot": 0.46,
       "risque_pct": 0.25,
-      "lot_texte": "BUY LIMIT 0,46 lot = 0,25 % (≈ 245 $, bouton 0,25 % de Magic Panel) ; prix 0,5642, entrée 0,5625 à 17 pips (0,45 ATR) ; SL 0,5579 = 46 pips = 1,23 ATR ; TP1 0,5660 = +0,76 R ; TP2 0,5690 = +1,41 R",
-      "condition_texte": "PROPOSÉ, EN VEILLE JUSQU'À TA DÉCISION : la clôture H4 de 11h00 Paris (0,56416) a dépassé 0,56401 ; H4 et D1 sont maintenant haussiers, comme le rapport (achat n°2). Cassure très courte : 1,5 pip. BUY LIMIT 0,5625, prix 0,5642, 17 pips plus haut. NE PAS acheter au marché. Si le prix est déjà sous 0,5625, ne pas poser. Règle fin d'année (jusqu'au 31/12) : 0,25 % maximum. Pas de nouvel ordre après mer. 30/12 18h00 Paris (rapport) ; à retirer jeu. 31/12 avant 17h00 Paris.",
+      "lot_texte": "RÉEL : 2 x 0,23 lot = 0,46 lot = 0,25 % (≈ 245 $) ; TP 0,5660 = +0,76 R, TP 0,5690 = +1,41 R ; les deux touchés = +1,09 R en moyenne",
+      "condition_texte": "POSÉ mar. 29/12 à 11h19 Paris par l'utilisatrice, en 2 ordres BUY LIMIT de 0,23 lot au même prix : 611756597 (TP 0,5660) et 611756596 (TP 0,5690). Entrée 0,5625 et SL 0,5579 identiques au plan ; 0,46 lot en tout = 0,25 % ≈ 245 $. NE PAS acheter au marché. À retirer jeu. 31/12 avant 17h00 Paris s'il n'est pas déclenché.",
       "invalidation_texte": "clôture H4 sous 0,55978 (dernier creux H4) avant le déclenchement",
       "invalidation": {
         "type": "h4_close_below",
         "level": 0.55978
       },
-      "statut": "en_veille",
+      "statut": "en_attente",
       "condition": {
         "type": "none"
       },
@@ -179,6 +179,12 @@
       "version": 15,
       "decision": "suivi du mardi 29/12 : MODIFIÉ, proposé à l'utilisatrice (nouveau : ACCORD rapport + MT5)",
       "resume": "PROPOSÉ, EN VEILLE JUSQU'À TA DÉCISION : la clôture H4 de 11h00 Paris (0,56416) a dépassé 0,56401 ; H4 et D1 sont maintenant haussiers, comme le rapport (achat n°2). Cassure très courte : 1,5 pip. BUY LIMIT 0,5625, prix 0,5642, 17 pips plus haut. NE PAS acheter au marché. Si le prix est déjà sous 0,"
+    },
+    {
+      "date": "2026-12-29",
+      "version": 16,
+      "decision": "A POSÉ par l'utilisatrice (11h19 Paris)",
+      "resume": "POSÉ mar. 29/12 à 11h19 Paris par l'utilisatrice, en 2 ordres BUY LIMIT de 0,23 lot au même prix : 611756597 (TP 0,5660) et 611756596 (TP 0,5690). Entrée 0,5625 et SL 0,5579 identiques au plan ; 0,46 lot en tout = 0,25 % ≈ 245 $. NE PAS acheter au marché. À retirer jeu. 31/12 avant 17h00 Paris s'il n'est pas déclenché."
     }
   ]
 }
