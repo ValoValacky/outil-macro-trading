@@ -1,219 +1,230 @@
 {
-  "created": "2026-12-29 11:55",
-  "created_server_date": "2026-12-29",
-  "valid_until": "2026-12-31",
-  "version": 18,
-  "pip": 0.0001,
-  "timeframe": "D1",
-  "pair": "GBPUSD",
-  "bias": "Rapport du 28/12 (lu en entier) : bourse en hausse modérée, USD 8 > EUR 5 > AUD 4 > JPY 4 > GBP 3 > CAD 3 > NZD 3 > CHF 2. Paire : à éviter (était vente n°5).",
-  "levels": {
-    "dernier_cours": 1.27691,
-    "atr_d1": 0.00767,
-    "mm20_d1": 1.29689,
-    "mm50_d1": 1.31704,
-    "plus_haut_20j": 1.31436,
-    "plus_bas_20j": 1.27146
+ "created": "2026-12-30 10:58",
+ "created_server_date": "2026-12-30",
+ "valid_until": "2026-12-31",
+ "version": 19,
+ "pip": 0.0001,
+ "timeframe": "D1",
+ "pair": "GBPUSD",
+ "bias": "Rapport du 28/12 (lu en entier) : bourse en hausse modérée, USD 8 > EUR 5 > AUD 4 > JPY 4 > GBP 3 > CAD 3 > NZD 3 > CHF 2. Paire : à éviter (était vente n°5).",
+ "levels": {
+  "dernier_cours": 1.27691,
+  "atr_d1": 0.00767,
+  "mm20_d1": 1.29689,
+  "mm50_d1": 1.31704,
+  "plus_haut_20j": 1.31436,
+  "plus_bas_20j": 1.27146
+ },
+ "plans": [
+  {
+   "id": "A",
+   "nom": "Vente du retour à 1,2770 après le PCE (entrée rapprochée le 23/12)",
+   "side": "sell",
+   "type": "limit",
+   "entry": 1.277,
+   "sl": 1.2865,
+   "tp": [
+    1.272,
+    1.266
+   ],
+   "lot": 0.26,
+   "risque_pct": 0.25,
+   "lot_texte": "SELL LIMIT 0,26 lot = 0,25 % (≈ 247 $, bouton 0,25 % de Magic Panel) ; entrée à 0,34 ATR du cours (1,2744) ; SL 1,2865 = 95 pip = 1,23 ATR ; TP1 1,2720 = +50 pip = +0,53 R ; TP2 1,2660 = +110 pip = +1,16 R",
+   "condition_texte": "TERMINÉ : objectif 1,2720 touché mer. 30/12 à 08h13 Paris (09h13 serveur), sortie 1,27194 : +131,56 $ de prix, −4,90 $ de frais de nuit, −1,30 $ de commission = +125,36 $, soit +0,51 R et +0,13 % du compte.",
+   "invalidation_texte": "NIVEAU FIGÉ à l'entrée : clôture H4 au-dessus de 1,28179 -> garder ou couper décidé le jour même par l'utilisatrice, sans nouveau seuil (jamais fermer seul) ; le SL reste en place",
+   "invalidation": {
+    "type": "h4_close_above",
+    "level": 1.28179
+   },
+   "statut": "terminé",
+   "condition": {
+    "type": "none"
+   },
+   "source": "rapport + MT5 (ACCORD)",
+   "contre_argument": "Une clôture D1 du DXY.cash sous 105,81 (106,04 le 24/12) : le dollar perdrait son avance.",
+   "niveau_fige": {
+    "level": 1.28179,
+    "type": "h4_close_above",
+    "origine": "invalidation H4 du plan v12, en vigueur au déclenchement du 24/12 02h49 Paris",
+    "regle": "ne change jamais après l'entrée"
+   },
+   "resultat": {
+    "usd": 125.36,
+    "R": 0.51,
+    "pct": 0.13
+   }
+  }
+ ],
+ "positions_suivies": [],
+ "evenements": [
+  {
+   "quand_serveur": "2026-12-29 16:00",
+   "texte": "Mar. 29/12 15h00 Paris (16h00 serveur) : prix immobiliers américains (Case-Shiller, FHFA). Faible."
   },
-  "plans": [
-    {
-      "id": "A",
-      "nom": "Vente du retour à 1,2770 après le PCE (entrée rapprochée le 23/12)",
-      "side": "sell",
-      "type": "limit",
-      "entry": 1.277,
-      "sl": 1.2865,
-      "tp": [
-        1.272,
-        1.266
-      ],
-      "lot": 0.26,
-      "risque_pct": 0.25,
-      "lot_texte": "SELL LIMIT 0,26 lot = 0,25 % (≈ 247 $, bouton 0,25 % de Magic Panel) ; entrée à 0,34 ATR du cours (1,2744) ; SL 1,2865 = 95 pip = 1,23 ATR ; TP1 1,2720 = +50 pip = +0,53 R ; TP2 1,2660 = +110 pip = +1,16 R",
-      "condition_texte": "POSITION OUVERTE. −0,18 R (−44 $, frais de nuit compris) au prix 1,27853. Niveau figé 1,28179 : tient (plus haute clôture H4 depuis l'entrée : 1,28029). H4 et D1 baissiers. SL et TP inchangés. Ne jamais fermer seul ; décision de l'utilisatrice.",
-      "invalidation_texte": "NIVEAU FIGÉ à l'entrée : clôture H4 au-dessus de 1,28179 -> garder ou couper décidé le jour même par l'utilisatrice, sans nouveau seuil (jamais fermer seul) ; le SL reste en place",
-      "invalidation": {
-        "type": "h4_close_above",
-        "level": 1.28179
-      },
-      "statut": "déclenché",
-      "condition": {
-        "type": "none"
-      },
-      "source": "rapport + MT5 (ACCORD)",
-      "contre_argument": "Une clôture D1 du DXY.cash sous 105,81 (106,04 le 24/12) : le dollar perdrait son avance.",
-      "niveau_fige": {
-        "level": 1.28179,
-        "type": "h4_close_above",
-        "origine": "invalidation H4 du plan v12, en vigueur au déclenchement du 24/12 02h49 Paris",
-        "regle": "ne change jamais après l'entrée"
-      }
-    }
-  ],
-  "positions_suivies": [],
-  "evenements": [
-    {
-      "quand_serveur": "2026-12-29 16:00",
-      "texte": "Mar. 29/12 15h00 Paris (16h00 serveur) : prix immobiliers américains (Case-Shiller, FHFA). Faible."
-    },
-    {
-      "quand_serveur": "2026-12-29 17:30",
-      "texte": "Mar. 29/12 16h30 Paris (17h30 serveur) : services de la Fed de Dallas. Faible."
-    },
-    {
-      "quand_serveur": "2026-12-30 10:00",
-      "texte": "Mer. 30/12 09h00 Paris (10h00 serveur, heure habituelle non confirmée) : CPI flash espagnol. Moyen pour l'euro."
-    },
-    {
-      "quand_serveur": "2026-12-30 16:45",
-      "texte": "Mer. 30/12 15h45 Paris (16h45 serveur) : PMI de Chicago. Fort selon MT5 pour le dollar."
-    },
-    {
-      "quand_serveur": "2026-12-30 17:30",
-      "texte": "Mer. 30/12 16h30 Paris (17h30 serveur) : stocks de pétrole américains (EIA). Fort selon MT5 ; le pétrole touche le CAD : aucun nouvel ordre en CAD de 15h30 à 16h30 Paris (règle 7)."
-    },
-    {
-      "quand_serveur": "2026-12-30 21:00",
-      "texte": "Mer. 30/12 20h00 Paris (21h00 serveur) : compte rendu de la réunion de la Fed (FOMC Minutes). FORT pour le dollar et l'or : aucun nouvel ordre en dollar de 19h00 à 20h00 Paris (règle 7) ; aucune décision de fermeture dans l'heure qui suit."
-    },
-    {
-      "quand_serveur": "2026-12-31 03:30",
-      "texte": "Jeu. 31/12 02h30 Paris (03h30 serveur, heure habituelle non confirmée) : PMI chinois (NBS). Moyen pour l'AUD et le NZD."
-    },
-    {
-      "quand_serveur": "2026-12-31 15:30",
-      "texte": "Jeu. 31/12 14h30 Paris (15h30 serveur) : inscriptions au chômage américaines. Fort selon MT5 pour le dollar."
-    },
-    {
-      "quand_serveur": "2026-12-31 18:00",
-      "texte": "Jeu. 31/12 : Saint-Sylvestre, séance réduite (Allemagne et Japon fermés). Retirer tout ordre non déclenché avant 17h00 Paris (18h00 serveur ; heure exacte de fermeture à vérifier dans MT5) ; décider des positions avant la fermeture."
-    },
-    {
-      "quand_serveur": "2027-01-01 09:00",
-      "texte": "Ven. 01/01 : jour de l'An, marchés fermés. Aucun suivi."
-    }
-  ],
-  "regles": "Vendre GBPUSD = GBP vendu (2e, avec GBPJPY ouvert) + USD acheté : 3e dollar avec USDCAD A + AUDUSD A (règle 2).",
-  "journal": [
-    {
-      "date": "2026-12-04",
-      "version": 1,
-      "decision": "plan d'AVANCE de la semaine du 07/12 écrit le vendredi 04/12 (rapport USD exceptionnel NFP) : statut en_veille, À CONFIRMER LUNDI",
-      "resume": "Vente du rebond sur le haut du NFP / ancien plancher (1,3018) ; entrée 1.3018, SL 1.3103, lot 0.29"
-    },
-    {
-      "date": "2026-12-06",
-      "version": 2,
-      "decision": "préparation du dimanche 06/12 pour la semaine du 07/12 : plan A en_veille « À CONFIRMER LUNDI »",
-      "resume": "Vente du retour sous 1,3015 (ancien plancher 1,3000-1,3011) ; LIMIT sell entrée 1.3015, SL 1.31, TP [1.2925, 1.2885], lot 0.29 (0.25 %) ; EN VEILLE : règle 2 (3e dollar acheté) + rapport du 30/11 « à éviter »."
-    },
-    {
-      "date": "2026-12-07",
-      "version": 3,
-      "decision": "A en veille, non confirmé : rapport du 07/12 « à éviter » + règle 2",
-      "resume": "prix 1,3008 à 7 pip de l'entrée 1,3015"
-    },
-    {
-      "date": "2026-12-11",
-      "version": 4,
-      "decision": "A reste en veille, expire ce soir (jamais posé)",
-      "resume": "suivi du vendredi 11/12 (10h Paris)"
-    },
-    {
-      "date": "2026-12-13",
-      "version": 5,
-      "decision": "préparation du dimanche 13/12 pour la semaine du 14/12 : plan A en_veille « À CONFIRMER LUNDI »",
-      "resume": "Vente d'un retour à 1,2945 dans la baisse H4/D1 — MT5 contre le rapport (« à éviter ») ; limit sell entrée 1.2945, SL 1.307, TP [1.286, 1.28], lot 0.2 (0.25 %)"
-    },
-    {
-      "date": "2026-12-14",
-      "version": 6,
-      "decision": "A reste en veille : 2e pari dollar donné à XAUUSD (accord rapport) ; entrée rapprochée à 1,2935",
-      "resume": "SELL LIMIT 1,2935 / SL 1,3070 / TP 1,2860-1,2800, 0,18 lot (si choisi à la place de l'or)"
-    },
-    {
-      "date": "2026-12-20",
-      "version": 7,
-      "decision": "préparation du dimanche 20/12 pour la semaine du 21 au 24/12 : plan A en_veille « À CONFIRMER LUNDI » (MT5 contre le rapport, priorité veille)",
-      "resume": "SELL LIMIT 1.2798 / SL 1.2895 / TP [1.2725, 1.266], 0.25 lot (0.24 %) ; ancien plan archivé en plan_v6_2026-12-20_fin.json"
-    },
-    {
-      "date": "2026-12-21",
-      "version": 8,
-      "decision": "ACCORD (vente n°5 du rapport) mais NON POSABLE : fenêtre du rapport (lun.-mar.) incompatible avec la règle fin d'année ; EN VEILLE",
-      "resume": "Rapport : vente n°5, autorisée lun.-mar. seulement, sortie obligatoire mar. 22/12 au soir. MT5 : H4 BOS baissier 10/12 (correction 30 %), D1 BOS baissier 19/11 = CONCORDANT. Règle fin d'année : aucune pose avant le PCE du mer. 23/12 → pas de fenêtre."
-    },
-    {
-      "date": "2026-12-21",
-      "version": 9,
-      "decision": "CONFIRMÉ (ACCORD rapport vente n°5 + MT5) : à poser après le PCE (fenêtre dollar rouverte par l'utilisatrice)",
-      "resume": "Fenêtre dollar rouverte après le PCE (décision de l'utilisatrice du 21/12)."
-    },
-    {
-      "date": "2026-12-22",
-      "version": 10,
-      "decision": "CHOISI par l'utilisatrice (22/12) face à GBPCAD : 2e vente de livre, à poser après le PCE, niveaux inchangés",
-      "resume": "CHOISI par l'utilisatrice (22/12) face à GBPCAD : 2e vente de livre, à poser après le PCE, niveaux inchangés"
-    },
-    {
-      "date": "2026-12-23",
-      "version": 11,
-      "decision": "revérifié mer. 23/12 10h : niveaux inchangés, à poser après le PCE (priorité 2)",
-      "resume": "prix 1,2784, un peu trop près de l'entrée (0,18 ATR) ; H4 et D1 baissiers"
-    },
-    {
-      "date": "2026-12-23",
-      "version": 12,
-      "decision": "MODIFIÉ, à poser (en_attente) : SELL LIMIT 1,2770 / 1,2865 / 1,2720, 0,25 %.",
-      "resume": "Prix 1,2744 : ancienne entrée 1,2798 trop loin (0,70 ATR) ; nouvelle entrée à 0,34 ATR."
-    },
-    {
-      "date": "2026-12-23",
-      "version": 12,
-      "decision": "POSÉ par l'utilisatrice (ticket 609826673, posé 15h38 Paris)",
-      "resume": "identique au plan (0,26 lot, 1,2770 / 1,2865 / 1,2720)"
-    },
-    {
-      "date": "2026-12-24",
-      "version": 13,
-      "decision": "DÉCLENCHÉ jeu. 24/12 à 02h49 Paris (03h49 serveur) à 1,2770, 0,26 lot. Position gardée.",
-      "resume": "prix 1,27615 = +0,09 R (+22 $, frais de nuit compris)"
-    },
-    {
-      "date": "2026-12-24",
-      "version": 13,
-      "decision": "signal d'alerte ajouté : clôture D1 du DXY sous 105,81",
-      "resume": "saison du dollar pas commencée le 24/12 (DXY 106,34) ; à vérifier à chaque suivi"
-    },
-    {
-      "date": "2026-12-25",
-      "version": 14,
-      "decision": "garder ; POSITION GARDÉE : le scénario tient, H4 et D1 baissiers.",
-      "resume": "clôture du 24/12 1,27903 = −0,26 R (−64 $, frais de nuit compris)"
-    },
-    {
-      "date": "2026-12-25",
-      "version": 15,
-      "decision": "niveau d'alerte H4 figé : 1.28179",
-      "resume": "règle validée par l'utilisatrice le 25/12"
-    },
-    {
-      "date": "2026-12-27",
-      "version": 16,
-      "decision": "préparation du dimanche 27/12 : position suivie, rien à faire",
-      "resume": "−0,26 R (−65 $, frais de nuit compris) ; niveau figé 1,28179 tient (plus haute clôture H4 depuis l'entrée : 1,28029)"
-    },
-    {
-      "date": "2026-12-28",
-      "version": 17,
-      "decision": "suivi du lundi 28/12 : gardée",
-      "resume": "+0,18 R (+44 $, frais de nuit compris) au prix 1,27521. Niveau figé 1,28179 : tient (plus haute clôture H4 depuis l'entrée : 1,28029). H4 et D1 baissiers. SL et TP inchangés."
-    },
-    {
-      "date": "2026-12-29",
-      "version": 18,
-      "decision": "suivi du mardi 29/12 : POURSUIT",
-      "resume": "POSITION OUVERTE. −0,18 R (−44 $, frais de nuit compris) au prix 1,27853. Niveau figé 1,28179 : tient (plus haute clôture H4 depuis l'entrée : 1,28029). H4 et D1 baissiers. SL et TP inchangés. Ne jamais fermer seul ; décision de l'utilisatrice."
-    }
-  ]
+  {
+   "quand_serveur": "2026-12-29 17:30",
+   "texte": "Mar. 29/12 16h30 Paris (17h30 serveur) : services de la Fed de Dallas. Faible."
+  },
+  {
+   "quand_serveur": "2026-12-30 10:00",
+   "texte": "Mer. 30/12 09h00 Paris (10h00 serveur, heure habituelle non confirmée) : CPI flash espagnol. Moyen pour l'euro."
+  },
+  {
+   "quand_serveur": "2026-12-30 16:45",
+   "texte": "Mer. 30/12 15h45 Paris (16h45 serveur) : PMI de Chicago. Fort selon MT5 pour le dollar."
+  },
+  {
+   "quand_serveur": "2026-12-30 17:30",
+   "texte": "Mer. 30/12 16h30 Paris (17h30 serveur) : stocks de pétrole américains (EIA). Fort selon MT5 ; le pétrole touche le CAD : aucun nouvel ordre en CAD de 15h30 à 16h30 Paris (règle 7)."
+  },
+  {
+   "quand_serveur": "2026-12-30 21:00",
+   "texte": "Mer. 30/12 20h00 Paris (21h00 serveur) : compte rendu de la réunion de la Fed (FOMC Minutes). FORT pour le dollar et l'or : aucun nouvel ordre en dollar de 19h00 à 20h00 Paris (règle 7) ; aucune décision de fermeture dans l'heure qui suit."
+  },
+  {
+   "quand_serveur": "2026-12-31 03:30",
+   "texte": "Jeu. 31/12 02h30 Paris (03h30 serveur, heure habituelle non confirmée) : PMI chinois (NBS). Moyen pour l'AUD et le NZD."
+  },
+  {
+   "quand_serveur": "2026-12-31 15:30",
+   "texte": "Jeu. 31/12 14h30 Paris (15h30 serveur) : inscriptions au chômage américaines. Fort selon MT5 pour le dollar."
+  },
+  {
+   "quand_serveur": "2026-12-31 18:00",
+   "texte": "Jeu. 31/12 : Saint-Sylvestre, séance réduite (Allemagne et Japon fermés). Retirer tout ordre non déclenché avant 17h00 Paris (18h00 serveur ; heure exacte de fermeture à vérifier dans MT5) ; décider des positions avant la fermeture."
+  },
+  {
+   "quand_serveur": "2027-01-01 09:00",
+   "texte": "Ven. 01/01 : jour de l'An, marchés fermés. Aucun suivi."
+  }
+ ],
+ "regles": "Vendre GBPUSD = GBP vendu (2e, avec GBPJPY ouvert) + USD acheté : 3e dollar avec USDCAD A + AUDUSD A (règle 2).",
+ "journal": [
+  {
+   "date": "2026-12-04",
+   "version": 1,
+   "decision": "plan d'AVANCE de la semaine du 07/12 écrit le vendredi 04/12 (rapport USD exceptionnel NFP) : statut en_veille, À CONFIRMER LUNDI",
+   "resume": "Vente du rebond sur le haut du NFP / ancien plancher (1,3018) ; entrée 1.3018, SL 1.3103, lot 0.29"
+  },
+  {
+   "date": "2026-12-06",
+   "version": 2,
+   "decision": "préparation du dimanche 06/12 pour la semaine du 07/12 : plan A en_veille « À CONFIRMER LUNDI »",
+   "resume": "Vente du retour sous 1,3015 (ancien plancher 1,3000-1,3011) ; LIMIT sell entrée 1.3015, SL 1.31, TP [1.2925, 1.2885], lot 0.29 (0.25 %) ; EN VEILLE : règle 2 (3e dollar acheté) + rapport du 30/11 « à éviter »."
+  },
+  {
+   "date": "2026-12-07",
+   "version": 3,
+   "decision": "A en veille, non confirmé : rapport du 07/12 « à éviter » + règle 2",
+   "resume": "prix 1,3008 à 7 pip de l'entrée 1,3015"
+  },
+  {
+   "date": "2026-12-11",
+   "version": 4,
+   "decision": "A reste en veille, expire ce soir (jamais posé)",
+   "resume": "suivi du vendredi 11/12 (10h Paris)"
+  },
+  {
+   "date": "2026-12-13",
+   "version": 5,
+   "decision": "préparation du dimanche 13/12 pour la semaine du 14/12 : plan A en_veille « À CONFIRMER LUNDI »",
+   "resume": "Vente d'un retour à 1,2945 dans la baisse H4/D1 — MT5 contre le rapport (« à éviter ») ; limit sell entrée 1.2945, SL 1.307, TP [1.286, 1.28], lot 0.2 (0.25 %)"
+  },
+  {
+   "date": "2026-12-14",
+   "version": 6,
+   "decision": "A reste en veille : 2e pari dollar donné à XAUUSD (accord rapport) ; entrée rapprochée à 1,2935",
+   "resume": "SELL LIMIT 1,2935 / SL 1,3070 / TP 1,2860-1,2800, 0,18 lot (si choisi à la place de l'or)"
+  },
+  {
+   "date": "2026-12-20",
+   "version": 7,
+   "decision": "préparation du dimanche 20/12 pour la semaine du 21 au 24/12 : plan A en_veille « À CONFIRMER LUNDI » (MT5 contre le rapport, priorité veille)",
+   "resume": "SELL LIMIT 1.2798 / SL 1.2895 / TP [1.2725, 1.266], 0.25 lot (0.24 %) ; ancien plan archivé en plan_v6_2026-12-20_fin.json"
+  },
+  {
+   "date": "2026-12-21",
+   "version": 8,
+   "decision": "ACCORD (vente n°5 du rapport) mais NON POSABLE : fenêtre du rapport (lun.-mar.) incompatible avec la règle fin d'année ; EN VEILLE",
+   "resume": "Rapport : vente n°5, autorisée lun.-mar. seulement, sortie obligatoire mar. 22/12 au soir. MT5 : H4 BOS baissier 10/12 (correction 30 %), D1 BOS baissier 19/11 = CONCORDANT. Règle fin d'année : aucune pose avant le PCE du mer. 23/12 → pas de fenêtre."
+  },
+  {
+   "date": "2026-12-21",
+   "version": 9,
+   "decision": "CONFIRMÉ (ACCORD rapport vente n°5 + MT5) : à poser après le PCE (fenêtre dollar rouverte par l'utilisatrice)",
+   "resume": "Fenêtre dollar rouverte après le PCE (décision de l'utilisatrice du 21/12)."
+  },
+  {
+   "date": "2026-12-22",
+   "version": 10,
+   "decision": "CHOISI par l'utilisatrice (22/12) face à GBPCAD : 2e vente de livre, à poser après le PCE, niveaux inchangés",
+   "resume": "CHOISI par l'utilisatrice (22/12) face à GBPCAD : 2e vente de livre, à poser après le PCE, niveaux inchangés"
+  },
+  {
+   "date": "2026-12-23",
+   "version": 11,
+   "decision": "revérifié mer. 23/12 10h : niveaux inchangés, à poser après le PCE (priorité 2)",
+   "resume": "prix 1,2784, un peu trop près de l'entrée (0,18 ATR) ; H4 et D1 baissiers"
+  },
+  {
+   "date": "2026-12-23",
+   "version": 12,
+   "decision": "MODIFIÉ, à poser (en_attente) : SELL LIMIT 1,2770 / 1,2865 / 1,2720, 0,25 %.",
+   "resume": "Prix 1,2744 : ancienne entrée 1,2798 trop loin (0,70 ATR) ; nouvelle entrée à 0,34 ATR."
+  },
+  {
+   "date": "2026-12-23",
+   "version": 12,
+   "decision": "POSÉ par l'utilisatrice (ticket 609826673, posé 15h38 Paris)",
+   "resume": "identique au plan (0,26 lot, 1,2770 / 1,2865 / 1,2720)"
+  },
+  {
+   "date": "2026-12-24",
+   "version": 13,
+   "decision": "DÉCLENCHÉ jeu. 24/12 à 02h49 Paris (03h49 serveur) à 1,2770, 0,26 lot. Position gardée.",
+   "resume": "prix 1,27615 = +0,09 R (+22 $, frais de nuit compris)"
+  },
+  {
+   "date": "2026-12-24",
+   "version": 13,
+   "decision": "signal d'alerte ajouté : clôture D1 du DXY sous 105,81",
+   "resume": "saison du dollar pas commencée le 24/12 (DXY 106,34) ; à vérifier à chaque suivi"
+  },
+  {
+   "date": "2026-12-25",
+   "version": 14,
+   "decision": "garder ; POSITION GARDÉE : le scénario tient, H4 et D1 baissiers.",
+   "resume": "clôture du 24/12 1,27903 = −0,26 R (−64 $, frais de nuit compris)"
+  },
+  {
+   "date": "2026-12-25",
+   "version": 15,
+   "decision": "niveau d'alerte H4 figé : 1.28179",
+   "resume": "règle validée par l'utilisatrice le 25/12"
+  },
+  {
+   "date": "2026-12-27",
+   "version": 16,
+   "decision": "préparation du dimanche 27/12 : position suivie, rien à faire",
+   "resume": "−0,26 R (−65 $, frais de nuit compris) ; niveau figé 1,28179 tient (plus haute clôture H4 depuis l'entrée : 1,28029)"
+  },
+  {
+   "date": "2026-12-28",
+   "version": 17,
+   "decision": "suivi du lundi 28/12 : gardée",
+   "resume": "+0,18 R (+44 $, frais de nuit compris) au prix 1,27521. Niveau figé 1,28179 : tient (plus haute clôture H4 depuis l'entrée : 1,28029). H4 et D1 baissiers. SL et TP inchangés."
+  },
+  {
+   "date": "2026-12-29",
+   "version": 18,
+   "decision": "suivi du mardi 29/12 : POURSUIT",
+   "resume": "POSITION OUVERTE. −0,18 R (−44 $, frais de nuit compris) au prix 1,27853. Niveau figé 1,28179 : tient (plus haute clôture H4 depuis l'entrée : 1,28029). H4 et D1 baissiers. SL et TP inchangés. Ne jamais fermer seul ; décision de l'utilisatrice."
+  },
+  {
+   "date": "2026-12-30",
+   "version": 19,
+   "decision": "suivi du mercredi 30/12 : A TERMINÉ : objectif touché, +0,51 R",
+   "resume": "TERMINÉ : objectif 1,2720 touché mer. 30/12 à 08h13 Paris (09h13 serveur), sortie 1,27194 : +131,56 $ de prix, −4,90 $ de frais de nuit, −1,30 $ de commission = +125,36 $, soit +0,51 R et +0,13 % du compte."
+  }
+ ]
 }
