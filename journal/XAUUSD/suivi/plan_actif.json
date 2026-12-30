@@ -1,8 +1,8 @@
 {
- "created": "2026-12-30 10:58",
+ "created": "2026-12-30 11:15",
  "created_server_date": "2026-12-30",
  "valid_until": "2026-12-31",
- "version": 50,
+ "version": 51,
  "pip": 1.0,
  "timeframe": "D1",
  "pair": "XAUUSD",
@@ -29,14 +29,14 @@
    ],
    "lot": 0.02,
    "risque_pct": 0.21,
-   "lot_texte": "SELL LIMIT 0,02 lot = 0,21 % (≈ 208 $, bouton 0,25 % de Magic Panel) ; prix 3 555 $, entrée 3 580 $ à 25 $ (0,29 ATR) ; SL 3 684 $ = 104 $ = 1,21 ATR ; TP1 3 505 $ = +0,72 R ; TP2 3 430 $ = +1,44 R",
-   "condition_texte": "PROPOSÉ, EN VEILLE JUSQU'À LA DÉCISION DE L'UTILISATRICE : la règle 2 ne bloque plus (GBPUSD fermé, dollar acheté 1 fois). Posable seulement avant mer. 30/12 18h00 Paris, et à retirer à 18h00 s'il n'est pas déclenché. Avis : laisser passer (compte rendu de la Fed à 20h00 Paris, D1 encore haussier, marché creux). Prix 3 555 $, entrée 3 580 $ à 25 $ (0,29 ATR). NE PAS vendre au marché.",
+   "lot_texte": "RÉEL : 2 x 0,01 lot = 0,02 lot = 0,21 % (≈ 208 $) ; TP 3 505 $ = +0,72 R, TP 3 430 $ = +1,44 R ; les deux touchés = +1,08 R en moyenne",
+   "condition_texte": "POSÉ mer. 30/12 à 10h21 Paris (11h21 serveur) par l'utilisatrice, en 2 SELL LIMIT de 0,01 lot à 3 580 $ : 612335414 (TP 3 505 $) et 612335415 (TP 3 430 $), SL 3 684 $, identiques au plan. NE PAS vendre au marché. À RETIRER (les 2 ordres) mer. 30/12 à 18h00 Paris (19h00 serveur) s'ils ne sont pas déclenchés, avant le compte rendu de la Fed de 20h00 Paris.",
    "invalidation_texte": "clôture H4 au-dessus de 3 662,34 $ (dernier sommet H4) avant le déclenchement",
    "invalidation": {
     "type": "h4_close_above",
     "level": 3662.34
    },
-   "statut": "en_veille",
+   "statut": "en_attente",
    "condition": {
     "type": "none"
    },
@@ -377,6 +377,12 @@
    "version": 50,
    "decision": "suivi du mercredi 30/12 : A MODIFIÉ (SL 3 684 $) et PROPOSÉ : règle 2 libérée par GBPUSD",
    "resume": "PROPOSÉ, EN VEILLE JUSQU'À LA DÉCISION DE L'UTILISATRICE : la règle 2 ne bloque plus (GBPUSD fermé, dollar acheté 1 fois). Posable seulement avant mer. 30/12 18h00 Paris, et à retirer à 18h00 s'il n'est pas déclenché. Avis : laisser passer (compte rendu de la Fed à 20h00 Paris, D1 encore haussier, m"
+  },
+  {
+   "date": "2026-12-30",
+   "version": 51,
+   "decision": "A POSÉ par l'utilisatrice (10h21 Paris)",
+   "resume": "POSÉ mer. 30/12 à 10h21 Paris (11h21 serveur) par l'utilisatrice, en 2 SELL LIMIT de 0,01 lot à 3 580 $ : 612335414 (TP 3 505 $) et 612335415 (TP 3 430 $), SL 3 684 $, identiques au plan. NE PAS vendre au marché. À RETIRER (les 2 ordres) mer. 30/12 à 18h00 Paris (19h00 serveur) s'ils ne sont pas déc"
   }
  ],
  "rapport_or": {
