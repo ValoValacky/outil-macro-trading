@@ -1,8 +1,8 @@
 {
- "created": "2026-12-30 10:58",
- "created_server_date": "2026-12-30",
+ "created": "2026-12-31 11:00",
+ "created_server_date": "2026-12-31",
  "valid_until": "2026-12-31",
- "version": 11,
+ "version": 12,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "EURCAD",
@@ -29,18 +29,23 @@
    "lot": 0.38,
    "risque_pct": 0.25,
    "lot_texte": "SELL LIMIT 0,38 lot = 0,25 % (≈ 243 $, bouton 0,25 % de Magic Panel) ; prix 1,53328, entrée 1,5368 à 35 pips (0,47 ATR) ; SL 1,5460 = 92 pips = 1,23 ATR ; TP1 1,5325 = +43 pips = +0,47 R ; TP2 1,5235 = +133 pips = +1,45 R ; touché avant jeudi soir : 241 semaines sur 362 depuis 2020, soit 67 % (33 % dès lundi)",
-   "condition_texte": "POSÉ lun. 28/12 à 10h57 Paris (ticket 611151248), identique au plan. SELL LIMIT 1,5368 : prix 1,5300, 68 pips plus bas (0,97 ATR) ; manqué de 5 pips le 29/12 (haut 1,53633). H4 et D1 baissiers contre le rapport (achat n°4). NE PAS vendre au marché. À retirer au plus tard jeu. 31/12 avant 17h00 Paris (18h00 serveur). Le rapport déconseille toute nouvelle position après mer. 30/12 18h00 Paris : le garder ou le retirer ce soir est la décision de l'utilisatrice.",
+   "condition_texte": "TERMINÉ sans déclenchement : SELL LIMIT 1,5368 perdu avec l'ancien compte 1515615157 (échéance du 31/12 à 00h56 Paris). Résultat 0. Prix 1,5271, soit 97 pips sous l'entrée. Rien à reposer avant la préparation du dimanche 03/01/2027.",
    "invalidation_texte": "clôture H4 au-dessus de 1,54465 (plus haut de la semaine passée) avant le déclenchement",
    "invalidation": {
     "type": "h4_close_above",
     "level": 1.54465
    },
-   "statut": "en_attente",
+   "statut": "terminé",
    "condition": {
     "type": "none"
    },
    "source": "MT5 contre le rapport",
-   "contre_argument": "Le CPI flash espagnol (mer. 30/12 09h00 Paris) au-dessus de 4,0 % : la BCE pourrait monter encore, l'euro repartirait. Le pétrole WTI (USOIL.cash dans MT5) sous 77 $ (81,38 $ lundi matin) : le CAD perd son principal soutien."
+   "contre_argument": "Le CPI flash espagnol (mer. 30/12 09h00 Paris) au-dessus de 4,0 % : la BCE pourrait monter encore, l'euro repartirait. Le pétrole WTI (USOIL.cash dans MT5) sous 77 $ (81,38 $ lundi matin) : le CAD perd son principal soutien.",
+   "resultat": {
+    "usd": 0,
+    "R": 0,
+    "pct": 0
+   }
   }
  ],
  "positions_suivies": [],
@@ -153,6 +158,12 @@
    "version": 11,
    "decision": "suivi du mercredi 30/12 : POURSUIT, ordre posé, manqué de 5 pips le 29/12",
    "resume": "POSÉ lun. 28/12 à 10h57 Paris (ticket 611151248), identique au plan. SELL LIMIT 1,5368 : prix 1,5300, 68 pips plus bas (0,97 ATR) ; manqué de 5 pips le 29/12 (haut 1,53633). H4 et D1 baissiers contre le rapport (achat n°4). NE PAS vendre au marché. À retirer au plus tard jeu. 31/12 avant 17h00 Paris"
+  },
+  {
+   "date": "2026-12-31",
+   "version": 12,
+   "decision": "A TERMINÉ (fin du compte 1515615157)",
+   "resume": "TERMINÉ sans déclenchement : SELL LIMIT 1,5368 perdu avec l'ancien compte 1515615157 (échéance du 31/12 à 00h56 Paris). Résultat 0. Prix 1,5271, soit 97 pips sous l'entrée. Rien à reposer avant la préparation du dimanche 03/01/2027."
   }
  ]
 }

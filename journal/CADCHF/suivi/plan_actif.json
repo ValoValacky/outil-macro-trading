@@ -1,8 +1,8 @@
 {
- "created": "2026-12-30 10:58",
- "created_server_date": "2026-12-30",
+ "created": "2026-12-31 11:00",
+ "created_server_date": "2026-12-31",
  "valid_until": "2026-12-31",
- "version": 16,
+ "version": 17,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "CADCHF",
@@ -29,18 +29,31 @@
    "lot": 0.53,
    "risque_pct": 0.25,
    "lot_texte": "BUY LIMIT 0,53 lot = 0,25 % (≈ 245 $, bouton 0,25 % de Magic Panel) ; prix 0,60264, entrée 0,6010 à 16 pips (0,50 ATR) ; SL 0,5970 = 40 pips = 1,22 ATR ; TP1 0,6031 = +21 pips = +0,52 R ; TP2 0,6038 = +28 pips = +0,70 R ; touché avant jeudi soir : 248 semaines sur 362 depuis 2020, soit 69 % (31 % dès lundi)",
-   "condition_texte": "POSÉ lun. 28/12 à 10h41 Paris (ticket 611146713), identique au plan. BUY LIMIT 0,6010 : prix 0,60145, 4,5 pips plus haut (0,14 ATR) ; peut s'ouvrir à tout moment. H4 et D1 haussiers. NE PAS acheter au marché. À retirer au plus tard jeu. 31/12 avant 17h00 Paris (18h00 serveur). Le rapport déconseille toute nouvelle position après mer. 30/12 18h00 Paris : le garder ou le retirer ce soir est la décision de l'utilisatrice.",
+   "condition_texte": "TERMINÉ. Compte d'essai 1515615157 arrivé à échéance : FTMO a fermé la position au marché jeu. 31/12 à 00h56 Paris (01h56 serveur), sortie 0,60239 : +85 $ = +0,35 R = +0,08 % du compte. Montant de prix, avant frais de nuit et commission (relevé FTMO à consulter pour le net). L'ordre s'était déclenché mer. 30/12 vers 11h22 Paris (12h22 serveur) à 0,6010.",
    "invalidation_texte": "clôture H4 sous 0,59972 (dernier creux H4) avant le déclenchement",
    "invalidation": {
     "type": "h4_close_below",
     "level": 0.59972
    },
-   "statut": "en_attente",
+   "statut": "terminé",
    "condition": {
     "type": "none"
    },
    "source": "MT5 seul (paire non citée par le rapport du 28/12 ; son classement va dans le même sens : CAD 3/10, CHF 2/10)",
-   "contre_argument": "Le pétrole WTI (USOIL.cash dans MT5) sous 77 $ (81,38 $ lundi matin) : le CAD perd son principal soutien. Le rapport baisse le CAD de 4 à 3/10 et conseille de le vendre contre USD et EUR."
+   "contre_argument": "Le pétrole WTI (USOIL.cash dans MT5) sous 77 $ (81,38 $ lundi matin) : le CAD perd son principal soutien. Le rapport baisse le CAD de 4 à 3/10 et conseille de le vendre contre USD et EUR.",
+   "resultat": {
+    "usd": 84.54,
+    "R": 0.35,
+    "pct": 0.08,
+    "avant_frais": true,
+    "sortie": "0,60239"
+   },
+   "niveau_fige": {
+    "level": 0.59972,
+    "type": "h4_close_below",
+    "origine": "invalidation H4 du plan v16, en vigueur au déclenchement du 30/12 11h22 Paris",
+    "regle": "ne change jamais après l'entrée"
+   }
   }
  ],
  "positions_suivies": [],
@@ -202,6 +215,12 @@
    "version": 16,
    "decision": "suivi du mercredi 30/12 : POURSUIT, ordre posé, entrée à 4,5 pips",
    "resume": "POSÉ lun. 28/12 à 10h41 Paris (ticket 611146713), identique au plan. BUY LIMIT 0,6010 : prix 0,60145, 4,5 pips plus haut (0,14 ATR) ; peut s'ouvrir à tout moment. H4 et D1 haussiers. NE PAS acheter au marché. À retirer au plus tard jeu. 31/12 avant 17h00 Paris (18h00 serveur). Le rapport déconseille"
+  },
+  {
+   "date": "2026-12-31",
+   "version": 17,
+   "decision": "A TERMINÉ (fin du compte 1515615157)",
+   "resume": "TERMINÉ. Compte d'essai 1515615157 arrivé à échéance : FTMO a fermé la position au marché jeu. 31/12 à 00h56 Paris (01h56 serveur), sortie 0,60239 : +85 $ = +0,35 R = +0,08 % du compte. Montant de prix, avant frais de nuit et commission (relevé FTMO à consulter pour le net). L'ordre s'était déclench"
   }
  ]
 }

@@ -1,8 +1,8 @@
 {
- "created": "2026-12-30 11:15",
- "created_server_date": "2026-12-30",
+ "created": "2026-12-31 11:00",
+ "created_server_date": "2026-12-31",
  "valid_until": "2026-12-31",
- "version": 51,
+ "version": 52,
  "pip": 1.0,
  "timeframe": "D1",
  "pair": "XAUUSD",
@@ -30,18 +30,23 @@
    "lot": 0.02,
    "risque_pct": 0.21,
    "lot_texte": "RÉEL : 2 x 0,01 lot = 0,02 lot = 0,21 % (≈ 208 $) ; TP 3 505 $ = +0,72 R, TP 3 430 $ = +1,44 R ; les deux touchés = +1,08 R en moyenne",
-   "condition_texte": "POSÉ mer. 30/12 à 10h21 Paris (11h21 serveur) par l'utilisatrice, en 2 SELL LIMIT de 0,01 lot à 3 580 $ : 612335414 (TP 3 505 $) et 612335415 (TP 3 430 $), SL 3 684 $, identiques au plan. NE PAS vendre au marché. À RETIRER (les 2 ordres) mer. 30/12 à 18h00 Paris (19h00 serveur) s'ils ne sont pas déclenchés, avant le compte rendu de la Fed de 20h00 Paris.",
+   "condition_texte": "TERMINÉ sans déclenchement : les 2 SELL LIMIT 3 580 $ n'existent plus (ancien compte 1515615157, échéance du 31/12 à 00h56 Paris). Résultat 0. Plus haut depuis la pose : 3 579,23 $ jeu. 31/12, à 0,77 $ de l'entrée. NE PAS vendre au marché. Rien à reposer avant la préparation du dimanche 03/01/2027.",
    "invalidation_texte": "clôture H4 au-dessus de 3 662,34 $ (dernier sommet H4) avant le déclenchement",
    "invalidation": {
     "type": "h4_close_above",
     "level": 3662.34
    },
-   "statut": "en_attente",
+   "statut": "terminé",
    "condition": {
     "type": "none"
    },
    "source": "rapport + MT5 H4 (D1 pas d'accord)",
-   "contre_argument": "Un compte rendu de la Fed partagé (mer. 30/12 20h00 Paris) ou une clôture D1 du DXY.cash sous 105,81 : l'or repartirait au-dessus de 3 700 $."
+   "contre_argument": "Un compte rendu de la Fed partagé (mer. 30/12 20h00 Paris) ou une clôture D1 du DXY.cash sous 105,81 : l'or repartirait au-dessus de 3 700 $.",
+   "resultat": {
+    "usd": 0,
+    "R": 0,
+    "pct": 0
+   }
   }
  ],
  "positions_suivies": [],
@@ -383,6 +388,12 @@
    "version": 51,
    "decision": "A POSÉ par l'utilisatrice (10h21 Paris)",
    "resume": "POSÉ mer. 30/12 à 10h21 Paris (11h21 serveur) par l'utilisatrice, en 2 SELL LIMIT de 0,01 lot à 3 580 $ : 612335414 (TP 3 505 $) et 612335415 (TP 3 430 $), SL 3 684 $, identiques au plan. NE PAS vendre au marché. À RETIRER (les 2 ordres) mer. 30/12 à 18h00 Paris (19h00 serveur) s'ils ne sont pas déc"
+  },
+  {
+   "date": "2026-12-31",
+   "version": 52,
+   "decision": "A TERMINÉ (fin du compte 1515615157)",
+   "resume": "TERMINÉ sans déclenchement : les 2 SELL LIMIT 3 580 $ n'existent plus (ancien compte 1515615157, échéance du 31/12 à 00h56 Paris). Résultat 0. Plus haut depuis la pose : 3 579,23 $ jeu. 31/12, à 0,77 $ de l'entrée. NE PAS vendre au marché. Rien à reposer avant la préparation du dimanche 03/01/2027."
   }
  ],
  "rapport_or": {

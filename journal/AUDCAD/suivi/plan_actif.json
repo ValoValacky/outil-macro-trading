@@ -1,8 +1,8 @@
 {
- "created": "2026-12-30 10:58",
- "created_server_date": "2026-12-30",
+ "created": "2026-12-31 11:00",
+ "created_server_date": "2026-12-31",
  "valid_until": "2026-12-31",
- "version": 23,
+ "version": 24,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "AUDCAD",
@@ -30,7 +30,7 @@
    "lot": 0.44,
    "risque_pct": 0.25,
    "lot_texte": "SELL LIMIT 0,44 lot = 0,25 % (≈ 245 $, bouton 0,25 % de Magic Panel) ; entrée à 0,33 ATR du dernier cours (0,93465) ; SL 0,9445 = 80 pips = 1,44 ATR ; TP1 0,9305 = +60 pips = +0,75 R ; TP2 0,9240 = +125 pips = +1,56 R ; déclenchement avant jeudi soir 325 fois sur 413 semaines depuis 2019, soit 79 % (42 % dès lundi)",
-   "condition_texte": "EN VEILLE : H4 haussier (29/12), D1 baissier (14/12) : aucun trade. Règle 2 : CAD déjà acheté 2 fois (CADCHF, EURCAD). Règle 1 : AUD déjà acheté (AUDCHF ouvert). NE PAS vendre au marché.",
+   "condition_texte": "EN VEILLE, expire ce soir : H4 haussier (29/12), D1 baissier (14/12), pas d'accord. Prix 0,9357. Rien à reposer avant la préparation du dimanche 03/01/2027.",
    "invalidation_texte": "clôture H4 au-dessus de 0,94366 (dernier sommet H4) avant le déclenchement",
    "invalidation": {
     "type": "h4_close_above",
@@ -232,6 +232,12 @@
    "version": 23,
    "decision": "suivi du mercredi 30/12 : EN VEILLE",
    "resume": "EN VEILLE : H4 haussier (29/12), D1 baissier (14/12) : aucun trade. Règle 2 : CAD déjà acheté 2 fois (CADCHF, EURCAD). Règle 1 : AUD déjà acheté (AUDCHF ouvert). NE PAS vendre au marché."
+  },
+  {
+   "date": "2026-12-31",
+   "version": 24,
+   "decision": "suivi du jeudi 31/12 : EN VEILLE, à refaire dimanche 03/01/2027",
+   "resume": "EN VEILLE, expire ce soir : H4 haussier (29/12), D1 baissier (14/12), pas d'accord. Prix 0,9357. Rien à reposer avant la préparation du dimanche 03/01/2027."
   }
  ]
 }

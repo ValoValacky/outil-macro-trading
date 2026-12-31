@@ -1,0 +1,214 @@
+{
+ "created": "2026-12-30 10:58",
+ "created_server_date": "2026-12-30",
+ "valid_until": "2026-12-31",
+ "version": 17,
+ "pip": 0.01,
+ "timeframe": "D1",
+ "pair": "NZDJPY",
+ "source": "MT5 contre le rapport",
+ "bias": "Rapport du 28/12 (lu en entier) : bourse en hausse modérée, USD 8 > EUR 5 > AUD 4 > JPY 4 > GBP 3 > CAD 3 > NZD 3 > CHF 2. Paire : à éviter (croisés yen).",
+ "levels": {
+  "plus_bas_52s": 85.806,
+  "haut_h4": 87.075,
+  "zone_resistance_d1": "87,50-87,75",
+  "pwh": 87.021,
+  "pwl": 85.806,
+  "atr_d1": 0.716
+ },
+ "plans": [
+  {
+   "id": "A",
+   "nom": "Vente d'un rebond à 86,60 (ancien creux D1 cassé 86,51-86,53) — MT5 contre le rapport",
+   "side": "sell",
+   "type": "limit",
+   "entry": 86.6,
+   "sl": 87.8,
+   "tp": [
+    85.4
+   ],
+   "lot": 0.33,
+   "risque_pct": 0.25,
+   "source": "MT5 contre le rapport",
+   "lot_texte": "RÉEL (posé le 18/12 par l'utilisatrice, Magic Panel) : SELL LIMIT 0,33 lot @86,60, SL 87,80, TP 85,40 seul (ticket 607270052) = 0,25 % (≈ 245-250 $). Un seul TP posé (l'objectif lointain) ; l'ancien TP1 du plan n'est pas dans l'ordre.",
+   "condition_texte": "POSITION OUVERTE. −0,39 R (−96 $, frais de nuit compris) au prix 87,021 : stop 87,80 à 78 pips (1,2 ATR). Niveau figé 87,075 FRANCHI le 23/12 ; décision déjà prise : garder. SL et TP inchangés. Ne jamais fermer seul.",
+   "invalidation_texte": "NIVEAU FIGÉ à l'entrée : clôture H4 au-dessus de 87,075 -> garder ou couper décidé le jour même par l'utilisatrice, sans nouveau seuil (jamais fermer seul) ; le SL reste en place",
+   "invalidation": {
+    "type": "h4_close_above",
+    "level": 87.075
+   },
+   "statut": "déclenché",
+   "condition": {
+    "type": "none"
+   },
+   "contre_argument": "Le S&P 500 a gagné 3,34 % en 5 jours : s'il continue, le yen baisse et le kiwi monte, contre cette vente.",
+   "niveau_fige": {
+    "level": 87.075,
+    "type": "h4_close_above",
+    "origine": "invalidation H4 du plan v6, en vigueur au déclenchement du 18/12 14h44 Paris",
+    "regle": "ne change jamais après l'entrée",
+    "decision": "GARDER (choix de l'utilisatrice, 24/12 puis 25/12)"
+   }
+  }
+ ],
+ "positions_suivies": [],
+ "regles": "Vendre NZDJPY = kiwi vendu (1er pari) + yen acheté (2e pari avec GBPJPY, 0,25 %). Interdit si CADJPY/AUDJPY/EURJPY... ajoutent un 3e yen.",
+ "evenements": [
+  {
+   "quand_serveur": "2026-12-29 16:00",
+   "texte": "Mar. 29/12 15h00 Paris (16h00 serveur) : prix immobiliers américains (Case-Shiller, FHFA). Faible."
+  },
+  {
+   "quand_serveur": "2026-12-29 17:30",
+   "texte": "Mar. 29/12 16h30 Paris (17h30 serveur) : services de la Fed de Dallas. Faible."
+  },
+  {
+   "quand_serveur": "2026-12-30 10:00",
+   "texte": "Mer. 30/12 09h00 Paris (10h00 serveur, heure habituelle non confirmée) : CPI flash espagnol. Moyen pour l'euro."
+  },
+  {
+   "quand_serveur": "2026-12-30 16:45",
+   "texte": "Mer. 30/12 15h45 Paris (16h45 serveur) : PMI de Chicago. Fort selon MT5 pour le dollar."
+  },
+  {
+   "quand_serveur": "2026-12-30 17:30",
+   "texte": "Mer. 30/12 16h30 Paris (17h30 serveur) : stocks de pétrole américains (EIA). Fort selon MT5 ; le pétrole touche le CAD : aucun nouvel ordre en CAD de 15h30 à 16h30 Paris (règle 7)."
+  },
+  {
+   "quand_serveur": "2026-12-30 21:00",
+   "texte": "Mer. 30/12 20h00 Paris (21h00 serveur) : compte rendu de la réunion de la Fed (FOMC Minutes). FORT pour le dollar et l'or : aucun nouvel ordre en dollar de 19h00 à 20h00 Paris (règle 7) ; aucune décision de fermeture dans l'heure qui suit."
+  },
+  {
+   "quand_serveur": "2026-12-31 03:30",
+   "texte": "Jeu. 31/12 02h30 Paris (03h30 serveur, heure habituelle non confirmée) : PMI chinois (NBS). Moyen pour l'AUD et le NZD."
+  },
+  {
+   "quand_serveur": "2026-12-31 15:30",
+   "texte": "Jeu. 31/12 14h30 Paris (15h30 serveur) : inscriptions au chômage américaines. Fort selon MT5 pour le dollar."
+  },
+  {
+   "quand_serveur": "2026-12-31 18:00",
+   "texte": "Jeu. 31/12 : Saint-Sylvestre, séance réduite (Allemagne et Japon fermés). Retirer tout ordre non déclenché avant 17h00 Paris (18h00 serveur ; heure exacte de fermeture à vérifier dans MT5) ; décider des positions avant la fermeture."
+  },
+  {
+   "quand_serveur": "2027-01-01 09:00",
+   "texte": "Ven. 01/01 : jour de l'An, marchés fermés. Aucun suivi."
+  }
+ ],
+ "journal": [
+  {
+   "date": "2026-11-18",
+   "version": 1,
+   "decision": "plan initial D1 en veille (tri des alertes MT5 du 18/11)",
+   "resume": "NZDJPY seule vente compatible avec les règles devises ; attendre un repli vers 88,00 sans clôture D1 > 88,40"
+  },
+  {
+   "date": "2026-11-23",
+   "version": 2,
+   "decision": "A reste en veille (raison mise à jour avec le rapport du 23/11 : alternative à AUDJPY A)",
+   "resume": "prix 87,22, entrée 88,00 à 78 pip au-dessus ; SL 88,90 au-delà de l'invalidation du rapport 88,30"
+  },
+  {
+   "date": "2026-11-29",
+   "version": 3,
+   "decision": "préparation du dimanche pour la semaine du 30/11 : plan A en_veille « À CONFIRMER LUNDI » + raison de veille",
+   "resume": "Baisse D1 4/4 (prix 87,198 < MM20 87,915 < MM50 88,637 < MM100 < MM200), W1 : plus bas de 52 semaines 86,423 lundi 23/11, puis petite semaine verte (86,631 → 87,198). RSI D1 39. Paire n°4 du rapport (alternative à AUDJPY, pas un ajout à pleine taille)."
+  },
+  {
+   "date": "2026-11-30",
+   "version": 4,
+   "decision": "A reste en veille (thème AUDJPY)",
+   "resume": "prix 86,97, entrée 87,95"
+  },
+  {
+   "date": "2026-11-30",
+   "version": 5,
+   "decision": "A annulé : le rapport du 30/11 est en sens contraire",
+   "resume": "yen dernier, NZDJPY à éviter"
+  },
+  {
+   "date": "2026-12-18",
+   "version": 6,
+   "decision": "nouvelle analyse complète demandée après le contrôle des alertes : plan A SELL LIMIT 86,60 / SL 87,80 / TP 85,90-85,40, 0,25 %, EN ATTENTE (à poser)",
+   "resume": "D1+H4 4/4 baisse, JPY +5 / NZD −3, plus bas 52 semaines proche, volumes faibles aux cassures"
+  },
+  {
+   "date": "2026-12-18",
+   "version": 6,
+   "decision": "POSÉ par l'utilisatrice : SELL LIMIT 0,33 lot @86,60, SL 87,80, TP 85,40 seul (ticket 607270052)",
+   "resume": "vérifié dans MT5 (mt5.orders_get) ; plan identique sauf TP unique"
+  },
+  {
+   "date": "2026-12-20",
+   "version": 7,
+   "decision": "A DÉCLENCHÉ : vente 0,33 @86,598 ven. 18/12 14h44 Paris (vérifié mt5.positions_get) ; valable jusqu'au 24/12",
+   "resume": "préparation du dimanche 20/12 : position suivie, rien à faire ; SL en place ; Noël : décision jeudi 24/12"
+  },
+  {
+   "date": "2026-12-21",
+   "version": 8,
+   "decision": "position gardée ; +0,03 R ; rapport du 21/12 : « à éviter » (risk-on contre les ventes de croisés yen) — trade « MT5 contre le rapport »",
+   "resume": "MT5 : H4 BOS baissier 16/12 (correction 77 %), D1 BOS baissier 16/12 = MT5 PRIORITAIRE (vente) toujours valable. Prix 86,55."
+  },
+  {
+   "date": "2026-12-23",
+   "version": 9,
+   "decision": "position gardée ; STRUCTURE H4 RETOURNÉE À LA HAUSSE (clôture H4 87,104 > 87,075 le 23/12 00h serveur) — signalé, décision de l'utilisatrice",
+   "resume": "−0,28 R (−68 $) ; volume de la cassure 0,52 fois la moyenne, bougie suivante revenue à 86,776 ; D1 toujours baissier : règle MT5 PRIORITAIRE plus remplie"
+  },
+  {
+   "date": "2026-12-24",
+   "version": 10,
+   "decision": "À TON CHOIX : garder ou couper avant 12h00 Paris. C'est la plus fragile des quatre : H4 retourné, rapport contraire, kiwi en hausse sur 5 jours, bourse en hausse.",
+   "resume": "prix 87,139 = −0,48 R (−116 $, frais de nuit compris)"
+  },
+  {
+   "date": "2026-12-24",
+   "version": 10,
+   "decision": "GARDÉE pendant Noël (choix de l'utilisatrice)",
+   "resume": "double sommet H4 non confirmé (clôture H4 sous 86,659 attendue) ; rapport : yen 5/10, NZD 3/10 ; SL et TP inchangés"
+  },
+  {
+   "date": "2026-12-25",
+   "version": 11,
+   "decision": "à surveiller ; POSITION À RELIRE, la plus fragile des quatre. Double sommet H4 non confirmé : le prix a fait un nouveau plus haut à 87,436 et aucune clôtur",
+   "resume": "clôture du 24/12 87,261 = −0,63 R (−153 $, frais de nuit compris)"
+  },
+  {
+   "date": "2026-12-25",
+   "version": 12,
+   "decision": "GARDÉE à la réouverture (choix de l'utilisatrice)",
+   "resume": "SL 87,80 et TP 85,40 inchangés ; signe contraire : clôture D1 au-dessus de 87,711"
+  },
+  {
+   "date": "2026-12-25",
+   "version": 13,
+   "decision": "niveau d'alerte H4 figé : 87.075",
+   "resume": "règle validée par l'utilisatrice le 25/12 ; GARDER (choix de l'utilisatrice, 24/12 puis 25/12)"
+  },
+  {
+   "date": "2026-12-27",
+   "version": 14,
+   "decision": "préparation du dimanche 27/12 : position suivie, rien à faire",
+   "resume": "−0,63 R (−154 $, frais de nuit compris) ; niveau figé 87,075 FRANCHI le 23/12 (87,104) ; décision déjà prise : garder"
+  },
+  {
+   "date": "2026-12-28",
+   "version": 15,
+   "decision": "suivi du lundi 28/12 : gardée (choix déjà fait)",
+   "resume": "−0,69 R (−168 $, frais de nuit compris) au prix 87,388. Niveau figé 87,075 FRANCHI le 23/12 (87,104) ; décision déjà prise : garder. C'est la position la plus proche de son stop. SL et TP inchangés."
+  },
+  {
+   "date": "2026-12-29",
+   "version": 16,
+   "decision": "suivi du mardi 29/12 : POURSUIT (gardée, décision des 24 et 25/12)",
+   "resume": "POSITION OUVERTE. −0,87 R (−213 $, frais de nuit compris) au prix 87,603 : stop à 20 pips (0,30 ATR). Niveau figé 87,075 FRANCHI le 23/12 ; décision déjà prise : garder. SL et TP inchangés. Ne jamais fermer seul."
+  },
+  {
+   "date": "2026-12-30",
+   "version": 17,
+   "decision": "suivi du mercredi 30/12 : POURSUIT (gardée) ; le prix s'éloigne du stop",
+   "resume": "POSITION OUVERTE. −0,39 R (−96 $, frais de nuit compris) au prix 87,021 : stop 87,80 à 78 pips (1,2 ATR). Niveau figé 87,075 FRANCHI le 23/12 ; décision déjà prise : garder. SL et TP inchangés. Ne jamais fermer seul."
+  }
+ ]
+}

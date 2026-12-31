@@ -1,8 +1,8 @@
 {
- "created": "2026-12-30 10:58",
- "created_server_date": "2026-12-30",
+ "created": "2026-12-31 11:00",
+ "created_server_date": "2026-12-31",
  "valid_until": "2026-12-31",
- "version": 17,
+ "version": 18,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "AUDCHF",
@@ -31,13 +31,13 @@
    "lot": 0.46,
    "risque_pct": 0.25,
    "lot_texte": "RÉEL : 2 x 0,23 lot = 0,46 lot = 0,25 % (≈ 245 $) ; TP 0,5660 = +0,76 R, TP 0,5690 = +1,41 R ; les deux touchés = +1,09 R en moyenne",
-   "condition_texte": "POSITION OUVERTE mer. 30/12 à 08h43 Paris (09h43 serveur) à 0,5625, 2 x 0,23 lot (611756597 TP 0,5660 ; 611756596 TP 0,5690). −0,03 R au prix 0,56238. Niveau figé 0,55978 : tient. H4 et D1 haussiers. SL 0,5579 et TP inchangés. Ne jamais fermer seul ; décision de l'utilisatrice.",
+   "condition_texte": "TERMINÉ. Compte d'essai 1515615157 arrivé à échéance : FTMO a fermé la position au marché jeu. 31/12 à 00h56 Paris (01h56 serveur), sortie 0,56236 : −7 $ = −0,03 R = −0,01 % du compte. Montant de prix, avant frais de nuit et commission (relevé FTMO à consulter pour le net).",
    "invalidation_texte": "NIVEAU FIGÉ à l'entrée : clôture H4 sous 0,55978 -> garder ou couper décidé le jour même par l'utilisatrice, sans nouveau seuil (jamais fermer seul) ; le SL reste en place",
    "invalidation": {
     "type": "h4_close_below",
     "level": 0.55978
    },
-   "statut": "déclenché",
+   "statut": "terminé",
    "condition": {
     "type": "none"
    },
@@ -48,6 +48,13 @@
     "type": "h4_close_below",
     "origine": "invalidation H4 du plan v16, en vigueur au déclenchement du 30/12 08h43 Paris",
     "regle": "ne change jamais après l'entrée"
+   },
+   "resultat": {
+    "usd": -7.39,
+    "R": -0.03,
+    "pct": -0.01,
+    "avant_frais": true,
+    "sortie": "0,56236"
    }
   }
  ],
@@ -197,6 +204,12 @@
    "version": 17,
    "decision": "suivi du mercredi 30/12 : A DÉCLENCHÉ à 0,5625 ; niveau figé 0,55978",
    "resume": "POSITION OUVERTE mer. 30/12 à 08h43 Paris (09h43 serveur) à 0,5625, 2 x 0,23 lot (611756597 TP 0,5660 ; 611756596 TP 0,5690). −0,03 R au prix 0,56238. Niveau figé 0,55978 : tient. H4 et D1 haussiers. SL 0,5579 et TP inchangés. Ne jamais fermer seul ; décision de l'utilisatrice."
+  },
+  {
+   "date": "2026-12-31",
+   "version": 18,
+   "decision": "A TERMINÉ (fin du compte 1515615157)",
+   "resume": "TERMINÉ. Compte d'essai 1515615157 arrivé à échéance : FTMO a fermé la position au marché jeu. 31/12 à 00h56 Paris (01h56 serveur), sortie 0,56236 : −7 $ = −0,03 R = −0,01 % du compte. Montant de prix, avant frais de nuit et commission (relevé FTMO à consulter pour le net)."
   }
  ]
 }

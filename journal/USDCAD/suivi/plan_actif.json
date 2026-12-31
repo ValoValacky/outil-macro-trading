@@ -1,8 +1,8 @@
 {
- "created": "2026-12-30 10:58",
- "created_server_date": "2026-12-30",
+ "created": "2026-12-31 11:00",
+ "created_server_date": "2026-12-31",
  "valid_until": "2026-12-31",
- "version": 29,
+ "version": 30,
  "pip": 0.0001,
  "timeframe": "D1",
  "pair": "USDCAD",
@@ -30,7 +30,7 @@
    "lot": 0.4,
    "risque_pct": 0.25,
    "lot_texte": "BUY LIMIT 0,40 lot = 0,25 % (≈ 248 $, bouton 0,25 % de Magic Panel) ; prix 1,43665, entrée 1,4337 à 30 pips (0,41 ATR) ; SL 1,4249 = 88 pips = 1,22 ATR ; TP1 1,4423 = +86 pips = +0,98 R ; TP2 1,4488 = +151 pips = +1,72 R ; touché avant jeudi soir : 270 semaines sur 362 depuis 2020, soit 75 % (41 % dès lundi)",
-   "condition_texte": "EN VEILLE, INTERDIT règle 1 : CAD déjà acheté par CADCHF et EURCAD. La règle 2 ne bloque plus (GBPUSD fermé). Le prix 1,4426 a dépassé l'ancien TP1 1,4423 sans nous : niveaux périmés, à refaire lundi 04/01. NE PAS acheter au marché.",
+   "condition_texte": "EN VEILLE, expire ce soir : H4 et D1 haussiers, d'accord avec le rapport (achat n°3). Les règles devises ne bloquent plus (compte vide), mais rien de nouveau avant dimanche. Prix 1,4422, 85 pips au-dessus de 1,4337 : niveaux à refaire dimanche 03/01/2027. NE PAS acheter au marché.",
    "invalidation_texte": "clôture H4 sous 1,43295 (dernier creux H4) avant le déclenchement",
    "invalidation": {
     "type": "h4_close_below",
@@ -258,6 +258,12 @@
    "version": 29,
    "decision": "suivi du mercredi 30/12 : EN VEILLE, objectif 1 atteint sans nous",
    "resume": "EN VEILLE, INTERDIT règle 1 : CAD déjà acheté par CADCHF et EURCAD. La règle 2 ne bloque plus (GBPUSD fermé). Le prix 1,4426 a dépassé l'ancien TP1 1,4423 sans nous : niveaux périmés, à refaire lundi 04/01. NE PAS acheter au marché."
+  },
+  {
+   "date": "2026-12-31",
+   "version": 30,
+   "decision": "suivi du jeudi 31/12 : EN VEILLE, à refaire dimanche 03/01/2027",
+   "resume": "EN VEILLE, expire ce soir : H4 et D1 haussiers, d'accord avec le rapport (achat n°3). Les règles devises ne bloquent plus (compte vide), mais rien de nouveau avant dimanche. Prix 1,4422, 85 pips au-dessus de 1,4337 : niveaux à refaire dimanche 03/01/2027. NE PAS acheter au marché."
   }
  ]
 }
